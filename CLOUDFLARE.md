@@ -15,7 +15,7 @@ PostgreSQL + `next start` app. Same pattern as nxtsmart.homes. No server, databa
 
 ## Status when this was written: staged, not live
 
-The private GitHub repo FXN-Studio/cloudflare-nxtsmarthome.com.au was created and pushed on 28 Oct 2026. Nothing has been created on R2 or Cloudflare yet. The build was verified locally: 532 pages, and the sitemap is
+The private GitHub repo FXN-Studio/cloudflare-nxtsmarthome.com.au was created and pushed on 28 Oct 2026. The R2 bucket nxtsmarthome-com-au-media was created and all 2,750 images uploaded on 28 Oct 2026 (data/r2-media.json lists them). The custom domain media.nxtsmarthome.com.au, Pages and DNS are not done yet. The build was verified locally: 532 pages, and the sitemap is
 identical to the live site's (same 350 URLs). To go live, do the steps under "Go-live checklist".
 
 ## Build
@@ -25,7 +25,7 @@ Pages runs `npm run build:cloudflare` (output `out/`, Node 24 from `.nvmrc`).
 `build:cloudflare` = `prebuild` (search index, `public/_redirects` + `_headers`, nav, author profiles) -> `next build` ->
 `scripts/r2-media.mjs rewrite` (points image paths at R2, drops those files from `out/`) -> `scripts/verify-static-export.mjs`.
 A failed check fails the build and the previous deployment stays live. The verifier fails if any image the HTML uses is in
-neither `out/` nor `data/r2-media.json`, so **upload images (below) before the first Pages build**.
+neither `out/` nor `data/r2-media.json`, so images must be in R2 first (done on 28 Oct 2026).
 
 Public build settings are in `.env.production` (site URL, Geniuslink id). No build-time secrets are needed.
 
@@ -73,9 +73,9 @@ If `public/media/uploads` is missing, restore it from `../exports/media-uploads/
 ## Go-live checklist (step 1 is done; the rest is not)
 
 1. Done: repo created and pushed (28 Oct 2026).
-2. Create R2 bucket `nxtsmarthome-com-au-media`; add custom domain `media.nxtsmarthome.com.au`
+2. Bucket created (28 Oct 2026). STILL TO DO: add custom domain `media.nxtsmarthome.com.au`
    (`npx wrangler r2 bucket domain add nxtsmarthome-com-au-media --domain media.nxtsmarthome.com.au --zone-id <zone id>`).
-3. `npm run media:upload`; commit and push `data/r2-media.json`.
+3. Done: images uploaded and `data/r2-media.json` committed (uploaded with rclone; `npm run media:upload` does the same with wrangler for new files).
 4. Pages: create project from the repo, branch `main`, build command `npm run build:cloudflare`, output `out`.
 5. Pages variables/secrets (Production): `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_TO`, `CONTACT_FROM`
    (optional: `CONTACT_ORIGIN`, KV binding `CONTACT_THROTTLE`). Values are in `../legacy-app/.env.local` (where `CONTACT_TO` and
