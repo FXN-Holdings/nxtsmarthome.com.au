@@ -15,7 +15,7 @@ PostgreSQL + `next start` app. Same pattern as nxtsmart.homes. No server, databa
 
 ## Status when this was written: staged, not live
 
-Nothing has been created on GitHub, R2 or Cloudflare yet. The build was verified locally: 532 pages, and the sitemap is
+The private GitHub repo FXN-Studio/cloudflare-nxtsmarthome.com.au was created and pushed on 28 Oct 2026. Nothing has been created on R2 or Cloudflare yet. The build was verified locally: 532 pages, and the sitemap is
 identical to the live site's (same 350 URLs). To go live, do the steps under "Go-live checklist".
 
 ## Build
@@ -70,9 +70,9 @@ npm run media:pull     # download the bucket's images into public/ (for `npm run
 
 If `public/media/uploads` is missing, restore it from `../exports/media-uploads/` (a full copy of the original uploads).
 
-## Go-live checklist (nothing here has been done)
+## Go-live checklist (step 1 is done; the rest is not)
 
-1. `gh repo create FXN-Studio/cloudflare-nxtsmarthome.com.au --private`; `git init`, commit, push `main`.
+1. Done: repo created and pushed (28 Oct 2026).
 2. Create R2 bucket `nxtsmarthome-com-au-media`; add custom domain `media.nxtsmarthome.com.au`
    (`npx wrangler r2 bucket domain add nxtsmarthome-com-au-media --domain media.nxtsmarthome.com.au --zone-id <zone id>`).
 3. `npm run media:upload`; commit and push `data/r2-media.json`.
