@@ -1,0 +1,92 @@
+[
+ {
+  "id": 1,
+  "legacyId": "fznrs0xa43imqgijen01hgus",
+  "name": "Buying Guides",
+  "slug": "buying-guides",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.195Z",
+  "createdAt": "2026-08-13T00:43:41.609Z",
+  "_status": "published"
+ },
+ {
+  "id": 2,
+  "legacyId": "kr7s0nrg74tdavub6vyhm1of",
+  "name": "Climate",
+  "slug": "climate",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.204Z",
+  "createdAt": "2026-08-13T00:43:41.690Z",
+  "_status": "published"
+ },
+ {
+  "id": 3,
+  "legacyId": "x4x6ijm6yyzgidc7zrbnx1m2",
+  "name": "Energy",
+  "slug": "energy",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.212Z",
+  "createdAt": "2026-08-13T00:43:41.748Z",
+  "_status": "published"
+ },
+ {
+  "id": 4,
+  "legacyId": "c5hknftxl6l8oaumjew123m5",
+  "name": "Entertainment",
+  "slug": "entertainment",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.220Z",
+  "createdAt": "2026-08-13T00:43:41.808Z",
+  "_status": "published"
+ },
+ {
+  "id": 5,
+  "legacyId": "rdw596573jt32mz2tvel8fjw",
+  "name": "Hubs & Platforms",
+  "slug": "hubs-and-platforms",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.228Z",
+  "createdAt": "2026-08-13T00:43:41.866Z",
+  "_status": "published"
+ },
+ {
+  "id": 6,
+  "legacyId": "lbjx41g8uqij9ktmnodxn4x2",
+  "name": "Lighting",
+  "slug": "lighting",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.238Z",
+  "createdAt": "2026-08-13T00:43:41.919Z",
+  "_status": "published"
+ },
+ {
+  "id": 7,
+  "legacyId": "y70h3kes2ecvck8ez2an3qwp",
+  "name": "Robot Vacuums",
+  "slug": "robot-vacuums",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.247Z",
+  "createdAt": "2026-08-13T00:43:41.976Z",
+  "_status": "published"
+ },
+ {
+  "id": 8,
+  "legacyId": "a1agni04sox35zmd5s78oa85",
+  "name": "Security & Cameras",
+  "slug": "security",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.256Z",
+  "createdAt": "2026-08-13T00:43:42.038Z",
+  "_status": "published"
+ },
+ {
+  "id": 9,
+  "legacyId": "k7tw9kzpxlnx8qy1mi6fz8fk",
+  "name": "Setup Guides",
+  "slug": "setup-guides",
+  "order": 0,
+  "updatedAt": "2026-10-16T16:37:46.263Z",
+  "createdAt": "2026-08-13T00:43:42.102Z",
+  "_status": "published"
+ }
+]

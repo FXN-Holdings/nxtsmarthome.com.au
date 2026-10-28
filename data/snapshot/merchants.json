@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "name": "Amazon AU",
+  "website": "https://www.amazon.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.252Z",
+  "createdAt": "2026-10-16T17:17:39.252Z"
+ },
+ {
+  "id": 2,
+  "name": "JB Hi-Fi",
+  "website": "https://www.jbhifi.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.267Z",
+  "createdAt": "2026-10-16T17:17:39.267Z"
+ },
+ {
+  "id": 3,
+  "name": "Officeworks",
+  "website": "https://www.officeworks.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.277Z",
+  "createdAt": "2026-10-16T17:17:39.277Z"
+ },
+ {
+  "id": 4,
+  "name": "Bunnings",
+  "website": "https://www.bunnings.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.287Z",
+  "createdAt": "2026-10-16T17:17:39.287Z"
+ },
+ {
+  "id": 5,
+  "name": "Bing Lee",
+  "website": "https://www.binglee.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.297Z",
+  "createdAt": "2026-10-16T17:17:39.296Z"
+ },
+ {
+  "id": 6,
+  "name": "Kogan AU",
+  "website": "https://www.kogan.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.306Z",
+  "createdAt": "2026-10-16T17:17:39.306Z"
+ },
+ {
+  "id": 7,
+  "name": "The Good Guys",
+  "website": "https://www.thegoodguys.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.316Z",
+  "createdAt": "2026-10-16T17:17:39.316Z"
+ },
+ {
+  "id": 8,
+  "name": "Woolworths",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.325Z",
+  "createdAt": "2026-10-16T17:17:39.325Z"
+ },
+ {
+  "id": 9,
+  "name": "Harvey Norman",
+  "website": "https://www.harveynorman.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.381Z",
+  "createdAt": "2026-10-16T17:17:39.381Z"
+ },
+ {
+  "id": 10,
+  "name": "BIG W",
+  "website": "https://www.bigw.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.389Z",
+  "createdAt": "2026-10-16T17:17:39.389Z"
+ },
+ {
+  "id": 11,
+  "name": "eBay AU",
+  "website": "https://www.ebay.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.398Z",
+  "createdAt": "2026-10-16T17:17:39.398Z"
+ },
+ {
+  "id": 12,
+  "name": "Telstra",
+  "website": "https://www.telstra.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.452Z",
+  "createdAt": "2026-10-16T17:17:39.452Z"
+ },
+ {
+  "id": 13,
+  "name": "eufy AU",
+  "website": "https://www.eufy.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.836Z",
+  "createdAt": "2026-10-16T17:17:39.836Z"
+ },
+ {
+  "id": 14,
+  "name": "Appliances Online",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:39.929Z",
+  "createdAt": "2026-10-16T17:17:39.929Z"
+ },
+ {
+  "id": 15,
+  "name": "Scorptec",
+  "website": "https://www.scorptec.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.137Z",
+  "createdAt": "2026-10-16T17:17:40.137Z"
+ },
+ {
+  "id": 16,
+  "name": "Mwave",
+  "website": "https://www.mwave.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.146Z",
+  "createdAt": "2026-10-16T17:17:40.146Z"
+ },
+ {
+  "id": 17,
+  "name": "Reolink AU",
+  "website": "https://reolink.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.259Z",
+  "createdAt": "2026-10-16T17:17:40.259Z"
+ },
+ {
+  "id": 18,
+  "name": "Beacon Lighting",
+  "website": "https://www.beaconlighting.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.723Z",
+  "createdAt": "2026-10-16T17:17:40.723Z"
+ },
+ {
+  "id": 19,
+  "name": "Jaycar",
+  "website": "https://www.jaycar.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.783Z",
+  "createdAt": "2026-10-16T17:17:40.783Z"
+ },
+ {
+  "id": 20,
+  "name": "LIFX AU",
+  "website": "https://www.lifx.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:40.956Z",
+  "createdAt": "2026-10-16T17:17:40.956Z"
+ },
+ {
+  "id": 21,
+  "name": "Kmart",
+  "website": "https://www.kmart.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.073Z",
+  "createdAt": "2026-10-16T17:17:41.073Z"
+ },
+ {
+  "id": 22,
+  "name": "Apple AU",
+  "website": "https://www.apple.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.114Z",
+  "createdAt": "2026-10-16T17:17:41.114Z"
+ },
+ {
+  "id": 23,
+  "name": "Anker AU",
+  "website": "https://www.ankersolix.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.647Z",
+  "createdAt": "2026-10-16T17:17:41.647Z"
+ },
+ {
+  "id": 24,
+  "name": "Mobileciti",
+  "website": "https://www.mobileciti.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.703Z",
+  "createdAt": "2026-10-16T17:17:41.703Z"
+ },
+ {
+  "id": 25,
+  "name": "Sonos AU",
+  "website": "https://www.sonos.com",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.743Z",
+  "createdAt": "2026-10-16T17:17:41.743Z"
+ },
+ {
+  "id": 26,
+  "name": "Domayne",
+  "website": "https://www.domayne.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.853Z",
+  "createdAt": "2026-10-16T17:17:41.853Z"
+ },
+ {
+  "id": 27,
+  "name": "Videopro",
+  "website": "https://www.videopro.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:41.889Z",
+  "createdAt": "2026-10-16T17:17:41.889Z"
+ },
+ {
+  "id": 28,
+  "name": "Dick Smith",
+  "website": "https://www.dicksmith.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:42.036Z",
+  "createdAt": "2026-10-16T17:17:42.036Z"
+ },
+ {
+  "id": 29,
+  "name": "Reebelo AU",
+  "website": "https://reebelo.com.au",
+  "active": true,
+  "updatedAt": "2026-10-16T17:17:42.400Z",
+  "createdAt": "2026-10-16T17:17:42.400Z"
+ }
+]

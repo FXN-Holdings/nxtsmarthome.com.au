@@ -1,0 +1,666 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e4]:
+    - link "NXT Smart Home — AUSTRALIA'S SMART HOME GUIDE" [ref=e6] [cursor=pointer]:
+      - /url: /
+      - img "NXT Smart Home logo mark" [ref=e8]
+      - generic [ref=e11]:
+        - generic [ref=e12]: NXT Smart Home
+        - generic [ref=e13]: AUSTRALIA'S SMART HOME GUIDE
+    - generic [ref=e14]:
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Home" [ref=e18] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e19]:
+          - link "Topics" [ref=e20] [cursor=pointer]:
+            - /url: /all-topics/
+        - listitem [ref=e23]:
+          - link "Guides" [ref=e24] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e27]:
+          - link "Products" [ref=e28] [cursor=pointer]:
+            - /url: /products/
+        - listitem [ref=e31]:
+          - link "Latest" [ref=e32] [cursor=pointer]:
+            - /url: /articles/
+      - button "Enable dark mode" [ref=e33] [cursor=pointer]
+      - button [ref=e38] [cursor=pointer]
+  - main [ref=e42]:
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - heading "Smart Home Guides for Australian Homes" [level=1] [ref=e45]
+        - paragraph [ref=e46]:
+          - text: NXT Smart Home is an independent guide to building a smart home in Australia. We explain which devices suit Australian wiring and plugs, what renters can set up without drilling, which jobs need a licensed electrician, and where to buy from Australian retailers. Our guides are research-based buying advice, not lab reviews.
+          - link "How we research →" [ref=e47] [cursor=pointer]:
+            - /url: /how-we-test/
+        - navigation "Start here" [ref=e48]:
+          - generic [ref=e49]: "Start here:"
+          - link "Smart home for beginners" [ref=e50] [cursor=pointer]:
+            - /url: /buying-guides/smart-home-starter-guide-beginners-australia/
+          - link "Smart home for renters" [ref=e51] [cursor=pointer]:
+            - /url: /buying-guides/smart-home-for-renters-australia/
+          - link "Choosing a platform" [ref=e52] [cursor=pointer]:
+            - /url: /hubs-and-platforms/best-smart-home-platform-australia/
+          - link "Video doorbells" [ref=e53] [cursor=pointer]:
+            - /url: /security-and-cameras/video-doorbell-buying-guide-australia/
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - 'img "Video Doorbell Buying Guide: What Matters in an Australian Home" [ref=e59]'
+              - link [ref=e60] [cursor=pointer]:
+                - /url: /security-and-cameras/video-doorbell-buying-guide-australia/
+            - button "Save to reading list" [ref=e63] [cursor=pointer]
+            - link [ref=e66] [cursor=pointer]:
+              - /url: /security-and-cameras/video-doorbell-buying-guide-australia/
+            - generic [ref=e67]:
+              - link [ref=e68] [cursor=pointer]:
+                - /url: /security-and-cameras/video-doorbell-buying-guide-australia/
+              - link "Security & Cameras" [ref=e70] [cursor=pointer]:
+                - /url: /categories/security-and-cameras/
+              - 'heading "Video Doorbell Buying Guide: What Matters in an Australian Home" [level=2] [ref=e72]'
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - 'img "Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy" [ref=e75]'
+              - link [ref=e76] [cursor=pointer]:
+                - /url: /lighting/smart-bulbs-vs-smart-switches-australia/
+            - button "Save to reading list" [ref=e79] [cursor=pointer]
+            - link [ref=e82] [cursor=pointer]:
+              - /url: /lighting/smart-bulbs-vs-smart-switches-australia/
+            - generic [ref=e83]:
+              - link [ref=e84] [cursor=pointer]:
+                - /url: /lighting/smart-bulbs-vs-smart-switches-australia/
+              - link "Lighting" [ref=e86] [cursor=pointer]:
+                - /url: /categories/lighting/
+              - 'heading "Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy" [level=2] [ref=e88]'
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - 'img "Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?" [ref=e91]'
+              - link [ref=e92] [cursor=pointer]:
+                - /url: /hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
+            - link [ref=e93] [cursor=pointer]:
+              - /url: /hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
+            - button "Save to reading list" [ref=e96] [cursor=pointer]
+            - generic [ref=e99]:
+              - link [ref=e100] [cursor=pointer]:
+                - /url: /hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
+              - link "Hubs & Platforms" [ref=e102] [cursor=pointer]:
+                - /url: /categories/hubs-and-platforms/
+              - 'heading "Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?" [level=2] [ref=e104]'
+        - generic [ref=e105]:
+          - generic [ref=e106]:
+            - 'img "Smart Home for Beginners: How to Start Without Wasting Money" [ref=e107]'
+            - link [ref=e108] [cursor=pointer]:
+              - /url: /buying-guides/smart-home-starter-guide-beginners-australia/
+          - link [ref=e109] [cursor=pointer]:
+            - /url: /buying-guides/smart-home-starter-guide-beginners-australia/
+          - button "Save to reading list" [ref=e112] [cursor=pointer]
+          - generic [ref=e115]:
+            - link [ref=e116] [cursor=pointer]:
+              - /url: /buying-guides/smart-home-starter-guide-beginners-australia/
+            - link "Buying Guides" [ref=e118] [cursor=pointer]:
+              - /url: /categories/buying-guides/
+            - 'heading "Smart Home for Beginners: How to Start Without Wasting Money" [level=2] [ref=e120]'
+      - link "Shop Amazon AU Smart Home Category" [ref=e122] [cursor=pointer]:
+        - /url: https://buy.geni.us/Proxy.ashx?TSID=443842&GR_URL=https%3A%2F%2Fwww.amazon.com.au%2Fs%3Fk%3Dsmart%2Bhome%2Bdevices%26i%3Delectronics%26crid%3D2M49AJS4U53&dtb=1
+        - generic [ref=e128]: Sponsored
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - img [ref=e134]:
+                - generic [ref=e135]: amazon
+                - generic [ref=e136]: .com.au
+              - generic [ref=e140]: Smart Home Hub
+            - heading "Upgrade Your Living Space with Amazon Smart Tech" [level=3] [ref=e141]
+            - paragraph [ref=e142]: Explore Australian deals on Alexa Echo Displays, Matter Security, Smart Lights & Automated Hubs.
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - generic "Lighting" [ref=e145]
+              - generic "Security" [ref=e148]
+              - generic "Climate" [ref=e151]
+              - generic "Voice Hub" [ref=e154]
+            - generic [ref=e157]: Shop Smart Home
+      - generic [ref=e161]:
+        - generic [ref=e162]:
+          - heading "Editors Choice" [level=2] [ref=e164]
+          - generic [ref=e166]:
+            - button "Previous Editor's Choice article" [ref=e167] [cursor=pointer]
+            - button "Next Editor's Choice article" [ref=e170] [cursor=pointer]
+        - generic [ref=e173]:
+          - 'link "Tuya and Smart Life Devices: Can You Control Them Locally? Hubs & Platforms Tuya and Smart Life Devices: Can You Control Them Locally? 2026-10-07T21:35:52.002Z" [ref=e175] [cursor=pointer]':
+            - /url: /hubs-and-platforms/tuya-smart-life-local-control/
+            - 'img "Tuya and Smart Life Devices: Can You Control Them Locally?" [ref=e177]'
+            - generic [ref=e178]:
+              - generic [ref=e179]: Hubs & Platforms
+              - 'heading "Tuya and Smart Life Devices: Can You Control Them Locally?" [level=3] [ref=e180]'
+              - generic [ref=e181]: 2026-10-07T21:35:52.002Z
+          - link "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step Setup Guides How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step 2026-10-07T10:24:15.036Z" [ref=e186] [cursor=pointer]:
+            - /url: /setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step/
+            - img "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [ref=e188]
+            - generic [ref=e189]:
+              - generic [ref=e190]: Setup Guides
+              - heading "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [level=3] [ref=e191]
+              - generic [ref=e192]: 2026-10-07T10:24:15.036Z
+          - link "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step Setup Guides How to Choose and Set Up Your First Smart Plug in Australia, Step by Step 2026-10-07T10:24:14.960Z" [ref=e197] [cursor=pointer]:
+            - /url: /setup-guides/how-to-choose-set-up-smart-plug-australia/
+            - img "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [ref=e199]
+            - generic [ref=e200]:
+              - generic [ref=e201]: Setup Guides
+              - heading "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [level=3] [ref=e202]
+              - generic [ref=e203]: 2026-10-07T10:24:14.960Z
+          - link "How to Choose and Set Up Your First Smart Bulb in Australia Setup Guides How to Choose and Set Up Your First Smart Bulb in Australia 2026-10-07T10:24:14.861Z" [ref=e208] [cursor=pointer]:
+            - /url: /setup-guides/how-to-choose-and-set-up-your-first-smart-bulb-australia/
+            - img "How to Choose and Set Up Your First Smart Bulb in Australia" [ref=e210]
+            - generic [ref=e211]:
+              - generic [ref=e212]: Setup Guides
+              - heading "How to Choose and Set Up Your First Smart Bulb in Australia" [level=3] [ref=e213]
+              - generic [ref=e214]: 2026-10-07T10:24:14.861Z
+          - link "How to Automate Your Air Con With Geofencing Climate & Comfort How to Automate Your Air Con With Geofencing 2026-10-06T22:52:21.702Z" [ref=e219] [cursor=pointer]:
+            - /url: /climate-and-comfort/automate-air-con-geofencing/
+            - img "How to Automate Your Air Con With Geofencing" [ref=e221]
+            - generic [ref=e222]:
+              - generic [ref=e223]: Climate & Comfort
+              - heading "How to Automate Your Air Con With Geofencing" [level=3] [ref=e224]
+              - generic [ref=e225]: 2026-10-06T22:52:21.702Z
+          - link "Do Circadian Smart Lights Improve Sleep? Tunable White Explained Lighting Do Circadian Smart Lights Improve Sleep? Tunable White Explained 2026-10-06T22:52:21.492Z" [ref=e230] [cursor=pointer]:
+            - /url: /lighting/circadian-smart-lighting-sleep/
+            - img "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [ref=e232]
+            - generic [ref=e233]:
+              - generic [ref=e234]: Lighting
+              - heading "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [level=3] [ref=e235]
+              - generic [ref=e236]: 2026-10-06T22:52:21.492Z
+          - link "How to Switch Smart Home Platforms Without Starting Over Hubs & Platforms How to Switch Smart Home Platforms Without Starting Over 2026-10-06T22:52:21.332Z" [ref=e241] [cursor=pointer]:
+            - /url: /hubs-and-platforms/switch-smart-home-platforms/
+            - img "How to Switch Smart Home Platforms Without Starting Over" [ref=e243]
+            - generic [ref=e244]:
+              - generic [ref=e245]: Hubs & Platforms
+              - heading "How to Switch Smart Home Platforms Without Starting Over" [level=3] [ref=e246]
+              - generic [ref=e247]: 2026-10-06T22:52:21.332Z
+          - link "Best Smart Fans in Australia for Summer (2026) Climate & Comfort Best Smart Fans in Australia for Summer (2026) 2026-10-06T22:52:20.907Z" [ref=e252] [cursor=pointer]:
+            - /url: /climate-and-comfort/best-smart-fans-australia/
+            - img "Best Smart Fans in Australia for Summer (2026)" [ref=e254]
+            - generic [ref=e255]:
+              - generic [ref=e256]: Climate & Comfort
+              - heading "Best Smart Fans in Australia for Summer (2026)" [level=3] [ref=e257]
+              - generic [ref=e258]: 2026-10-06T22:52:20.907Z
+          - 'link "Smart TV Parental Controls: Setup Guide for Every Major Brand Entertainment & Audio Smart TV Parental Controls: Setup Guide for Every Major Brand 2026-10-06T22:52:20.758Z" [ref=e263] [cursor=pointer]':
+            - /url: /entertainment-and-audio/smart-tv-parental-controls-setup/
+            - 'img "Smart TV Parental Controls: Setup Guide for Every Major Brand" [ref=e265]'
+            - generic [ref=e266]:
+              - generic [ref=e267]: Entertainment & Audio
+              - 'heading "Smart TV Parental Controls: Setup Guide for Every Major Brand" [level=3] [ref=e268]'
+              - generic [ref=e269]: 2026-10-06T22:52:20.758Z
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - generic [ref=e276]:
+              - generic [ref=e277]:
+                - heading "Recent Posts" [level=2] [ref=e279]
+                - link "View All" [ref=e281] [cursor=pointer]:
+                  - /url: /articles/
+              - generic [ref=e286]:
+                - 'link "Tuya and Smart Life Devices: Can You Control Them Locally? Hubs & Platforms Tuya and Smart Life Devices: Can You Control Them Locally? BY Kritin Curtis • 2026-10-07T21:35:52.002Z • 8 MINS" [ref=e287] [cursor=pointer]':
+                  - /url: /hubs-and-platforms/tuya-smart-life-local-control/
+                  - 'img "Tuya and Smart Life Devices: Can You Control Them Locally?" [ref=e288]'
+                  - generic [ref=e290]:
+                    - generic [ref=e291]: Hubs & Platforms
+                    - 'heading "Tuya and Smart Life Devices: Can You Control Them Locally?" [level=3] [ref=e292]'
+                    - generic [ref=e293]:
+                      - generic [ref=e294]: BY Kritin Curtis
+                      - generic [ref=e298]: •
+                      - generic [ref=e299]: 2026-10-07T21:35:52.002Z
+                      - generic [ref=e302]: •
+                      - generic [ref=e303]: 8 MINS
+                - generic [ref=e307]:
+                  - link "Setup Guides How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step 2026-10-07T10:24:15.036Z How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [ref=e308] [cursor=pointer]:
+                    - /url: /setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step/
+                    - generic [ref=e309]:
+                      - generic [ref=e310]: Setup Guides
+                      - heading "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [level=4] [ref=e311]
+                      - generic [ref=e312]: 2026-10-07T10:24:15.036Z
+                    - img "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [ref=e317]
+                  - link "Setup Guides How to Choose and Set Up Your First Smart Plug in Australia, Step by Step 2026-10-07T10:24:14.960Z How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [ref=e318] [cursor=pointer]:
+                    - /url: /setup-guides/how-to-choose-set-up-smart-plug-australia/
+                    - generic [ref=e319]:
+                      - generic [ref=e320]: Setup Guides
+                      - heading "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [level=4] [ref=e321]
+                      - generic [ref=e322]: 2026-10-07T10:24:14.960Z
+                    - img "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [ref=e327]
+                  - link "Setup Guides How to Choose and Set Up Your First Smart Bulb in Australia 2026-10-07T10:24:14.861Z How to Choose and Set Up Your First Smart Bulb in Australia" [ref=e328] [cursor=pointer]:
+                    - /url: /setup-guides/how-to-choose-and-set-up-your-first-smart-bulb-australia/
+                    - generic [ref=e329]:
+                      - generic [ref=e330]: Setup Guides
+                      - heading "How to Choose and Set Up Your First Smart Bulb in Australia" [level=4] [ref=e331]
+                      - generic [ref=e332]: 2026-10-07T10:24:14.861Z
+                    - img "How to Choose and Set Up Your First Smart Bulb in Australia" [ref=e337]
+            - link "SETUP GUIDES Step-by-Step Help Master Australian Smart Home Setup From Wi-Fi troubleshooting and 2.4GHz pairing to Home Assistant automation & Australian electrical standards. Explore Setup Guides" [ref=e338] [cursor=pointer]:
+              - /url: /categories/setup-guides/
+              - generic [ref=e342]:
+                - generic [ref=e343]:
+                  - generic [ref=e344]:
+                    - generic [ref=e345]: SETUP GUIDES
+                    - generic [ref=e346]: Step-by-Step Help
+                  - heading "Master Australian Smart Home Setup" [level=3] [ref=e347]
+                  - paragraph [ref=e348]: From Wi-Fi troubleshooting and 2.4GHz pairing to Home Assistant automation & Australian electrical standards.
+                - generic [ref=e349]: Explore Setup Guides
+            - generic [ref=e353]:
+              - generic [ref=e354]:
+                - heading "Trending News" [level=2] [ref=e356]
+                - link "View All" [ref=e358] [cursor=pointer]:
+                  - /url: /articles/
+              - generic [ref=e363]:
+                - generic [ref=e364]:
+                  - img "How to Automate Your Air Con With Geofencing" [ref=e366]
+                  - generic [ref=e367]:
+                    - generic [ref=e368]: Climate & Comfort
+                    - heading "How to Automate Your Air Con With Geofencing" [level=3] [ref=e369]
+                    - generic [ref=e370]:
+                      - generic [ref=e371]: BY Kritin Curtis
+                      - generic [ref=e372]: •
+                      - generic [ref=e373]: 2026-10-06T22:52:21.702Z
+                    - paragraph [ref=e374]: Geofencing lets your air conditioner switch on as you approach home and off when you leave, using your phone's location instead of a fixed timer. Here's how it works with Australian split systems, what gear you need, and the trade-offs worth knowing.
+                    - link "Read More" [ref=e375] [cursor=pointer]:
+                      - /url: /climate-and-comfort/automate-air-con-geofencing/
+                - generic [ref=e380]:
+                  - link "Do Circadian Smart Lights Improve Sleep? Tunable White Explained Lighting Do Circadian Smart Lights Improve Sleep? Tunable White Explained BY Kritin Curtis • 2026-10-06T22:52:21.492Z" [ref=e381] [cursor=pointer]:
+                    - /url: /lighting/circadian-smart-lighting-sleep/
+                    - img "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [ref=e383]
+                    - generic [ref=e384]:
+                      - generic [ref=e385]: Lighting
+                      - heading "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [level=4] [ref=e386]
+                      - generic [ref=e387]:
+                        - generic [ref=e388]: BY Kritin Curtis
+                        - generic [ref=e389]: •
+                        - generic [ref=e390]: 2026-10-06T22:52:21.492Z
+                  - link "How to Switch Smart Home Platforms Without Starting Over Hubs & Platforms How to Switch Smart Home Platforms Without Starting Over BY Kritin Curtis • 2026-10-06T22:52:21.332Z" [ref=e391] [cursor=pointer]:
+                    - /url: /hubs-and-platforms/switch-smart-home-platforms/
+                    - img "How to Switch Smart Home Platforms Without Starting Over" [ref=e393]
+                    - generic [ref=e394]:
+                      - generic [ref=e395]: Hubs & Platforms
+                      - heading "How to Switch Smart Home Platforms Without Starting Over" [level=4] [ref=e396]
+                      - generic [ref=e397]:
+                        - generic [ref=e398]: BY Kritin Curtis
+                        - generic [ref=e399]: •
+                        - generic [ref=e400]: 2026-10-06T22:52:21.332Z
+                  - link "Best Smart Fans in Australia for Summer (2026) Climate & Comfort Best Smart Fans in Australia for Summer (2026) BY Kritin Curtis • 2026-10-06T22:52:20.907Z" [ref=e401] [cursor=pointer]:
+                    - /url: /climate-and-comfort/best-smart-fans-australia/
+                    - img "Best Smart Fans in Australia for Summer (2026)" [ref=e403]
+                    - generic [ref=e404]:
+                      - generic [ref=e405]: Climate & Comfort
+                      - heading "Best Smart Fans in Australia for Summer (2026)" [level=4] [ref=e406]
+                      - generic [ref=e407]:
+                        - generic [ref=e408]: BY Kritin Curtis
+                        - generic [ref=e409]: •
+                        - generic [ref=e410]: 2026-10-06T22:52:20.907Z
+          - generic [ref=e411]:
+            - generic [ref=e412]:
+              - heading "Subscribe & Followers" [level=3] [ref=e415]
+              - generic [ref=e417]:
+                - link "Facebook" [ref=e418] [cursor=pointer]:
+                  - /url: "#"
+                - link "Twitter" [ref=e422] [cursor=pointer]:
+                  - /url: "#"
+                - link "Instagram" [ref=e426] [cursor=pointer]:
+                  - /url: "#"
+                - link "Youtube" [ref=e430] [cursor=pointer]:
+                  - /url: "#"
+                - link "Linkedin" [ref=e434] [cursor=pointer]:
+                  - /url: "#"
+                - link "Pinterest" [ref=e438] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e442]:
+              - heading "Daily Newsletter" [level=3] [ref=e443]
+              - paragraph [ref=e444]: Get All The Top Stories From Blogs To Keep Track.
+              - generic [ref=e445]:
+                - textbox "Enter your e-mail" [ref=e446]
+                - button "Subscribe Now" [ref=e447] [cursor=pointer]
+            - generic [ref=e452]:
+              - heading "Hot Categories" [level=3] [ref=e455]
+              - generic [ref=e457]:
+                - link "Buying Guides Buying Guides" [ref=e458] [cursor=pointer]:
+                  - /url: /categories/buying-guides/
+                  - img "Buying Guides" [ref=e459]
+                  - generic [ref=e461]: Buying Guides
+                - link "Security & Cameras Security & Cameras" [ref=e466] [cursor=pointer]:
+                  - /url: /categories/security-and-cameras/
+                  - img "Security & Cameras" [ref=e467]
+                  - generic [ref=e469]: Security & Cameras
+                - link "Setup Guides Setup Guides" [ref=e474] [cursor=pointer]:
+                  - /url: /categories/setup-guides/
+                  - img "Setup Guides" [ref=e475]
+                  - generic [ref=e477]: Setup Guides
+                - link "Hubs & Platforms Hubs & Platforms" [ref=e482] [cursor=pointer]:
+                  - /url: /categories/hubs-and-platforms/
+                  - img "Hubs & Platforms" [ref=e483]
+                  - generic [ref=e485]: Hubs & Platforms
+            - generic [ref=e490]:
+              - heading "Popular Posts" [level=3] [ref=e493]
+              - generic [ref=e495]:
+                - 'link "Home Battery Rebate 2026: Choosing a Smart-Home-Ready Battery Energy & Solar Home Battery Rebate 2026: Choosing a Smart-Home-Ready Battery 2026-10-06T18:42:59.093Z" [ref=e496] [cursor=pointer]':
+                  - /url: /energy-and-solar/home-battery-rebate-smart-home-ready/
+                  - 'img "Home Battery Rebate 2026: Choosing a Smart-Home-Ready Battery" [ref=e498]'
+                  - generic [ref=e499]:
+                    - generic [ref=e500]: Energy & Solar
+                    - 'heading "Home Battery Rebate 2026: Choosing a Smart-Home-Ready Battery" [level=4] [ref=e501]'
+                    - generic [ref=e502]: 2026-10-06T18:42:59.093Z
+                - 'link "Amber Electric and Your Smart Home: Automating Wholesale Prices Energy & Solar Amber Electric and Your Smart Home: Automating Wholesale Prices 2026-10-06T18:42:59.038Z" [ref=e506] [cursor=pointer]':
+                  - /url: /energy-and-solar/amber-electric-smart-home-automation/
+                  - 'img "Amber Electric and Your Smart Home: Automating Wholesale Prices" [ref=e508]'
+                  - generic [ref=e509]:
+                    - generic [ref=e510]: Energy & Solar
+                    - 'heading "Amber Electric and Your Smart Home: Automating Wholesale Prices" [level=4] [ref=e511]'
+                    - generic [ref=e512]: 2026-10-06T18:42:59.038Z
+                - link "How to Connect Bluetooth Headphones to Your Smart TV Entertainment & Audio How to Connect Bluetooth Headphones to Your Smart TV 2026-10-06T18:42:58.983Z" [ref=e516] [cursor=pointer]:
+                  - /url: /entertainment-and-audio/connect-bluetooth-headphones-smart-tv/
+                  - img "How to Connect Bluetooth Headphones to Your Smart TV" [ref=e518]
+                  - generic [ref=e519]:
+                    - generic [ref=e520]: Entertainment & Audio
+                    - heading "How to Connect Bluetooth Headphones to Your Smart TV" [level=4] [ref=e521]
+                    - generic [ref=e522]: 2026-10-06T18:42:58.983Z
+        - link "Sponsored Retail Deals Find Smart Home Tech Deals on eBay AU Shop verified Australian sellers offering Smart Locks, Cameras, Matter Hubs & Sensors with local delivery. Shop eBay AU" [ref=e527] [cursor=pointer]:
+          - /url: https://www.ebay.com.au/b/Smart-Home-Devices/185044/bn_7117565452
+          - generic [ref=e532]: Sponsored
+          - generic [ref=e534]:
+            - generic [ref=e535]:
+              - generic [ref=e536]:
+                - img [ref=e538]:
+                  - generic [ref=e539]: ebay
+                - generic [ref=e541]: Retail Deals
+              - heading "Find Smart Home Tech Deals on eBay AU" [level=3] [ref=e542]
+              - paragraph [ref=e543]: Shop verified Australian sellers offering Smart Locks, Cameras, Matter Hubs & Sensors with local delivery.
+            - generic [ref=e544]: Shop eBay AU
+        - generic [ref=e548]:
+          - generic [ref=e550]:
+            - generic [ref=e551]:
+              - heading "Latest Posts" [level=2] [ref=e553]
+              - link "View All" [ref=e555] [cursor=pointer]:
+                - /url: /articles/
+            - generic [ref=e560]:
+              - 'link "Tuya and Smart Life Devices: Can You Control Them Locally? Hubs & Platforms Tuya and Smart Life Devices: Can You Control Them Locally? Learn how to control Tuya and Smart Life smart plugs, lights, and switches locally in Australia using Home Assistant, local keys, Matter, or Zigbee coordinators. 2026-10-07T21:35:52.002Z 8 MIN READ" [ref=e561] [cursor=pointer]':
+                - /url: /hubs-and-platforms/tuya-smart-life-local-control/
+                - generic [ref=e562]:
+                  - 'img "Tuya and Smart Life Devices: Can You Control Them Locally?" [ref=e564]'
+                  - generic [ref=e565]:
+                    - generic [ref=e566]: Hubs & Platforms
+                    - 'heading "Tuya and Smart Life Devices: Can You Control Them Locally?" [level=3] [ref=e567]'
+                    - paragraph [ref=e568]: Learn how to control Tuya and Smart Life smart plugs, lights, and switches locally in Australia using Home Assistant, local keys, Matter, or Zigbee coordinators.
+                - generic [ref=e569]:
+                  - generic [ref=e570]: 2026-10-07T21:35:52.002Z
+                  - generic [ref=e571]: 8 MIN READ
+              - link "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step Setup Guides How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step A step-by-step Australian guide to setting up a local Home Assistant smart home hub, covering hardware selection, Zigbee coordinators, and local compliance. 2026-10-07T10:24:15.036Z 8 MIN READ" [ref=e572] [cursor=pointer]:
+                - /url: /setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step/
+                - generic [ref=e573]:
+                  - img "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [ref=e575]
+                  - generic [ref=e576]:
+                    - generic [ref=e577]: Setup Guides
+                    - heading "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [level=3] [ref=e578]
+                    - paragraph [ref=e579]: A step-by-step Australian guide to setting up a local Home Assistant smart home hub, covering hardware selection, Zigbee coordinators, and local compliance.
+                - generic [ref=e580]:
+                  - generic [ref=e581]: 2026-10-07T10:24:15.036Z
+                  - generic [ref=e582]: 8 MIN READ
+              - link "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step Setup Guides How to Choose and Set Up Your First Smart Plug in Australia, Step by Step Learn how to choose an Australian-compliant 10A smart plug and connect it to your home network step by step, covering electrical safety, Wi-Fi, and rental advice. 2026-10-07T10:24:14.960Z 8 MIN READ" [ref=e583] [cursor=pointer]:
+                - /url: /setup-guides/how-to-choose-set-up-smart-plug-australia/
+                - generic [ref=e584]:
+                  - img "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [ref=e586]
+                  - generic [ref=e587]:
+                    - generic [ref=e588]: Setup Guides
+                    - heading "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [level=3] [ref=e589]
+                    - paragraph [ref=e590]: Learn how to choose an Australian-compliant 10A smart plug and connect it to your home network step by step, covering electrical safety, Wi-Fi, and rental advice.
+                - generic [ref=e591]:
+                  - generic [ref=e592]: 2026-10-07T10:24:14.960Z
+                  - generic [ref=e593]: 8 MIN READ
+              - link "How to Choose and Set Up Your First Smart Bulb in Australia Setup Guides How to Choose and Set Up Your First Smart Bulb in Australia Learn how to choose the right socket, voltage, and protocol for an Australian home, followed by a step-by-step setup guide for your first smart bulb. 2026-10-07T10:24:14.861Z 7 MIN READ" [ref=e594] [cursor=pointer]:
+                - /url: /setup-guides/how-to-choose-and-set-up-your-first-smart-bulb-australia/
+                - generic [ref=e595]:
+                  - img "How to Choose and Set Up Your First Smart Bulb in Australia" [ref=e597]
+                  - generic [ref=e598]:
+                    - generic [ref=e599]: Setup Guides
+                    - heading "How to Choose and Set Up Your First Smart Bulb in Australia" [level=3] [ref=e600]
+                    - paragraph [ref=e601]: Learn how to choose the right socket, voltage, and protocol for an Australian home, followed by a step-by-step setup guide for your first smart bulb.
+                - generic [ref=e602]:
+                  - generic [ref=e603]: 2026-10-07T10:24:14.861Z
+                  - generic [ref=e604]: 7 MIN READ
+              - link "How to Automate Your Air Con With Geofencing Climate & Comfort How to Automate Your Air Con With Geofencing Geofencing lets your air conditioner switch on as you approach home and off when you leave, using your phone's location instead of a fixed timer. Here's how it works with Australian split systems, what gear you need, and the trade-offs worth knowing. 2026-10-06T22:52:21.702Z 9 MIN READ" [ref=e605] [cursor=pointer]:
+                - /url: /climate-and-comfort/automate-air-con-geofencing/
+                - generic [ref=e606]:
+                  - img "How to Automate Your Air Con With Geofencing" [ref=e608]
+                  - generic [ref=e609]:
+                    - generic [ref=e610]: Climate & Comfort
+                    - heading "How to Automate Your Air Con With Geofencing" [level=3] [ref=e611]
+                    - paragraph [ref=e612]: Geofencing lets your air conditioner switch on as you approach home and off when you leave, using your phone's location instead of a fixed timer. Here's how it works with Australian split systems, what gear you need, and the trade-offs worth knowing.
+                - generic [ref=e613]:
+                  - generic [ref=e614]: 2026-10-06T22:52:21.702Z
+                  - generic [ref=e615]: 9 MIN READ
+              - link "Do Circadian Smart Lights Improve Sleep? Tunable White Explained Lighting Do Circadian Smart Lights Improve Sleep? Tunable White Explained Tunable white smart bulbs let you shift from cool daylight tones to warm evening light on a schedule. Here's what circadian lighting can realistically do for your sleep routine, and how to set it up in an Australian home. 2026-10-06T22:52:21.492Z 7 MIN READ" [ref=e616] [cursor=pointer]:
+                - /url: /lighting/circadian-smart-lighting-sleep/
+                - generic [ref=e617]:
+                  - img "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [ref=e619]
+                  - generic [ref=e620]:
+                    - generic [ref=e621]: Lighting
+                    - heading "Do Circadian Smart Lights Improve Sleep? Tunable White Explained" [level=3] [ref=e622]
+                    - paragraph [ref=e623]: Tunable white smart bulbs let you shift from cool daylight tones to warm evening light on a schedule. Here's what circadian lighting can realistically do for your sleep routine, and how to set it up in an Australian home.
+                - generic [ref=e624]:
+                  - generic [ref=e625]: 2026-10-06T22:52:21.492Z
+                  - generic [ref=e626]: 7 MIN READ
+          - generic [ref=e627]:
+            - generic [ref=e628]:
+              - generic [ref=e629]:
+                - heading "Featured Smart Gear" [level=3] [ref=e631]
+                - link "Shop All" [ref=e633] [cursor=pointer]:
+                  - /url: /products/
+              - link "SMART LOCKS Aqara A100 Smart Door Lock HomeKit & Fingerprint Aqara A100 Smart Door Lock View Gear Details AU Retailers" [ref=e638] [cursor=pointer]:
+                - /url: /products/aqara-a100-smart-door-lock/
+                - generic [ref=e639]:
+                  - generic [ref=e640]: SMART LOCKS
+                  - img "Aqara A100 Smart Door Lock"
+                - generic [ref=e641]:
+                  - generic [ref=e642]: HomeKit & Fingerprint
+                  - heading "Aqara A100 Smart Door Lock" [level=3] [ref=e644]
+                  - generic [ref=e645]:
+                    - generic [ref=e646]: View Gear Details
+                    - generic [ref=e650]: AU Retailers
+              - generic [ref=e651]:
+                - generic [ref=e652]:
+                  - button "Echo Show 15 2nd Gen ENTERTAINMENT Echo Show 15 2nd Gen" [ref=e653] [cursor=pointer]:
+                    - generic [ref=e654]:
+                      - img "Echo Show 15 2nd Gen"
+                    - generic [ref=e655]:
+                      - generic [ref=e656]: ENTERTAINMENT
+                      - heading "Echo Show 15 2nd Gen" [level=4] [ref=e657]
+                  - link "View Echo Show 15 2nd Gen" [ref=e658] [cursor=pointer]:
+                    - /url: /products/amazon-echo-show-15-2nd-gen/
+                - generic [ref=e662]:
+                  - button "Echo Hub 8\" Smart Control Panel HUBS & PLATFORMS Echo Hub 8\" Smart Control Panel" [ref=e663] [cursor=pointer]:
+                    - generic [ref=e664]:
+                      - img "Echo Hub 8\" Smart Control Panel"
+                    - generic [ref=e665]:
+                      - generic [ref=e666]: HUBS & PLATFORMS
+                      - heading "Echo Hub 8\" Smart Control Panel" [level=4] [ref=e667]
+                  - link "View Echo Hub 8\" Smart Control Panel" [ref=e668] [cursor=pointer]:
+                    - /url: /products/amazon-echo-hub-8-smart-home-control-panel/
+                - generic [ref=e672]:
+                  - button "Arlo Ultra 2 4K Spotlight Camera SECURITY CAMERAS Arlo Ultra 2 4K Spotlight Camera" [ref=e673] [cursor=pointer]:
+                    - generic [ref=e674]:
+                      - img "Arlo Ultra 2 4K Spotlight Camera"
+                    - generic [ref=e675]:
+                      - generic [ref=e676]: SECURITY CAMERAS
+                      - heading "Arlo Ultra 2 4K Spotlight Camera" [level=4] [ref=e677]
+                  - link "View Arlo Ultra 2 4K Spotlight Camera" [ref=e678] [cursor=pointer]:
+                    - /url: /products/arlo-ultra-2-4k-spotlight-camera/
+            - generic [ref=e682]:
+              - heading "Popular Tech" [level=3] [ref=e685]
+              - generic [ref=e687]:
+                - link "How to Set Up a Separate Wi-Fi Network for Smart Devices Setup Guides How to Set Up a Separate Wi-Fi Network for Smart Devices BY Kritin Curtis • 2026-10-06T18:42:58.926Z" [ref=e688] [cursor=pointer]:
+                  - /url: /setup-guides/separate-wifi-network-smart-devices/
+                  - img "How to Set Up a Separate Wi-Fi Network for Smart Devices" [ref=e689]
+                  - generic [ref=e691]:
+                    - generic [ref=e692]: Setup Guides
+                    - heading "How to Set Up a Separate Wi-Fi Network for Smart Devices" [level=4] [ref=e693]
+                    - generic [ref=e694]:
+                      - generic [ref=e695]: BY Kritin Curtis
+                      - generic [ref=e696]: •
+                      - generic [ref=e697]: 2026-10-06T18:42:58.926Z
+                - 'link "Tuya and Smart Life Devices: Can You Control Them Locally? Hubs & Platforms Tuya and Smart Life Devices: Can You Control Them Locally? 2026-10-07T21:35:52.002Z" [ref=e698] [cursor=pointer]':
+                  - /url: /hubs-and-platforms/tuya-smart-life-local-control/
+                  - 'img "Tuya and Smart Life Devices: Can You Control Them Locally?" [ref=e700]'
+                  - generic [ref=e701]:
+                    - generic [ref=e702]: Hubs & Platforms
+                    - 'heading "Tuya and Smart Life Devices: Can You Control Them Locally?" [level=4] [ref=e703]'
+                    - generic [ref=e704]: 2026-10-07T21:35:52.002Z
+                - link "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step Setup Guides How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step 2026-10-07T10:24:15.036Z" [ref=e708] [cursor=pointer]:
+                  - /url: /setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step/
+                  - img "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [ref=e710]
+                  - generic [ref=e711]:
+                    - generic [ref=e712]: Setup Guides
+                    - heading "How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step" [level=4] [ref=e713]
+                    - generic [ref=e714]: 2026-10-07T10:24:15.036Z
+                - link "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step Setup Guides How to Choose and Set Up Your First Smart Plug in Australia, Step by Step 2026-10-07T10:24:14.960Z" [ref=e718] [cursor=pointer]:
+                  - /url: /setup-guides/how-to-choose-set-up-smart-plug-australia/
+                  - img "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [ref=e720]
+                  - generic [ref=e721]:
+                    - generic [ref=e722]: Setup Guides
+                    - heading "How to Choose and Set Up Your First Smart Plug in Australia, Step by Step" [level=4] [ref=e723]
+                    - generic [ref=e724]: 2026-10-07T10:24:14.960Z
+                - link "How to Choose and Set Up Your First Smart Bulb in Australia Setup Guides How to Choose and Set Up Your First Smart Bulb in Australia 2026-10-07T10:24:14.861Z" [ref=e728] [cursor=pointer]:
+                  - /url: /setup-guides/how-to-choose-and-set-up-your-first-smart-bulb-australia/
+                  - img "How to Choose and Set Up Your First Smart Bulb in Australia" [ref=e730]
+                  - generic [ref=e731]:
+                    - generic [ref=e732]: Setup Guides
+                    - heading "How to Choose and Set Up Your First Smart Bulb in Australia" [level=4] [ref=e733]
+                    - generic [ref=e734]: 2026-10-07T10:24:14.861Z
+  - contentinfo [ref=e738]:
+    - generic [ref=e739]:
+      - generic [ref=e740]:
+        - link "NXT Smart Home — AUSTRALIA'S SMART HOME GUIDE" [ref=e741] [cursor=pointer]:
+          - /url: /
+          - img "NXT Smart Home logo mark" [ref=e743]
+          - generic [ref=e746]:
+            - generic [ref=e747]: NXT Smart Home
+            - generic [ref=e748]: AUSTRALIA'S SMART HOME GUIDE
+        - paragraph [ref=e749]: Independent smart home buying guides and setup help for Australian homes, covering 230V wiring, AS/NZS standards, renting, Australian retailers and Australian Consumer Law.
+        - link "hello@nxtsmarthome.com.au" [ref=e750] [cursor=pointer]:
+          - /url: mailto:hello@nxtsmarthome.com.au
+        - list "NXT Smart Home on social media and feeds" [ref=e751]:
+          - listitem [ref=e752]:
+            - link "NXT Smart Home on Facebook" [ref=e753] [cursor=pointer]:
+              - /url: https://www.facebook.com/nxtsmarthome/
+          - listitem [ref=e756]:
+            - link "Share on Twitter / X" [ref=e757] [cursor=pointer]:
+              - /url: https://twitter.com/intent/tweet?url=https%3A%2F%2Fnxtsmarthome.com.au%2F&text=NXT%20Smart%20Home%3A%20smart%20home%20guides%20for%20Australian%20homes
+          - listitem [ref=e760]:
+            - link "Share on Reddit" [ref=e761] [cursor=pointer]:
+              - /url: https://www.reddit.com/submit?url=https%3A%2F%2Fnxtsmarthome.com.au%2F&title=NXT%20Smart%20Home%3A%20smart%20home%20guides%20for%20Australian%20homes
+          - listitem [ref=e771]:
+            - link "Share on WhatsApp" [ref=e772] [cursor=pointer]:
+              - /url: https://wa.me/?text=NXT%20Smart%20Home%3A%20smart%20home%20guides%20for%20Australian%20homes%20https%3A%2F%2Fnxtsmarthome.com.au%2F
+          - listitem [ref=e776]:
+            - link "Email NXT Smart Home" [ref=e777] [cursor=pointer]:
+              - /url: mailto:hello@nxtsmarthome.com.au
+          - listitem [ref=e781]:
+            - link "RSS feed" [ref=e782] [cursor=pointer]:
+              - /url: /feed.xml
+      - navigation "Footer" [ref=e787]:
+        - generic [ref=e788]:
+          - heading "Topics" [level=2] [ref=e789]
+          - list [ref=e790]:
+            - listitem [ref=e791]:
+              - link "Security & Cameras" [ref=e792] [cursor=pointer]:
+                - /url: /categories/security-and-cameras/
+            - listitem [ref=e793]:
+              - link "Smart Door Locks" [ref=e794] [cursor=pointer]:
+                - /url: /categories/smart-door-locks/
+            - listitem [ref=e795]:
+              - link "Lighting" [ref=e796] [cursor=pointer]:
+                - /url: /categories/lighting/
+            - listitem [ref=e797]:
+              - link "Energy & Solar" [ref=e798] [cursor=pointer]:
+                - /url: /categories/energy-and-solar/
+            - listitem [ref=e799]:
+              - link "Entertainment & Audio" [ref=e800] [cursor=pointer]:
+                - /url: /categories/entertainment-and-audio/
+        - generic [ref=e801]:
+          - heading "More topics" [level=2] [ref=e802]
+          - list [ref=e803]:
+            - listitem [ref=e804]:
+              - link "Climate & Comfort" [ref=e805] [cursor=pointer]:
+                - /url: /categories/climate-and-comfort/
+            - listitem [ref=e806]:
+              - link "Hubs & Platforms" [ref=e807] [cursor=pointer]:
+                - /url: /categories/hubs-and-platforms/
+            - listitem [ref=e808]:
+              - link "Robot Vacuums" [ref=e809] [cursor=pointer]:
+                - /url: /categories/robot-vacuums/
+            - listitem [ref=e810]:
+              - link "Setup Guides" [ref=e811] [cursor=pointer]:
+                - /url: /categories/setup-guides/
+            - listitem [ref=e812]:
+              - link "Buying Guides" [ref=e813] [cursor=pointer]:
+                - /url: /categories/buying-guides/
+            - listitem [ref=e814]:
+              - link "All topics" [ref=e815] [cursor=pointer]:
+                - /url: /all-topics/
+        - generic [ref=e816]:
+          - heading "The site" [level=2] [ref=e817]
+          - list [ref=e818]:
+            - listitem [ref=e819]:
+              - link "All articles" [ref=e820] [cursor=pointer]:
+                - /url: /articles/
+            - listitem [ref=e821]:
+              - link "Products" [ref=e822] [cursor=pointer]:
+                - /url: /products/
+            - listitem [ref=e823]:
+              - link "About us" [ref=e824] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e825]:
+              - link "How we research" [ref=e826] [cursor=pointer]:
+                - /url: /how-we-test/
+            - listitem [ref=e827]:
+              - link "Contact" [ref=e828] [cursor=pointer]:
+                - /url: /contact/
+            - listitem [ref=e829]:
+              - link "Sitemap" [ref=e830] [cursor=pointer]:
+                - /url: /sitemap/
+        - generic [ref=e831]:
+          - heading "Legal" [level=2] [ref=e832]
+          - list [ref=e833]:
+            - listitem [ref=e834]:
+              - link "Affiliate disclosure" [ref=e835] [cursor=pointer]:
+                - /url: /affiliate-disclosure/
+            - listitem [ref=e836]:
+              - link "Privacy policy" [ref=e837] [cursor=pointer]:
+                - /url: /privacy/
+            - listitem [ref=e838]:
+              - link "Terms and conditions" [ref=e839] [cursor=pointer]:
+                - /url: /terms/
+            - listitem [ref=e840]:
+              - link "Cookie information" [ref=e841] [cursor=pointer]:
+                - /url: /cookies/
+            - listitem [ref=e842]:
+              - button "Cookie settings" [ref=e843] [cursor=pointer]
+    - generic [ref=e845]:
+      - strong [ref=e846]: Independent and reader-supported.
+      - text: Some links to retailers are affiliate links; they are labelled and never decide what we write. See our
+      - link "affiliate disclosure" [ref=e847] [cursor=pointer]:
+        - /url: /affiliate-disclosure/
+      - text: . Our guides are general information, not electrical or legal advice.
+    - generic [ref=e848]:
+      - paragraph [ref=e849]: © 2026 NXT Smart Home. Operated by FXN Holdings Limited.
+      - link "Back to top ↑" [ref=e850] [cursor=pointer]:
+        - /url: "#"
+  - alert [ref=e851]
+  - dialog [ref=e852]:
+    - generic [ref=e853]:
+      - generic [ref=e854]:
+        - heading "Cookies on this site" [level=2] [ref=e855]
+        - paragraph [ref=e856]:
+          - text: Google Analytics tells us which guides get read.
+          - strong [ref=e857]: It waits for your answer.
+          - text: Geniuslink may also affiliate supported retailer links. Read our
+          - link "cookie policy" [ref=e858] [cursor=pointer]:
+            - /url: /cookies/
+          - text: .
+      - generic [ref=e859]:
+        - button "Decline" [ref=e860] [cursor=pointer]
+        - button "Accept" [ref=e861] [cursor=pointer]
