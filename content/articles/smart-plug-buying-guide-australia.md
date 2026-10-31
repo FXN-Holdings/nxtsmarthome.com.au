@@ -18,10 +18,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.642Z'
   createdAt: '2026-10-18T02:08:23.642Z'
-  url: /media/uploads/smart-plug-buying-guide-australia-cover-2026-10-18.jpg
-  filename: smart-plug-buying-guide-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 346166
+  url: /media/uploads/smart-plug-buying-guide-australia-cover-2026-10-18.webp
+  filename: smart-plug-buying-guide-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 16030
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-plug-buying-guide-australia.webp'

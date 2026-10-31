@@ -24,10 +24,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.560Z'
   createdAt: '2026-10-16T16:37:23.302Z'
   url: >-
-    /media/uploads/what_a_robot_vacuum_actually_costs_to_keep_running_cover_8094106fca.jpg
-  filename: what_a_robot_vacuum_actually_costs_to_keep_running_cover_8094106fca.jpg
-  mimeType: image/jpeg
-  filesize: 115481
+    /media/uploads/what_a_robot_vacuum_actually_costs_to_keep_running_cover_8094106fca.webp
+  filename: what_a_robot_vacuum_actually_costs_to_keep_running_cover_8094106fca.webp
+  mimeType: image/webp
+  filesize: 62660
   width: 1536
   height: 768
 gallery: []

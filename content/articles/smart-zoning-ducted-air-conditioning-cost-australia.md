@@ -24,10 +24,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.587Z'
   createdAt: '2026-10-16T16:37:23.284Z'
   url: >-
-    /media/uploads/what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.jpg
-  filename: what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.jpg
-  mimeType: image/jpeg
-  filesize: 111622
+    /media/uploads/what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
+  filename: what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
+  mimeType: image/webp
+  filesize: 62980
   width: 1536
   height: 768
 gallery: []

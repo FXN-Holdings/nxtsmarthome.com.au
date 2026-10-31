@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:24.020Z'
   createdAt: '2026-10-18T02:08:24.020Z'
-  url: /media/uploads/best-smart-fans-australia-cover-2026-10-18.jpg
-  filename: best-smart-fans-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 393254
+  url: /media/uploads/best-smart-fans-australia-cover-2026-10-18.webp
+  filename: best-smart-fans-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 35492
   width: 1024
   height: 576
 gallery:

@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-21T06:02:04.673Z'
   createdAt: '2026-10-21T06:02:04.673Z'
-  url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.jpg
-  filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.jpg
-  mimeType: image/jpeg
-  filesize: 542452
+  url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
+  filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
+  mimeType: image/webp
+  filesize: 51478
   width: 1024
   height: 576
 gallery:
@@ -26,10 +26,10 @@ gallery:
     updatedAt: '2026-10-21T06:02:04.643Z'
     createdAt: '2026-10-21T06:02:04.642Z'
     url: >-
-      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.jpg
-    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 457782
+      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
+    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
+    mimeType: image/webp
+    filesize: 40014
     width: 1024
     height: 768
   - id: 989
@@ -38,10 +38,10 @@ gallery:
     updatedAt: '2026-10-21T06:02:04.378Z'
     createdAt: '2026-10-21T06:02:04.377Z'
     url: >-
-      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.jpg
-    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 491174
+      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
+    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
+    mimeType: image/webp
+    filesize: 27196
     width: 1024
     height: 768
 postType: informative

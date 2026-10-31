@@ -12,10 +12,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T01:47:51.829Z'
   createdAt: '2026-10-16T21:35:25.501Z'
-  url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-cover.jpg
-  filename: garage-and-entryway-automation-arrival-and-departu-cover.jpg
-  mimeType: image/jpeg
-  filesize: 473688
+  url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-cover.webp
+  filename: garage-and-entryway-automation-arrival-and-departu-cover.webp
+  mimeType: image/webp
+  filesize: 36020
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.857Z'
     createdAt: '2026-10-16T21:35:23.652Z'
     url: >-
-      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-1.jpg
-    filename: garage-and-entryway-automation-arrival-and-departu-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 747569
+      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
+    filename: garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
+    mimeType: image/webp
+    filesize: 90916
     width: 1024
     height: 768
   - id: 210
@@ -37,10 +37,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.866Z'
     createdAt: '2026-10-16T21:35:25.350Z'
     url: >-
-      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-2.jpg
-    filename: garage-and-entryway-automation-arrival-and-departu-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 459955
+      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
+    filename: garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
+    mimeType: image/webp
+    filesize: 19296
     width: 1024
     height: 768
 postType: informative

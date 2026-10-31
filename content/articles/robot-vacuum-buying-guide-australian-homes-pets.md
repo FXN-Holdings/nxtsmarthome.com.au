@@ -21,10 +21,10 @@ coverImage:
   updatedAt: '2026-10-16T16:37:46.055Z'
   createdAt: '2026-10-16T16:37:23.414Z'
   url: >-
-    /media/uploads/Robot_Vacuum_Buying_Guide_for_Australian_Homes_With_Pets_32b321af07.jpg
-  filename: Robot_Vacuum_Buying_Guide_for_Australian_Homes_With_Pets_32b321af07.jpg
-  mimeType: image/jpeg
-  filesize: 137064
+    /media/uploads/Robot_Vacuum_Buying_Guide_for_Australian_Homes_With_Pets_32b321af07.webp
+  filename: Robot_Vacuum_Buying_Guide_for_Australian_Homes_With_Pets_32b321af07.webp
+  mimeType: image/webp
+  filesize: 95812
   width: 1536
   height: 768
 gallery: []

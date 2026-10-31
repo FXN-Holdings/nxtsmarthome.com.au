@@ -12,10 +12,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T01:47:51.891Z'
   createdAt: '2026-10-16T21:29:10.296Z'
-  url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-cover.jpg
-  filename: bedroom-automation-sleep-wake-and-light-scheduling-cover.jpg
-  mimeType: image/jpeg
-  filesize: 341687
+  url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
+  filename: bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
+  mimeType: image/webp
+  filesize: 19478
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.897Z'
     createdAt: '2026-10-16T21:29:08.216Z'
     url: >-
-      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.jpg
-    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 501669
+      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
+    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
+    mimeType: image/webp
+    filesize: 28526
     width: 1024
     height: 768
   - id: 205
@@ -37,10 +37,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.903Z'
     createdAt: '2026-10-16T21:29:10.412Z'
     url: >-
-      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.jpg
-    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 483478
+      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
+    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
+    mimeType: image/webp
+    filesize: 31870
     width: 1024
     height: 768
 postType: informative

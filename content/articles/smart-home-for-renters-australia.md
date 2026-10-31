@@ -20,10 +20,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.504Z'
   createdAt: '2026-10-18T02:08:23.504Z'
-  url: /media/uploads/smart-home-for-renters-australia-cover-2026-10-18.jpg
-  filename: smart-home-for-renters-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 320063
+  url: /media/uploads/smart-home-for-renters-australia-cover-2026-10-18.webp
+  filename: smart-home-for-renters-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 20564
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-for-renters-australia.webp'

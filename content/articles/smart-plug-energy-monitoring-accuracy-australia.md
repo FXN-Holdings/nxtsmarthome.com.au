@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-22T06:02:18.235Z'
   createdAt: '2026-10-22T06:02:18.235Z'
-  url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-cover.jpg
-  filename: smart-plug-energy-monitoring-how-accurate-is-the-d-cover.jpg
-  mimeType: image/jpeg
-  filesize: 366962
+  url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
+  filename: smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
+  mimeType: image/webp
+  filesize: 20400
   width: 1024
   height: 576
 gallery:
@@ -26,10 +26,10 @@ gallery:
     updatedAt: '2026-10-22T06:02:16.476Z'
     createdAt: '2026-10-22T06:02:16.473Z'
     url: >-
-      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.jpg
-    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 360558
+      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
+    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
+    mimeType: image/webp
+    filesize: 14628
     width: 1024
     height: 768
   - id: 993
@@ -38,10 +38,10 @@ gallery:
     updatedAt: '2026-10-22T06:02:16.510Z'
     createdAt: '2026-10-22T06:02:16.510Z'
     url: >-
-      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.jpg
-    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 661183
+      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
+    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
+    mimeType: image/webp
+    filesize: 59606
     width: 1024
     height: 768
 postType: informative

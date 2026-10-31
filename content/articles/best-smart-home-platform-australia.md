@@ -19,10 +19,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.347Z'
   createdAt: '2026-10-18T02:08:23.345Z'
-  url: /media/uploads/best-smart-home-platform-australia-cover-2026-10-18.jpg
-  filename: best-smart-home-platform-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 340096
+  url: /media/uploads/best-smart-home-platform-australia-cover-2026-10-18.webp
+  filename: best-smart-home-platform-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 20864
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp'

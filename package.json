@@ -16,6 +16,7 @@
     "build:cloudflare": "npm run build && node scripts/r2-media.mjs rewrite && node scripts/verify-static-export.mjs",
     "media:upload": "node scripts/r2-media.mjs upload",
     "media:pull": "node scripts/r2-media.mjs pull",
+    "media:webp": "node scripts/webp-media.mjs",
     "preview": "wrangler pages dev out"
   },
   "dependencies": {

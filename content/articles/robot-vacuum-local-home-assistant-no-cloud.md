@@ -22,10 +22,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.569Z'
   createdAt: '2026-10-16T16:37:23.219Z'
   url: >-
-    /media/uploads/running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.jpg
-  filename: running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.jpg
-  mimeType: image/jpeg
-  filesize: 103251
+    /media/uploads/running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
+  filename: running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
+  mimeType: image/webp
+  filesize: 50614
   width: 1536
   height: 768
 gallery: []

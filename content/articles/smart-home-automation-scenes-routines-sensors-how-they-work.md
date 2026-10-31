@@ -13,10 +13,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:51.924Z'
   createdAt: '2026-10-16T19:34:26.157Z'
   url: >-
-    /media/uploads/smart-home-automation-how-scenes-routines-and-sens-cover-1.jpg
-  filename: smart-home-automation-how-scenes-routines-and-sens-cover-1.jpg
-  mimeType: image/jpeg
-  filesize: 491635
+    /media/uploads/smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
+  filename: smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
+  mimeType: image/webp
+  filesize: 42210
   width: 1024
   height: 576
 gallery:
@@ -28,10 +28,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.929Z'
     createdAt: '2026-10-16T19:34:25.850Z'
     url: >-
-      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-3.jpg
-    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-3.jpg
-    mimeType: image/jpeg
-    filesize: 413893
+      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
+    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
+    mimeType: image/webp
+    filesize: 15962
     width: 1024
     height: 768
   - id: 199
@@ -42,10 +42,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.934Z'
     createdAt: '2026-10-16T19:34:26.349Z'
     url: >-
-      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-4.jpg
-    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-4.jpg
-    mimeType: image/jpeg
-    filesize: 373622
+      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
+    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
+    mimeType: image/webp
+    filesize: 12580
     width: 1024
     height: 768
 postType: informative

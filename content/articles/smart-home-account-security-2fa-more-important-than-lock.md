@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-20T06:01:54.911Z'
   createdAt: '2026-10-20T06:01:54.911Z'
-  url: /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-cover.jpg
-  filename: account-security-for-smart-homes-why-2fa-matters-m-cover.jpg
-  mimeType: image/jpeg
-  filesize: 391015
+  url: /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-cover.webp
+  filename: account-security-for-smart-homes-why-2fa-matters-m-cover.webp
+  mimeType: image/webp
+  filesize: 24974
   width: 1024
   height: 576
 gallery:
@@ -26,10 +26,10 @@ gallery:
     updatedAt: '2026-10-20T06:01:54.705Z'
     createdAt: '2026-10-20T06:01:54.705Z'
     url: >-
-      /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-gallery-1.jpg
-    filename: account-security-for-smart-homes-why-2fa-matters-m-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 306204
+      /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-gallery-1.webp
+    filename: account-security-for-smart-homes-why-2fa-matters-m-gallery-1.webp
+    mimeType: image/webp
+    filesize: 11284
     width: 1024
     height: 768
   - id: 986
@@ -40,10 +40,10 @@ gallery:
     updatedAt: '2026-10-20T06:01:53.928Z'
     createdAt: '2026-10-20T06:01:53.927Z'
     url: >-
-      /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-gallery-2.jpg
-    filename: account-security-for-smart-homes-why-2fa-matters-m-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 537402
+      /media/uploads/account-security-for-smart-homes-why-2fa-matters-m-gallery-2.webp
+    filename: account-security-for-smart-homes-why-2fa-matters-m-gallery-2.webp
+    mimeType: image/webp
+    filesize: 32134
     width: 1024
     height: 768
 postType: informative

@@ -22,10 +22,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.679Z'
   createdAt: '2026-10-16T16:37:22.689Z'
   url: >-
-    /media/uploads/Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.jpg
-  filename: Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.jpg
-  mimeType: image/jpeg
-  filesize: 106778
+    /media/uploads/Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
+  filename: Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
+  mimeType: image/webp
+  filesize: 72516
   width: 1536
   height: 768
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/thread-vs-matter-difference.webp'

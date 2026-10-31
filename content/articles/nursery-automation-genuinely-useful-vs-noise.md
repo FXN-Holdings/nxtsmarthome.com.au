@@ -16,10 +16,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T01:47:51.874Z'
   createdAt: '2026-10-16T21:33:30.544Z'
-  url: /media/uploads/nursery-automation-whats-genuinely-useful-and-what-cover.jpg
-  filename: nursery-automation-whats-genuinely-useful-and-what-cover.jpg
-  mimeType: image/jpeg
-  filesize: 378709
+  url: /media/uploads/nursery-automation-whats-genuinely-useful-and-what-cover.webp
+  filename: nursery-automation-whats-genuinely-useful-and-what-cover.webp
+  mimeType: image/webp
+  filesize: 24454
   width: 1024
   height: 576
 gallery:
@@ -29,10 +29,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.880Z'
     createdAt: '2026-10-16T21:33:30.896Z'
     url: >-
-      /media/uploads/nursery-automation-whats-genuinely-useful-and-what-gallery-1.jpg
-    filename: nursery-automation-whats-genuinely-useful-and-what-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 413509
+      /media/uploads/nursery-automation-whats-genuinely-useful-and-what-gallery-1.webp
+    filename: nursery-automation-whats-genuinely-useful-and-what-gallery-1.webp
+    mimeType: image/webp
+    filesize: 22538
     width: 1024
     height: 768
   - id: 208
@@ -41,10 +41,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.886Z'
     createdAt: '2026-10-16T21:33:31.260Z'
     url: >-
-      /media/uploads/nursery-automation-whats-genuinely-useful-and-what-gallery-2.jpg
-    filename: nursery-automation-whats-genuinely-useful-and-what-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 547133
+      /media/uploads/nursery-automation-whats-genuinely-useful-and-what-gallery-2.webp
+    filename: nursery-automation-whats-genuinely-useful-and-what-gallery-2.webp
+    mimeType: image/webp
+    filesize: 42624
     width: 1024
     height: 768
 postType: informative

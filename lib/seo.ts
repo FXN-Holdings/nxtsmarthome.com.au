@@ -3,6 +3,7 @@ import { DEFAULT_AUTHOR_SLUG, resolveAuthor } from './authors';
 import type { Article } from './content';
 import type { TopProduct } from './products';
 import { articleHref } from './urls';
+import { retailerLogoSrc } from './retailer-logos';
 
 const abs = (pathname: string) => new URL(pathname, site.url).toString();
 
@@ -287,11 +288,20 @@ export function metaDescription(text: string | undefined, max = 155): string | u
  */
 export function productJsonLd(product: TopProduct) {
   // Offers only for a priced, verified product page (deepLink), never a
-  // retailer search page; and no availability, which we do not know (audit #6).
+  // retailer search page.
   const priced = (product.retailers ?? []).filter(
     (r) => typeof r.priceAud === 'number' && r.priceAud > 0 && r.deepLink === true && !/[?&](?:q|k|query)=|\/search\b/i.test(r.url),
   );
   const prices = priced.map((r) => r.priceAud as number).sort((a, b) => a - b);
+
+  /*
+   * No verified offer, no Product markup. Google requires offers, review or
+   * aggregateRating on a Product; the only data these pages have is retailer
+   * search links, and inventing an offer or rating is not an option (audit:
+   * 15 products flagged "missing required properties"). Adding a verified
+   * deep-link price to data/snapshot/offers.json brings the markup back.
+   */
+  if (!prices.length) return null;
 
   const data: Record<string, unknown> = {
     '@context': 'https://schema.org',
@@ -306,22 +316,55 @@ export function productJsonLd(product: TopProduct) {
     ...(product.categoryName ? { category: product.categoryName } : {}),
   };
 
-  if (prices.length) {
-    data.offers = {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'AUD',
-      lowPrice: prices[0],
-      highPrice: prices[prices.length - 1],
-      offerCount: prices.length,
-      offers: priced.map((r) => ({
-        '@type': 'Offer',
-        priceCurrency: 'AUD',
-        price: r.priceAud,
-        url: r.url,
-        seller: { '@type': 'Organization', name: r.name },
-      })),
-    };
-  }
+  /*
+   * The range covers every verified price. Individual Offers are listed only
+   * where the last price check recorded a stock state, so each one carries a
+   * real availability; the rest are counted in the range but not itemised
+   * rather than given a guessed availability (audit #6).
+   */
+  const itemised = priced.filter((r) => r.availability && AVAILABILITY[r.availability]);
+  data.offers = {
+    '@type': 'AggregateOffer',
+    priceCurrency: 'AUD',
+    lowPrice: prices[0],
+    highPrice: prices[prices.length - 1],
+    offerCount: prices.length,
+    ...(itemised.length
+      ? {
+          offers: itemised.map((r) => ({
+            '@type': 'Offer',
+            priceCurrency: 'AUD',
+            price: r.priceAud,
+            url: r.url,
+            availability: AVAILABILITY[r.availability as string],
+            seller: sellerJsonLd(r),
+          })),
+        }
+      : {}),
+  };
 
   return data;
+}
+
+const AVAILABILITY: Record<string, string> = {
+  in_stock: 'https://schema.org/InStock',
+  out_of_stock: 'https://schema.org/OutOfStock',
+  backordered: 'https://schema.org/BackOrder',
+};
+
+/** The retailer as an Organization: its site (the offer URL's origin) and, where on file, its logo. */
+function sellerJsonLd(retailer: TopProduct['retailers'][number]) {
+  let url: string | undefined;
+  try {
+    url = new URL(retailer.url).origin;
+  } catch {
+    url = undefined;
+  }
+  const logo = retailerLogoSrc(retailer.name);
+  return {
+    '@type': 'Organization',
+    name: retailer.name,
+    ...(url ? { url } : {}),
+    ...(logo ? { logo: abs(logo) } : {}),
+  };
 }

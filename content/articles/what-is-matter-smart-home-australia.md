@@ -18,10 +18,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.788Z'
   createdAt: '2026-10-18T02:08:23.787Z'
-  url: /media/uploads/what-is-matter-smart-home-australia-cover-2026-10-18.jpg
-  filename: what-is-matter-smart-home-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 263440
+  url: /media/uploads/what-is-matter-smart-home-australia-cover-2026-10-18.webp
+  filename: what-is-matter-smart-home-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 11366
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/what-is-matter-smart-home-australia.webp'

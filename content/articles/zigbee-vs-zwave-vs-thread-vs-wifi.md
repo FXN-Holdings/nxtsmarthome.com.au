@@ -17,10 +17,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.888Z'
   createdAt: '2026-10-18T02:08:23.888Z'
-  url: /media/uploads/zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.jpg
-  filename: zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 269730
+  url: /media/uploads/zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
+  filename: zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 13192
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/zigbee-vs-zwave-vs-thread-vs-wifi.webp'

@@ -19,10 +19,10 @@ coverImage:
   updatedAt: '2026-10-18T02:08:23.829Z'
   createdAt: '2026-10-18T02:08:23.829Z'
   url: >-
-    /media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.jpg
-  filename: what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 377280
+    /media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
+  filename: what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 27928
   width: 1024
   height: 576
 coverImageUrl: >-

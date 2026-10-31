@@ -24,10 +24,10 @@ coverImage:
   updatedAt: '2026-10-16T16:37:46.069Z'
   createdAt: '2026-10-16T16:37:23.428Z'
   url: >-
-    /media/uploads/setting_up_your_reverse_cycle_split_system_for_voi_cover_aae1074927.jpg
-  filename: setting_up_your_reverse_cycle_split_system_for_voi_cover_aae1074927.jpg
-  mimeType: image/jpeg
-  filesize: 117512
+    /media/uploads/setting_up_your_reverse_cycle_split_system_for_voi_cover_aae1074927.webp
+  filename: setting_up_your_reverse_cycle_split_system_for_voi_cover_aae1074927.webp
+  mimeType: image/webp
+  filesize: 66498
   width: 1536
   height: 768
 gallery: []

@@ -20,10 +20,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T01:47:52.718Z'
   createdAt: '2026-10-16T16:37:22.611Z'
-  url: /media/uploads/Smart_Home_Devices_for_Older_Australians_c77439d7fa.jpg
-  filename: Smart_Home_Devices_for_Older_Australians_c77439d7fa.jpg
-  mimeType: image/jpeg
-  filesize: 110373
+  url: /media/uploads/Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
+  filename: Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
+  mimeType: image/webp
+  filesize: 61374
   width: 1536
   height: 768
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-devices-older-australians.webp'

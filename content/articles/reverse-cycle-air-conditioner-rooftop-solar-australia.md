@@ -26,10 +26,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.583Z'
   createdAt: '2026-10-16T16:37:23.060Z'
   url: >-
-    /media/uploads/running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.jpg
-  filename: running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.jpg
-  mimeType: image/jpeg
-  filesize: 196256
+    /media/uploads/running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
+  filename: running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
+  mimeType: image/webp
+  filesize: 136284
   width: 1536
   height: 768
 gallery: []

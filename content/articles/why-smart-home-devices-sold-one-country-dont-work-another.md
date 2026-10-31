@@ -11,10 +11,10 @@ coverImage:
   alt: Why Smart Home Devices Sold in One Country Don't Work in Another
   updatedAt: '2026-10-17T06:02:04.478Z'
   createdAt: '2026-10-17T06:02:04.478Z'
-  url: /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-cover.jpg
-  filename: why-smart-home-devices-sold-in-one-country-dont-wo-cover.jpg
-  mimeType: image/jpeg
-  filesize: 190867
+  url: /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-cover.webp
+  filename: why-smart-home-devices-sold-in-one-country-dont-wo-cover.webp
+  mimeType: image/webp
+  filesize: 8118
   width: 1024
   height: 576
 gallery:
@@ -23,10 +23,10 @@ gallery:
     updatedAt: '2026-10-17T06:02:04.274Z'
     createdAt: '2026-10-17T06:02:04.273Z'
     url: >-
-      /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-gallery-1.jpg
-    filename: why-smart-home-devices-sold-in-one-country-dont-wo-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 469898
+      /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-gallery-1.webp
+    filename: why-smart-home-devices-sold-in-one-country-dont-wo-gallery-1.webp
+    mimeType: image/webp
+    filesize: 23778
     width: 1024
     height: 768
   - id: 955
@@ -34,10 +34,10 @@ gallery:
     updatedAt: '2026-10-17T06:02:05.779Z'
     createdAt: '2026-10-17T06:02:05.779Z'
     url: >-
-      /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-gallery-2.jpg
-    filename: why-smart-home-devices-sold-in-one-country-dont-wo-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 505824
+      /media/uploads/why-smart-home-devices-sold-in-one-country-dont-wo-gallery-2.webp
+    filename: why-smart-home-devices-sold-in-one-country-dont-wo-gallery-2.webp
+    mimeType: image/webp
+    filesize: 32864
     width: 1024
     height: 768
 postType: informative

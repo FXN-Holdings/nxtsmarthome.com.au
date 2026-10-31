@@ -30,10 +30,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.424Z'
     createdAt: '2026-10-16T16:37:22.778Z'
     url: >-
-      /media/uploads/roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_1_7f5c2be126.jpg
-    filename: roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_1_7f5c2be126.jpg
-    mimeType: image/jpeg
-    filesize: 112623
+      /media/uploads/roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_1_7f5c2be126.webp
+    filename: roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_1_7f5c2be126.webp
+    mimeType: image/webp
+    filesize: 81040
     width: 1024
     height: 768
   - id: 34
@@ -43,10 +43,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.428Z'
     createdAt: '2026-10-16T16:37:22.784Z'
     url: >-
-      /media/uploads/roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_2_7272424949.jpg
-    filename: roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_2_7272424949.jpg
-    mimeType: image/jpeg
-    filesize: 144537
+      /media/uploads/roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_2_7272424949.webp
+    filename: roborock_vs_ecovacs_vs_dreame_in_australia_2026_gallery_2_7272424949.webp
+    mimeType: image/webp
+    filesize: 120604
     width: 1024
     height: 768
 postType: product-comparison

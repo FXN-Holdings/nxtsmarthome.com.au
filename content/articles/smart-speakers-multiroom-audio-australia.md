@@ -17,10 +17,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.676Z'
   createdAt: '2026-10-18T02:08:23.676Z'
-  url: /media/uploads/smart-speakers-multiroom-audio-australia-cover-2026-10-18.jpg
-  filename: smart-speakers-multiroom-audio-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 307191
+  url: /media/uploads/smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
+  filename: smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 13904
   width: 1024
   height: 576
 coverImageUrl: >-

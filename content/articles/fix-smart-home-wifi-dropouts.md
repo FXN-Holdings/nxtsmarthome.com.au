@@ -17,10 +17,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.710Z'
   createdAt: '2026-10-18T02:08:23.710Z'
-  url: /media/uploads/fix-smart-home-wifi-dropouts-cover-2026-10-18.jpg
-  filename: fix-smart-home-wifi-dropouts-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 305542
+  url: /media/uploads/fix-smart-home-wifi-dropouts-cover-2026-10-18.webp
+  filename: fix-smart-home-wifi-dropouts-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 13060
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/fix-smart-home-wifi-dropouts.webp'

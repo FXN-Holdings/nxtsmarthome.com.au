@@ -70,6 +70,11 @@ export interface Category {
   slug: string;
   blurb: string;
   intro: string;
+  /**
+   * Meta description, 120–160 characters, where the intro's opening does not
+   * make one (it is cut at a sentence, and some first sentences are short).
+   */
+  metaDescription?: string;
   emoji: string;
   icon3d?: string;
   iconSvg?: string;
@@ -100,6 +105,8 @@ export const categories: Category[] = [
     key: 'smart-door-locks',
     name: 'Smart Door Locks',
     slug: 'smart-door-locks',
+    metaDescription:
+      'Smart door locks for Australian homes: retrofit deadbolts, keypads, guest PIN codes, remote access and HomeKey, and fitting them to timber and aluminium doors.',
     emoji: '🔐',
     icon3d: '/images/category-3d/smart-lock-door.png',
     iconSvg: '/images/icons/door-lock-7984128.svg',
@@ -112,6 +119,8 @@ export const categories: Category[] = [
     key: 'lighting',
     name: 'Lighting',
     slug: 'lighting',
+    metaDescription:
+      'Smart bulbs or smart switches, B22 vs E27 fittings, dimmer compatibility and safe smart switch wiring under AS/NZS rules: smart lighting for Australian homes.',
     emoji: '💡',
     icon3d: '/images/category-3d/smart-bulb.png',
     iconSvg: '/images/icons/smart-light-7984142.svg',
@@ -124,6 +133,8 @@ export const categories: Category[] = [
     key: 'energy',
     name: 'Energy & Solar',
     slug: 'energy-and-solar',
+    metaDescription:
+      'Energy monitoring, smart plugs, hot water and pool pump control, and automations that work around Australian time-of-use and solar feed-in tariffs.',
     emoji: '⚡',
     icon3d: '/images/category-3d/smart-plug.png',
     iconSvg: '/images/icons/home-automation-7984119.svg',
@@ -136,6 +147,8 @@ export const categories: Category[] = [
     key: 'entertainment',
     name: 'Entertainment & Audio',
     slug: 'entertainment-and-audio',
+    metaDescription:
+      'Smart speakers, multi-room audio and streaming boxes for Australian homes: what works with local free-to-air and streaming services, and which assistant to use.',
     emoji: '🔊',
     icon3d: '/images/category-3d/smart-tv.png',
     iconSvg: '/images/icons/home-control-system-7984151.svg',
@@ -148,6 +161,8 @@ export const categories: Category[] = [
     key: 'climate',
     name: 'Climate & Comfort',
     slug: 'climate-and-comfort',
+    metaDescription:
+      'Smart split systems, thermostats, ceiling fan control, and humidity and air quality monitoring for Australian heat, damp winters and bushfire smoke.',
     emoji: '🌡️',
     icon3d: '/images/category-3d/smart-thermostat.png',
     iconSvg: '/images/icons/smarthome-7984136.svg',

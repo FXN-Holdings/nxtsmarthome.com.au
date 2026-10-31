@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T06:01:52.186Z'
   createdAt: '2026-10-18T06:01:52.184Z'
-  url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-cover.jpg
-  filename: who-can-see-your-smart-home-data-and-how-its-used-cover.jpg
-  mimeType: image/jpeg
-  filesize: 469569
+  url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-cover.webp
+  filename: who-can-see-your-smart-home-data-and-how-its-used-cover.webp
+  mimeType: image/webp
+  filesize: 35722
   width: 1024
   height: 576
 gallery:
@@ -26,10 +26,10 @@ gallery:
     updatedAt: '2026-10-18T06:01:52.289Z'
     createdAt: '2026-10-18T06:01:52.289Z'
     url: >-
-      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-1.jpg
-    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 440274
+      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
+    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
+    mimeType: image/webp
+    filesize: 19462
     width: 1024
     height: 768
   - id: 982
@@ -38,10 +38,10 @@ gallery:
     updatedAt: '2026-10-18T06:02:02.020Z'
     createdAt: '2026-10-18T06:02:02.020Z'
     url: >-
-      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-2.jpg
-    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 547804
+      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
+    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
+    mimeType: image/webp
+    filesize: 48796
     width: 1024
     height: 768
 postType: informative

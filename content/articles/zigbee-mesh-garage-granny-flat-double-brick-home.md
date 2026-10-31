@@ -24,10 +24,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.564Z'
   createdAt: '2026-10-16T16:37:22.597Z'
   url: >-
-    /media/uploads/how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.jpg
-  filename: how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.jpg
-  mimeType: image/jpeg
-  filesize: 204788
+    /media/uploads/how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
+  filename: how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
+  mimeType: image/webp
+  filesize: 156092
   width: 1536
   height: 768
 gallery: []

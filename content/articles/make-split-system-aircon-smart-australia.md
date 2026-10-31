@@ -24,7 +24,7 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.742Z'
   createdAt: '2026-10-16T16:37:23.145Z'
   url: >-
-    /media/uploads/How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.jpg
+    /media/uploads/How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.webp
   filename: >-
     How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.jpg
   mimeType: image/jpeg

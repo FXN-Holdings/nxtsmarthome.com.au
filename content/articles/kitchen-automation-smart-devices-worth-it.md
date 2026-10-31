@@ -12,10 +12,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T01:47:51.908Z'
   createdAt: '2026-10-16T21:27:39.036Z'
-  url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-cover.jpg
-  filename: kitchen-automation-which-smart-devices-actually-ea-cover.jpg
-  mimeType: image/jpeg
-  filesize: 403660
+  url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-cover.webp
+  filename: kitchen-automation-which-smart-devices-actually-ea-cover.webp
+  mimeType: image/webp
+  filesize: 35198
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.914Z'
     createdAt: '2026-10-16T21:27:27.649Z'
     url: >-
-      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-1.jpg
-    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 459923
+      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
+    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
+    mimeType: image/webp
+    filesize: 22972
     width: 1024
     height: 768
   - id: 201
@@ -37,10 +37,10 @@ gallery:
     updatedAt: '2026-10-18T01:47:51.919Z'
     createdAt: '2026-10-16T21:27:31.057Z'
     url: >-
-      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-2.jpg
-    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 644472
+      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
+    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
+    mimeType: image/webp
+    filesize: 64626
     width: 1024
     height: 768
 postType: informative

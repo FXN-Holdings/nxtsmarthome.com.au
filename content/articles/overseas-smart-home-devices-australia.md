@@ -17,10 +17,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.982Z'
   createdAt: '2026-10-18T02:08:23.982Z'
-  url: /media/uploads/overseas-smart-home-devices-australia-cover-2026-10-18.jpg
-  filename: overseas-smart-home-devices-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 338732
+  url: /media/uploads/overseas-smart-home-devices-australia-cover-2026-10-18.webp
+  filename: overseas-smart-home-devices-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 17648
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/overseas-smart-home-devices-australia.webp'

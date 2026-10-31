@@ -23,10 +23,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.603Z'
   createdAt: '2026-10-16T16:37:22.650Z'
   url: >-
-    /media/uploads/choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.jpg
-  filename: choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.jpg
-  mimeType: image/jpeg
-  filesize: 113572
+    /media/uploads/choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
+  filename: choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
+  mimeType: image/webp
+  filesize: 59854
   width: 1536
   height: 768
 gallery: []

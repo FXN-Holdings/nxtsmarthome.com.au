@@ -39,6 +39,9 @@ export interface TopProductRetailer {
   deepLink?: boolean;
   /** Daily price checks, oldest first (written by scripts/commerce, one point per Sydney day). */
   history?: { d: string; p: number }[];
+  /** Stock state recorded by the last price check (sourceData), when the check reported one. */
+  availability?: 'in_stock' | 'out_of_stock' | 'backordered';
+  checkedAt?: string;
 }
 
 /**

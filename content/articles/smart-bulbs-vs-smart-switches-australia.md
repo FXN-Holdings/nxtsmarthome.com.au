@@ -18,10 +18,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:24.168Z'
   createdAt: '2026-10-18T02:08:24.168Z'
-  url: /media/uploads/smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.jpg
-  filename: smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 274787
+  url: /media/uploads/smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp
+  filename: smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 10336
   width: 1024
   height: 576
 coverImageUrl: >-

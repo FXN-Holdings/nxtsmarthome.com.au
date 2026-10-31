@@ -43,7 +43,7 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.341Z'
     createdAt: '2026-10-16T16:37:22.920Z'
     url: >-
-      /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.jpg
+      /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.webp
     filename: >-
       wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.jpg
     mimeType: image/jpeg

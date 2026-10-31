@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:24.092Z'
   createdAt: '2026-10-18T02:08:24.092Z'
-  url: /media/uploads/what-is-thread-border-router-cover-2026-10-18.jpg
-  filename: what-is-thread-border-router-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 297697
+  url: /media/uploads/what-is-thread-border-router-cover-2026-10-18.webp
+  filename: what-is-thread-border-router-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 18754
   width: 1024
   height: 576
 gallery:

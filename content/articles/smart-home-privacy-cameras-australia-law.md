@@ -18,10 +18,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.580Z'
   createdAt: '2026-10-18T02:08:23.580Z'
-  url: /media/uploads/smart-home-privacy-cameras-australia-law-cover-2026-10-18.jpg
-  filename: smart-home-privacy-cameras-australia-law-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 336605
+  url: /media/uploads/smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
+  filename: smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 16956
   width: 1024
   height: 576
 coverImageUrl: >-

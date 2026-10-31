@@ -20,10 +20,10 @@ coverImage:
   updatedAt: '2026-10-16T16:37:46.045Z'
   createdAt: '2026-10-16T16:37:23.404Z'
   url: >-
-    /media/uploads/Smart_Home_Devices_Renters_Can_Install_Without_Drilling_bb3cb264b7.jpg
-  filename: Smart_Home_Devices_Renters_Can_Install_Without_Drilling_bb3cb264b7.jpg
-  mimeType: image/jpeg
-  filesize: 111793
+    /media/uploads/Smart_Home_Devices_Renters_Can_Install_Without_Drilling_bb3cb264b7.webp
+  filename: Smart_Home_Devices_Renters_Can_Install_Without_Drilling_bb3cb264b7.webp
+  mimeType: image/webp
+  filesize: 65078
   width: 1536
   height: 768
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/renter-smart-home-devices-no-drilling.webp'

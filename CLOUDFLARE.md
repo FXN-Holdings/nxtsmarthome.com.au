@@ -66,7 +66,11 @@ Source files are on disk but git-ignored: `public/media/uploads/` (1,769 files, 
 set -a; . /etc/cloudflare-r2.env; set +a     # or `npx wrangler login`
 npm run media:upload   # upload files not yet in data/r2-media.json, then COMMIT data/r2-media.json
 npm run media:pull     # download the bucket's images into public/ (for `npm run dev` on a new machine)
+npm run media:webp     # dry run; `-- --write` converts referenced JPEG/PNG over 100 KB to WebP and rewrites the references
 ```
+
+The static export has no image optimiser, so images are served exactly as stored. Run `media:webp -- --write` after adding
+large JPEG/PNG covers or galleries, then `media:upload` (the build fails until the new WebP files are in R2 or `out/`).
 
 If `public/media/uploads` is missing, restore it from `../exports/media-uploads/` (a full copy of the original uploads).
 

@@ -19,10 +19,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.542Z'
   createdAt: '2026-10-18T02:08:23.542Z'
-  url: /media/uploads/smart-home-holiday-house-australia-cover-2026-10-18.jpg
-  filename: smart-home-holiday-house-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 376798
+  url: /media/uploads/smart-home-holiday-house-australia-cover-2026-10-18.webp
+  filename: smart-home-holiday-house-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 27368
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-holiday-house-australia.webp'

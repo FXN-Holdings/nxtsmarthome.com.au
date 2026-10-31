@@ -19,10 +19,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:24.053Z'
   createdAt: '2026-10-18T02:08:24.053Z'
-  url: /media/uploads/robot-vacuum-buying-guide-australia-cover-2026-10-18.jpg
-  filename: robot-vacuum-buying-guide-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 419914
+  url: /media/uploads/robot-vacuum-buying-guide-australia-cover-2026-10-18.webp
+  filename: robot-vacuum-buying-guide-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 35992
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/robot-vacuum-buying-guide-australia.webp'

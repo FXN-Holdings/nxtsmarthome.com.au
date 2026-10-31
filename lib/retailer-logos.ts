@@ -25,7 +25,7 @@ const RETAILER_LOGOS: Array<{ match: string; src: string; dark?: boolean }> = [
   { match: 'officeworks', src: '/images/retailers/officeworks.png' },
   { match: 'bunnings', src: '/images/retailers/bunnings.png' },
   { match: 'kogan', src: '/images/retailers/kogan.png' },
-  { match: 'scorptec', src: '/images/retailers/scorptec.png' },
+  { match: 'scorptec', src: '/images/retailers/scorptec.webp' },
   { match: 'mwave', src: '/images/retailers/mwave-logo.png' },
   { match: 'amazon', src: '/images/retailers/amazon-au.svg' },
   { match: 'ebay', src: '/images/retailers/ebay-au.svg' },

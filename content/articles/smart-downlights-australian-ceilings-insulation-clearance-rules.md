@@ -23,10 +23,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.618Z'
   createdAt: '2026-10-16T16:37:22.938Z'
   url: >-
-    /media/uploads/smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.jpg
-  filename: smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.jpg
-  mimeType: image/jpeg
-  filesize: 153570
+    /media/uploads/smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
+  filename: smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
+  mimeType: image/webp
+  filesize: 95980
   width: 1536
   height: 768
 gallery: []

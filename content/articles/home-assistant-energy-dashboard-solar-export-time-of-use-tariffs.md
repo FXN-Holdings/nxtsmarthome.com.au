@@ -24,10 +24,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.551Z'
   createdAt: '2026-10-16T16:37:22.656Z'
   url: >-
-    /media/uploads/how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.jpg
-  filename: how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.jpg
-  mimeType: image/jpeg
-  filesize: 138762
+    /media/uploads/how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
+  filename: how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
+  mimeType: image/webp
+  filesize: 74032
   width: 1536
   height: 768
 gallery: []

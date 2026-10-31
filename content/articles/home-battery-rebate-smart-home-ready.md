@@ -44,7 +44,7 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.079Z'
     createdAt: '2026-10-16T16:37:22.848Z'
     url: >-
-      /media/uploads/home_battery_rebate_2026_choosing_a_smart_home_rea_gallery_2_a99c68be41.jpg
+      /media/uploads/home_battery_rebate_2026_choosing_a_smart_home_rea_gallery_2_a99c68be41.webp
     filename: >-
       home_battery_rebate_2026_choosing_a_smart_home_rea_gallery_2_a99c68be41.jpg
     mimeType: image/jpeg

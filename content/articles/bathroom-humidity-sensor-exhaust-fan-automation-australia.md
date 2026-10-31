@@ -23,10 +23,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.578Z'
   createdAt: '2026-10-16T16:37:22.766Z'
   url: >-
-    /media/uploads/humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.jpg
-  filename: humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.jpg
-  mimeType: image/jpeg
-  filesize: 133046
+    /media/uploads/humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
+  filename: humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
+  mimeType: image/webp
+  filesize: 92116
   width: 1536
   height: 768
 gallery: []

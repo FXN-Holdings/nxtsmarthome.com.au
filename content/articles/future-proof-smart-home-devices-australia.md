@@ -20,10 +20,10 @@ coverImage:
   updatedAt: '2026-10-18T02:08:23.947Z'
   createdAt: '2026-10-18T02:08:23.947Z'
   url: >-
-    /media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.jpg
-  filename: future-proof-smart-home-devices-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 338539
+    /media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.webp
+  filename: future-proof-smart-home-devices-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 23220
   width: 1024
   height: 576
 coverImageUrl: >-

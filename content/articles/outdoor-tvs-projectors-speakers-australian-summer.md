@@ -21,10 +21,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.593Z'
   createdAt: '2026-10-16T16:37:22.584Z'
   url: >-
-    /media/uploads/outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.jpg
-  filename: outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.jpg
-  mimeType: image/jpeg
-  filesize: 224567
+    /media/uploads/outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
+  filename: outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
+  mimeType: image/webp
+  filesize: 164784
   width: 1536
   height: 768
 gallery: []

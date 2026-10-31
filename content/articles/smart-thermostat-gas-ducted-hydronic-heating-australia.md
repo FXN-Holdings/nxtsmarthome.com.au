@@ -25,10 +25,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.574Z'
   createdAt: '2026-10-16T16:37:23.178Z'
   url: >-
-    /media/uploads/smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.jpg
-  filename: smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.jpg
-  mimeType: image/jpeg
-  filesize: 148452
+    /media/uploads/smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
+  filename: smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
+  mimeType: image/webp
+  filesize: 87494
   width: 1536
   height: 768
 gallery: []

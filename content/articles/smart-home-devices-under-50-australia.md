@@ -43,7 +43,7 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.160Z'
     createdAt: '2026-10-16T16:37:23.329Z'
     url: >-
-      /media/uploads/best_smart_home_devices_under_dollar50_in_australi_gallery_2_b8d0a77736.jpg
+      /media/uploads/best_smart_home_devices_under_dollar50_in_australi_gallery_2_b8d0a77736.webp
     filename: >-
       best_smart_home_devices_under_dollar50_in_australi_gallery_2_b8d0a77736.jpg
     mimeType: image/jpeg

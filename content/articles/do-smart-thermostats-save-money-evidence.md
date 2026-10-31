@@ -12,10 +12,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-19T06:01:41.905Z'
   createdAt: '2026-10-19T06:01:41.905Z'
-  url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--cover.jpg
-  filename: do-smart-thermostats-save-money-what-the-evidence--cover.jpg
-  mimeType: image/jpeg
-  filesize: 512126
+  url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--cover.webp
+  filename: do-smart-thermostats-save-money-what-the-evidence--cover.webp
+  mimeType: image/webp
+  filesize: 52740
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     updatedAt: '2026-10-19T06:01:38.119Z'
     createdAt: '2026-10-19T06:01:38.117Z'
     url: >-
-      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-1.jpg
-    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 430515
+      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-1.webp
+    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-1.webp
+    mimeType: image/webp
+    filesize: 22936
     width: 1024
     height: 768
   - id: 984
@@ -39,10 +39,10 @@ gallery:
     updatedAt: '2026-10-19T06:01:38.950Z'
     createdAt: '2026-10-19T06:01:38.949Z'
     url: >-
-      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-2.jpg
-    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 1086038
+      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
+    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
+    mimeType: image/webp
+    filesize: 178504
     width: 1024
     height: 768
 postType: informative

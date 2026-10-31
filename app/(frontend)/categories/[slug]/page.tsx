@@ -31,7 +31,7 @@ export async function generateMetadata({
         ? `Smart Home ${category.name} for Australia`
         : `${category.name} Guides for Australia`,
     ),
-    description: metaDescription(category.intro),
+    description: category.metaDescription ?? metaDescription(category.intro),
     alternates: pageAlternates(`/categories/${category.slug}/`),
     // A category with nothing published is a thin page: keep it out of the
     // index until its first article lands (it leaves the sitemap too).

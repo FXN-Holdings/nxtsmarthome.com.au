@@ -22,10 +22,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.598Z'
   createdAt: '2026-10-16T16:37:23.200Z'
   url: >-
-    /media/uploads/movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.jpg
-  filename: movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.jpg
-  mimeType: image/jpeg
-  filesize: 113522
+    /media/uploads/movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
+  filename: movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
+  mimeType: image/webp
+  filesize: 64738
   width: 1536
   height: 768
 gallery: []

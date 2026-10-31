@@ -18,10 +18,10 @@ coverImage:
   updatedAt: '2026-10-18T02:08:23.469Z'
   createdAt: '2026-10-18T02:08:23.469Z'
   url: >-
-    /media/uploads/smart-home-electrical-work-australia-legal-cover-2026-10-18.jpg
-  filename: smart-home-electrical-work-australia-legal-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 510667
+    /media/uploads/smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
+  filename: smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 56298
   width: 1024
   height: 576
 coverImageUrl: >-

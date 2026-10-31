@@ -43,7 +43,7 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.401Z'
     createdAt: '2026-10-16T16:37:23.280Z'
     url: >-
-      /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.jpg
+      /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.webp
     filename: >-
       do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.jpg
     mimeType: image/jpeg

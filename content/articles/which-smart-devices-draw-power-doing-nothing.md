@@ -13,10 +13,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-23T07:52:42.495Z'
   createdAt: '2026-10-23T07:52:42.495Z'
-  url: /media/uploads/which-smart-devices-draw-power-doing-nothing-cover.jpg
-  filename: which-smart-devices-draw-power-doing-nothing-cover.jpg
-  mimeType: image/jpeg
-  filesize: 430205
+  url: /media/uploads/which-smart-devices-draw-power-doing-nothing-cover.webp
+  filename: which-smart-devices-draw-power-doing-nothing-cover.webp
+  mimeType: image/webp
+  filesize: 27034
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     caption: AI-generated illustration
     updatedAt: '2026-10-23T07:52:41.819Z'
     createdAt: '2026-10-23T07:52:41.819Z'
-    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-1.jpg
-    filename: which-smart-devices-draw-power-doing-nothing-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 401189
+    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-1.webp
+    filename: which-smart-devices-draw-power-doing-nothing-gallery-1.webp
+    mimeType: image/webp
+    filesize: 26152
     width: 1024
     height: 768
   - id: 998
@@ -36,10 +36,10 @@ gallery:
     caption: AI-generated illustration
     updatedAt: '2026-10-23T07:52:41.729Z'
     createdAt: '2026-10-23T07:52:41.728Z'
-    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-2.jpg
-    filename: which-smart-devices-draw-power-doing-nothing-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 468235
+    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-2.webp
+    filename: which-smart-devices-draw-power-doing-nothing-gallery-2.webp
+    mimeType: image/webp
+    filesize: 21728
     width: 1024
     height: 768
 postType: informative

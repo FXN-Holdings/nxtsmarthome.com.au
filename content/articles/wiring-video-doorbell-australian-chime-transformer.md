@@ -26,10 +26,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.639Z'
   createdAt: '2026-10-16T16:37:23.204Z'
   url: >-
-    /media/uploads/wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.jpg
-  filename: wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.jpg
-  mimeType: image/jpeg
-  filesize: 139941
+    /media/uploads/wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp
+  filename: wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp
+  mimeType: image/webp
+  filesize: 78544
   width: 1536
   height: 768
 gallery: []

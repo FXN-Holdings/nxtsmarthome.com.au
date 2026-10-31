@@ -25,10 +25,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:52.643Z'
   createdAt: '2026-10-16T16:37:23.099Z'
   url: >-
-    /media/uploads/smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.jpg
-  filename: smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.jpg
-  mimeType: image/jpeg
-  filesize: 125736
+    /media/uploads/smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
+  filename: smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
+  mimeType: image/webp
+  filesize: 76622
   width: 1536
   height: 768
 gallery: []

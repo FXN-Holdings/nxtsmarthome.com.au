@@ -20,7 +20,7 @@ coverImage:
   updatedAt: '2026-10-16T16:37:46.050Z'
   createdAt: '2026-10-16T16:37:23.409Z'
   url: >-
-    /media/uploads/Do_Smart_Plugs_Actually_Save_You_Money_on_Australian_Electricity_bf86126678.jpg
+    /media/uploads/Do_Smart_Plugs_Actually_Save_You_Money_on_Australian_Electricity_bf86126678.webp
   filename: >-
     Do_Smart_Plugs_Actually_Save_You_Money_on_Australian_Electricity_bf86126678.jpg
   mimeType: image/jpeg

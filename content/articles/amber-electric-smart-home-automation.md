@@ -43,7 +43,7 @@ gallery:
     updatedAt: '2026-10-18T01:47:52.132Z'
     createdAt: '2026-10-16T16:37:22.833Z'
     url: >-
-      /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.jpg
+      /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.webp
     filename: >-
       amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.jpg
     mimeType: image/jpeg

@@ -39,6 +39,55 @@ export async function generateStaticParams() {
   return products.map((product) => ({ slug: product.slug }));
 }
 
+const TITLE_SUFFIX = ' Price in Australia';
+const TITLE_MAX = 60;
+const DANGLING = /\s+(?:with|and|for|the|a|of|in|&)$/i;
+// After a word-boundary cut only: a bare number whose unit was cut off ("… Clip Fan 150").
+const CUT_NUMBER = /\s+\d[\d.]*$/;
+
+/**
+ * A <=60-char title that keeps the whole product name wherever it can (audit:
+ * 163 product titles over 60). The suffix shrinks before the name does:
+ * " Price in Australia", then " Price AU", then none. Only a name that is
+ * over 60 on its own is cut, at its first separator, else at a word boundary.
+ */
+function productTitle(fullName: string): string {
+  const name = fullName.length <= TITLE_MAX ? fullName : cutName(fullName);
+  const suffix = [TITLE_SUFFIX, ' Price AU', ''].find((s) => name.length + s.length <= TITLE_MAX);
+  return `${name}${suffix}`;
+}
+
+function cutName(name: string): string {
+  const head = name.split(/\s+[-–—|]\s+|\s*[,([:]/)[0].trim();
+  let out = head;
+  if (head.length < 10 || head.length > TITLE_MAX) {
+    out = name.slice(0, TITLE_MAX + 1).replace(/\s+\S*$/, '').replace(CUT_NUMBER, '');
+  }
+  while (DANGLING.test(out)) out = out.replace(DANGLING, '');
+  return out.replace(/[\s,;:–—|([-]+$/, '');
+}
+
+const listFormat = new Intl.ListFormat('en-AU', { style: 'long', type: 'conjunction' });
+
+/**
+ * Meta description for a noindex price listing, 120–160 characters where the
+ * name allows (audit: 109 listings under 120). Only names the retailers the
+ * page actually links to; nothing that reads like a recommendation.
+ */
+function listingDescription(name: string, retailers: { name: string }[]): string {
+  const lead = `Where to buy ${name} in Australia.`;
+  const stores = [...new Set(retailers.map((r) => r.name))];
+  const candidates = [
+    ...[3, 2, 1].filter((n) => stores.length >= n).map((n) =>
+      `${lead} Compare prices at ${listFormat.format(stores.slice(0, n))}${stores.length > n ? ' and other Australian retailers' : ''}.`),
+    `${lead} Compare current prices at Australian retailers, with a link to each store.`,
+    `${lead} Compare prices at Australian retailers.`,
+  ];
+  return candidates.find((c) => c.length >= 120 && c.length <= 160)
+    ?? candidates.filter((c) => c.length <= 160).sort((a, b) => b.length - a.length)[0]
+    ?? metaDescription(candidates[candidates.length - 1], 160)!;
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -63,12 +112,12 @@ export async function generateMetadata({
     .match(/^.*?[.!?](\s|$)/)?.[0]
     ?.trim();
   const bestFor = (await getCuratedProduct(product.slug))?.bestFor || product.bestFor;
-  const description = metaDescription(indexable
-    ? [bestFor ? `${fullName}: ${bestFor.replace(/\.$/, '')}.` : fullName, verdict].filter(Boolean).join(' ')
-    : `Where to buy ${fullName} in Australia. Compare prices at Australian retailers.`) ?? fullName;
+  const description = (indexable
+    ? metaDescription([bestFor ? `${fullName}: ${bestFor.replace(/\.$/, '')}.` : fullName, verdict].filter(Boolean).join(' '))
+    : listingDescription(fullName, product.retailers ?? [])) ?? fullName;
 
-  const socialTitle = `${fullName} Price in Australia`;
-  const title = pageTitle(socialTitle);
+  const socialTitle = `${fullName}${TITLE_SUFFIX}`;
+  const title = pageTitle(productTitle(fullName));
   const url = `/products/${product.slug}/`;
   // Per-product social card: every product page used to share the site-wide
   // og:title and og-default.png (audit SXO-3). Defining openGraph here replaces

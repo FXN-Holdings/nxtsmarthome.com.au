@@ -12,10 +12,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-23T06:01:49.220Z'
   createdAt: '2026-10-23T06:01:49.219Z'
-  url: /media/uploads/smart-home-terminology-a-plain-english-glossary-cover.jpg
-  filename: smart-home-terminology-a-plain-english-glossary-cover.jpg
-  mimeType: image/jpeg
-  filesize: 400397
+  url: /media/uploads/smart-home-terminology-a-plain-english-glossary-cover.webp
+  filename: smart-home-terminology-a-plain-english-glossary-cover.webp
+  mimeType: image/webp
+  filesize: 30524
   width: 1024
   height: 576
 gallery:
@@ -25,10 +25,10 @@ gallery:
     updatedAt: '2026-10-23T06:01:49.749Z'
     createdAt: '2026-10-23T06:01:49.749Z'
     url: >-
-      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-1.jpg
-    filename: smart-home-terminology-a-plain-english-glossary-gallery-1.jpg
-    mimeType: image/jpeg
-    filesize: 536215
+      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-1.webp
+    filename: smart-home-terminology-a-plain-english-glossary-gallery-1.webp
+    mimeType: image/webp
+    filesize: 31532
     width: 1024
     height: 768
   - id: 996
@@ -37,10 +37,10 @@ gallery:
     updatedAt: '2026-10-23T06:01:49.569Z'
     createdAt: '2026-10-23T06:01:49.569Z'
     url: >-
-      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-2.jpg
-    filename: smart-home-terminology-a-plain-english-glossary-gallery-2.jpg
-    mimeType: image/jpeg
-    filesize: 788014
+      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-2.webp
+    filename: smart-home-terminology-a-plain-english-glossary-gallery-2.webp
+    mimeType: image/webp
+    filesize: 172700
     width: 1024
     height: 768
 postType: informative

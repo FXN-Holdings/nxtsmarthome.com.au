@@ -17,10 +17,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:23.407Z'
   createdAt: '2026-10-18T02:08:23.407Z'
-  url: /media/uploads/smart-home-devices-without-internet-cover-2026-10-18.jpg
-  filename: smart-home-devices-without-internet-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 322034
+  url: /media/uploads/smart-home-devices-without-internet-cover-2026-10-18.webp
+  filename: smart-home-devices-without-internet-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 13850
   width: 1024
   height: 576
 coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-devices-without-internet.webp'

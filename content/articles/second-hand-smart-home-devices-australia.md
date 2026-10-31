@@ -19,10 +19,10 @@ coverImage:
   caption: AI-generated illustration
   updatedAt: '2026-10-18T02:08:24.132Z'
   createdAt: '2026-10-18T02:08:24.132Z'
-  url: /media/uploads/second-hand-smart-home-devices-australia-cover-2026-10-18.jpg
-  filename: second-hand-smart-home-devices-australia-cover-2026-10-18.jpg
-  mimeType: image/jpeg
-  filesize: 359481
+  url: /media/uploads/second-hand-smart-home-devices-australia-cover-2026-10-18.webp
+  filename: second-hand-smart-home-devices-australia-cover-2026-10-18.webp
+  mimeType: image/webp
+  filesize: 24688
   width: 1024
   height: 576
 coverImageUrl: >-

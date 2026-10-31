@@ -15,10 +15,10 @@ coverImage:
   updatedAt: '2026-10-18T01:47:51.940Z'
   createdAt: '2026-10-16T16:37:23.604Z'
   url: >-
-    /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.jpg
-  filename: how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.jpg
-  mimeType: image/jpeg
-  filesize: 116697
+    /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
+  filename: how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
+  mimeType: image/webp
+  filesize: 88864
   width: 1024
   height: 576
 gallery:
