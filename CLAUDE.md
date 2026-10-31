@@ -99,7 +99,8 @@ These apply to every output — articles, product files, meta descriptions, UI c
 - Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in R2 bucket `nxtsmarthome-com-au-media`.
 - No CMS: nothing reads Strapi or Payload (the Payload DB is gone; the shared Strapi holds no data for this site, checked 31 Oct 2026). Do not reconnect a CMS; edit the files above. Old sync scripts: `scripts/retired-strapi/`.
 - Backup: nightly, cronmanager job 57 (`/opt/scripts/backups/projects-b2-backup.sh`) to Backblaze bucket `fxn-sites-backup`, restic repository `fxn-sites-backup/nxtsmarthome.com.au/restic`. Restore steps: `/kspellman/backups/README.md`.
-- On hold until the owner says go: HSTS header for this domain. Old daily-article and weekly-price cron jobs (cronmanager 54/55) belong to the shut-down server; keep automatic AI posting off.
+- HSTS: approved by the owner 31 Oct 2026; `Strict-Transport-Security: max-age=31536000` (no includeSubDomains) is set in `scripts/gen-redirects.mjs`.
+- Old daily-article and weekly-price cron jobs (cronmanager 54/55) belong to the shut-down server; keep automatic AI posting off.
 - Web design default: content max width 1366px (`max-width:1366px; margin-inline:auto`, org policy). This project's `DESIGN.md` / `CLAUDE.md` overrides it where they say otherwise.
 
 ## Docs and tasks (standing rule)
