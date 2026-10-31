@@ -88,3 +88,20 @@ These apply to every output — articles, product files, meta descriptions, UI c
   there is no CMS or admin.
 - `data/snapshot/*.json` — products, offers, merchants, categories, authors, navigation, pages
   and site settings, exported from the CMS. Edit the JSON (or re-export) to change them.
+
+<!-- ops-notes 2026-10-28 -->
+## Hosting, backups and docs (updated 28 Oct 2026)
+- What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Local folder: `/kspellman/sites/cloudflare/nxtsmarthome.com.au/static`.
+- Hosting: Cloudflare Pages project `nxtsmarthome-com-au`; Git repo `FXN-Studio/cloudflare-nxtsmarthome.com.au`. See `CLOUDFLARE.md` where present for the full go-live notes.
+- Hosting: static export on Cloudflare Pages, Git-connected, builds every push to `main`. A failed build check keeps the previous deployment live. Settings of all Pages projects are also exported nightly (cronmanager job 74, bucket `cloudflare-settings-backup`).
+- Standby: the repo is mirrored to private GitLab (`kryptok/cloudflare-nxtsmarthome.com.au`, cronmanager job 69; token expires 2026-11-27) and has a `.gitlab-ci.yml` + `STANDBY.md` where a GitLab Pages standby exists.
+- Build / run: `npm run build:cloudflare` (Node 24). Dev on port 127.0.0.1:3022. The content rules above are the editorial rules for this Australian site.
+- Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in R2 bucket `nxtsmarthome-com-au-media`.
+- Backup: nightly, cronmanager job 57 (`/opt/scripts/backups/projects-b2-backup.sh`) to Backblaze bucket `fxn-sites-backup`, restic repository `fxn-sites-backup/nxtsmarthome.com.au/restic`. Restore steps: `/kspellman/backups/README.md`.
+- On hold until the owner says go: HSTS header for this domain. Old daily-article and weekly-price cron jobs (cronmanager 54/55) belong to the shut-down server; keep automatic AI posting off.
+- Web design default: content max width 1366px (`max-width:1366px; margin-inline:auto`, org policy). This project's `DESIGN.md` / `CLAUDE.md` overrides it where they say otherwise.
+
+## Docs and tasks (standing rule)
+- Keep `README.md` up to date whenever a meaningful change is made (new feature, changed deploy/hosting, new/removed script, new dependency, changed data flow). Skip tiny edits (typos, copy tweaks, small fixes).
+- Add outstanding work to the Notion Tasks database (link it to this project's Notion page).
+- Never write secrets (tokens, passwords, API keys, `.env` values) into this file, the README or Notion.
