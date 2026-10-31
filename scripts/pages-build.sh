@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
 # Cloudflare Pages build command: `bash scripts/pages-build.sh`, output directory `out`.
 #
-# Several build steps skip silently when a variable is missing (affiliate IDs are
-# injected after the export, fetch-authors needs STRAPI_URL) — a build that succeeds
-# but ships a site with no affiliate links. .env.local does not exist in the Pages
-# container, so this refuses to build until the dashboard variables are set, and
-# refuses to publish an export that is missing its pages or redirect rules.
+# Pages itself runs `npm run build:cloudflare`; this is the stricter local/manual equivalent.
+# Content is read from Git only (content/articles/, data/snapshot/) — no CMS is contacted, so
+# no CMS credentials are needed. The Geniuslink id is checked because affiliate links are
+# injected after the export and a missing id ships a site with none; it is normally set in
+# .env.production. Refuses to publish an export that is missing its pages or redirect rules.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-required=(STRAPI_URL STRAPI_TOKEN NEXT_PUBLIC_GENIUSLINK_TSID)
+# .env.production is committed and holds the public build settings.
+if [ -f .env.production ]; then set -a; . ./.env.production; set +a; fi
+
+required=(NEXT_PUBLIC_GENIUSLINK_TSID)
 missing=()
 for name in "${required[@]}"; do
   [ -n "${!name:-}" ] || missing+=("$name")
@@ -20,7 +23,7 @@ if [ ${#missing[@]} -gt 0 ]; then
   exit 1
 fi
 
-STATIC_EXPORT=1 npm run build
+STATIC_EXPORT=1 npm run build:cloudflare
 
 for f in out/index.html out/404.html out/_redirects out/_headers; do
   [ -s "$f" ] || { echo "pages-build: $f is missing or empty — not publishing." >&2; exit 1; }

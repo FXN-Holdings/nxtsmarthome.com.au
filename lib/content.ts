@@ -110,12 +110,9 @@ export interface Heading {
 export type ArticleSummary = Omit<Article, 'html' | 'raw' | 'headings'>;
 
 /*
- * Per-process memo of the built article list. The site runs on `next start`,
- * where a module-level cache lives as long as the server — so it must expire,
- * or ISR regenerations keep rebuilding pages from the list fetched at boot and
- * new Strapi posts never appear. A minute is enough to share one fetch across
- * a build or a burst of regenerations; the fetch itself is cached for 5
- * minutes by Next's data cache (lib/strapi.ts).
+ * Per-process memo of the built article list, shared across the pages of one
+ * build. It expires after a minute so `next dev` picks up edits to
+ * content/articles/ without a restart.
  */
 const CACHE_TTL_MS = 60_000;
 let cache: { at: number; articles: Article[] } | null = null;
@@ -254,9 +251,9 @@ async function renderMarkdown(markdown: string): Promise<string> {
 }
 
 /**
- * A Strapi document, in the shape the rest of this file already produced.
+ * A post from content/articles/, in the shape the rest of this file already produced.
  *
- * The CMS stores the body as markdown, so it goes through exactly the same
+ * The body is markdown, so it goes through exactly the same
  * renderMarkdown pipeline the files did — headings keep their anchors and the
  * article HTML is byte-identical for identical source.
  *
@@ -329,11 +326,11 @@ async function fromStrapi(post: StrapiPost): Promise<Article | null> {
 }
 
 /*
- * Posts the site publishes in Strapi but does not serve.
+ * Posts in content/articles/ that the site does not serve.
  *
  *   - Unfinished: body, excerpt, key takeaways or FAQ still carries a [VERIFY]
  *     fact-check tag or a template placeholder (lib/editorial-guard.mjs). They
- *     come back on their own once the markers are cleared in Strapi.
+ *     come back on their own once the markers are cleared in the file.
  *   - Merged: a near-duplicate folded into another article
  *     (data/merged-articles.json). The article route 301s these.
  *

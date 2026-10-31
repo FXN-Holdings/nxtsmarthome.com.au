@@ -9,7 +9,7 @@ import { AUTHOR_ALIASES, getAllAuthors, getAuthorBySlug, resolveAuthor } from '@
 import { authorEntityId, breadcrumbJsonLd, metaDescription, pageAlternates, pageTitle } from '@/lib/seo';
 import { site } from '@/lib/site';
 
-// Listings refresh from Strapi every 5 minutes (ISR), like the article pages.
+// Listings are built from content/articles/ at build time, like the article pages.
 export const revalidate = 300;
 
 export async function generateStaticParams() {

@@ -53,7 +53,7 @@ function toPlainText(markdown) {
  * lib/content.ts. Without it the modal's thumbnails keep serving a stale image
  * from the 30-day cache after a cover is regenerated.
  */
-/** Absolute URL for a Strapi media path (uploads are served by the CMS). */
+/** Media paths are root-relative; the build rewrites them to R2 (scripts/r2-media.mjs). */
 function mediaUrl(url) {
   if (!url) return '';
   return url;
@@ -74,28 +74,10 @@ function coverUrl(slug) {
 }
 
 /*
- * Built from the CMS, not from content/articles/.
- *
- * The site started reading posts from Payload; this kept reading the markdown,
- * so the index silently described a different set of articles than the site
- * served. The first thing published only in the CMS was live on the site and
- * absent from search, with nothing failing to say so.
+ * Built from the same post list the site serves (lib/cms.ts: content/articles/), so the
+ * index and the pages can never describe different sets of articles. Scheduled posts
+ * (showFrom in the future) are left out by cmsDocuments, as on the site.
  */
-const STRAPI = (process.env.SITE_URL || 'https://nxtsmarthome.com.au').replace(/\/$/, '');
-
-const params = new URLSearchParams({
-  status: 'published',
-  'pagination[pageSize]': '200',
-  'sort[0]': 'publishDate:desc',
-  'populate[categories]': 'true',
-  'populate[coverImage]': 'true',
-  // FAQ text is checked by the editorial guard below.
-  'populate[faq]': 'true',
-  // Scheduled posts (showFrom in the future) stay out of search until released,
-  // matching lib/strapi.ts.
-  'filters[$or][0][showFrom][$null]': 'true',
-  'filters[$or][1][showFrom][$lte]': new Date().toISOString(),
-});
 
 const rows = await cmsDocuments('posts');
 await closeCMS();

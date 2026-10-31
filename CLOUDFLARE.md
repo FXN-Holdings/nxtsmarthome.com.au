@@ -27,7 +27,9 @@ Pages runs `npm run build:cloudflare` (output `out/`, Node 24 from `.nvmrc`).
 A failed check fails the build and the previous deployment stays live. The verifier fails if any image the HTML uses is in
 neither `out/` nor `data/r2-media.json`, so images must be in R2 first (done on 28 Oct 2026).
 
-Public build settings are in `.env.production` (site URL, Geniuslink id). No build-time secrets are needed.
+Public build settings are in `.env.production` (site URL, Geniuslink id). No build-time secrets are needed, and no CMS is
+contacted: `prebuild` writes the nav and author profiles from `data/snapshot/` (31 Oct 2026: the last Strapi wiring was removed;
+the shared Strapi holds no nxtsmarthome.com.au data). `scripts/pages-build.sh` is a stricter manual wrapper around the same build.
 
 ## What changed from the server version
 

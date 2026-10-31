@@ -38,7 +38,7 @@ import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, itemListJsonLd, metaDescrip
 import { responsiveImg } from '@/lib/image'
 import { withGallery } from '@/lib/article-gallery'
 
-// Articles refresh from Strapi every 5 minutes (ISR); new slugs render on demand.
+// Articles are built from content/articles/ at build time (static export).
 export const revalidate = 300;
 
 export async function generateStaticParams() {

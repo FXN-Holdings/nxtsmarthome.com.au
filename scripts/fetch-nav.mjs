@@ -1,17 +1,12 @@
 import { cmsDocuments, closeCMS } from '../lib/cms.ts';
 /**
- * Fetch the header navigation from Payload into lib/nav-cache.json.
+ * Write the header navigation from data/snapshot/navigation.json into lib/nav-cache.json.
  *
- * Runs as part of `prebuild`, alongside the search index and redirect map — the
- * nav is build-time data like everything else here, so it is pulled once before
- * the build rather than fetched inside the React tree. A fetch inside a server
- * component cannot work in this project: `output: 'export'` refuses any fetch
- * that is not statically cacheable, so an uncached one is dropped and the page
- * silently renders the fallback instead.
+ * Runs as part of `prebuild`. The snapshot is the source (edit the JSON to change
+ * the menu); no CMS is contacted. lib/nav.ts reads the cache at build time.
  *
- * Never fails the build. If Strapi is unreachable the existing cache is left
- * untouched and the build carries on with it — or, if there is no cache at all,
- * with the nav derived in lib/site.ts.
+ * Never fails the build. If the snapshot is incomplete the existing cache is left
+ * untouched — or, if there is no cache at all, the nav derived in lib/site.ts is used.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -51,12 +46,6 @@ function shape(rows) {
   };
 }
 
-const qs = new URLSearchParams({
-  'filters[site][$eq]': SITE,
-  'filters[isActive][$eq]': 'true',
-  'sort[0]': 'order:asc',
-  'pagination[pageSize]': '200',
-});
 
 function keep(reason) {
   const had = fs.existsSync(CACHE);
@@ -78,11 +67,11 @@ const rows = (json?.data ?? [])
   .filter((r) => r.title && r.url && GROUPS.includes(r.group));
 
 const nav = shape(rows);
-if (!nav) keep(`Strapi returned an incomplete nav (${rows.length} usable rows)`);
+if (!nav) keep(`data/snapshot/navigation.json has an incomplete nav (${rows.length} usable rows)`);
 
 fs.writeFileSync(CACHE, `${JSON.stringify(nav, null, 2)}\n`);
 console.log(
-  `[nav] ${rows.length} links from Payload -> lib/nav-cache.json ` +
+  `[nav] ${rows.length} links from data/snapshot/navigation.json -> lib/nav-cache.json ` +
     `(products:1 categories:${nav.productCategoryNavLinks.length} topics:${nav.topicNavLinks.length} guides:${nav.guideNavLinks.length})`,
 );
 

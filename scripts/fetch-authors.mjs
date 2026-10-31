@@ -1,22 +1,15 @@
 import { cmsDocuments, closeCMS } from '../lib/cms.ts';
 /**
- * Fetch author profiles from Payload into content/authors/.
+ * Write author profiles from data/snapshot/authors.json into content/authors/.
  *
- * Runs as part of `prebuild`, alongside the nav and the search index, for the
- * same reason those do: `output: 'export'` refuses a fetch that is not
- * statically cacheable, so CMS data has to be pulled before the build rather
- * than inside the React tree.
+ * Runs as part of `prebuild`. The snapshot is the source of truth for a
+ * contributor's name, role, avatar and bio (edit the JSON to change them); no
+ * CMS is contacted. The long profile comes from content/author-notes/<slug>.md.
  *
- * The CMS is the source of truth for a contributor's name, role, avatar and
- * bio. Editing the bio in Content Manager was previously invisible to the site,
- * which read only these markdown files — so a bio written in Strapi never
- * appeared, and the file's placeholder text showed instead.
+ * The editorial default (nxt-smart-home-editorial.md) is not in the snapshot and
+ * is deliberately left alone: it is the byline for anything with no named author.
  *
- * The editorial default (nxt-smart-home-editorial.md) is NOT in the CMS and is
- * deliberately left alone: it is the byline for anything with no named author.
- *
- * Never fails the build. If Strapi is unreachable the existing files are left
- * as they are and the build carries on with them.
+ * Never fails the build: on any error the existing files are left as they are.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,33 +18,18 @@ const ROOT = process.cwd();
 const DIR = path.join(ROOT, 'content', 'authors');
 const KEEP = new Set(['nxt-smart-home-editorial']);
 
-// CMS slug -> the profile the site publishes it as. Same map as AUTHOR_ALIASES
+// Snapshot slug -> the profile the site publishes it as. Same map as AUTHOR_ALIASES
 // in lib/authors.ts, which explains why.
 const RENAME = {
   'k-curtis': { slug: 'kritin-curtis', name: 'Kritin Curtis' },
 };
 
-// CMS template text left in the role field renders as no role line.
+// Template text left in the role field renders as no role line.
 const cleanRole = (role) => {
   const value = String(role ?? '').trim();
   return !value || /what they cover|e\.g\./i.test(value) ? '' : value;
 };
 
-function env(name) {
-  if (process.env[name]) return process.env[name].trim();
-  for (const f of ['.env.local', '.env']) {
-    const p = path.join(ROOT, f);
-    if (!fs.existsSync(p)) continue;
-    for (const line of fs.readFileSync(p, 'utf8').split('\n')) {
-      const m = line.match(new RegExp(`^\\s*${name}\\s*=\\s*(.*)\\s*$`));
-      if (m) return m[1].replace(/^["']|["']$/g, '').trim();
-    }
-  }
-  return '';
-}
-
-const BASE = env('SITE_URL') || 'https://nxtsmarthome.com.au';
-const TOKEN = env('STRAPI_TOKEN');
 
 /** YAML-safe single-quoted scalar. */
 const q = (v) => `'${String(v ?? '').replace(/'/g, "''")}'`;
@@ -107,7 +85,7 @@ async function main() {
     written += 1;
   }
 
-  console.log(`[authors] wrote ${written} profile(s) from Payload.`);
+  console.log(`[authors] wrote ${written} profile(s) from data/snapshot/authors.json.`);
 }
 
 main().then(() => process.exit(0)).catch((err) => {

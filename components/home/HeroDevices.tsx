@@ -17,9 +17,9 @@ const HUB = { label: 'Smart home hub', src: '/images/products/aqara-hub-m100.web
 const DEVICES: Device[] = [
   { label: 'Smart bulb', src: '/images/products/tp-link-tapo-b22-multicolour-bulb.webp', x: 19, y: 15 },
   { label: 'Video doorbell', src: '/images/products/tp-link-tapo-d210-2k-video-doorbell-camera.webp', x: 81, y: 15 },
-  { label: 'Smart plug', src: '/api/media/file/tp-link-tapo-p110-smart-plug-with-energy-monitoring.webp', x: 14, y: 46 },
+  { label: 'Smart plug', src: '/images/products/tp-link-tapo-p110-smart-plug-with-energy-monitoring.webp', x: 14, y: 46 },
   { label: 'Smart lock', src: '/images/products/aqara-a100-smart-door-lock.webp', x: 86, y: 46 },
-  { label: 'Smart speaker', src: '/api/media/file/amazon-echo-dot-5th-gen-smart-speaker.webp', x: 26, y: 72 },
+  { label: 'Smart speaker', src: '/images/products/amazon-echo-dot-5th-gen-smart-speaker.webp', x: 26, y: 72 },
   { label: 'Robot vacuum', src: '/images/products/ecovacs-deebot-t80s-omni-robot-vacuum-mop.webp', x: 74, y: 72 },
 ];
 

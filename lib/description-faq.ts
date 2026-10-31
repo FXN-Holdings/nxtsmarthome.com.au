@@ -3,7 +3,7 @@
  * product page can render it as an accordion instead of a run of h3s.
  *
  * The description arrives as HTML converted from markdown (see
- * scripts/fetch-product-descriptions.mjs and the product rewrite), where the
+ * scripts/retired-strapi/fetch-product-descriptions.mjs (retired; edit public/data/products.json instead) and the product rewrite), where the
  * FAQs are written as "## FAQs" followed by "### Question" + answer
  * paragraphs. Everything before the FAQ heading, and any h2 section after it,
  * is returned untouched.

@@ -48,7 +48,7 @@ Competitors: nestpath.com.au, smarthome.com.au, smartspaceinstallations.com/blog
 - **How readers arrive:** mostly from organic search, increasingly from AI answer engines, landing on a single article rather than the homepage. Many read on mobile.
 - **Content types:** every article is labelled with its type (buying guide, comparison, how-to, explainer, roundup, pillar). Articles open with a short answer where possible, carry a table of contents and an FAQ, and embed real catalogue products inline.
 - **Buying path:** buy buttons read "Check price at <retailer>". Prices are deliberately not shown in product boxes because they change daily. Retailers: Amazon AU, eBay AU, JB Hi-Fi, The Good Guys, Officeworks, Bunnings and Harvey Norman.
-- **Content source and hosting:** content comes from the shared Strapi CMS (cms.fxnstudio.com). The site is a Next.js app served from this host.
+- **Content source and hosting:** content is in Git (`content/articles/*.md`, `data/snapshot/*.json`); there is no CMS. The site is a static Next.js export on Cloudflare Pages, images in R2.
 
 ## Capabilities and Constraints
 
@@ -70,7 +70,7 @@ Competitors: nestpath.com.au, smarthome.com.au, smartspaceinstallations.com/blog
 ## Evidence on Hand
 
 Real assets:
-- 83+ published articles in Strapi.
+- 100+ published articles in `content/articles/`.
 - A product catalogue with verified retailer links.
 - Trust pages: /about, /how-we-test, /affiliate-disclosure.
 - An editor profile at /authors/kritin-curtis/.

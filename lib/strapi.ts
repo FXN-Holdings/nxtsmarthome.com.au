@@ -1,19 +1,11 @@
 /**
- * Posts, from the CMS.
- *
- * The site read 48 markdown files from content/articles/ until this existed.
- * Strapi held a copy, pushed one way by scripts/strapi-import.mjs, which meant
- * publishing in the CMS changed nothing on the site and the two drifted — 48
- * files against 26 documents by the time anyone checked.
- *
- * Strapi is now the source. The markdown is kept in git as history, not read.
+ * Posts. The name is historical: the site read posts from Strapi, then Payload,
+ * and both are retired. Posts are now content/articles/*.md in Git, loaded by
+ * lib/cms.ts at build time; no CMS is contacted.
  *
  * Everything here returns the shape lib/content.ts already produced, so the
  * components consuming articles did not have to change.
  */
-
-const BASE = (process.env.SITE_URL || 'https://nxtsmarthome.com.au').replace(/\/$/, '');
-const TOKEN = process.env.STRAPI_TOKEN || process.env.STRAPI_API_TOKEN || '';
 
 /**
  * The CMS and the site name article types differently — the CMS vocabulary grew
@@ -64,7 +56,7 @@ export function articleType(postType?: string): string {
   return POST_TYPE[String(postType ?? '')] ?? 'explainer';
 }
 
-/** Absolute URL for a Strapi media path, which comes back root-relative. */
+/** Media paths are root-relative; the build rewrites them to R2 (scripts/r2-media.mjs). */
 export function mediaUrl(url?: string | null): string {
   if (!url) return '';
   return url;
@@ -78,30 +70,9 @@ export function mediaUrl(url?: string | null): string {
  * — the same trap that made the CMS dashboard report every row as a draft.
  */
 /*
- * One value per build process, appended to the CMS query.
- *
- * Next keys its fetch cache on the URL, and that cache survives in .next/cache
- * between builds. A cover uploaded four minutes before a rebuild was therefore
- * served from cache, so the build baked the OLD image and it looked as though
- * the upload had failed. cache: 'no-store' is the obvious fix but output:
- * 'export' refuses to build an uncached fetch, so the URL changes instead.
- */
-const BUILD_STAMP = String(Date.now());
-
-/*
- * Scheduled publishing.
- *
- * `showFrom` is a datetime field on nxtsmarthome-post. A post whose showFrom
- * is in the future is queued: written and Published in Strapi, but invisible
- * here until that moment passes. Empty showFrom = an ordinary post. (Strapi's
- * own publishedAt is a system field, and timed publishing is a paid Strapi
- * feature.) The AI writer sets it with --publishedAt; editors can set it in
- * the admin.
- *
- * The gate is in the query, so every channel (pages, listings, sitemap)
- * inherits it. The cutoff is floored to the minute because it is part of the
- * fetch cache key; with ISR (5 min) a queued post appears within ~5 minutes of
- * its time. SHOW_SCHEDULED_POSTS=1 (server-side) shows the queue in a preview.
+ * Scheduled publishing. A post whose `showFrom` front matter is in the future stays
+ * hidden (pages, listings, sitemap, search) until a build after that moment.
+ * SHOW_SCHEDULED_POSTS=1 includes the queue, for a preview build.
  */
 const SHOW_SCHEDULED = process.env.SHOW_SCHEDULED_POSTS === '1';
 

@@ -13,7 +13,7 @@ import { categories, getCategory, site } from '@/lib/site';
 import { metaDescription, pageAlternates, pageTitle } from '@/lib/seo';
 import { responsiveImg } from '@/lib/image'
 
-// The picks and guides come from the articles, which refresh from Strapi every 5 minutes.
+// The picks and guides come from the articles (content/articles/), read at build time.
 export const revalidate = 300;
 
 const PICKS = 4;

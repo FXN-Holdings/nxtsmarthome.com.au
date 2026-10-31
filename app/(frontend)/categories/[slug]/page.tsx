@@ -5,7 +5,7 @@ import CategoryView from '@/components/CategoryView';
 import { getAllArticles, getArticlesByCategory } from '@/lib/content';
 import { categories, getCategory, isGuideCategory } from '@/lib/site';
 
-// Listings refresh from Strapi every 5 minutes (ISR), like the article pages.
+// Listings are built from content/articles/ at build time, like the article pages.
 export const revalidate = 300;
 
 export async function generateStaticParams() {

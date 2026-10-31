@@ -88,7 +88,7 @@ export interface TopProduct {
   description?: string;
   /**
    * Editorial blurb, written in the CMS and synced in by
-   * scripts/fetch-product-descriptions.mjs. Preferred over `description`, which
+   * scripts/retired-strapi/fetch-product-descriptions.mjs (retired; edit public/data/products.json instead). Preferred over `description`, which
    * is merchant copy and stays as the fallback for anything not yet rewritten.
    */
   shortDescription?: string;

@@ -15,7 +15,7 @@
 // parallel importers excluded by the other importers are excluded here too. Raw API
 // results are cached in scratch/ so a preview and a --write cost one set of queries.
 // The short description is not written here: it is an editorial rewrite (see
-// fetch-product-descriptions.mjs / the CMS flow), so new products are added without one.
+// the retired CMS flow), so new products are added without one.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

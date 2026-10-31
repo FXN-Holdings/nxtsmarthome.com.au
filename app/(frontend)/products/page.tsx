@@ -114,7 +114,7 @@ const FAQ: { q: string; a: string; link: { href: string; label: string } }[] = [
   },
 ];
 
-// The picks come from the articles, which refresh from Strapi every 5 minutes.
+// The picks come from the articles (content/articles/), read at build time.
 export const revalidate = 300;
 
 

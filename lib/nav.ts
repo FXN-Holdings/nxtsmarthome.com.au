@@ -1,20 +1,18 @@
 /**
  * Header navigation.
  *
- * The nav used to be derived from `categories` in lib/site.ts at module load.
- * It is now managed in Strapi (`nxtsmart-menu`) so it can be changed without a
- * code change — but it is still resolved entirely at build time, because this
- * is a static export.
+ * The menu lives in data/snapshot/navigation.json, so it can be changed without a
+ * code change. It is resolved entirely at build time, because this is a static export.
  *
- * `scripts/fetch-nav.mjs` (npm prebuild) pulls it from Strapi into
- * lib/nav-cache.json; this module only reads that file. Nothing here fetches:
+ * `scripts/fetch-nav.mjs` (npm prebuild) writes it into lib/nav-cache.json; this
+ * module only reads that file. Nothing here fetches:
  * `output: 'export'` rejects any fetch that is not statically cacheable, so a
  * fetch in the React tree is dropped and the fallback renders in its place —
  * quietly, on every page.
  *
  * Two levels of fallback, so a build can never fail for want of a nav:
  *
- *   1. lib/nav-cache.json     — last successful fetch, so CMS edits survive an outage
+ *   1. lib/nav-cache.json     — written from the snapshot by prebuild
  *   2. lib/site.ts derivation — always in the repo, correct for a fresh clone
  */
 import fs from 'node:fs';
@@ -46,7 +44,7 @@ export interface Nav {
 const CACHE_PATH = path.join(process.cwd(), 'lib', 'nav-cache.json');
 
 /** The in-repo fallback. Derived from `categories`, so it tracks the taxonomy
- *  automatically and is correct even with no CMS reachable. */
+ *  automatically and is correct even with no cache. */
 const STATIC_NAV: Nav = {
   productsNavLink,
   productCategoryNavLinks: [...productCategoryNavLinks],
