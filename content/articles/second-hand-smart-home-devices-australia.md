@@ -138,7 +138,7 @@ A second-hand smart plug and a second-hand smart lock are completely different p
 This is what to check before handing over money, and which devices are worth buying used at all.
 
 
-<img src="/covers/second-hand-smart-home-devices-australia-inline.webp" alt="Second hand smart home devices inspection" class="w-full rounded-2xl object-cover my-6" style="height: 450px; max-height: 450px; object-fit: cover;" />
+<img src="/covers/second-hand-smart-home-devices-australia-inline.webp" width="1024" height="1024" alt="Second hand smart home devices inspection" class="w-full rounded-2xl object-cover my-6" style="height: 450px; max-height: 450px; object-fit: cover;" />
 
 
 ## What is worth buying used, and what is not

@@ -4,7 +4,7 @@ import { articleHref, coverFor, formatDate, typeLabels } from '@/lib/content';
 import type { TCategory } from '@/data/categories';
 import type { TopProduct } from '@/lib/products';
 import { responsiveImg } from '@/lib/image';
-import { retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
+import { retailerLogoIsDark, retailerLogoSrc, retailerLogoWidth } from '@/lib/retailer-logos';
 import HeroDevices from './HeroDevices';
 import StarRating from '@/components/StarRating';
 
@@ -325,7 +325,7 @@ export default function HomeLanding({
                         // on white (black for white-lettered marks), in dark mode too.
                         <span className={`mt-1 inline-flex h-7 items-center rounded px-1.5 ${retailerLogoIsDark(p.lowAt) ? 'bg-black' : 'bg-white'}`}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={retailerLogoSrc(p.lowAt) as string} alt={p.lowAt} height={20} loading="lazy" className="h-5 w-auto max-w-[96px] object-contain" />
+                          <img src={retailerLogoSrc(p.lowAt) as string} alt={p.lowAt} width={retailerLogoWidth(p.lowAt, 20) as number} height={20} loading="lazy" className="h-5 w-auto max-w-[96px] object-contain" />
                         </span>
                       ) : (
                         <>at {p.lowAt}</>

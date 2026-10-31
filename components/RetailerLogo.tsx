@@ -1,4 +1,4 @@
-import { retailerLogoSrc } from '@/lib/retailer-logos';
+import { retailerLogoSrc, retailerLogoWidth } from '@/lib/retailer-logos';
 
 interface Props {
   name: string;
@@ -64,7 +64,7 @@ export default function RetailerLogo({ name, className = '' }: Props) {
     if (src) {
       return (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt={name} className={`h-4 w-auto rounded-sm bg-white px-1 py-0.5 ${className}`} />
+        <img src={src} alt={name} width={retailerLogoWidth(name, 16) as number} height={16} className={`h-4 w-auto rounded-sm bg-white px-1 py-0.5 ${className}`} />
       );
     }
   }

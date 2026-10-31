@@ -237,12 +237,34 @@ export function normaliseInternalLinks(html: string, articlePaths?: Map<string, 
   );
 }
 
+/** Width and height of article images, written by scripts/image-sizes.mjs (the files themselves are in R2). */
+const IMAGE_SIZES: Record<string, [number, number]> = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), 'data/image-sizes.json'), 'utf8'),
+);
+
+type HastNode = { type: string; tagName?: string; properties?: Record<string, unknown>; children?: HastNode[] };
+
+/** Gives Markdown images their width and height so the page does not jump while they load. */
+function rehypeImageSizes() {
+  const walk = (node: HastNode) => {
+    if (node.type === 'element' && node.tagName === 'img' && node.properties) {
+      const size = IMAGE_SIZES[String(node.properties.src ?? '')];
+      if (size && node.properties.width == null && node.properties.height == null) {
+        [node.properties.width, node.properties.height] = size;
+      }
+    }
+    node.children?.forEach(walk);
+  };
+  return walk;
+}
+
 async function renderMarkdown(markdown: string): Promise<string> {
   markdown = canonicaliseArticleLinks(markdown);
   const file = await unified()
     .use(remarkParse)
     .use(remarkGfm)
     .use(remarkRehype, { allowDangerousHtml: true })
+    .use(rehypeImageSizes)
     .use(rehypeSlug)
     .use(rehypeAutolinkHeadings, { behavior: 'wrap' })
     .use(rehypeStringify, { allowDangerousHtml: true })

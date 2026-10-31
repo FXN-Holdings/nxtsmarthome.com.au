@@ -74,12 +74,16 @@ const listFormat = new Intl.ListFormat('en-AU', { style: 'long', type: 'conjunct
  * name allows (audit: 109 listings under 120). Only names the retailers the
  * page actually links to; nothing that reads like a recommendation.
  */
-function listingDescription(name: string, retailers: { name: string }[]): string {
+function listingDescription(name: string, retailers: { name: string }[], category?: string): string {
   const lead = `Where to buy ${name} in Australia.`;
   const stores = [...new Set(retailers.map((r) => r.name))];
   const candidates = [
     ...[3, 2, 1].filter((n) => stores.length >= n).map((n) =>
       `${lead} Compare prices at ${listFormat.format(stores.slice(0, n))}${stores.length > n ? ' and other Australian retailers' : ''}.`),
+    // Short names with one or two stores fall under 120 otherwise (audit: /products/rf-bridge/, 111).
+    ...(category && stores.length
+      ? [`${lead} Compare current prices at ${listFormat.format(stores.slice(0, 3))}${stores.length > 3 ? ' and other Australian retailers' : ''}, with a link to each store, in our ${category} listings.`]
+      : []),
     `${lead} Compare current prices at Australian retailers, with a link to each store.`,
     `${lead} Compare prices at Australian retailers.`,
   ];
@@ -114,7 +118,7 @@ export async function generateMetadata({
   const bestFor = (await getCuratedProduct(product.slug))?.bestFor || product.bestFor;
   const description = (indexable
     ? metaDescription([bestFor ? `${fullName}: ${bestFor.replace(/\.$/, '')}.` : fullName, verdict].filter(Boolean).join(' '))
-    : listingDescription(fullName, product.retailers ?? [])) ?? fullName;
+    : listingDescription(fullName, product.retailers ?? [], product.categoryName)) ?? fullName;
 
   const socialTitle = `${fullName}${TITLE_SUFFIX}`;
   const title = pageTitle(productTitle(fullName));

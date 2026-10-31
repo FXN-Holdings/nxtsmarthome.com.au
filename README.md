@@ -13,3 +13,6 @@ npm ci
 npm run dev              # http://127.0.0.1:3022 (run `npm run media:pull` first for images)
 npm run build:cloudflare # what Pages runs; output in out/
 ```
+
+Article images get their width and height from `data/image-sizes.json` (the files are in R2, not Git).
+After adding an image to an article, with the images pulled locally, run `node scripts/image-sizes.mjs`.

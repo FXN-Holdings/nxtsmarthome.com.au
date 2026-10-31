@@ -16,37 +16,45 @@
  *
  * No imports: client components use it.
  */
-const RETAILER_LOGOS: Array<{ match: string; src: string; dark?: boolean }> = [
-  { match: 'jb hi-fi', src: '/images/retailers/jbhifi.png' },
-  { match: 'jbhifi', src: '/images/retailers/jbhifi.png' },
+// ratio: the file's own width ÷ height, so an <img> can carry width and height (no layout shift).
+const RETAILER_LOGOS: Array<{ match: string; src: string; ratio: number; dark?: boolean }> = [
+  { match: 'jb hi-fi', src: '/images/retailers/jbhifi.png', ratio: 1.84 },
+  { match: 'jbhifi', src: '/images/retailers/jbhifi.png', ratio: 1.84 },
   // White lettering: needs a dark backing, not the usual white.
-  { match: 'good guys', src: '/images/retailers/thegoodguys.png', dark: true },
-  { match: 'harvey norman', src: '/images/retailers/HarveyNorman.svg' },
-  { match: 'officeworks', src: '/images/retailers/officeworks.png' },
-  { match: 'bunnings', src: '/images/retailers/bunnings.png' },
-  { match: 'kogan', src: '/images/retailers/kogan.png' },
-  { match: 'scorptec', src: '/images/retailers/scorptec.webp' },
-  { match: 'mwave', src: '/images/retailers/mwave-logo.png' },
-  { match: 'amazon', src: '/images/retailers/amazon-au.svg' },
-  { match: 'ebay', src: '/images/retailers/ebay-au.svg' },
-  { match: 'big w', src: '/images/retailers/big-w.png' },
-  { match: 'dick smith', src: '/images/retailers/dick-smith.png' },
-  { match: 'telstra', src: '/images/retailers/telstra.svg' },
-  { match: 'woolworths', src: '/images/retailers/woolworths.png' },
-  { match: 'kmart', src: '/images/retailers/kmart.svg' },
-  { match: 'appliances online', src: '/images/retailers/appliances-online.png' },
-  { match: 'appliancesonline', src: '/images/retailers/appliances-online.png' },
-  { match: 'anker au', src: '/images/retailers/anker-solix.svg' },
-  { match: 'anker solix', src: '/images/retailers/anker-solix.svg' },
-  { match: 'ankersolix', src: '/images/retailers/anker-solix.svg' },
-  { match: 'bing lee', src: '/images/retailers/bing-lee.png' },
-  { match: 'binglee', src: '/images/retailers/bing-lee.png' },
+  { match: 'good guys', src: '/images/retailers/thegoodguys.png', ratio: 5.21, dark: true },
+  { match: 'harvey norman', src: '/images/retailers/HarveyNorman.svg', ratio: 7.43 },
+  { match: 'officeworks', src: '/images/retailers/officeworks.png', ratio: 3.66 },
+  { match: 'bunnings', src: '/images/retailers/bunnings.png', ratio: 3.05 },
+  { match: 'kogan', src: '/images/retailers/kogan.png', ratio: 2.88 },
+  { match: 'scorptec', src: '/images/retailers/scorptec.webp', ratio: 2.37 },
+  { match: 'mwave', src: '/images/retailers/mwave-logo.png', ratio: 4.1 },
+  { match: 'amazon', src: '/images/retailers/amazon-au.svg', ratio: 3.31 },
+  { match: 'ebay', src: '/images/retailers/ebay-au.svg', ratio: 2.49 },
+  { match: 'big w', src: '/images/retailers/big-w.png', ratio: 3.9 },
+  { match: 'dick smith', src: '/images/retailers/dick-smith.png', ratio: 4.19 },
+  { match: 'telstra', src: '/images/retailers/telstra.svg', ratio: 3.63 },
+  { match: 'woolworths', src: '/images/retailers/woolworths.png', ratio: 4.4 },
+  { match: 'kmart', src: '/images/retailers/kmart.svg', ratio: 3 },
+  { match: 'appliances online', src: '/images/retailers/appliances-online.png', ratio: 5.95 },
+  { match: 'appliancesonline', src: '/images/retailers/appliances-online.png', ratio: 5.95 },
+  { match: 'anker au', src: '/images/retailers/anker-solix.svg', ratio: 7.25 },
+  { match: 'anker solix', src: '/images/retailers/anker-solix.svg', ratio: 7.25 },
+  { match: 'ankersolix', src: '/images/retailers/anker-solix.svg', ratio: 7.25 },
+  { match: 'bing lee', src: '/images/retailers/bing-lee.png', ratio: 5.03 },
+  { match: 'binglee', src: '/images/retailers/bing-lee.png', ratio: 5.03 },
 ];
 
 /** Logo path for a retailer name, or null when there is no mark on file. */
 export function retailerLogoSrc(name: string): string | null {
   const lower = name.toLowerCase();
   return RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match))?.src ?? null;
+}
+
+/** Width that keeps a retailer's mark in proportion at the given height, or null when there is no mark on file. */
+export function retailerLogoWidth(name: string, height: number): number | null {
+  const lower = name.toLowerCase();
+  const logo = RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match));
+  return logo ? Math.round(height * logo.ratio) : null;
 }
 
 /** Whether a retailer's mark needs a dark backing (white lettering). */

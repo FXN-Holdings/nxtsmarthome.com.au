@@ -104,11 +104,15 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
         ) : null}
 
         {articles.length ? (
-          <div className="grid gap-[15px] sm:grid-cols-2 lg:grid-cols-3">
-            {articles.map((article) => (
-              <Card11 key={article.slug} post={toTPost(article)} />
-            ))}
-          </div>
+          <>
+            {/* The cards are H3s: this H2 keeps the outline H1 → H2 → H3. */}
+            <h2 className="mb-6 text-2xl font-semibold text-neutral-900 dark:text-white">Articles by {author.name}</h2>
+            <div className="grid gap-[15px] sm:grid-cols-2 lg:grid-cols-3">
+              {articles.map((article) => (
+                <Card11 key={article.slug} post={toTPost(article)} />
+              ))}
+            </div>
+          </>
         ) : (
           <p className="rounded-2xl border border-dashed border-neutral-300 p-8 text-center text-neutral-500 dark:border-neutral-700">
             Nothing published under this byline yet.

@@ -132,7 +132,7 @@ You can build most of a smart home without any of that. Here is what works when 
 
 Our broader guide on [what renters can install without losing a bond](/buying-guides/smart-home-for-renters-australia/) covers the permission side. This one is about the hardware.
 
-<img src="/covers/renter-smart-home-devices-no-drilling-inline.webp" alt="Renter-friendly smart home setup showing devices installed cleanly without drilling" class="w-full rounded-2xl object-cover my-6" style="height: 450px; max-height: 450px; object-fit: cover;" />
+<img src="/covers/renter-smart-home-devices-no-drilling-inline.webp" width="1024" height="1024" alt="Renter-friendly smart home setup showing devices installed cleanly without drilling" class="w-full rounded-2xl object-cover my-6" style="height: 450px; max-height: 450px; object-fit: cover;" />
 
 ## Plugs into a socket, mounts to nothing
 
