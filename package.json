@@ -13,6 +13,7 @@
     "indexnow": "node scripts/submit-indexnow.mjs",
     "new:article": "node scripts/new-article.mjs",
     "typecheck": "tsc --noEmit",
+    "start": "next start -H 127.0.0.1 -p 3013",
     "build:cloudflare": "npm run build && node scripts/r2-media.mjs rewrite && node scripts/verify-static-export.mjs",
     "media:upload": "node scripts/r2-media.mjs upload",
     "media:pull": "node scripts/r2-media.mjs pull",

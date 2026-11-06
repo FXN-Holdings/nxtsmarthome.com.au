@@ -108,3 +108,5 @@ These apply to every output — articles, product files, meta descriptions, UI c
 - Keep `README.md` up to date whenever a meaningful change is made (new feature, changed deploy/hosting, new/removed script, new dependency, changed data flow). Skip tiny edits (typos, copy tweaks, small fixes).
 - Add outstanding work to the Notion Tasks database (link it to this project's Notion page).
 - Never write secrets (tokens, passwords, API keys, `.env` values) into this file, the README or Notion.
+
+> **Hosting changed 6 Nov 2026:** this site now runs as a Node.js server on this host (branch `self-hosted-node`, `./deploy.sh`, port 3013), images in `public/`, forms via `contact/`. Not on Cloudflare Pages/R2 any more. See README.md "Hosting". Statements below about Pages, `out/` and R2 are historical.

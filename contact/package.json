@@ -1,0 +1,9 @@
+{
+  "name": "nxtsmarthome-contact",
+  "private": true,
+  "type": "module",
+  "description": "Contact/comment form handler for nxtsmarthome.com.au — sends via Stalwart SMTP",
+  "dependencies": {
+    "nodemailer": "^8.0.11"
+  }
+}

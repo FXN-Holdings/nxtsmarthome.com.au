@@ -15,8 +15,8 @@ public/search-index.json
 public/_redirects
 public/_redirects.map
 
-# Images live in Cloudflare R2 (see CLOUDFLARE.md). Local copies are for `next dev` and for `npm run media:upload`;
-# data/r2-media.json lists what is already in the bucket.
+# Images (2,842 files) are served from these folders on this server; they are NOT in git. Restore from the nightly backup or from
+# /kspellman/sites/nxtsmarthome.com.au-cloudflare/r2-nxtsmarthome-com-au-media (the R2 download).
 public/media/
 public/covers/
 public/images/

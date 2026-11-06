@@ -32,3 +32,16 @@ The refresh does not commit, so review it and then commit and push `public/data/
 file is committed, the next run refuses to start. Set `AUTO_DEPLOY=1` on the job to commit and push automatically.
 `PLAN=1 ./scripts/weekly-prices.sh` shows the cost without spending anything. Credentials: `DATAFORSEO_LOGIN` /
 `DATAFORSEO_PASSWORD` in `.env.local` (git-ignored).
+
+## Hosting: Node.js on this server (since 6 Nov 2026)
+
+Moved back from Cloudflare Pages + R2. The site runs as `nxtsmarthome-com-au.service` (`next start` on 127.0.0.1:3013) behind nginx
+(`/etc/nginx/sites-available/nxtsmarthome.com.au`), TLS by Let's Encrypt (webroot `/var/www/certbot-webroot`).
+
+- Deploy: `./deploy.sh` (build into `.next-new`, swap, restart, health check, automatic rollback). Branch `self-hosted-node` is production;
+  `main` still holds the Pages setup and is no longer live.
+- Images: `public/media`, `public/covers`, `public/images`, `public/heroes` (2,842 files, from the R2 bucket `nxtsmarthome-com-au-media`;
+  not in git, covered by the nightly backup and the archive). The post-build `r2-media.mjs rewrite` step is not used; the code keeps root-relative paths.
+- Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`; rules aimed at the R2 host are dropped.
+- Forms: `/api/contact` and `/api/comment` go through nginx to `nxtsmarthome-contact.service` (127.0.0.1:4320, `contact/server.mjs`, SMTP settings in `.env.local`).
+- The Cloudflare Pages version (functions, R2) is archived in `/kspellman/sites/nxtsmarthome.com.au-cloudflare`.
