@@ -269,5 +269,5 @@ Prioritise energy efficiency when choosing smart devices by looking for Thread o
 - [Renew Magazine - Small Loads That Add Up](https://renew.org.au/renew-magazine/energy-monitoring/small-loads-that-add-up/)
 - [TP-Link Australia - HS110 Smart Wi-Fi Plug](https://www.tp-link.com/au/home-networking/smart-plug/hs110/)
 - [Tapo Australia - P110 Mini Smart Wi-Fi Socket](https://www.tapo.com/au/product/smart-plug/tapo-p110/v1.20/)
-- [Smart Home Australia - Eve Energy Matter Smart Plug](https://www.smarthome.com.au/product/eve-energy-matter-smart-plug/)
+- [Eve Energy (Matter) - Eve](https://www.evehome.com/en/eve-energy)
 - [AGL - Avoid Paying Extra for Standby Power](https://www.agl.com.au/discover/saving-energy/avoid-paying-extra-standby-power)

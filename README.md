@@ -16,3 +16,19 @@ npm run build:cloudflare # what Pages runs; output in out/
 
 Article images get their width and height from `data/image-sizes.json` (the files are in R2, not Git).
 After adding an image to an article, with the images pulled locally, run `node scripts/image-sizes.mjs`.
+
+## Weekly prices and offers
+
+`scripts/weekly-prices.sh` refreshes retailer prices in `public/data/products.json` every Sunday at 04:45 UTC
+(cronmanager job 78, log `/var/log/nxtsmarthome-weekly-prices.log`). It runs `scripts/refresh-prices-dataforseo.mjs`:
+DataForSEO Google Shopping Sellers for Australia, keyed on each product's `googleProductId`, about $0.23 USD a run.
+For each matched AU retailer it updates `priceAud`, `availability`, `checkedAt` and appends a point to `history`
+(`{ d, p }`, charted by `components/PriceHistory.tsx`). It also adds AU retailers that are not listed yet, and swaps
+search links for product links. It merges and never removes: retailers that are not returned keep their old data.
+It drops multi-packs, refurbished stock and outlier prices, and holds big price swings (over 2.5x or under 0.4x), plus new
+retailers priced outside 0.5x-2x of the seller median, for review. The full report goes to `scratch/price-refresh-<date>.json`, with a backup in `scratch/products.before-<date>.json`.
+
+The refresh does not commit, so review it and then commit and push `public/data/products.json` to deploy. Until that
+file is committed, the next run refuses to start. Set `AUTO_DEPLOY=1` on the job to commit and push automatically.
+`PLAN=1 ./scripts/weekly-prices.sh` shows the cost without spending anything. Credentials: `DATAFORSEO_LOGIN` /
+`DATAFORSEO_PASSWORD` in `.env.local` (git-ignored).

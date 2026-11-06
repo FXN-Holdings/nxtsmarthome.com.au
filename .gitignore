@@ -21,3 +21,12 @@ public/media/
 public/covers/
 public/images/
 public/heroes/
+
+# Price refresh reports and products.json backups (scripts/refresh-prices-dataforseo.mjs)
+scratch/
+
+# deploy.sh build swap dirs
+.next-new
+.next-prev
+.next-failed
+.next-check

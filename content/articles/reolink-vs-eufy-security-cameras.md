@@ -255,6 +255,6 @@ If you're also considering a video doorbell as part of the same setup, our [vide
 <p>Retailers stocking the products in this guide. Prices and stock change often, so check the retailer before you buy. We may earn a commission from these links at no extra cost to you.</p>
 
 <ul class="where-to-buy">
-<li><strong>eufy eufyCam 2C Pro 2K Wireless Security System</strong>: <a href="https://www.ebay.com.au/itm/188769325342?chn=ps&amp;_ul=AU&amp;mkevt=1&amp;mkcid=28&amp;google_free_listing_action=view_item&amp;srsltid=AU7gw4VdLyOq7-Y0keqOsCQx-QhcQTOebaNhlxxqy0Faa9x5l7UnE3hI2u4" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at eBay AU</a></li>
+<li><strong>eufy eufyCam 2C Pro 2K Wireless Security System</strong>: <a href="https://www.ebay.com.au/sch/i.html?_nkw=eufy+eufyCam+2C+Pro+2K+Wireless+Security+System" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at eBay AU</a></li>
 <li><strong>eufy Security SoloCam S340 Solar Pan &amp; Tilt</strong>: <a href="https://www.bigw.com.au/product/eufy-3k-security-solocam-s340/p/9901326685?srsltid=AU7gw4XYB-m109PyS0cquSHllAcJ_yNTFmg9zd_HzT0Sp710u6kLfQXUGdM" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at Big W</a> · <a href="https://www.ebay.com.au/p/24063365632?iid=116907528186" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at eBay AU</a> · <a href="https://www.woolworths.com.au/shop/productdetails/1119962995" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at Woolworths</a></li>
 </ul>

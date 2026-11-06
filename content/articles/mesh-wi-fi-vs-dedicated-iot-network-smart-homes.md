@@ -290,6 +290,6 @@ For beginners weighing these options, see our [smart home starter guide for begi
 - [TP-Link Australia - Deco PX50](https://www.tp-link.com/au/home-networking/deco/deco-px50/)
 - [Google Home and Nest Help - Set up Nest Wifi Pro](https://support.google.com/googlehome/answer/9548301?hl=en-AU)
 - [Google Home and Nest Help - Google devices with Matter](https://support.google.com/googlenest/answer/12391458?hl=en-AU&ref_topic=12349604)
-- [needtoknowit.com.au - Smart Home Security Standards](https://needtoknowit.com.au/smart-home/)
+- [Australian Cyber Security Centre - Securing Internet of Things devices](https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-devices/internet-things-devices)
 - [techau.com.au - TP-Link Deco BE65 Review](https://techau.com.au/id-given-up-on-wi-fi-7-then-i-discovered-tp-link-iot-network-option/)
 - [TechRadar Australia - Best Wireless Mesh Routers](https://www.techradar.com/au/news/best-wireless-mesh-routers)

@@ -287,7 +287,7 @@ The mechanical relay inside a smart plug has a rated cycle life, often 100,000 o
 
 Electronic components can degrade over time, especially if the plug runs hot under high loads. Sensor drift is possible but hard to quantify without long-term testing. Anecdotal reports suggest accuracy remains stable for at least two to three years under normal use.
 
-TP-Link provides a Limited 3-Year Warranty for Australian products, with details at http://www.tp-link.com.au/support/rma. The Meross Matter Wi-Fi Smart Plug includes a free 12-month extended warranty for 2 years total.
+TP-Link provides a Limited 3-Year Warranty for Australian products, with details on [TP-Link Australia's support site](https://www.tp-link.com/au/support/). The Meross Matter Wi-Fi Smart Plug includes a free 12-month extended warranty for 2 years total.
 
 If you notice readings drifting significantly, compare the plug's total kilowatt-hours against your electricity bill over the same period to check for errors.
 
@@ -304,8 +304,8 @@ For broader advice on tracking energy use, see [Best Smart Energy Monitors in Au
 ## Sources
 
 - [TP-Link Australia - Product Comparison Page](https://www.tp-link.com/au/compare/?productIds=70973%2C44503%2C31912&typeId=5258)
-- [Eve Energy Matter Smart Plug - SmartHome.com.au](https://www.smarthome.com.au/product/eve-energy-matter-smart-plug/)
-- [TP-Link Tapo P110 Smart Plug - energypilot.com.au](https://www.energypilot.com.au/tapo-p110-smart-plug)
+- [Eve Energy (Matter) - Eve](https://www.evehome.com/en/eve-energy)
+- [TP-Link Tapo P110 Smart Plug - Tapo Australia](https://www.tapo.com/au/product/smart-plug/tapo-p110/)
 - [TP-Link Tapo P110M Review - im.com.au](https://im.com.au/smart-home/tp-link-tapo-p110m-wi-fi-voice-matter-smart-energy-monitor-plug-energy-review/)
-- [Meross Matter Over Wi-Fi Smart Plug - SmartHome.com.au](https://www.smarthome.com.au/product/meross-matter-over-wi-fi-smart-plug/)
+- [Meross smart plugs - Meross](https://www.meross.com/en-gc/smart-plug)
 - [TP-Link Kasa Smart Wi-Fi Plug Slim With Energy Monitoring - au.pcmag.com](https://au.pcmag.com/smart-plugs/100265/tp-link-kasa-smart-wi-fi-plug-slim-with-energy-monitoring-kp125m)

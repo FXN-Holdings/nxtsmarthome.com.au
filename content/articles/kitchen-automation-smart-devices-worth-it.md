@@ -273,7 +273,7 @@ The appliance will continue to function as a normal appliance using its physical
 
 - [Homey – Multi-protocol smart home hub](https://homey.app/)
 - [SmartThings – Samsung smart home platform](https://www.smartthings.com/)
-- [SONOFF – Zigbee 3.0 USB Dongle specifications](https://sonoff.tech/product/gateway-and-sensors/sonoff-zigbee-3-0-usb-dongle-plus/)
+- [SONOFF – Zigbee 3.0 USB Dongle specifications](https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p)
 - [Electrical Safety Office (Victoria) – Licensed electrical work requirements](https://www.esv.vic.gov.au/)
 - [Energy Safe Victoria – Wiring rules and regulations](https://www.esv.vic.gov.au/)
 - [Home Assistant – Local control smart home platform](https://www.home-assistant.io/)

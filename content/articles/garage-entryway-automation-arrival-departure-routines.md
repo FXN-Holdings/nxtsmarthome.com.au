@@ -351,7 +351,7 @@ Schedule a weekly review of routine performance. Check logs, ask household membe
 
 ## Sources
 
-- [Samsung SmartThings](https://www.smartthings.com/au)
+- [Samsung SmartThings](https://www.samsung.com/au/smartthings/)
 - [Homey by Athom](https://homey.app/)
 - [Aqara](https://www.aqara.com/)
 - [Philips Hue](https://www.philips-hue.com/)

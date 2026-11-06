@@ -240,7 +240,7 @@ Do not wait until the morning of your flight to enable away automations. Follow 
 * [Sparky Direct - Smart Light Switches Guide](https://www.sparkydirect.com.au/switches/smart/)
 * [ACMA - Step 5: label your product](https://www.acma.gov.au/step-5-label-your-product)
 * [EESS - The Regulatory Compliance Mark (RCM)](https://www.eess.gov.au/rcm/regulatory-compliance-mark-rcm-general/)
-* [Builtly - Electrical Compliance Certificates Australia](https://www.builtly.com.au/guides/electrical-compliance-certificates-australia)
+* [Energy Safe Victoria - Prescribed and non-prescribed electrical work](https://www.energysafe.vic.gov.au/certificates-electrical-safety/obligations-and-guidelines/prescribed-and-non-prescribed-work)
 * [NSW Government - Making changes to a rental property](https://www.nsw.gov.au/housing-and-construction/rules/making-changes-to-a-rental-property)
 * [NSW Government - Keys, locks and security devices in a rental property](https://www.nsw.gov.au/housing-and-construction/rules/keys-locks-and-security-devices-a-rental-property)
 * [OAIC - Security cameras](https://www.oaic.gov.au/privacy/your-privacy-rights/surveillance-and-monitoring/security-cameras)

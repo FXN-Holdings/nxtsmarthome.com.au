@@ -101,6 +101,7 @@ These apply to every output — articles, product files, meta descriptions, UI c
 - Backup: nightly, cronmanager job 57 (`/opt/scripts/backups/projects-b2-backup.sh`) to Backblaze bucket `fxn-sites-backup`, restic repository `fxn-sites-backup/nxtsmarthome.com.au/restic`. Restore steps: `/kspellman/backups/README.md`.
 - HSTS: approved by the owner 31 Oct 2026; `Strict-Transport-Security: max-age=31536000` (no includeSubDomains) is set in `scripts/gen-redirects.mjs`.
 - Old daily-article and weekly-price cron jobs (cronmanager 54/55) belong to the shut-down server; keep automatic AI posting off.
+- Weekly prices (added 5 Nov 2026): cronmanager job 78, Sundays 04:45 UTC, `scripts/weekly-prices.sh` → `scripts/refresh-prices-dataforseo.mjs` (DataForSEO Sellers AU, ~$0.23 a run). Writes retailer `priceAud`/`availability`/`checkedAt`/`history` in `public/data/products.json`, uncommitted; review and push to deploy (the next run refuses while the file is dirty). Details in README.
 - Web design default: content max width 1366px (`max-width:1366px; margin-inline:auto`, org policy). This project's `DESIGN.md` / `CLAUDE.md` overrides it where they say otherwise.
 
 ## Docs and tasks (standing rule)
