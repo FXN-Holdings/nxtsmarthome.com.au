@@ -322,9 +322,23 @@ export function isEmptyListing(product: TopProduct): boolean {
   return originalWordCount(product) < EMPTY_BELOW_WORDS;
 }
 
-/** Catalogue products whose pages are indexable. */
+/**
+ * Owner decision, 6 Nov 2026: every product page is indexed, overriding the
+ * curated-only rule above (CLAUDE.md rule 3). Set to false to restore the
+ * rule. This switch controls only the robots meta tag and sitemap membership;
+ * isIndexableProduct still drives the on-page "price listing" label, the
+ * homepage picks and the category pages.
+ */
+export const INDEX_ALL_PRODUCT_PAGES = true;
+
+/** Should this product page carry index (and appear in the sitemap)? */
+export function isIndexedProductPage(product: TopProduct): boolean {
+  return INDEX_ALL_PRODUCT_PAGES ? !isEmptyListing(product) : isIndexableProduct(product);
+}
+
+/** Catalogue products whose pages are indexed (and in the sitemap). */
 export async function getIndexableTopProducts(): Promise<TopProduct[]> {
-  return (await getAllTopProducts()).filter(isIndexableProduct);
+  return (await getAllTopProducts()).filter(isIndexedProductPage);
 }
 
 /** Catalogue products that may be listed or linked (not empty listings). */

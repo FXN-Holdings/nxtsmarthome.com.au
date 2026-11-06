@@ -12,7 +12,7 @@ import RetailerPriceTable from '@/components/RetailerPriceTable';
 import JsonLd from '@/components/JsonLd';
 import { bulletsOf } from '@/lib/bullets';
 import { AFFILIATE_ENABLED, hasSponsoredLink } from '@/lib/affiliate';
-import { getAllProducts, getAllTopProducts, getCuratedProduct, getProductBySlug, getShoppableTopProducts, getTopProductBySlug, isIndexableProduct } from '@/lib/products';
+import { getAllProducts, getAllTopProducts, getCuratedProduct, getProductBySlug, getShoppableTopProducts, getTopProductBySlug, isIndexableProduct, isIndexedProductPage } from '@/lib/products';
 import { editorialParts, ProductResearchNotes, ProductSources } from '@/components/ProductEditorial';
 import { breadcrumbJsonLd, metaDescription, pageAlternates, pageTitle, productJsonLd } from '@/lib/seo';
 import { retailerReviews, reviewSummary } from '@/lib/review-sources';
@@ -149,7 +149,7 @@ export async function generateMetadata({
     },
     // Price listings stay out of the index but keep passing link equity
     // (lib/products.ts isIndexableProduct).
-    ...(indexable ? {} : { robots: { index: false, follow: true } }),
+    ...(isIndexedProductPage(product) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 

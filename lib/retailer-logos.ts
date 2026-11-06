@@ -42,6 +42,13 @@ const RETAILER_LOGOS: Array<{ match: string; src: string; ratio: number; dark?: 
   { match: 'ankersolix', src: '/images/retailers/anker-solix.svg', ratio: 7.25 },
   { match: 'bing lee', src: '/images/retailers/bing-lee.png', ratio: 5.03 },
   { match: 'binglee', src: '/images/retailers/bing-lee.png', ratio: 5.03 },
+  // Brand-direct stores. Each mark is the logo the retailer publishes in its own
+  // schema.org markup (fetched 6 Nov 2026); LIFX resized to 600 px wide.
+  { match: 'apple au', src: '/images/retailers/apple.png', ratio: 1 },
+  { match: 'beacon lighting', src: '/images/retailers/beacon-lighting.svg', ratio: 2.04 },
+  { match: 'eufy au', src: '/images/retailers/eufy.png', ratio: 1 },
+  { match: 'lifx', src: '/images/retailers/lifx.png', ratio: 3.16 },
+  { match: 'reolink', src: '/images/retailers/reolink-au.svg', ratio: 1 },
 ];
 
 /** Logo path for a retailer name, or null when there is no mark on file. */

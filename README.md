@@ -45,3 +45,6 @@ Moved back from Cloudflare Pages + R2. The site runs as `nxtsmarthome-com-au.ser
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`; rules aimed at the R2 host are dropped.
 - Forms: `/api/contact` and `/api/comment` go through nginx to `nxtsmarthome-contact.service` (127.0.0.1:4320, `contact/server.mjs`, SMTP settings in `.env.local`).
 - The Cloudflare Pages version (functions, R2) is archived in `/kspellman/sites/nxtsmarthome.com.au-cloudflare`.
+
+## Product page indexing (6 Nov 2026)
+Owner decision: all product pages are indexed and in the sitemap (empty listings under 50 words excepted), overriding the curated-only rule in CLAUDE.md rule 3. The switch is `INDEX_ALL_PRODUCT_PAGES` in `lib/products.ts`; set it to `false` to go back to indexing only curated pages (300+ words, bestFor, 3+ pros, 2+ cons). Pages that fail the curated rule still show the "price listing" label. Retailer logos for schema.org sellers live in `lib/retailer-logos.ts` and `public/images/retailers/`.
