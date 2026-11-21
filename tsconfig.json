@@ -40,7 +40,9 @@
     ".next-final/dev/types/**/*.ts",
     ".next-build/dev/types/**/*.ts",
     ".next-ga-20261025/types/**/*.ts",
-    ".next-ga-20261025/dev/types/**/*.ts"
+    ".next-ga-20261025/dev/types/**/*.ts",
+    ".next-new/types/**/*.ts",
+    ".next-new/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",
