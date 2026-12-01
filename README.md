@@ -48,3 +48,12 @@ Moved back from Cloudflare Pages + R2. The site runs as `nxtsmarthome-com-au.ser
 
 ## Product page indexing (6 Nov 2026)
 Owner decision: all product pages are indexed and in the sitemap (empty listings under 50 words excepted), overriding the curated-only rule in CLAUDE.md rule 3. The switch is `INDEX_ALL_PRODUCT_PAGES` in `lib/products.ts`; set it to `false` to go back to indexing only curated pages (300+ words, bestFor, 3+ pros, 2+ cons). Pages that fail the curated rule still show the "price listing" label. Retailer logos for schema.org sellers live in `lib/retailer-logos.ts` and `public/images/retailers/`.
+
+## Cloudflare Pages: deploys from Git (since 2 Dec 2026)
+
+Cloudflare Pages project `nxtsmarthome-com-au` builds every push to `main` of `github.com/FXN-Holdings/cloudflare-nxtsmarthome.com.au`: build command `npm run build:cloudflare`, output `out/`, Node version from `.nvmrc` / `.node-version`.
+The build ends with a check of the output (pages present, `/` answers, local files referenced by the pages exist). If any step
+fails, the build fails and the deployment that is live now stays live, so a bad push cannot take the site down.
+Images are not in Git: they are in R2 and the build points image URLs at the media domain. Put new images in R2 first
+(`npm run media:upload` where the project has it) and commit the updated `data/r2-media.json`, then push.
+Push from this folder with `git push pages main` (the `pages` remote is the repository Cloudflare builds from).
