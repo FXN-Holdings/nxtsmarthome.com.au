@@ -1,0 +1,154 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e4]:
+    - button "Open Menu" [ref=f1e6] [cursor=pointer]:
+      - generic "Open" [ref=f1e8]
+    - generic [ref=f1e11]:
+      - complementary [ref=f1e12]:
+        - generic [ref=f1e13]:
+          - link "Dashboard" [ref=f1e14] [cursor=pointer]:
+            - /url: /admin/
+          - navigation [ref=f1e15]:
+            - generic [ref=f1e16]:
+              - button "Content" [ref=f1e17] [cursor=pointer]
+              - generic [ref=f1e24]:
+                - link "Articles" [ref=f1e25] [cursor=pointer]:
+                  - /url: /admin/collections/posts/
+                - link "Categories" [ref=f1e27] [cursor=pointer]:
+                  - /url: /admin/collections/categories/
+                - link "Authors" [ref=f1e29] [cursor=pointer]:
+                  - /url: /admin/collections/authors/
+                - link "Pages" [ref=f1e31] [cursor=pointer]:
+                  - /url: /admin/collections/pages/
+                - link "Media" [ref=f1e33] [cursor=pointer]:
+                  - /url: /admin/collections/media/
+            - generic [ref=f1e35]:
+              - button "Commerce" [ref=f1e36] [cursor=pointer]
+              - generic [ref=f1e43]:
+                - link "Products" [ref=f1e44] [cursor=pointer]:
+                  - /url: /admin/collections/products/
+                - link "Offers" [ref=f1e46] [cursor=pointer]:
+                  - /url: /admin/collections/offers/
+                - link "Merchants" [ref=f1e48] [cursor=pointer]:
+                  - /url: /admin/collections/merchants/
+            - generic [ref=f1e50]:
+              - button "Admin" [ref=f1e51] [cursor=pointer]
+              - generic [ref=f1e58]:
+                - link "Navigations" [ref=f1e59] [cursor=pointer]:
+                  - /url: /admin/collections/navigation/
+                - link "Users" [ref=f1e61] [cursor=pointer]:
+                  - /url: /admin/collections/users/
+                - link "Site settings" [ref=f1e63] [cursor=pointer]:
+                  - /url: /admin/globals/site-settings/
+            - link "Log out" [ref=f1e66] [cursor=pointer]:
+              - /url: /admin/logout/
+      - generic [ref=f1e71]:
+        - banner [ref=f1e72]:
+          - generic [ref=f1e75]:
+            - navigation [ref=f1e77]:
+              - link [ref=f1e78] [cursor=pointer]:
+                - /url: /admin/
+                - generic "Dashboard" [ref=f1e79]
+              - generic [ref=f1e83]: /
+              - generic [ref=f1e85]:
+                - log [ref=f1e87]
+                - generic [ref=f1e88] [cursor=pointer]:
+                  - generic "Dashboard" [ref=f1e89]:
+                    - generic [ref=f1e90]:
+                      - generic [ref=f1e91]: Dashboard
+                      - combobox [ref=f1e92]
+                  - button [aria-hidden] [ref=f1e94]
+            - link "View site ↗" [ref=f1e100] [cursor=pointer]:
+              - /url: https://nxtsmarthome.com.au
+            - link "Account" [ref=f1e101] [cursor=pointer]:
+              - /url: /admin/account/
+              - img "yas" [ref=f1e102]
+        - generic [ref=f1e105]:
+          - generic [ref=f1e112]:
+            - generic [ref=f1e113]:
+              - heading "Content" [level=2] [ref=f1e114]
+              - list [ref=f1e115]:
+                - listitem [ref=f1e116]:
+                  - generic [ref=f1e117] [cursor=pointer]:
+                    - heading "Articles" [level=3] [ref=f1e118]
+                    - link "Create new Articles" [ref=f1e120]:
+                      - /url: /admin/collections/posts/create/
+                    - link "Show all Articles" [ref=f1e121]:
+                      - /url: /admin/collections/posts/
+                - listitem [ref=f1e122]:
+                  - generic [ref=f1e123] [cursor=pointer]:
+                    - heading "Categories" [level=3] [ref=f1e124]
+                    - link "Create new Categories" [ref=f1e126]:
+                      - /url: /admin/collections/categories/create/
+                    - link "Show all Categories" [ref=f1e127]:
+                      - /url: /admin/collections/categories/
+                - listitem [ref=f1e128]:
+                  - generic [ref=f1e129] [cursor=pointer]:
+                    - heading "Authors" [level=3] [ref=f1e130]
+                    - link "Create new Authors" [ref=f1e132]:
+                      - /url: /admin/collections/authors/create/
+                    - link "Show all Authors" [ref=f1e133]:
+                      - /url: /admin/collections/authors/
+                - listitem [ref=f1e134]:
+                  - generic [ref=f1e135] [cursor=pointer]:
+                    - heading "Pages" [level=3] [ref=f1e136]
+                    - link "Create new Pages" [ref=f1e138]:
+                      - /url: /admin/collections/pages/create/
+                    - link "Show all Pages" [ref=f1e139]:
+                      - /url: /admin/collections/pages/
+                - listitem [ref=f1e140]:
+                  - generic [ref=f1e141] [cursor=pointer]:
+                    - heading "Media" [level=3] [ref=f1e142]
+                    - link "Create new Media" [ref=f1e144]:
+                      - /url: /admin/collections/media/create/
+                    - link "Show all Media" [ref=f1e145]:
+                      - /url: /admin/collections/media/
+            - generic [ref=f1e146]:
+              - heading "Commerce" [level=2] [ref=f1e147]
+              - list [ref=f1e148]:
+                - listitem [ref=f1e149]:
+                  - generic [ref=f1e150] [cursor=pointer]:
+                    - heading "Products" [level=3] [ref=f1e151]
+                    - link "Create new Products" [ref=f1e153]:
+                      - /url: /admin/collections/products/create/
+                    - link "Show all Products" [ref=f1e154]:
+                      - /url: /admin/collections/products/
+                - listitem [ref=f1e155]:
+                  - generic [ref=f1e156] [cursor=pointer]:
+                    - heading "Offers" [level=3] [ref=f1e157]
+                    - link "Create new Offers" [ref=f1e159]:
+                      - /url: /admin/collections/offers/create/
+                    - link "Show all Offers" [ref=f1e160]:
+                      - /url: /admin/collections/offers/
+                - listitem [ref=f1e161]:
+                  - generic [ref=f1e162] [cursor=pointer]:
+                    - heading "Merchants" [level=3] [ref=f1e163]
+                    - link "Create new Merchants" [ref=f1e165]:
+                      - /url: /admin/collections/merchants/create/
+                    - link "Show all Merchants" [ref=f1e166]:
+                      - /url: /admin/collections/merchants/
+            - generic [ref=f1e167]:
+              - heading "Admin" [level=2] [ref=f1e168]
+              - list [ref=f1e169]:
+                - listitem [ref=f1e170]:
+                  - generic [ref=f1e171] [cursor=pointer]:
+                    - heading "Navigations" [level=3] [ref=f1e172]
+                    - link "Create new Navigations" [ref=f1e174]:
+                      - /url: /admin/collections/navigation/create/
+                    - link "Show all Navigations" [ref=f1e175]:
+                      - /url: /admin/collections/navigation/
+                - listitem [ref=f1e176]:
+                  - generic [ref=f1e177] [cursor=pointer]:
+                    - heading "Users" [level=3] [ref=f1e178]
+                    - link "Create new Users" [ref=f1e180]:
+                      - /url: /admin/collections/users/create/
+                    - link "Show all Users" [ref=f1e181]:
+                      - /url: /admin/collections/users/
+                - listitem [ref=f1e182]:
+                  - generic [ref=f1e183] [cursor=pointer]:
+                    - heading "Site settings" [level=3] [ref=f1e184]
+                    - link "Edit Site settings" [ref=f1e185]:
+                      - /url: /admin/globals/site-settings/
+          - status [ref=f1e186]
+  - status [ref=f1e187]
+  - region "Notifications alt+T"
+  - alert [ref=f1e188]

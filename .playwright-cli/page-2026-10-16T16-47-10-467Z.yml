@@ -1,0 +1,227 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic:
+      - generic:
+        - button "Close Menu"
+    - generic [ref=f1e4]:
+      - banner [ref=f1e5]:
+        - generic [ref=f1e7]:
+          - button "Close Menu" [ref=f1e8] [cursor=pointer]:
+            - generic "Open" [ref=f1e10]
+          - generic [ref=f1e13]:
+            - generic "Dashboard" [ref=f1e17]
+            - link "Account" [ref=f1e21] [cursor=pointer]:
+              - /url: /admin/account/
+              - img "yas" [ref=f1e22]
+      - generic [ref=f1e24]:
+        - heading "Which Smart Home Platform Should You Choose in Australia?" [level=1] [ref=f1e25]
+        - list [ref=f1e28]:
+          - link "Edit" [ref=f1e29] [cursor=pointer]:
+            - /url: /admin/collections/posts//1/
+          - link "Versions" [ref=f1e30] [cursor=pointer]:
+            - /url: /admin/collections/posts//1/versions/
+            - generic:
+              - generic:
+                - generic:
+                  - text: Versions
+                  - generic: "3"
+          - link "API" [ref=f1e31] [cursor=pointer]:
+            - /url: /admin/collections/posts//1/api/
+      - main [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - generic [ref=f1e35]:
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - 'generic "Status: Published" [ref=f1e39]':
+                  - generic [ref=f1e40]:
+                    - generic [ref=f1e41]: "Status:"
+                    - text: Published
+              - listitem [ref=f1e42]:
+                - paragraph [ref=f1e43]: "Last Modified:"
+                - paragraph
+              - listitem [ref=f1e44]:
+                - paragraph [ref=f1e45]: "Created:"
+                - paragraph
+            - generic [ref=f1e46]:
+              - generic [ref=f1e47]:
+                - button "Save Draft" [disabled] [ref=f1e49]
+                - button "Publish changes" [disabled] [ref=f1e51]
+              - button [disabled] [ref=f1e54]
+          - generic [ref=f1e62]:
+            - generic [ref=f1e65]:
+              - generic [ref=f1e66]:
+                - generic [ref=f1e67]:
+                  - text: Title
+                  - generic [ref=f1e68]: "*"
+                - textbox "Title *" [disabled] [ref=f1e70]: Which Smart Home Platform Should You Choose in Australia?
+              - generic [ref=f1e71]:
+                - generic [ref=f1e72]:
+                  - text: Slug
+                  - generic [ref=f1e73]: "*"
+                - textbox "Slug *" [disabled] [ref=f1e75]: best-smart-home-platform-australia
+              - generic [ref=f1e76]:
+                - generic [ref=f1e77]: Excerpt
+                - textbox "Excerpt" [disabled] [ref=f1e80]: Apple Home, Google Home, Alexa, SmartThings or Home Assistant — an honest comparison of the five real options, what each one is genuinely good at, and how they behave on Australian internet.
+              - generic [ref=f1e81]:
+                - generic [ref=f1e82]:
+                  - text: Content
+                  - generic [ref=f1e83]: "*"
+                - generic [ref=f1e84]:
+                  - textbox "Content *" [disabled] [ref=f1e86]: "The platform you choose matters more than any individual device you buy. It determines how you control everything, how automations behave, what happens when the internet drops, and how much of your home's data leaves the country. Since Matter arrived, this decision is thankfully less permanent than it used to be — most new hardware works with all of them. But the platforms themselves remain genuinely different, and the differences show up daily. Here are the five real options. ## Apple Home **Best for:** households already on iPhone who value privacy and reliability over flexibility. Apple Home is the most conservative option and, for many people, the most pleasant to live with. Automations run locally on a home hub — an Apple TV or HomePod — which means they keep working when your connection drops. Data handling is the strictest of the major platforms, and camera footage processed through HomeKit Secure Video is analysed on your own hub rather than in a cloud somewhere. The interface is clean and the reliability is good. Once something is set up, it tends to stay working. The trade-offs are real. The automation engine is the least capable of the five — conditional logic is limited, and anything genuinely clever requires a third-party app like Controller or Shortcuts gymnastics. Siri remains the weakest voice assistant for general questions. And if anyone in the household is on Android, they are locked out entirely. **Australian note:** everything Apple Home does is available here, and HomeKit Secure Video's local processing is a genuine advantage if you are uneasy about camera footage leaving the country. ::product:apple-homepod:: ## Google Home **Best for:** Android households, and anyone who uses voice control constantly. Google Assistant is still the best voice assistant for natural language. It handles compound requests, follow-up questions and general knowledge better than Siri or Alexa, and it understands Australian accents and place names well. Google Home's automation capability sits in the middle of the pack — better than Apple's, less powerful than SmartThings or Home Assistant. The app has been through several redesigns of varying quality, which long-time users will have opinions about. The main concern is philosophical: Google's business is data, and a Google smart home means Google knows a great deal about your household's patterns. How much that bothers you is a personal call, but it should be a conscious one. **Australian note:** Nest hardware availability here has been patchy over the years, with some products launching late or not at all. Check current local availability rather than assuming a US announcement applies. ## Amazon Alexa **Best for:** the widest device compatibility and the cheapest entry point. Alexa supports more third-party devices than anything else, largely because Amazon spent years making integration easy for manufacturers. If you have an obscure brand, Alexa is the most likely to support it. Echo speakers are also routinely the cheapest smart speakers available, and go on sale constantly. Filling a house with Alexa speakers costs meaningfully less than doing the same with HomePods or Nest speakers. The downsides: the app is cluttered, \"Skills\" are an inconsistent mess of quality, and Alexa's routines are functional but not sophisticated. Alexa also leans heavily on the cloud, so an outage takes more with it than on Apple. **Australian note:** Alexa's Australian localisation is good, though some US-only features and Skills never make it here. ## Samsung SmartThings **Best for:** people who want serious automation without running their own server. SmartThings occupies a useful middle ground. Its automation engine is genuinely capable, it supports Zigbee, Z-Wave and Thread natively in the hub hardware, and it acts as a Matter controller and bridge. If you want to bring a mixed collection of older devices into a modern setup, SmartThings does it with less effort than anything else. It has had a turbulent history — a major platform migration frustrated long-time users, and Samsung's commitment has waxed and waned. It is in a good state now, but it carries more platform risk than Apple, Google or Amazon. **Australian note:** confirm any Z-Wave hub you buy is the Australia/New Zealand radio variant. Z-Wave frequencies are region-specific, and a US-model hub will not communicate with Australian Z-Wave devices. ## Home Assistant **Best for:** anyone who wants actual control, and does not mind earning it. Home Assistant is open-source software you run yourself, on a Raspberry Pi, a mini PC or a purpose-built box. It supports effectively everything, integrates with devices the commercial platforms ignore, and its automation engine is limited only by your patience. Everything runs locally. Your data stays in your house. When the NBN goes down, your home keeps working. For Australians on flaky connections — and for anyone who has watched a cloud service get discontinued — this is the strongest argument for it. The cost is time. Setup takes an afternoon, not ten minutes. Updates occasionally break things. You will read documentation. Household members who did not choose this may find it frustrating when something needs fixing and only you know how. A pragmatic pattern many people land on: run Home Assistant as the brain, and bridge everything to Apple Home or Google Home so the rest of the household gets a simple app and voice control that always works. ## The five platforms at a glance Every row below is drawn from the sections above — nothing here is a spec sheet claim we have not explained in context. | | Apple Home | Google Home | Amazon Alexa | SmartThings | Home Assistant | |---|---|---|---|---|---| | **Best for** | iPhone households that value privacy and reliability over flexibility | Android households, and constant voice control | The widest device compatibility and the cheapest entry point | Serious automation without running your own server | Actual control, if you do not mind earning it | | **Automation engine** | The least capable of the five | Middle of the pack | Functional but not sophisticated | Genuinely capable | Limited only by your patience | | **The Australian catch** | None — everything Apple Home does is available here | Nest hardware availability has been patchy; check before assuming a US launch applies | Localisation is good, but some US-only features and Skills never arrive | Confirm the hub is the AU/NZ Z-Wave radio variant, not the US model | None — and it keeps running when the NBN drops | ## How to actually decide **Start with the phones.** If everyone is on iPhone, Apple Home is a strong default. If the household is mixed, avoid Apple Home as the primary — it will strand someone. **Be honest about tinkering.** Home Assistant is enormously rewarding if you enjoy the process. If configuring things is a chore rather than a hobby, you will resent it, and a half-maintained Home Assistant is worse than a well-used Google Home. **Think about internet reliability.** If your connection is unreliable — and plenty of Australian connections are — weight local processing heavily. There is nothing more irritating than a light switch that does not work because a data centre overseas is having a bad day. **Consider who else lives there.** The best platform is the one everyone can use. A technically superior setup that only one person understands is a liability, not an achievement. ## You are not as locked in as you think Thanks to Matter's multi-admin support, a single device can belong to several platforms at once. You can genuinely try Google Home and Apple Home side by side with the same hardware before committing. That is a significant change from a few years ago, and it means this decision — while important — is no longer irreversible. Start with the one that fits your household, and adjust as you learn what you actually want. If you have not read up on Matter yet, [start here](/hubs-and-platforms/what-is-matter-smart-home-australia/)."
+                  - generic [ref=f1e87]: "Markdown article body. Preserve ::product:slug:: markers for inline product cards."
+              - generic [ref=f1e88]:
+                - generic [ref=f1e89]: Key Takeaways
+                - textbox "Key Takeaways" [disabled] [ref=f1e92]: Pick based on the phones your household already uses and how much tinkering you enjoy. Apple Home for privacy and reliability with an iPhone household, Google Home for the best voice assistant, Alexa for the widest device support and cheapest speakers, Home Assistant if you want real control and do not mind the learning curve.
+              - generic [ref=f1e93]: Cover Image
+              - generic [ref=f1e98]:
+                - generic [ref=f1e99]: Cover Image Url
+                - textbox "Cover Image Url" [disabled] [ref=f1e101]: https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp
+              - generic [ref=f1e102]:
+                - generic [ref=f1e103]: Cover Image Alt
+                - textbox "Cover Image Alt" [disabled] [ref=f1e105]: Which Smart Home Platform Should You Choose in Australia?
+              - generic [ref=f1e106]:
+                - generic [ref=f1e107]: Gallery
+                - generic [ref=f1e111]:
+                  - button "Create New" [disabled] [ref=f1e112]
+                  - generic [ref=f1e113]: Or
+                  - button "Choose from existing" [disabled] [ref=f1e114]
+              - generic [ref=f1e115]:
+                - generic [ref=f1e116]: Og Image
+                - generic [ref=f1e120]:
+                  - button "Create New" [disabled] [ref=f1e121]
+                  - generic [ref=f1e122]: Or
+                  - button "Choose from existing" [disabled] [ref=f1e123]
+              - generic [ref=f1e124]: Post Type
+              - generic [ref=f1e129]:
+                - generic [ref=f1e130]: Publish Date
+                - generic [ref=f1e132]:
+                  - button [ref=f1e133] [cursor=pointer]
+                  - textbox [disabled] [ref=f1e139]: Feb 3, 2026 12:00 AM
+              - generic [ref=f1e140]:
+                - generic [ref=f1e141]: Date Modified
+                - generic [ref=f1e143]:
+                  - button [ref=f1e144] [cursor=pointer]
+                  - textbox [disabled] [ref=f1e150]: Aug 1, 2026 12:00 AM
+              - generic [ref=f1e151]:
+                - generic [ref=f1e152]: Show From
+                - textbox [disabled] [ref=f1e158]
+              - generic [ref=f1e159]:
+                - generic [ref=f1e160]: Published At
+                - generic [ref=f1e162]:
+                  - button [ref=f1e163] [cursor=pointer]
+                  - textbox [disabled] [ref=f1e169]: Oct 6, 2026 6:42 PM
+              - generic [ref=f1e171]:
+                - checkbox "Featured" [checked] [disabled] [ref=f1e173]
+                - generic [ref=f1e177]: Featured
+              - generic [ref=f1e178]: Tags
+              - generic [ref=f1e185]:
+                - generic [ref=f1e186]: Reading Time Minutes
+                - spinbutton "Reading Time Minutes" [disabled] [ref=f1e189]: "7"
+              - generic [ref=f1e190]:
+                - generic [ref=f1e191]: Seo Title
+                - textbox "Seo Title" [disabled] [ref=f1e193]: Which Smart Home Platform Should You Choose in Australia?
+              - generic [ref=f1e194]:
+                - generic [ref=f1e195]: Seo Description
+                - textbox "Seo Description" [disabled] [ref=f1e197]: A comparison of Apple Home, Google Home, Alexa, SmartThings and Home Assistant, covering how they perform and integrate in Australian homes.
+              - generic [ref=f1e198]:
+                - generic [ref=f1e199]: Seo Keywords
+                - textbox "Seo Keywords" [disabled] [ref=f1e201]
+              - generic [ref=f1e202]:
+                - generic [ref=f1e203]: Source Url
+                - textbox "Source Url" [disabled] [ref=f1e205]: https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/
+              - generic [ref=f1e206]:
+                - generic [ref=f1e207]: Amazon Affiliate Tag
+                - textbox "Amazon Affiliate Tag" [disabled] [ref=f1e209]
+              - generic [ref=f1e210]:
+                - generic [ref=f1e211]: Source
+                - textbox "Source" [disabled] [ref=f1e213]: manual
+              - generic [ref=f1e214]:
+                - generic [ref=f1e216]:
+                  - heading "Faq" [level=3] [ref=f1e218]
+                  - list [ref=f1e219]:
+                    - listitem [ref=f1e220]:
+                      - button "Collapse All" [ref=f1e221] [cursor=pointer]
+                    - listitem [ref=f1e222]:
+                      - button "Show All" [ref=f1e223] [cursor=pointer]
+                    - listitem [ref=f1e224]:
+                      - button [disabled] [ref=f1e227]
+                - generic [ref=f1e232]:
+                  - generic [ref=f1e234]:
+                    - generic [ref=f1e235]:
+                      - button "Toggle block" [ref=f1e236] [cursor=pointer]
+                      - button [disabled] [ref=f1e237]
+                      - generic: Faq 01
+                    - generic [ref=f1e248]:
+                      - generic [ref=f1e249]:
+                        - generic [ref=f1e250]: Q
+                        - textbox "Q" [disabled] [ref=f1e252]
+                      - generic [ref=f1e253]:
+                        - generic [ref=f1e254]: A
+                        - textbox "A" [disabled] [ref=f1e257]
+                      - generic [ref=f1e258]:
+                        - generic [ref=f1e259]: Question
+                        - textbox "Question" [disabled] [ref=f1e261]: Can I run more than one platform at once?
+                      - generic [ref=f1e262]:
+                        - generic [ref=f1e263]: Answer
+                        - textbox "Answer" [disabled] [ref=f1e266]: Yes, and many people do. Matter devices can be shared with several platforms simultaneously through multi-admin, and Home Assistant can bridge almost anything into Apple, Google or Alexa. Running two voice assistants in the same room is annoying, but running one platform for automations and another for voice is a common and sensible setup.
+                  - generic [ref=f1e268]:
+                    - generic [ref=f1e269]:
+                      - button "Toggle block" [ref=f1e270] [cursor=pointer]
+                      - button [disabled] [ref=f1e271]
+                      - generic: Faq 02
+                    - generic [ref=f1e282]:
+                      - generic [ref=f1e283]:
+                        - generic [ref=f1e284]: Q
+                        - textbox "Q" [disabled] [ref=f1e286]
+                      - generic [ref=f1e287]:
+                        - generic [ref=f1e288]: A
+                        - textbox "A" [disabled] [ref=f1e291]
+                      - generic [ref=f1e292]:
+                        - generic [ref=f1e293]: Question
+                        - textbox "Question" [disabled] [ref=f1e295]: Which platform works best when the internet drops out?
+                      - generic [ref=f1e296]:
+                        - generic [ref=f1e297]: Answer
+                        - textbox "Answer" [disabled] [ref=f1e300]: Home Assistant, by a wide margin, because it runs entirely on your own hardware. Apple Home is next, since a home hub processes most automations locally. Google and Alexa lean more heavily on the cloud, and lose more functionality during an outage. This matters more in Australia than in markets with more reliable connections.
+                  - generic [ref=f1e302]:
+                    - generic [ref=f1e303]:
+                      - button "Toggle block" [ref=f1e304] [cursor=pointer]
+                      - button [disabled] [ref=f1e305]
+                      - generic: Faq 03
+                    - generic [ref=f1e316]:
+                      - generic [ref=f1e317]:
+                        - generic [ref=f1e318]: Q
+                        - textbox "Q" [disabled] [ref=f1e320]
+                      - generic [ref=f1e321]:
+                        - generic [ref=f1e322]: A
+                        - textbox "A" [disabled] [ref=f1e325]
+                      - generic [ref=f1e326]:
+                        - generic [ref=f1e327]: Question
+                        - textbox "Question" [disabled] [ref=f1e329]: Do I need to pay a subscription?
+                      - generic [ref=f1e330]:
+                        - generic [ref=f1e331]: Answer
+                        - textbox "Answer" [disabled] [ref=f1e334]: Not for the core platforms — Apple Home, Google Home, Alexa, SmartThings and Home Assistant are all free to use. Subscriptions appear at the device level, mainly for camera cloud recording, and those add up fast. Budget for them separately when comparing cameras.
+                  - generic [ref=f1e336]:
+                    - generic [ref=f1e337]:
+                      - button "Toggle block" [ref=f1e338] [cursor=pointer]
+                      - button [disabled] [ref=f1e339]
+                      - generic: Faq 04
+                    - generic [ref=f1e350]:
+                      - generic [ref=f1e351]:
+                        - generic [ref=f1e352]: Q
+                        - textbox "Q" [disabled] [ref=f1e354]
+                      - generic [ref=f1e355]:
+                        - generic [ref=f1e356]: A
+                        - textbox "A" [disabled] [ref=f1e359]
+                      - generic [ref=f1e360]:
+                        - generic [ref=f1e361]: Question
+                        - textbox "Question" [disabled] [ref=f1e363]: Is Home Assistant too hard for a normal person?
+                      - generic [ref=f1e364]:
+                        - generic [ref=f1e365]: Answer
+                        - textbox "Answer" [disabled] [ref=f1e368]: It is genuinely harder than the others, but less than it used to be. If you are comfortable following a detailed setup guide and occasionally reading documentation, you can run it. If you want something that works without ever thinking about it, choose one of the big four instead.
+                - button "Add Faq" [disabled] [ref=f1e369]
+              - generic [ref=f1e370]: Categories
+              - generic [ref=f1e377]: Author
+            - generic [ref=f1e387]:
+              - generic [ref=f1e388]: Legacy Id
+              - textbox "Legacy Id" [disabled] [ref=f1e390]: h8brlfxglq9inv3q3cw4d2qn
+  - region "Notifications alt+T"

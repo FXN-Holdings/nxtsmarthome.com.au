@@ -1,0 +1,33 @@
+[
+ {
+  "id": 1,
+  "legacyId": "ud61ood1bcell6r9unpjogs1",
+  "name": "K Curtis",
+  "slug": "k-curtis",
+  "role": "Editor",
+  "bio": "Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.",
+  "sameAs": [
+   {
+    "href": "https://www.linkedin.com/in/kritincurtis/",
+    "label": "LinkedIn"
+   }
+  ],
+  "avatar": {
+   "id": 192,
+   "legacyId": "7598",
+   "alt": "",
+   "caption": "",
+   "updatedAt": "2026-10-16T16:37:46.186Z",
+   "createdAt": "2026-10-16T16:37:23.627Z",
+   "url": "/media/uploads/my_Photo_Copy_d906a8ec01.jpg",
+   "filename": "my_Photo_Copy_d906a8ec01.jpg",
+   "mimeType": "image/jpeg",
+   "filesize": 95777,
+   "width": 741,
+   "height": 834
+  },
+  "updatedAt": "2026-10-18T01:59:10.245Z",
+  "createdAt": "2026-08-22T21:05:59.312Z",
+  "_status": "published"
+ }
+]

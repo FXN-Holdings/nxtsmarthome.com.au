@@ -1,0 +1,15 @@
+{
+ "id": 1,
+ "siteName": "NXT Smart Home",
+ "homeTitle": "Smart Home Guides for Australian Homes",
+ "homeDescription": "Independent smart home buying guides, setup help and explainers for Australian homes: lighting, security cameras, energy, climate, robot vacuums and hubs, with Australian retailers and 230V wiring in mind.",
+ "contactEmail": "contact@nxtsmarthome.com.au",
+ "operator": "FXN Holdings",
+ "ogImage": "/og-default.png",
+ "footerDescription": "Independent, research-based smart home guides for Australian homes. We explain what works with 230V wiring and local plugs, what renters can set up without drilling, which jobs need a licensed electrician, and where to buy from Australian retailers.",
+ "headingFont": "inter",
+ "bodyFont": "inter",
+ "updatedAt": "2026-10-16T23:32:55.680Z",
+ "createdAt": "2026-10-16T17:17:46.442Z",
+ "globalType": "site-settings"
+}

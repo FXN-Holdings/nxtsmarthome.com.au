@@ -1,0 +1,188 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e4]:
+    - button "Open Menu" [ref=f3e6] [cursor=pointer]:
+      - generic "Open" [ref=f3e8]
+    - generic [ref=f3e11]:
+      - complementary [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - link "Dashboard" [ref=f3e14] [cursor=pointer]:
+            - /url: /admin/
+          - navigation [ref=f3e15]:
+            - generic [ref=f3e16]:
+              - button "Content" [ref=f3e17] [cursor=pointer]
+              - generic [ref=f3e24]:
+                - link "Articles" [ref=f3e25] [cursor=pointer]:
+                  - /url: /admin/collections/posts/
+                - link "Categories" [ref=f3e27] [cursor=pointer]:
+                  - /url: /admin/collections/categories/
+                - link "Authors" [ref=f3e29] [cursor=pointer]:
+                  - /url: /admin/collections/authors/
+                - link "Pages" [ref=f3e31] [cursor=pointer]:
+                  - /url: /admin/collections/pages/
+                - link "Media" [ref=f3e33] [cursor=pointer]:
+                  - /url: /admin/collections/media/
+            - generic [ref=f3e35]:
+              - button "Commerce" [ref=f3e36] [cursor=pointer]
+              - generic [ref=f3e43]:
+                - link "Products" [ref=f3e44] [cursor=pointer]:
+                  - /url: /admin/collections/products/
+                - link "Offers" [ref=f3e46] [cursor=pointer]:
+                  - /url: /admin/collections/offers/
+                - link "Merchants" [ref=f3e48] [cursor=pointer]:
+                  - /url: /admin/collections/merchants/
+            - generic [ref=f3e50]:
+              - button "Admin" [ref=f3e51] [cursor=pointer]
+              - generic [ref=f3e58]:
+                - link "Navigations" [ref=f3e59] [cursor=pointer]:
+                  - /url: /admin/collections/navigation/
+                - link "Users" [ref=f3e61] [cursor=pointer]:
+                  - /url: /admin/collections/users/
+                - link "Site settings" [ref=f3e63] [cursor=pointer]:
+                  - /url: /admin/globals/site-settings/
+            - link "Log out" [ref=f3e66] [cursor=pointer]:
+              - /url: /admin/logout/
+      - generic [ref=f3e71]:
+        - banner [ref=f3e72]:
+          - generic [ref=f3e75]:
+            - navigation [ref=f3e77]:
+              - link [ref=f3e78] [cursor=pointer]:
+                - /url: /admin/
+                - generic "Dashboard" [ref=f3e79]
+              - generic [ref=f3e83]: /
+              - link "Products" [ref=f3e84] [cursor=pointer]:
+                - /url: /admin/collections/products/
+              - generic [ref=f3e86]: /
+              - generic [ref=f3e87]: Floodlight Cam Plus Wired
+            - link "View site ↗" [ref=f3e91] [cursor=pointer]:
+              - /url: https://nxtsmarthome.com.au
+            - link "Account" [ref=f3e92] [cursor=pointer]:
+              - /url: /admin/account/
+              - img "yas" [ref=f3e93]
+        - generic [ref=f3e95]:
+          - heading "Floodlight Cam Plus Wired" [level=1] [ref=f3e96]
+          - list [ref=f3e99]:
+            - link "Edit" [ref=f3e100] [cursor=pointer]:
+              - /url: /admin/collections/products//1/
+            - link "API" [ref=f3e101] [cursor=pointer]:
+              - /url: /admin/collections/products//1/api/
+        - main [ref=f3e102]:
+          - generic [ref=f3e103]:
+            - generic [ref=f3e105]:
+              - list [ref=f3e107]:
+                - listitem "Loading..." [ref=f3e108]:
+                  - paragraph [ref=f3e109]: "Last Modified:"
+                  - paragraph [ref=f3e110]: Loading...
+                - listitem "Loading..." [ref=f3e111]:
+                  - paragraph [ref=f3e112]: "Created:"
+                  - paragraph [ref=f3e113]: Loading...
+              - generic [ref=f3e114]:
+                - button "Save" [disabled] [ref=f3e117]
+                - button [ref=f3e120] [cursor=pointer]
+            - generic [ref=f3e131]:
+              - generic [ref=f3e132]:
+                - generic [ref=f3e133]: Legacy Id
+                - textbox "Legacy Id" [disabled] [ref=f3e135]: ring-floodlight-cam-plus-wired
+              - generic [ref=f3e136]:
+                - generic [ref=f3e137]:
+                  - text: Name
+                  - generic [ref=f3e138]: "*"
+                - textbox "Name *" [ref=f3e140]: Floodlight Cam Plus Wired
+              - generic [ref=f3e141]:
+                - generic [ref=f3e142]:
+                  - text: Slug
+                  - generic [ref=f3e143]: "*"
+                - generic [ref=f3e144]:
+                  - textbox "Slug *" [ref=f3e145]: ring-floodlight-cam-plus-wired
+                  - generic [ref=f3e146]: Changing this changes the product URL; preserve existing slugs unless you also add a redirect.
+              - generic [ref=f3e147]:
+                - generic [ref=f3e148]: Brand
+                - textbox "Brand" [ref=f3e150]: Ring
+              - generic [ref=f3e152]:
+                - checkbox "Active" [checked] [ref=f3e154]
+                - generic [ref=f3e158]: Active
+              - generic [ref=f3e159]:
+                - generic [ref=f3e160]:
+                  - checkbox "Catalogue Listing" [checked] [ref=f3e162]
+                  - generic [ref=f3e166]: Catalogue Listing
+                - generic [ref=f3e167]: Include in the main product catalogue. Existing editorial-only products are kept separate.
+              - generic [ref=f3e168]:
+                - generic [ref=f3e169]: Category Key
+                - textbox "Category Key" [ref=f3e171]: security
+              - generic [ref=f3e172]:
+                - generic [ref=f3e173]: Category Slug
+                - textbox "Category Slug" [ref=f3e175]: security-and-cameras
+              - generic [ref=f3e176]:
+                - generic [ref=f3e177]: Category Name
+                - textbox "Category Name" [ref=f3e179]: Security & Cameras
+              - generic [ref=f3e180]:
+                - generic [ref=f3e181]: Sub Category
+                - textbox "Sub Category" [ref=f3e183]: Security Cameras
+              - generic [ref=f3e184]:
+                - generic [ref=f3e185]: Best For
+                - textbox "Best For" [ref=f3e187]: Homes wanting outdoor motion detection and floodlighting controlled via the Ring app
+              - generic [ref=f3e188]:
+                - generic [ref=f3e189]: Image
+                - textbox "Image" [ref=f3e191]: /images/products/ring-floodlight-cam-plus-wired-sq500.webp
+              - generic [ref=f3e192]:
+                - generic [ref=f3e193]: Image Upload
+                - generic [ref=f3e196]:
+                  - generic [ref=f3e197]:
+                    - button "Create New" [ref=f3e198] [cursor=pointer]
+                    - generic [ref=f3e199]: Or
+                    - button "Choose from existing" [ref=f3e200] [cursor=pointer]
+                  - paragraph [ref=f3e201]: Or Drag and drop a file
+              - generic [ref=f3e202]:
+                - generic [ref=f3e203]: Price Aud
+                - spinbutton "Price Aud" [ref=f3e206]: "89"
+              - generic [ref=f3e207]:
+                - generic [ref=f3e208]: Currency
+                - textbox "Currency" [ref=f3e210]: AUD
+              - generic [ref=f3e211]:
+                - generic [ref=f3e212]: Description
+                - textbox "Description" [ref=f3e215]: Ring Floodlight Cam Wired Plus. White Outdoor security, reinvented See more outdoors with ultrabright LED floodlights and a wide angle view. Customise the motion zones to monitor specific areas. And enjoy added security with a builtin siren. If something happens within steps of your property, you'll be the first to know. See your garden from anywhere Get realtime notifications when motion is detected around your driveway, garage, or in the backyard. Use the Ring App to see what's happening, turn on the lights and control the brightness, speak to visitors, and even sound the siren when you need to. Real. Time Notifications Receive realtime notifications on your phone and tablet to stay intheknow when anything happens at home. Live View Check in on home at anytime from anywhere and get realtime video and audio with the Live View button. What's in view? It's up to you. Create your own motion zones to finetune which areas you want to focus on. You'll only receive alerts you care about most, and your privacy is always protected.
+              - generic [ref=f3e216]:
+                - generic [ref=f3e217]: Short Description
+                - textbox "Short Description" [ref=f3e220]: Wired outdoor security camera with integrated LED floodlights. The brand says it offers a 140-degree field of view, customisable motion zones, and quick alerts via the Ring app. You can view live video, speak to people outside, and trigger the siren remotely. The brand says it includes night vision for low-light visibility and describes the floodlights as ultrabright for deterrence.
+              - generic [ref=f3e221]:
+                - generic [ref=f3e222]: Cms Description Html
+                - generic [ref=f3e223]:
+                  - textbox "Cms Description Html" [ref=f3e225]: <p>The Ring Floodlight Cam Plus Wired is a fixed outdoor security camera paired with high-brightness LED floodlights. It mounts to your home's exterior and connects via wired power and Wi-Fi. The brand says it delivers a 140-degree field of view and lets you customise motion zones to focus alerts on specific areas—your driveway, garage, or backyard—while filtering out areas you do not want to monitor.</p> <p>Via the Ring app on your phone or tablet, you can view real-time video and audio when motion is detected, adjust floodlight brightness, speak to people outside, and trigger the built-in siren remotely. The brand claims this setup sends alerts quickly so you know when motion occurs near your property. You can also check in on your home at any time without waiting for motion to occur. The brand describes the floodlights as ultrabright and says they add security through visible deterrence.</p> <p>As a wired device, it requires an outdoor power connection and Wi-Fi network. The built-in siren and floodlights add deterrent value beyond video alone, though you will need to decide whether the fixed mounting position and light coverage suit your property layout. Night vision is included, so the camera can see in low light.</p> <h2>Key features</h2> <ul> <li>140-degree wide-angle camera view</li> <li>Customisable motion zones to reduce unwanted alerts</li> <li>Ultrabright LED floodlights with app-controlled brightness per the brand</li> <li>Built-in siren triggered remotely via the Ring app</li> <li>Real-time motion notifications and live video access</li> </ul> <h2>Setting it up</h2> <ol> <li>Install the Ring app on your phone or tablet</li> <li>Connect the device to Wi-Fi during setup</li> <li>Mount the camera to an exterior wall with a suitable power supply nearby</li> <li>Configure motion zones in the app to define which areas trigger alerts</li> <li>Follow the manufacturer's detailed installation instructions for wired power connection</li> </ol> <h2>Good to know</h2> <ul> <li>Requires wired power connection—not battery-powered, so position near existing outdoor power or run a dedicated circuit</li> <li>Works with Amazon Alexa for voice control and smart home integration</li> <li>Sends real-time alerts via the Ring app to your phone and tablet when motion is detected</li> <li>Motion zones let you ignore movement in certain areas, such as a neighbouring property or busy street</li> <li>The 140-degree field of view is wide but fixed, so camera placement determines what it can see</li> </ul> <h2>FAQs</h2> <h3>Can I adjust the floodlight brightness?</h3> <p>Yes, per the brand you can control the brightness via the Ring app, and the lights can be turned on and off remotely.</p> <h3>Will I get alerts for every movement, or can I filter them?</h3> <p>You can create custom motion zones in the app to monitor only specific areas, so you only receive alerts for the activity you care about, per the brand.</p> <h3>Can I talk to someone outside using this camera?</h3> <p>Yes, the Ring app includes two-way audio, so you can speak to visitors and hear them in real time.</p>
+                  - generic [ref=f3e226]: Editorial HTML. Preserve the original factual claims.
+              - generic [ref=f3e227]: Pros
+              - generic [ref=f3e232]: Cons
+              - generic [ref=f3e237]: Specifications
+              - generic [ref=f3e242]:
+                - generic [ref=f3e243]: Reviews
+                - generic [ref=f3e247]: Imported genuine customer reviews only. Do not invent reviews or ratings.
+              - generic [ref=f3e248]:
+                - generic [ref=f3e249]: Rating
+                - generic [ref=f3e250]:
+                  - spinbutton "Rating" [ref=f3e252]: "4.7"
+                  - generic [ref=f3e253]: Only verified source data; do not invent ratings.
+              - generic [ref=f3e254]:
+                - generic [ref=f3e255]: Rating Real
+                - generic [ref=f3e256]:
+                  - spinbutton "Rating Real" [ref=f3e258]: "4.71"
+                  - generic [ref=f3e259]: Only verified source data; do not invent ratings.
+              - generic [ref=f3e260]:
+                - generic [ref=f3e261]: Review Count
+                - generic [ref=f3e262]:
+                  - spinbutton "Review Count" [ref=f3e264]: "410"
+                  - generic [ref=f3e265]: Only verified source data; do not invent ratings.
+              - generic [ref=f3e266]:
+                - generic [ref=f3e267]: Review Count Real
+                - generic [ref=f3e268]:
+                  - spinbutton "Review Count Real" [ref=f3e270]: "176"
+                  - generic [ref=f3e271]: Only verified source data; do not invent ratings.
+              - generic [ref=f3e272]:
+                - generic [ref=f3e273]: Google Product Id
+                - textbox "Google Product Id" [ref=f3e275]: "16289329384406803551"
+              - generic [ref=f3e276]: Description Rewrite
+              - heading "Editorial" [level=3] [ref=f3e285]
+              - generic [ref=f3e286]:
+                - generic [ref=f3e287]: Source Data
+                - generic [ref=f3e291]: Original import metadata, retained for lossless migration.
+        - status [ref=f3e292]
+  - status [ref=f3e293]
+  - region "Notifications alt+T"
+  - alert [ref=f3e294]
