@@ -2,10 +2,9 @@ import { articleHref, getAllArticles } from '@/lib/content'
 import { categories, site } from '@/lib/site'
 
 // /llms.txt: a short Markdown map of the site for AI tools that read it
-// (optional, Google ignores it). Built from the same sources as the sitemap, so
-// it refreshes with the articles (ISR, 5 minutes). No claims beyond what the
-// site itself says: the product pages are price listings, not tested reviews.
-export const revalidate = 300
+// (optional, Google ignores it). force-static: required for `output: 'export'`.
+// No claims beyond what the site itself says: the product pages are price listings, not tested reviews.
+export const dynamic = 'force-static'
 
 const oneLine = (s: string) => s.replace(/\s+/g, ' ').trim()
 

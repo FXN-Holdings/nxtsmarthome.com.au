@@ -5,13 +5,8 @@ import { getIndexableTopProducts } from '@/lib/products';
 import { categories, site } from '@/lib/site';
 import { getAllAuthors, resolveAuthor } from '@/lib/authors';
 
-/*
- * Regenerated every 5 minutes, like the article pages and listings. At an hour
- * a newly published post could be live, linked and crawled before it reached
- * the sitemap (audit S3: the automation explainer published 16 Oct was missing
- * from the crawl's copy of the sitemap).
- */
-export const revalidate = 300;
+// force-static: required for `output: 'export'` (no ISR in a static build).
+export const dynamic = 'force-static';
 
 /** A valid Date from an ISO string, or undefined. */
 function toDate(value: string | undefined | null): Date | undefined {

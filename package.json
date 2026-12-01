@@ -2,7 +2,7 @@
   "name": "nxtsmarthome-com-au-static",
   "version": "1.0.0",
   "private": true,
-  "description": "NXT Smart Home AU \u2014 static export for Cloudflare Pages (articles in Git, images in R2)",
+  "description": "NXT Smart Home AU — static export for Cloudflare Pages (articles in Git, images in R2)",
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3022",
     "prebuild": "tsx scripts/build-search-index.mjs && node scripts/gen-redirects.mjs && tsx scripts/fetch-nav.mjs && tsx scripts/fetch-authors.mjs",
@@ -69,5 +69,11 @@
     "typescript": "^5.7.3",
     "wrangler": "4.149.0"
   },
-  "type": "module"
+  "type": "module",
+  "allowScripts": {
+    "sharp@0.35.5": true,
+    "sharp@0.35.4": true,
+    "esbuild@0.28.2": true,
+    "workerd@1.20261006.1": true
+  }
 }

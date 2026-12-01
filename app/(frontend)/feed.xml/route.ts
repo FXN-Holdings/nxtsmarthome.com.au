@@ -1,9 +1,9 @@
 import { articleHref, getAllArticles } from '@/lib/content'
 import { site } from '@/lib/site'
 
-// RSS 2.0 feed of the newest articles, linked from the footer. Refreshes with
-// the articles (ISR, 5 minutes), like the listings.
-export const revalidate = 300
+// RSS 2.0 feed of the newest articles, linked from the footer.
+// force-static: required for `output: 'export'` (no ISR in a static build).
+export const dynamic = 'force-static'
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')

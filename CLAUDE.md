@@ -89,24 +89,22 @@ These apply to every output — articles, product files, meta descriptions, UI c
 - `data/snapshot/*.json` — products, offers, merchants, categories, authors, navigation, pages
   and site settings, exported from the CMS. Edit the JSON (or re-export) to change them.
 
-<!-- ops-notes 2026-10-28 -->
-## Hosting, backups and docs (updated 28 Oct 2026)
-- What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Local folder: `/kspellman/sites/cloudflare/nxtsmarthome.com.au/static`.
-- Hosting: Cloudflare Pages project `nxtsmarthome-com-au`; Git repo `FXN-Studio/cloudflare-nxtsmarthome.com.au`. See `CLOUDFLARE.md` where present for the full go-live notes.
-- Hosting: static export on Cloudflare Pages, Git-connected, builds every push to `main`. A failed build check keeps the previous deployment live. Settings of all Pages projects are also exported nightly (cronmanager job 74, bucket `cloudflare-settings-backup`).
-- Standby: the repo is mirrored to private GitLab (`kryptok/cloudflare-nxtsmarthome.com.au`, cronmanager job 69; token expires 2026-11-27) and has a `.gitlab-ci.yml` + `STANDBY.md` where a GitLab Pages standby exists.
-- Build / run: `npm run build:cloudflare` (Node 24). Dev on port 127.0.0.1:3022. The content rules above are the editorial rules for this Australian site.
-- Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in R2 bucket `nxtsmarthome-com-au-media`.
-- No CMS: nothing reads Strapi or Payload (the Payload DB is gone; the shared Strapi holds no data for this site, checked 31 Oct 2026). Do not reconnect a CMS; edit the files above. Old sync scripts: `scripts/retired-strapi/`.
-- Backup: nightly, cronmanager job 57 (`/opt/scripts/backups/projects-b2-backup.sh`) to Backblaze bucket `fxn-sites-backup`, restic repository `fxn-sites-backup/nxtsmarthome.com.au/restic`. Restore steps: `/kspellman/backups/README.md`.
-- HSTS: approved by the owner 31 Oct 2026; `Strict-Transport-Security: max-age=31536000` (no includeSubDomains) is set in `scripts/gen-redirects.mjs`.
-- Old daily-article and weekly-price cron jobs (cronmanager 54/55) belong to the shut-down server; keep automatic AI posting off.
-- Weekly prices (added 5 Nov 2026): cronmanager job 78, Sundays 04:45 UTC, `scripts/weekly-prices.sh` → `scripts/refresh-prices-dataforseo.mjs` (DataForSEO Sellers AU, ~$0.23 a run). Writes retailer `priceAud`/`availability`/`checkedAt`/`history` in `public/data/products.json`, uncommitted; review and push to deploy (the next run refuses while the file is dirty). Details in README.
+<!-- ops-notes 2026-12-02 -->
+## Hosting, backups and docs (updated 2 Dec 2026)
+- What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Local folder: `/kspellman/sites/cloudflare-pages/nxtsmarthome.com.au`.
+- Hosting: Cloudflare Pages project `nxtsmarthome-com-au`; Git repo `FXN-Studio/cloudflare-nxtsmarthome.com.au`. See `CLOUDFLARE.md` for full go-live notes (domain, R2, Pages setup).
+- Hosting: static export on Cloudflare Pages (`output: 'export'`), Git-connected, builds every push to `main` via `npm run build:cloudflare`. A failed build check keeps the previous deployment live.
+- Build / run: `npm run build:cloudflare` (Node 24, `.nvmrc`). Dev: `npm run dev` on port 127.0.0.1:3022. Local build: `./deploy.sh` (or `./deploy.sh --preview` to serve from `out/` via wrangler).
+- Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in R2 bucket `nxtsmarthome-com-au-media` (served from `https://media.nxtsmarthome.com.au`). `data/r2-media.json` is the manifest.
+- No CMS: nothing reads Strapi or Payload. Edit the files above directly. Old sync scripts: `scripts/retired-strapi/`.
+- Contact/comment forms: `functions/api/contact.js` + `functions/api/comment.js` (Cloudflare Pages Functions). Need SMTP secrets set in Pages → Settings → Environment Variables.
+- HSTS: `Strict-Transport-Security: max-age=31536000` set in `scripts/gen-redirects.mjs` (approved 31 Oct 2026).
+- Keep automatic AI article posting off; never start article generation without explicit go-ahead.
 - Web design default: content max width 1366px (`max-width:1366px; margin-inline:auto`, org policy). This project's `DESIGN.md` / `CLAUDE.md` overrides it where they say otherwise.
+
+> **Migrated to Cloudflare Pages static export 2 Dec 2026.** Server-era deploy.sh (systemctl, port 3013) replaced. The Node.js server version is archived at `/kspellman/sites/nxtsmarthome.com.au`. This folder is the production copy.
 
 ## Docs and tasks (standing rule)
 - Keep `README.md` up to date whenever a meaningful change is made (new feature, changed deploy/hosting, new/removed script, new dependency, changed data flow). Skip tiny edits (typos, copy tweaks, small fixes).
 - Add outstanding work to the Notion Tasks database (link it to this project's Notion page).
 - Never write secrets (tokens, passwords, API keys, `.env` values) into this file, the README or Notion.
-
-> **Hosting changed 6 Nov 2026:** this site now runs as a Node.js server on this host (branch `self-hosted-node`, `./deploy.sh`, port 3013), images in `public/`, forms via `contact/`. Not on Cloudflare Pages/R2 any more. See README.md "Hosting". Statements below about Pages, `out/` and R2 are historical.
