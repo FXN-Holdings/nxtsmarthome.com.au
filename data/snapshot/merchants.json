@@ -228,5 +228,69 @@
   "active": true,
   "updatedAt": "2026-10-16T17:17:42.400Z",
   "createdAt": "2026-10-16T17:17:42.400Z"
+ },
+ {
+  "id": 30,
+  "name": "Oz Smart Things",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 31,
+  "name": "Centre Com",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 32,
+  "name": "Joyce Mayne",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 33,
+  "name": "Umart",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 34,
+  "name": "Dreame AU",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 35,
+  "name": "Nanoleaf AU",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 36,
+  "name": "EB Games AU",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
+ },
+ {
+  "id": 37,
+  "name": "Target AU",
+  "website": null,
+  "active": true,
+  "updatedAt": "2026-12-02T23:48:43.931Z",
+  "createdAt": "2026-12-02T23:48:43.931Z"
  }
 ]
