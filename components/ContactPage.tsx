@@ -24,8 +24,15 @@ export default function ContactPage({ hero, notes }: { hero: string; notes: stri
           <div className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 dark:border-neutral-800 dark:bg-neutral-900">
             <ContactForm />
           </div>
-          {/* Stacks under the form on narrow screens. */}
-          <aside className="contact-notes grid gap-[15px]" dangerouslySetInnerHTML={{ __html: notes }} />
+          {/*
+            * Stacks under the form on narrow screens. A <div>, not an <aside>:
+            * these notes carry the publisher, the ABN, the editor responsible
+            * and the consumer-law pointer — the page's substance and its
+            * E-E-A-T signal. Inside an <aside> every main-content extractor
+            * (our own scanner included) discarded it as boilerplate and read
+            * the page as 19 words of thin content (3 Dec 2026).
+            */}
+          <div className="contact-notes grid gap-[15px]" dangerouslySetInnerHTML={{ __html: notes }} />
         </div>
       </section>
     </div>

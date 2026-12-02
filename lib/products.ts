@@ -331,8 +331,18 @@ export function isEmptyListing(product: TopProduct): boolean {
  */
 export const INDEX_ALL_PRODUCT_PAGES = true;
 
-/** Should this product page carry index (and appear in the sitemap)? */
+/**
+ * Should this product page carry index (and appear in the sitemap)?
+ *
+ * An offer is required as well as text. The listings show only products with
+ * one (getShoppableTopProducts), so a product without a price is in no listing
+ * and nothing links to it — indexing it anyway put 11 orphan pages in the
+ * sitemap, each a priceless page reachable only from the sitemap itself
+ * (3 Dec 2026). hasOffer is declared below; the call is evaluated per product,
+ * so the hoisted function reference is resolved by then.
+ */
 export function isIndexedProductPage(product: TopProduct): boolean {
+  if (!hasOffer(product)) return false;
   return INDEX_ALL_PRODUCT_PAGES ? !isEmptyListing(product) : isIndexableProduct(product);
 }
 

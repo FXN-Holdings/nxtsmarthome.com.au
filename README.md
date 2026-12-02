@@ -57,3 +57,22 @@ fails, the build fails and the deployment that is live now stays live, so a bad 
 Images are not in Git: they are in R2 and the build points image URLs at the media domain. Put new images in R2 first
 (`npm run media:upload` where the project has it) and commit the updated `data/r2-media.json`, then push.
 Push from this folder with `git push pages main` (the `pages` remote is the repository Cloudflare builds from).
+
+### URLs end in a slash (do not change this)
+
+`trailingSlash: true` in `next.config.mjs` is load-bearing. Every canonical, every `<loc>` in the sitemap, every
+target in `public/_redirects` and `articleHref()` in `lib/urls.ts` writes the slashed form, so the export has to
+serve it. It was dropped in the move to the Pages static export and restored on 3 Dec 2026; while it was off, all
+519 sitemap entries and every page's canonical pointed at a 308 redirect, and the SEO dashboard scored the site
+0.0 on technical health. If you ever need to change the URL form, change it in all four places at once.
+
+`scripts/gen-redirects.mjs` also guards against 301s that land on a 404, which is worse than no rule at all:
+
+- article rules map the frontmatter category through the same key-to-slug table the routes use (`categories[0].slug`
+  is the retired CMS slug, so `energy` has to become `energy-and-solar`);
+- an article that has been merged away (`data/merged-articles.json`) points at its survivor, not at a page that is
+  no longer built;
+- a product-variant rule whose base product has left the catalogue snapshot is dropped, with a warning naming it.
+
+After changing any of this, rebuild and check the output: every local target in `out/_redirects` should resolve to a
+file in `out/`, and every sitemap entry should match its page's own canonical.

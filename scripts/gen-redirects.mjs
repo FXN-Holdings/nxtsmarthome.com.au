@@ -30,7 +30,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
-import { loadMerges } from '../lib/merged-articles.mjs';
+import { loadMerges, mergedSlugTargets } from '../lib/merged-articles.mjs';
 
 const ROOT = process.cwd();
 const PUBLIC_DIR = path.join(ROOT, 'public');
@@ -49,12 +49,28 @@ const CATEGORY_SLUG = {
   'buying-guides': 'buying-guides',
 };
 
+/*
+ * Frontmatter carries no `category` key — only `categories[0].slug`, which is
+ * the retired CMS slug ('energy', 'security'). The route builds the URL from
+ * lib/site.ts, where those are 'energy-and-solar' and 'security-and-cameras',
+ * so the raw slug had to be mapped here too. Taking it as-is pointed 74 of
+ * these rules at URLs that have never existed, each one a 301 to a 404
+ * (fixed 3 Dec 2026).
+ */
+const CATEGORY_URL_SLUGS = new Set(Object.values(CATEGORY_SLUG));
+
+function categoryUrlSlug(raw) {
+  if (!raw) return undefined;
+  return CATEGORY_SLUG[raw] ?? (CATEGORY_URL_SLUGS.has(raw) ? raw : undefined);
+}
+
 const MEDIA_URL = process.env.MEDIA_URL || 'https://media.nxtsmarthome.com.au';
 const MEDIA_PREFIXES = ['media/uploads', 'uploads', 'covers', 'images', 'heroes'];
 const VARIANTS_FILE = path.join(ROOT, 'content', 'product-variant-redirects.txt');
 
 function articleRedirects() {
   const dir = path.join(ROOT, 'content', 'articles');
+  const merged = mergedSlugTargets(ROOT);
   const lines = [];
 
   for (const file of fs.readdirSync(dir).filter((f) => /\.mdx?$/.test(f))) {
@@ -62,22 +78,49 @@ function articleRedirects() {
     if (data.draft || (data._status && data._status !== 'published')) continue;
 
     const slug = file.replace(/\.mdx?$/, '');
-    const category = CATEGORY_SLUG[data.category] ?? data.categories?.[0]?.slug;
-    if (!category) continue;
+
+    /*
+     * A merged article keeps its file but no longer has a page of its own, and
+     * these rules are emitted before the merge rules, so the first match won
+     * and sent /articles/<slug> to a page that is not built. Point it straight
+     * at the survivor instead (fixed 3 Dec 2026).
+     */
+    const target = merged.get(slug) ?? (() => {
+      const category = categoryUrlSlug(data.category ?? data.categories?.[0]?.slug);
+      return category ? `/${category}/${slug}/` : undefined;
+    })();
+    if (!target) continue;
 
     // Both forms: the site sets trailingSlash, but indexed links exist without.
-    lines.push(`/articles/${slug} /${category}/${slug}/ 301`);
-    lines.push(`/articles/${slug}/ /${category}/${slug}/ 301`);
+    lines.push(`/articles/${slug} ${target} 301`);
+    lines.push(`/articles/${slug}/ ${target} 301`);
   }
 
   return lines;
+}
+
+/*
+ * Product slugs with a page of their own: the active records in the catalogue
+ * snapshot, which is what lib/catalogue.ts builds /products/<slug>/ from.
+ * Used to drop variant rules whose base product is gone — the same guard
+ * prune-fabricated-products.mjs applies with its keptSlugs check.
+ */
+function cataloguedProductSlugs() {
+  const file = path.join(ROOT, 'data', 'snapshot', 'products.json');
+  if (!fs.existsSync(file)) return undefined;
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const docs = Array.isArray(raw) ? raw : (raw.docs ?? []);
+  return new Set(docs.filter((d) => d?.active === true && d?.slug).map((d) => d.slug));
 }
 
 /** `<old-path> <new-path>` per line; blank lines and # comments ignored. */
 function variantRedirects() {
   if (!fs.existsSync(VARIANTS_FILE)) return [];
 
-  return fs
+  const live = cataloguedProductSlugs();
+  const dropped = [];
+
+  const lines = fs
     .readFileSync(VARIANTS_FILE, 'utf8')
     .split('\n')
     .map((line) => line.trim())
@@ -85,8 +128,28 @@ function variantRedirects() {
     .flatMap((line) => {
       const [from, to] = line.split(/\s+/);
       if (!from || !to) return [];
+
+      /*
+       * The base product in this static list may itself have been pruned
+       * (scripts/prune-fabricated-products.mjs) or deactivated since, leaving
+       * a 301 to a 404 — worse than letting the old variant URL 404 outright.
+       * 22 rules were in that state on 3 Dec 2026.
+       */
+      const base = to.replace(/^\/products\//, '').replace(/\/+$/, '');
+      if (live && to.startsWith('/products/') && !live.has(base)) {
+        dropped.push(`${from} -> ${to}`);
+        return [];
+      }
+
       return [`${from.replace(/\/$/, '')} ${to} 301`, `${from.replace(/\/$/, '')}/ ${to} 301`];
     });
+
+  if (dropped.length) {
+    console.warn(`gen-redirects: dropped ${dropped.length} variant rule(s) whose base product is not in the catalogue:`);
+    for (const d of dropped.slice(0, 10)) console.warn(`  ${d}`);
+  }
+
+  return lines;
 }
 
 /**
