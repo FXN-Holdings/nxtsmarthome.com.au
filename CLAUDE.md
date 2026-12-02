@@ -52,7 +52,7 @@ These apply to every output — articles, product files, meta descriptions, UI c
 8. **Every article must feature real products from the catalogue.** Any new or
    rewritten article carries at least two `::product:<slug>::` markers, drawn
    from products that actually appear under `/products/` — the catalogue in
-   `public/data/products.json`, or a curated file in `content/products/`. Each
+   `data/snapshot/products.json` (generated from AtroPIM, never hand-edited), or a curated file in `content/products/`. Each
    renders a `ProductBox` inline: photograph, name, what it suits, and buy
    buttons.
 
