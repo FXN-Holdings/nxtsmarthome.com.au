@@ -1,0 +1,8 @@
+name = "nxtsmarthome-com-au"
+pages_build_output_dir = "out"
+compatibility_date = "2024-09-23"
+
+[[d1_databases]]
+binding = "PRICE_HISTORY_DB"
+database_name = "price-history-nxtsmarthome"
+database_id = "2f472915-fadc-4ec6-9e38-5d3fb6228093"

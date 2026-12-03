@@ -1,51 +1,51 @@
-import type { TopProductRetailer } from '@/lib/products';
+'use client'
+
+import { useEffect, useState } from 'react'
 
 interface Props {
-  productName: string;
-  retailers: TopProductRetailer[];
+  productName: string
+  productSlug: string
 }
 
-const DAYS = 30;
-const DAY_MS = 86_400_000;
-const aud = (n: number) => `$${n.toLocaleString('en-AU', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-const sydneyDay = (d: Date) => d.toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' });
+type Point = { d: string; p: number }
+
+const DAYS = 30
+const aud = (n: number) => `$${n.toLocaleString('en-AU', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
 const dayLabel = (iso: string) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', timeZone: 'UTC' })
 
-/**
- * Lowest recorded price across retailers for each of the last 30 days. A retailer's price carries
- * forward until its next check, and a day is plotted only once at least one price is on record.
- */
-function lowestSeries(retailers: TopProductRetailer[]) {
-  const today = new Date(`${sydneyDay(new Date())}T00:00:00Z`).getTime();
-  const histories = retailers.map((r) => (r.history ?? []).filter((x) => x && typeof x.p === 'number'));
-  const series: { d: string; p: number }[] = [];
-  for (let i = DAYS - 1; i >= 0; i--) {
-    const d = new Date(today - i * DAY_MS).toISOString().slice(0, 10);
-    const prices = histories
-      .map((h) => [...h].reverse().find((x) => x.d <= d)?.p)
-      .filter((p): p is number => typeof p === 'number');
-    if (prices.length) series.push({ d, p: Math.min(...prices) });
-  }
-  return series;
-}
+export default function PriceHistory({ productName, productSlug }: Props) {
+  const [series, setSeries] = useState<Point[] | null>(null)
 
-export default function PriceHistory({ productName, retailers }: Props) {
-  const series = lowestSeries(retailers);
-  const hasChart = series.length >= 2;
-  const first = series[0];
-  const last = series[series.length - 1];
+  useEffect(() => {
+    fetch(`/api/price-history?slug=${encodeURIComponent(productSlug)}&days=${DAYS}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => setSeries(Array.isArray(data.series) ? data.series : []))
+      .catch(() => setSeries([]))
+  }, [productSlug])
 
-  const W = 640, H = 200, PX = 12, PT = 16, PB = 22;
-  const prices = series.map((s) => s.p);
-  const lo = Math.min(...prices), hi = Math.max(...prices);
-  const pad = hi === lo ? Math.max(hi * 0.05, 1) : (hi - lo) * 0.15;
-  const yMin = lo - pad, yMax = hi + pad;
-  const x = (i: number) => PX + (i * (W - PX * 2)) / (series.length - 1);
-  const y = (p: number) => PT + ((yMax - p) * (H - PT - PB)) / (yMax - yMin);
-  const line = series.map((s, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(s.p).toFixed(1)}`).join(' ');
-  const area = `${line} L${x(series.length - 1).toFixed(1)} ${H - PB} L${x(0).toFixed(1)} ${H - PB} Z`;
-  const change = hasChart ? last.p - first.p : 0;
+  // Not yet loaded — show nothing (avoids layout shift; chart section is below the fold)
+  if (series === null) return null
+
+  const hasChart = series.length >= 2
+  const first = series[0]
+  const last = series[series.length - 1]
+
+  const W = 640, H = 200, PX = 12, PT = 16, PB = 22
+  const prices = series.map((s) => s.p)
+  const lo = hasChart ? Math.min(...prices) : 0
+  const hi = hasChart ? Math.max(...prices) : 0
+  const pad = hi === lo ? Math.max(hi * 0.05, 1) : (hi - lo) * 0.15
+  const yMin = lo - pad, yMax = hi + pad
+  const x = (i: number) => PX + (i * (W - PX * 2)) / (series.length - 1)
+  const y = (p: number) => PT + ((yMax - p) * (H - PT - PB)) / (yMax - yMin)
+  const line = hasChart
+    ? series.map((s, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(s.p).toFixed(1)}`).join(' ')
+    : ''
+  const area = hasChart
+    ? `${line} L${x(series.length - 1).toFixed(1)} ${H - PB} L${x(0).toFixed(1)} ${H - PB} Z`
+    : ''
+  const change = hasChart ? last.p - first.p : 0
 
   return (
     <section
@@ -101,5 +101,5 @@ export default function PriceHistory({ productName, retailers }: Props) {
         </p>
       )}
     </section>
-  );
+  )
 }

@@ -42,6 +42,8 @@ export interface TopProductRetailer {
   /** Stock state recorded by the last price check (sourceData), when the check reported one. */
   availability?: 'in_stock' | 'out_of_stock' | 'backordered';
   checkedAt?: string;
+  /** Offer ID from offers.json — used to query D1 price history. */
+  offerId?: number;
 }
 
 /**

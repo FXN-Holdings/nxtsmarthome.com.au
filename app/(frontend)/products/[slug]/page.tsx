@@ -469,7 +469,7 @@ export default async function ProductDetailPage({
         </div>
 
         {/* Price history: lowest recorded price per day, above the retailer table */}
-        {retailers.length ? <PriceHistory productName={brandedName(product)} retailers={retailers} /> : null}
+        {retailers.length ? <PriceHistory productName={brandedName(product)} productSlug={product.slug} /> : null}
 
         {/* Retailer Price Comparison Table */}
         <RetailerPriceTable
