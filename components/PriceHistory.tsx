@@ -18,7 +18,7 @@ export default function PriceHistory({ productName, productSlug }: Props) {
   const [series, setSeries] = useState<Point[] | null>(null)
 
   useEffect(() => {
-    fetch(`/api/price-history?slug=${encodeURIComponent(productSlug)}&days=${DAYS}`)
+    fetch(`/api/price-history/?slug=${encodeURIComponent(productSlug)}&days=${DAYS}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((data) => setSeries(Array.isArray(data.series) ? data.series : []))
       .catch(() => setSeries([]))

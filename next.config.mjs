@@ -1,24 +1,29 @@
-/** Static export for Cloudflare Pages (`next build` → out/).
- *  Redirects: scripts/gen-redirects.mjs → public/_redirects (run in prebuild).
- *  Headers: public/_headers (written by the same script).
- *  Contact/comment forms: functions/api/contact.js + comment.js (Cloudflare Pages Functions). */
+/**
+ * Node server (next start behind nginx on this host; see README). Moved back from Cloudflare Pages + R2 on 9 Dec 2026.
+ * public/_redirects and public/_headers (written by scripts/gen-redirects.mjs in prebuild) are read here and applied by Next.
+ * Rules that point at the old R2 media host are dropped: the images are served from public/ now.
+ */
+import { headerRules, redirectRules } from './scripts/lib/pages-compat.mjs';
+
+const root = process.cwd();
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
-  /*
-   * Every canonical, sitemap entry and redirect target on this site is written
-   * with a trailing slash, so the export has to serve that form. Dropped by
-   * mistake in the move to the Pages static export (7d52a38), which left every
-   * page's canonical pointing at a 308 to the slash-less URL and 519 sitemap
-   * entries redirecting — restored 3 Dec 2026.
-   */
-  trailingSlash: true,
+  // Verification builds set NEXT_DIST_DIR so they never overwrite the default .next.
   distDir: process.env.NEXT_DIST_DIR || (process.env.NODE_ENV === 'development' ? '.next-dev' : '.next'),
   reactStrictMode: true,
+  // No "x-powered-by: Next.js" header (audit L2): it only advertises the stack.
   poweredByHeader: false,
-  // lib/image.ts reads this: images are served as files from public/ or R2, there is no image optimiser.
+  trailingSlash: true,
+  // lib/image.ts reads this: images are served as files from public/, there is no image optimiser.
   env: { NEXT_PUBLIC_IMAGES_UNOPTIMISED: '1' },
   images: { unoptimized: true },
+  async redirects() {
+    return redirectRules(root, { dropIfDestinationContains: ['media.nxtsmarthome.com.au'] });
+  },
+  async headers() {
+    return headerRules(root);
+  },
 };
 
 export default nextConfig;

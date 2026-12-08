@@ -2,7 +2,7 @@
   "name": "nxtsmarthome-com-au-static",
   "version": "1.0.0",
   "private": true,
-  "description": "NXT Smart Home AU — static export for Cloudflare Pages (articles in Git, images in R2)",
+  "description": "NXT Smart Home AU — Next.js server behind nginx (articles in Git, images in public/)",
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3022",
     "prebuild": "tsx scripts/build-search-index.mjs && node scripts/gen-redirects.mjs && tsx scripts/fetch-nav.mjs && tsx scripts/fetch-authors.mjs",
@@ -13,12 +13,9 @@
     "indexnow": "node scripts/submit-indexnow.mjs",
     "new:article": "node scripts/new-article.mjs",
     "typecheck": "tsc --noEmit",
-    "start": "next start -H 127.0.0.1 -p 3013",
-    "build:cloudflare": "npm run build && node scripts/r2-media.mjs rewrite && node scripts/verify-static-export.mjs",
-    "media:upload": "node scripts/r2-media.mjs upload",
+    "start": "next start -H 127.0.0.1 -p 3014",
     "media:pull": "node scripts/r2-media.mjs pull",
-    "media:webp": "node scripts/webp-media.mjs",
-    "preview": "wrangler pages dev out"
+    "media:webp": "node scripts/webp-media.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.0",
@@ -37,6 +34,7 @@
     "lodash": "^4.18.1",
     "lottie-react": "^3.1.2",
     "next": "16.3.6",
+    "nodemailer": "^10.6.4",
     "react": "19.2.6",
     "react-aria": "^3.52.1",
     "react-dom": "19.2.6",
@@ -53,21 +51,20 @@
     "sanitize-html": "^2.18.1",
     "sharp": "0.35.4",
     "tsx": "^4.20.0",
-    "unified": "^11.0.5",
-    "worker-mailer": "^1.2.1"
+    "unified": "^11.0.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.16",
     "@types/lodash": "^4.17.25",
     "@types/node": "^22.10.0",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "@types/sanitize-html": "^2.16.2",
     "postcss": "^8.5.1",
     "tailwindcss": "^4.3.3",
-    "typescript": "^5.7.3",
-    "wrangler": "4.149.0"
+    "typescript": "^5.7.3"
   },
   "type": "module",
   "allowScripts": {

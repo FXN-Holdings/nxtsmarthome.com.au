@@ -26,7 +26,7 @@ import { useEffect, useRef, useState } from 'react';
  * topic values sent to the handler are unchanged.
  */
 
-const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || '/api/contact';
+const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || '/api/contact/';
 
 type State = 'idle' | 'sending' | 'sent' | 'error';
 

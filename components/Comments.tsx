@@ -5,9 +5,8 @@ import { useEffect, useState } from 'react';
 /**
  * Comments section.
  *
- * There is no server here — the site is a static export — so the form posts to
- * NEXT_PUBLIC_COMMENTS_ACTION, defaulting to /api/comment, which nginx proxies
- * to a small handler on this host.
+ * The form posts to NEXT_PUBLIC_COMMENTS_ACTION, defaulting to /api/comment/
+ * (app/api/comment/route.ts).
  *
  * A submitted comment is emailed for moderation, not published. On a static
  * site a comment can only become visible once it is added to the article and
@@ -18,7 +17,7 @@ import { useEffect, useState } from 'react';
  * are none — no placeholder author, no sample text, and no count that is not true.
  */
 
-const ACTION = process.env.NEXT_PUBLIC_COMMENTS_ACTION ?? '/api/comment';
+const ACTION = process.env.NEXT_PUBLIC_COMMENTS_ACTION ?? '/api/comment/';
 const REMEMBER_KEY = 'comment-author';
 
 export interface Comment {
