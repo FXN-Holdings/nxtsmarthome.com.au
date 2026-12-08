@@ -39,7 +39,8 @@ import { responsiveImg } from '@/lib/image'
 import { withGallery } from '@/lib/article-gallery'
 
 // Articles are built from content/articles/ at build time (static export).
-export const revalidate = 300;
+export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const articles = await getAllArticles();

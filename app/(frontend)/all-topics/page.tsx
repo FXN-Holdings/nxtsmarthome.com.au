@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   alternates: pageAlternates('/all-topics/'),
 };
 
-// Topic counts and the per-topic rows refresh with the articles (ISR).
-export const revalidate = 300;
+// Topic counts and the per-topic rows are fixed at build time, like the articles.
+export const revalidate = false;
 
 export default async function CategoriesIndex() {
   const articles = await getAllArticles();

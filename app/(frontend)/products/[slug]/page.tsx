@@ -30,9 +30,9 @@ function brandedName(product: { brand?: string | null; name: string }): string {
   return product.name.toLowerCase().startsWith(brand.toLowerCase()) ? product.name : `${brand} ${product.name}`;
 }
 
-// Re-render every 5 minutes like articles, so prices refresh and the page is
-// not sent with a year-long s-maxage (audit: Cache-Control on product pages).
-export const revalidate = 300;
+// Fixed at build time: re-rendering would publish data/snapshot changes the price guard has held back for review.
+export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const products = (await getAllTopProducts());

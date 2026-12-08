@@ -14,7 +14,8 @@ import { metaDescription, pageAlternates, pageTitle } from '@/lib/seo';
 import { responsiveImg } from '@/lib/image'
 
 // The picks and guides come from the articles (content/articles/), read at build time.
-export const revalidate = 300;
+export const revalidate = false;
+export const dynamicParams = false;
 
 const PICKS = 4;
 const GUIDES = 5;

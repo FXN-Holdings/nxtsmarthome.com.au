@@ -3,12 +3,7 @@ import { Suspense } from 'react';
 import SearchClient from '@/components/SearchClient';
 import { pageAlternates, pageTitle } from '@/lib/seo';
 
-/*
- * ISR rather than fully static: a static page is sent with
- * s-maxage=31536000, so a CDN that honours it would hold this shell for a
- * year (audit M6). 300s + stale-while-revalidate, like the articles.
- */
-export const revalidate = 300;
+export const revalidate = false;
 
 export const metadata: Metadata = {
   title: pageTitle('Search'),

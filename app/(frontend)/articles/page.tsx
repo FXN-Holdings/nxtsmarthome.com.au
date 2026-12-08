@@ -4,7 +4,7 @@ import { getAllArticles } from '@/lib/content';
 import { pageAlternates, pageTitle } from '@/lib/seo';
 
 /* Built from content/articles/ at build time, like /articles/page/N/. */
-export const revalidate = 300;
+export const revalidate = false;
 
 export const metadata: Metadata = {
   title: pageTitle('All Smart Home Guides for Australian Homes'),

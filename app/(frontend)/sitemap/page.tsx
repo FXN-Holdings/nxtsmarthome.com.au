@@ -68,9 +68,8 @@ function Section({
 const linkClass =
   'text-sm text-slate-600 underline-offset-2 hover:text-brand-700 hover:underline dark:text-slate-300 dark:hover:text-brand-400';
 
-// Refreshes with the article data (ISR, 5 minutes); without it this page was
-// frozen at the last deploy, like /articles/ was.
-export const revalidate = 300;
+// Fixed at build time, like the articles.
+export const revalidate = false;
 
 export default async function SitemapPage() {
   const articles = await getAllArticles();

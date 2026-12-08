@@ -6,7 +6,8 @@ import { getAllArticles, getArticlesByCategory } from '@/lib/content';
 import { categories, getCategory, isGuideCategory } from '@/lib/site';
 
 // Listings are built from content/articles/ at build time, like the article pages.
-export const revalidate = 300;
+export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return categories.map((category) => ({ slug: category.slug }));

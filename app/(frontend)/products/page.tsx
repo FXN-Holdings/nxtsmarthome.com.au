@@ -115,7 +115,7 @@ const FAQ: { q: string; a: string; link: { href: string; label: string } }[] = [
 ];
 
 // The picks come from the articles (content/articles/), read at build time.
-export const revalidate = 300;
+export const revalidate = false;
 
 
 /** 3D icons in public/images/category-3d/, per category and per buying check. */

@@ -12,7 +12,7 @@ import { AFFILIATE_ENABLED } from '@/lib/affiliate'
 import { ADS_ENABLED } from '@/lib/ads'
 import { metaDescription, pageAlternates, pageTitle, titleText, WEBSITE_ID } from '@/lib/seo'
 
-export const revalidate = 300
+export const revalidate = false;
 
 const HOME_TITLE = 'Smart Home Guides for Australian Homes'
 const HOME_DESCRIPTION =

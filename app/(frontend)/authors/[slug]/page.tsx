@@ -10,7 +10,8 @@ import { authorEntityId, breadcrumbJsonLd, metaDescription, pageAlternates, page
 import { site } from '@/lib/site';
 
 // Listings are built from content/articles/ at build time, like the article pages.
-export const revalidate = 300;
+export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return getAllAuthors().map((a) => ({ slug: a.slug }));
