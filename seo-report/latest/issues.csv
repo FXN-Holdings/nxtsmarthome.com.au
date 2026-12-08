@@ -1,3 +1,4 @@
 url,severity,area,issue,detail
 "https://nxtsmarthome.com.au/categories/smart-door-locks/",notice,Technical,"Page is noindex",""
-"https://nxtsmarthome.com.au/products/kogan-smarterhome-zigbee-temperature-and-humidity-sensor/",warning,Technical,"Server response slower than 1 second","1001 ms"
+"https://nxtsmarthome.com.au/products/ring-spotlight-cam-pro-battery/",warning,Technical,"Server response slower than 1 second","1018 ms"
+"https://nxtsmarthome.com.au/products/ring-video-doorbell-pro-2/",warning,Technical,"Server response slower than 1 second","1106 ms"
