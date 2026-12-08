@@ -83,26 +83,23 @@ These apply to every output — articles, product files, meta descriptions, UI c
   Payload CMS. Front matter holds every CMS field (`title`, `slug`, `excerpt`, `postType`,
   `publishDate`, `categories: [{slug, name}]`, `author: {slug}`, `coverImage: {url, ...}`,
   `faq`, `seoTitle`, `seoDescription`, `showFrom` ...); the Markdown body is the article.
-  Copy an existing file to start a new one. Images are `/media/uploads/<file>` (see CLOUDFLARE.md).
+  Copy an existing file to start a new one. Images are `/media/uploads/<file>` in `public/`.
   `lib/content.ts` maps these to the site's article shape. Git is the editorial source now;
   there is no CMS or admin.
 - `data/snapshot/*.json` — products, offers, merchants, categories, authors, navigation, pages
   and site settings, exported from the CMS. Edit the JSON (or re-export) to change them.
 
 <!-- ops-notes 2026-12-02 -->
-## Hosting, backups and docs (updated 2 Dec 2026)
-- What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Local folder: `/kspellman/sites/cloudflare-pages/nxtsmarthome.com.au`.
-- Hosting: Cloudflare Pages project `nxtsmarthome-com-au`; Git repo `FXN-Studio/cloudflare-nxtsmarthome.com.au`. See `CLOUDFLARE.md` for full go-live notes (domain, R2, Pages setup).
-- Hosting: static export on Cloudflare Pages (`output: 'export'`), Git-connected, builds every push to `main` via `npm run build:cloudflare`. A failed build check keeps the previous deployment live.
-- Build / run: `npm run build:cloudflare` (Node 24, `.nvmrc`). Dev: `npm run dev` on port 127.0.0.1:3022. Local build: `./deploy.sh` (or `./deploy.sh --preview` to serve from `out/` via wrangler).
-- Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in R2 bucket `nxtsmarthome-com-au-media` (served from `https://media.nxtsmarthome.com.au`). `data/r2-media.json` is the manifest.
+## Hosting, backups and docs (updated 9 Dec 2026)
+- What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Folder: `/opt/sites/nxtsmarthome.com.au`.
+- Hosting: Next.js server on this host, `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx. Git repo `FXN-Holdings/cloudflare-nxtsmarthome.com.au`, branch `main`.
+- Deploy: `./deploy.sh` (a push alone publishes nothing). Dev: `npm run dev` on 127.0.0.1:3022. Details in `README.md`.
+- Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in `public/` (git-ignored).
 - No CMS: nothing reads Strapi or Payload. Edit the files above directly. Old sync scripts: `scripts/retired-strapi/`.
-- Contact/comment forms: `functions/api/contact.js` + `functions/api/comment.js` (Cloudflare Pages Functions). Need SMTP secrets set in Pages → Settings → Environment Variables.
+- Contact/comment forms: `app/api/contact`, `app/api/comment`, `lib/mail-form.ts` (SMTP settings in `.env.local`; delivery status in `README.md`).
 - HSTS: `Strict-Transport-Security: max-age=31536000` set in `scripts/gen-redirects.mjs` (approved 31 Oct 2026).
 - Keep automatic AI article posting off; never start article generation without explicit go-ahead.
 - Web design default: content max width 1366px (`max-width:1366px; margin-inline:auto`, org policy). This project's `DESIGN.md` / `CLAUDE.md` overrides it where they say otherwise.
-
-> **Migrated to Cloudflare Pages static export 2 Dec 2026.** Server-era deploy.sh (systemctl, port 3013) replaced. The Node.js server version is archived at `/kspellman/sites/nxtsmarthome.com.au`. This folder is the production copy.
 
 ## Docs and tasks (standing rule)
 - Keep `README.md` up to date whenever a meaningful change is made (new feature, changed deploy/hosting, new/removed script, new dependency, changed data flow). Skip tiny edits (typos, copy tweaks, small fixes).

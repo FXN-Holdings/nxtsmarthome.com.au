@@ -1,5 +1,7 @@
 # Cloudflare static deployment
 
+> **Historical.** Since 9 Dec 2026 the site runs on a local Node server; see `README.md`. Do not follow the steps below.
+
 nxtsmarthome.com.au is a static export on Cloudflare Pages, converted on 28 Oct 2026 from the self-hosted Payload CMS +
 PostgreSQL + `next start` app. Same pattern as nxtsmart.homes. No server, database or CMS answers page requests.
 
