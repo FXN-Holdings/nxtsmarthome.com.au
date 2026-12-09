@@ -2,11 +2,12 @@
  * Affiliate link layer.
  *
  * Every outbound merchant link on the site goes through `affiliateUrl()`.
- * Affiliation is done in the browser by Sovrn Commerce (VigLink): its script
- * (components/VigLink.tsx, inlined as Sovrn gives it; components/VigLink.tsx) rewrites
- * supported merchant links when clicked, so links are rendered here unchanged.
- * Sovrn covers every retailer, Amazon and eBay included. AFFILIATE_ENABLED is
- * true while it is configured, so commission notices appear only while it is on.
+ * Amazon and eBay links are tagged here, server-side, with our own program
+ * IDs (no third-party redirect). Every other retailer is left unchanged and
+ * affiliated in the browser by Sovrn Commerce (VigLink): its script
+ * (components/VigLink.tsx, inlined as Sovrn gives it) rewrites supported
+ * merchant links when clicked. AFFILIATE_ENABLED is true while any of the
+ * three is configured, so commission notices appear only while one is on.
  */
 
 export type Network = 'direct';
@@ -17,6 +18,31 @@ export type Network = 'direct';
  * that to an empty value switches VigLink off at the next build.
  */
 export const VIGLINK_KEY = (process.env.NEXT_PUBLIC_VIGLINK_KEY ?? '20be2ac7ea01bfc9ab29775bb26552ee').trim();
+
+/**
+ * Amazon Associates tracking ID (Associates Central AU -> Account -> your tag).
+ * Public — it travels in plain sight on every outbound Amazon link — so a
+ * default lives here; NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG overrides it, and
+ * setting that to an empty value stops tagging Amazon links.
+ */
+export const AMAZON_ASSOCIATE_TAG = (process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG ?? 'nxtsmart-22').trim();
+
+/**
+ * eBay Partner Network campaign ID (Partner Portal -> campaigns). Public, same
+ * reasoning as the Amazon tag. NEXT_PUBLIC_EBAY_CAMPAIGN_ID overrides it; empty
+ * stops tagging eBay links.
+ */
+export const EBAY_CAMPAIGN_ID = (process.env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID ?? '5339057923').trim();
+/**
+ * EPN rotation ID for the AU marketplace (ebay.com.au). Fixed per marketplace,
+ * not per publisher — developer.ebay.com/api-docs/buy/static/ref-epn-link.html.
+ */
+const EBAY_AU_ROTATION_ID = '705-53470-19255-0';
+/** EPN's documented default tool ID for a generic (non-API, non-app) link. */
+const EBAY_TOOL_ID = '10001';
+
+const AMAZON_HOST = /(^|\.)amazon\.[a-z.]+$/i;
+const EBAY_HOST = /(^|\.)ebay\.[a-z.]+$/i;
 
 export interface AffiliateOptions {
   /** Kept for compatibility with existing components. Links are no longer wrapped here. */
@@ -31,11 +57,33 @@ export function detectNetwork(rawUrl: string): Network {
 }
 
 /**
- * Links are rendered unchanged; VigLink affiliates supported retailer hosts in
- * the browser on click.
+ * Amazon and eBay URLs get our tracking params appended (overwriting any of
+ * the same param names already on the URL, e.g. from a Shopping feed). Every
+ * other retailer comes back unchanged — VigLink affiliates those in the
+ * browser. An unparsable URL, a non-http(s) URL, or a missing tag/campaign ID
+ * is also returned unchanged.
  */
 export function affiliateUrl(rawUrl: string, options: AffiliateOptions = {}): string {
   void options;
+  let u: URL;
+  try {
+    u = new URL(rawUrl);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return rawUrl;
+  } catch {
+    return rawUrl;
+  }
+  if (AMAZON_HOST.test(u.hostname) && AMAZON_ASSOCIATE_TAG) {
+    u.searchParams.set('tag', AMAZON_ASSOCIATE_TAG);
+    return u.toString();
+  }
+  if (EBAY_HOST.test(u.hostname) && EBAY_CAMPAIGN_ID) {
+    u.searchParams.set('mkevt', '1');
+    u.searchParams.set('mkcid', '1');
+    u.searchParams.set('mkrid', EBAY_AU_ROTATION_ID);
+    u.searchParams.set('campid', EBAY_CAMPAIGN_ID);
+    u.searchParams.set('toolid', EBAY_TOOL_ID);
+    return u.toString();
+  }
   return rawUrl;
 }
 
@@ -53,8 +101,9 @@ const RETAILER_HOST =
 /**
  * Affiliate handling for every link in an HTML fragment: article bodies,
  * product descriptions, research notes and CMS pages carry hand-written links
- * that never pass through AffiliateLink. Links to the retailers Sovrn
- * affiliates get the buy-button target/rel. Every other link is left as it is.
+ * that never pass through AffiliateLink. Amazon/eBay links are tagged by
+ * affiliateUrl(); those and links to the retailers Sovrn affiliates get the
+ * buy-button target/rel. Every other link is left as it is.
  */
 export function affiliateHtmlLinks(html: string): string {
   if (!AFFILIATE_ENABLED || !html) return html;
@@ -88,6 +137,8 @@ export const hasSponsoredLink = (html: string): boolean => /\srel="sponsored\b/i
  */
 export function configuredNetworks(): string[] {
   const live: string[] = [];
+  if (AMAZON_ASSOCIATE_TAG) live.push('Amazon Associates (Amazon Australia)');
+  if (EBAY_CAMPAIGN_ID) live.push('eBay Partner Network');
   if (VIGLINK_KEY) live.push('Sovrn Commerce (VigLink)');
   return live;
 }
@@ -99,7 +150,7 @@ export function configuredNetworks(): string[] {
  * the cookie banner (a client component) reads these.
  */
 /** Any affiliate tracking at all. Off: every "we may earn a commission" notice is hidden. */
-export const AFFILIATE_ENABLED = Boolean(VIGLINK_KEY);
+export const AFFILIATE_ENABLED = Boolean(VIGLINK_KEY || AMAZON_ASSOCIATE_TAG || EBAY_CAMPAIGN_ID);
 
 /** Attributes every outbound commercial link must carry. */
 export const affiliateLinkAttrs = {
