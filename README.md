@@ -28,7 +28,7 @@ longer has a price script or a price file of its own: `public/data/products.json
 - **Daily run:** cronmanager runs `/opt/projects/cronmanager-dashboard/scripts/prices-nxtsmarthome.sh` at 05:00. It calls
   `/opt/projects/pim.fxnstudio.com/sync/bin/prices-nxtsmarthome.sh` (backup, DataForSEO Google Shopping Sellers check into AtroPIM,
   export to `data/snapshot`), stops if any offer moved more than 50% or vanished, otherwise commits
-  `data/snapshot`, runs `./deploy.sh` and pushes. About $0.25 a run. On 9 Dec 2026 this job was not yet registered in cronmanager.
+  `data/snapshot`, runs `./deploy.sh` and pushes. About $0.25 a run. Cronmanager job #86.
   `PLAN=1` on either script shows the cost and spends nothing. DataForSEO credentials are in the PIM repo's `.env.dataforseo`
   (and `.env.local` here, git-ignored); they are never written to files in git.
 - **Price history** (`history` on each offer) is the full AtroPIM series, backfilled on 3 Dec 2026 (14,588 rows, 19 Jul to 3 Dec 2026).
