@@ -1,209 +1,118 @@
 ---
 id: 3
-legacyId: gpimevin494vdqnaui4ayzv5
-title: Buying Smart Home Devices That Will Still Work in Five Years
-slug: future-proof-smart-home-devices-australia
-excerpt: >-
-  Most smart devices fail because a company switches something off, not because
-  the hardware breaks. How to buy gear in Australia that outlasts the seller.
-keyTakeaways: >-
-  Smart home devices rarely die of hardware failure — they die when a
-  manufacturer retires a cloud service or stops issuing updates. Favour devices
-  that keep working when the internet drops, that speak an open standard such as
-  Zigbee, Z-Wave, Thread or Matter, and that come from a brand with a published
-  support commitment. Anything that needs a subscription to perform its basic
-  function is rented, not owned.
-coverImage:
-  id: 973
-  alt: Buying Smart Home Devices That Will Still Work in Five Years
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.947Z'
-  createdAt: '2026-10-18T02:08:23.947Z'
-  url: >-
-    /media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.webp
-  filename: future-proof-smart-home-devices-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 23220
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/future-proof-smart-home-devices-australia.webp
-coverImageAlt: Buying Smart Home Devices That Will Still Work in Five Years
+legacyId: "gpimevin494vdqnaui4ayzv5"
+title: "How to Buy Smart Home Devices That Could Still Work in Five Years"
+slug: "future-proof-smart-home-devices-australia"
+excerpt: "A practical guide to choosing smart-home devices for lasting compatibility, support and long-term use."
+keyTakeaways: "A five-year purchase needs more than a compatible app: check what works without the internet, which features depend on a subscription, and the manufacturer’s written support dates. Matter can help accessories work across supported ecosystems, but it is not a promise that a product will remain supported for a particular period. Before paying, compare the exact product’s terms with the functions you need it to retain."
+coverImage: {"id":973,"alt":"Buying Smart Home Devices That Will Still Work in Five Years","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.947Z","createdAt":"2026-10-18T02:08:23.947Z","url":"/media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.webp","filename":"future-proof-smart-home-devices-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":23220,"width":1024,"height":576}
+coverImageUrl: "https://nxtsmarthome.com.au/covers/future-proof-smart-home-devices-australia.webp"
+coverImageAlt: "Buying Smart Home Devices That Will Still Work in Five Years"
 gallery: []
-postType: buying-guide
-publishDate: '2026-08-04T00:00:00.000Z'
-dateModified: '2026-09-24T08:36:33.537Z'
-publishedAt: '2026-10-06T22:52:20.500Z'
+postType: "buying-guide"
+publishDate: "2026-08-04T00:00:00.000Z"
+dateModified: "2026-12-09T23:29:54.979Z"
+publishedAt: "2026-10-06T22:52:20.500Z"
 featured: false
-tags:
-  - Buying advice
-  - Matter
-  - Longevity
-  - Australia
-  - Local control
-readingTimeMinutes: 5
-seoTitle: Buying Smart Home Devices That Will Still Work in Five Years
-seoDescription: >-
-  Most smart devices fail because a company switches something off, not because
-  the hardware breaks. How to buy gear in Australia that outlasts the seller.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/buying-guides/future-proof-smart-home-devices-australia/
-source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17931
-    question: How long do smart home devices actually last?
-    answer: >-
-      The hardware often lasts a decade. The service behind it frequently does
-      not. Cloud-dependent devices stop working when the manufacturer retires
-      the service, which has happened repeatedly across the industry with no
-      obligation to warn buyers in advance. Support windows matter more than
-      build quality.
-  - id: 6ad252daa25e2c0240e17932
-    question: Does Matter make a device future-proof?
-    answer: >-
-      It helps but does not guarantee it. Matter means a device can be
-      controlled by more than one ecosystem, so it survives you switching from
-      one platform to another. It does not stop a manufacturer retiring the
-      companion app, ending firmware updates, or removing features you relied
-      on.
-  - id: 6ad252daa25e2c0240e17933
-    question: Is local control better than cloud control?
-    answer: >-
-      For longevity, yes. A device that runs locally keeps working when the
-      internet drops, when the manufacturer's servers go down, and after the
-      company stops supporting it. Cloud control adds convenience and remote
-      access, but it makes the device dependent on a business decision you have
-      no influence over.
-  - id: 6ad252daa25e2c0240e17934
-    question: Should I avoid devices that need a subscription?
-    answer: >-
-      Not always, but understand what you are buying. A subscription for
-      optional extras such as cloud video storage is reasonable. A subscription
-      required for the device to perform its basic function means you are
-      renting it, and the monthly cost over five years often exceeds the
-      purchase price.
-categories:
-  - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
-    name: Buying Guides
-    slug: buying-guides
-    order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
-    _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.957Z'
-createdAt: '2026-08-13T00:43:43.365Z'
-_status: published
+tags: ["Buying advice","Matter","Longevity","Australia","Local control"]
+readingTimeMinutes: 8
+seoTitle: "Buy Smart Home Devices for Five-Year Use"
+seoDescription: "Learn how support dates, Matter, subscriptions, storage and Australian installation rules affect whether a smart-home device will suit your home for five years."
+sourceUrl: "https://nxtsmarthome.com.au/buying-guides/future-proof-smart-home-devices-australia/"
+source: "ai"
+faq: [{"question":"Which accessory types does Apple Home currently support for Matter?","answer":"Apple lists air conditioners, bridges, lights, locks, outlets, switches, thermostats, blinds and shades, and sensors for motion, ambient light, contact, temperature and humidity ([Apple’s Matter accessory guidance](https://support.apple.com/en-us/102135)). Check the current compatibility details for the specific accessory and platform before buying."},{"question":"Does a security-update period mean all features will keep working?","answer":"No. Google’s Nest commitment describes automatic security updates for critical issues that can be resolved remotely ([Google’s Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en)). Arlo separately says firmware updates, bug fixes and feature additions stop after EOS, while many devices retain core functions ([Arlo’s end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services)). Check security updates, software features and cloud services as separate items."},{"question":"What should I compare for a five-year ownership period?","answer":"Compare the exact product’s remaining support period, the functions that need a cloud service, and any subscription or hub requirement. For cameras, distinguish live viewing from recorded-video access. For wired devices, verify the product’s electrical and installation requirements before purchase."}]
+categories: [{"id":1,"legacyId":"fznrs0xa43imqgijen01hgus","name":"Buying Guides","slug":"buying-guides","order":0,"updatedAt":"2026-10-16T16:37:46.195Z","createdAt":"2026-08-13T00:43:41.609Z","_status":"published"}]
+author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
+updatedAt: "2026-12-09T23:29:54.979Z"
+createdAt: "2026-08-13T00:43:43.365Z"
+_status: "published"
+seoKeywords: ""
 ---
-The smart plug you buy today will almost certainly still be electrically sound in 2031. Whether it still switches anything on is a different question entirely, and it has very little to do with the plug.
 
-Connected devices fail in a way ordinary appliances do not. A kettle stops working when the element goes. A smart device stops working when a company in another country decides a product line is no longer worth running servers for. That decision is made without you, is rarely announced far in advance, and turns working hardware into landfill.
+A five-year purchase needs more than a compatible app: check what works without the internet, which features depend on a subscription, and the manufacturer’s written support dates. Matter can help accessories work across supported ecosystems, but it is not a promise that a product will remain supported for a particular period. Before paying, compare the exact product’s terms with the functions you need it to retain.
 
-This is how to buy so that fewer of your devices end up in that position.
+## Quick decision
 
-## The failure mode that actually matters
+- **Want functions that may remain after cloud support ends?** Look for written details about local control, recording and notifications, then ask the manufacturer what continues to work when internet access is unavailable.
+- **Want to switch ecosystems later?** Matter can support interoperability between apps that support it, but check that the accessory type and any required hub are compatible with your chosen ecosystem.
+- **Considering a camera or doorbell?** Separate live viewing from recorded-video access, and review the subscription terms for both.
+- **Buying a wired device:** Check the electrical requirements and applicable installation guidance before purchase. Confirm the specific product’s Australian requirements and whether installation instructions call for a qualified professional.
 
-Ask what happens to this device if the manufacturer disappears tomorrow.
+## What still works if the internet or a server is unavailable?
 
-There are three broad answers, and the difference between them is the whole subject:
+Do not assume that local storage also means local control. Ask the manufacturer, in writing, which functions continue when the internet is disconnected and which remain available if the manufacturer’s service ends. Be specific: ask about switching, live viewing, notifications, recording, schedules and initial setup. Compare the answer with the functions you actually need.
 
-- **It keeps working.** Local control, no cloud dependency. You lose remote access and the app may stop updating, but the device continues doing its job on your own network.
-- **It works, but less.** Core function is local, extras are cloud. A camera that keeps recording to local storage but loses its phone notifications.
-- **It becomes an ornament.** Everything routes through the manufacturer's servers. When those go, the device does nothing at all.
+Arlo’s end-of-support information provides one example of functions that can remain available. Its guidance says that, for some EOS devices, registered owners can still livestream, receive motion notifications and store clips locally using a compatible SmartHub or Base Station ([Arlo’s end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services)). It also says that many devices retain core functions such as live streaming and recording after firmware updates, bug fixes and feature additions stop. These statements apply to the devices covered by Arlo’s information and do not constitute a general guarantee for every product.
 
-Nothing on the packaging tells you which of the three you are buying. You have to work it out from how the device connects.
+A local-storage specification is useful, but it does not answer every question about an internet or service outage. TP-Link lists support for up to 512GB of microSD storage on the Tapo C246D camera ([Tapo C246D product information](https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c246d/)). Ask whether recording to the card continues without internet access, whether local playback remains available and whether notifications require the manufacturer’s service. Obtain answers for the exact model rather than relying on general brand information.
 
-## What a long life actually looks like
+For another comparison, Ring says live video and answering doorbell notifications as they happen are available without a subscription, while reviewing recorded video requires one ([Ring’s subscription and installation FAQ](https://ring.com/support/articles/03vq7/doorbell-security-camera-faq?srsltid=AY6E961feYl2WJwR6G3IWYFbqejvqOGj5khtn6baoSnkpLnzuJFVTSUi)). Those statements describe subscription access, not what happens during an internet outage. Check that separate scenario before purchase.
 
-### Local control over cloud control
+A practical pre-purchase check is to request a written answer to two questions: “What can I still do if my home internet is down?” and “What can I still do if your cloud service ends?” Keep the manufacturer’s response with the product details for future reference. For more on devices that rely less on internet access, see [smart-home devices without internet](/hubs-and-platforms/smart-home-devices-without-internet).
 
-A device that does its work on your own network is not waiting on anyone. Zigbee, Z-Wave and Thread devices talk to a hub in your house rather than a server overseas. That is why they keep working during an outage — and why they keep working after a company loses interest.
+## Does Matter mean a device will keep working?
 
-Wi-Fi devices are not automatically cloud-dependent, but many are. If a device requires an account and an internet connection to complete setup, and cannot be controlled at all without one, that is your answer.
+Treat Matter as a compatibility feature, not a guarantee of long-term software support. Apple says Matter accessories previously paired with other apps can be added through apps that support Matter, describing interoperability across supported apps and smart-home ecosystems ([Apple’s Matter accessory guidance](https://support.apple.com/en-us/102135)). That can be useful if you may change platforms, but it does not provide a product’s security-update date or promise that its manufacturer will maintain a service for five years.
 
-### An open standard rather than a private one
+Check the exact accessory type and the setup it requires. Apple lists the Matter accessory types currently supported in its Home app in the FAQ below. Apple also says Thread-based accessories need a Thread-enabled home hub or a compatible third-party Thread border router. An iPhone running iOS 18 or later can add and control Matter accessories in Apple Home without a home hub, although this does not remove the stated Thread requirement for Thread-based accessories.
 
-Matter and Thread matter here, though not for the reason they are usually sold. The pitch is convenience — one device, any ecosystem. The longevity benefit is different: an open standard means the device is not orphaned when you leave a platform, and can often be adopted by other software later.
+::product:homey-pro-2023-smart-home-hub::
 
-Zigbee and Z-Wave have a longer track record still. Devices from a decade ago remain usable with current hubs, which is a stronger real-world guarantee than any promise about a newer standard.
+Before buying, check the manufacturer’s product page and your chosen platform’s compatibility information. Ask whether the Matter functions you want work in that platform and whether a feature still needs the manufacturer’s app, account or cloud service. The [Matter and Thread guide](/hubs-and-platforms/thread-vs-matter-difference) can help you compare the terms.
 
-### A brand that publishes a support commitment
+## What support commitment applies to this exact product?
 
-Some manufacturers state, in writing, how long a product will receive security updates. Most do not. That silence is itself information.
+Look for a support policy that identifies the product and gives a date or minimum period. Separate security updates from feature updates, bug fixes and cloud-service availability. These are distinct commitments.
 
-Before buying, search for the manufacturer's support or end-of-life policy for that product line — not the marketing page. A company that publishes a minimum support period can be held to it. A company that publishes nothing has committed to nothing. This is especially critical when [buying second-hand smart home gear](/buying-guides/second-hand-smart-home-devices-australia/), where support dates may already be drawing to a close.
+Google says Nest connected-home devices receive automatic security updates for at least five years from the date Google starts selling them on the US Google Store. It describes these updates as addressing critical issues known to Google Nest that can be resolved remotely ([Google’s Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en)). That wording is specific: it does not promise every type of software update or continued cloud features.
 
-### Community support as a backstop
+For Nest Wifi Pro, Google lists a release date of October 27, 2022, and a minimum security-update date of October 27, 2027. The listing says the device is currently receiving critical security updates. Check the date for the exact product you are considering; do not assume that another model has the same period or start date.
 
-Devices with active third-party support outlive their manufacturers routinely. If a device works with Home Assistant or has an established open-source integration, it has a life after the official app is retired. This is not a fringe consideration — it is often the difference between a device lasting three years and lasting ten.
+Arlo’s policy illustrates why an end-of-support date matters. It says hardware receives critical security updates for one year beyond its EOS date, while firmware updates, bug fixes and new features stop after EOS. Before buying an Arlo device, check whether the exact model is covered and what EOS date applies. A general brand policy may not show how much support remains for an older or second-hand unit.
 
-## The subscription question
+## Which features stop if a subscription ends?
 
-There is a reasonable version and an unreasonable one.
+Make a feature-by-feature list before comparing subscriptions. Include live access, recorded clips, cloud history, notifications and any detection features you intend to use. Check what remains after cancellation, not only what a paid plan adds.
 
-**Reasonable:** the device does its job without paying anything, and the subscription buys optional extras — longer cloud video history, richer automations, professional monitoring.
+Ring says its devices do not require a subscription for live video on doorbells and security cameras or for answering doorbell notifications as they happen. It says reviewing recorded video requires a subscription. If recorded footage matters to you, this difference can affect the device’s ongoing usefulness.
 
-**Unreasonable:** the device cannot perform its basic function without an active subscription. A camera that will not record at all, a lock that will not unlock remotely, a sensor that will not report.
+Arlo says cloud storage and additional features remain available for supported devices with an Arlo Secure Early Warning System Plan. It also says applicable devices retain free seven-day storage after entering EOS. Check whether the exact model and service are eligible; this statement is not a guarantee for every device.
 
-Work out the five-year cost before buying. A modest monthly fee frequently exceeds the hardware price well inside that window, and unlike the hardware, the fee can be increased at any time.
+TP-Link lists AI detection and notifications for people, pets, vehicles and baby cries without a subscription fee. Its Tapo Care cloud services include detection snapshots, encrypted protection, data backups and 30-day video clip history. Compare those free and paid functions with the camera’s local-storage options. Do not treat a no-fee feature as proof that every camera function works without an account or internet connection.
 
-## Australian specifics
+::product:tp-link-tapo-tp-link-smart-home-security-wi-fi-camera::
 
-Three things change the calculation here.
+For a five-year ownership plan, include recurring fees and any hub or service dependency in your comparison. The verified product details here do not include subscription prices, so check the current terms for the product you intend to buy. A [local-recording versus cloud-subscription guide](/security/local-recording-vs-cloud-subscriptions-security-cameras-australia) may help you decide which recording approach fits your needs.
 
-**Support ends earlier in smaller markets.** Australia is a small market for most manufacturers. A product line withdrawn globally goes quickly, and a product line withdrawn only from Australia goes quicker — sometimes while the same device is still sold elsewhere. Buying stock sold into the Australian market matters for warranty; it does not protect you from a global end-of-life decision.
+## How could Australian Consumer Law apply if cloud service ends?
 
-**Australian Consumer Law is a genuine backstop.** Consumer guarantees require goods to be of acceptable quality. The [ACCC explains](https://www.accc.gov.au/media-release/broken-but-out-of-warranty-your-consumer-guarantee-rights-may-still-apply) that they apply for a period that is reasonable given the nature of the product and the price paid. That period might be longer than any retailer's or manufacturer's warranty. A premium device that stops working after two years because a server was retired is at least arguable ground. It is worth knowing this exists before accepting a shrug.
+Google says its products come with guarantees that cannot be excluded under the Australian Consumer Law. For a major failure, Google says consumers are entitled to a replacement or refund and may claim compensation for reasonably foreseeable loss or damage. Its limited warranty separately covers hardware materials and workmanship under normal use for two years from the original purchase in Australia or New Zealand, and says the warranty applies to hardware components rather than software elements ([Google’s Australian warranty information](https://support.google.com/product-documentation/answer/9322027?hl=en-AU)).
 
-**Fittings and voltage will outlive the electronics.** Australian homes run 230 V nominal with AS/NZS 3112 plugs, and use both B22 bayonet and E27 screw fittings. Buying gear matched to those means a replacement in five years drops straight in, rather than requiring a rewire or an adaptor.
+These are Google’s stated terms. They do not establish how a claim involving another brand, discontinued cloud service or a particular device will be resolved. If cloud discontinuation makes a product unusable, keep the product description, support promises and service-closure notice, then consider the circumstances against the applicable consumer guarantees.
 
-## A quick test before you buy
+## What electrical and installation details should Australian buyers check?
 
-- Does it work with the internet disconnected? If not, what stops working?
-- Does it use Zigbee, Z-Wave, Thread or Matter, or a proprietary protocol?
-- Has the manufacturer published a support or end-of-life policy for this line?
-- Is there a third-party or open-source integration for it?
-- Can the device perform its main job without a subscription?
-- What is the total five-year cost, subscription included?
-- Is the device still sold and supported in Australia, not just overseas?
+For a wired product, check the exact model’s electrical requirements, the existing fitting or transformer and the installation instructions before purchase. Do not assume a product is suitable simply because it is sold online or uses a familiar connector. Confirm the specific device’s Australian plug, fitting, voltage and installation requirements before proceeding.
 
-## What this means in practice
+Ring says its doorbells can be connected in series with an 8–24V AC transformer, up to 40V maximum, at 50/60Hz ([Ring’s subscription and installation FAQ](https://ring.com/support/articles/03vq7/doorbell-security-camera-faq?srsltid=AY6E961feYl2WJwR6G3IWYFbqejvqOGj5khtn6baoSnkpLnzuJFVTSUi)). These are Ring’s stated requirements, so check the model’s own instructions and the installed transformer before work begins. Ring also advises buyers to check local laws and building codes and notes that a qualified electrician, permits or professional installation may be required in the buyer’s area. Confirm the local requirements and any professional or permit requirements before arranging installation.
 
-The pattern that ages best is unglamorous: an open-standard device, talking to a hub you own, with local control, from a brand that has said out loud how long it will support it.
+::product:ring-wired-video-doorbell-2k-plug-in::
 
-The pattern that ages worst is the one that demos best in a shop — a Wi-Fi device with a slick app, an account requirement, a subscription tier and no protocol you recognise.
+Renters should check whether the proposed installation would alter a fitting or wiring before buying. Confirm any property or tenancy requirements that apply to the intended work. For more about electrical work, see [smart-home electrical work in Australia](/setup-guides/smart-home-electrical-work-australia-legal).
 
-Neither is a rule. Plenty of cloud devices are worth buying for what they do today, provided you have priced them as a five-year rental rather than a purchase. The mistake is not buying cloud-dependent gear; it is buying it while believing you own it.
+## Useful resources
+
+- [Google Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en) - Check minimum security-update dates for listed Nest products.
+- [Arlo end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services) - Check functions, cloud storage and critical update information after EOS.
+- [Apple Matter accessory guidance](https://support.apple.com/en-us/102135) - Check supported accessory types and Apple Home setup requirements.
+- [Ring subscription and installation FAQ](https://ring.com/support/articles/03vq7/doorbell-security-camera-faq?srsltid=AY6E961feYl2WJwR6G3IWYFbqejvqOGj5khtn6baoSnkpLnzuJFVTSUi) - Check live viewing, recorded video and doorbell electrical requirements.
+- [Google Australian warranty information](https://support.google.com/product-documentation/answer/9322027?hl=en-AU) - Check warranty and Australian Consumer Law terms for Google products.
+
+## Sources
+
+- [Google Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en)
+- [Arlo end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services)
+- [Tapo C246D product information](https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c246d/)
+- [Ring subscription and installation FAQ](https://ring.com/support/articles/03vq7/doorbell-security-camera-faq?srsltid=AY6E961feYl2WJwR6G3IWYFbqejvqOGj5khtn6baoSnkpLnzuJFVTSUi)
+- [Apple Matter accessory guidance](https://support.apple.com/en-us/102135)
+- [Google Australian warranty information](https://support.google.com/product-documentation/answer/9322027?hl=en-AU)
