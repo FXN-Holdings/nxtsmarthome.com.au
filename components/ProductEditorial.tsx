@@ -23,7 +23,6 @@ import { affiliateHtmlLinks } from '@/lib/affiliate';
 async function markdownToHtml(md: string): Promise<string> {
   const file = await unified().use(remarkParse).use(remarkGfm).use(remarkRehype).use(rehypeStringify).process(md);
   // Source links leave the site: open them in a new tab, no referrer.
-  // Amazon/eBay links then go through Geniuslink, with the buy-button rel.
   return affiliateHtmlLinks(
     String(file).replace(/<a href="(https?:\/\/[^"]+)">/g, '<a href="$1" target="_blank" rel="noopener noreferrer nofollow">'),
   );

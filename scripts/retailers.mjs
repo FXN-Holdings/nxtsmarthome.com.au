@@ -6,8 +6,8 @@
  * a direct product link later without touching anything else.
  *
  * None of these carry hardcoded affiliate tracking. lib/affiliate.ts returns
- * them unchanged, and the Geniuslink script handles supported merchants after
- * the static export.
+ * them unchanged; Sovrn Commerce (VigLink) affiliates supported merchants in
+ * the browser on click.
  *
  * Every pattern below was checked to return HTTP 200 for a real query.
  * Kogan is deliberately absent: it returns 403 to non-browser requests, so its

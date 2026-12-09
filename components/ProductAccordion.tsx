@@ -109,7 +109,6 @@ export default function ProductAccordion({
   const retailerNames = (product.retailers || []).map((r) => r.name);
   // The description's FAQ section is lifted out of the Description panel and
   // shown under the last row (Additional Info) instead (user request, 24 Sep 2026).
-  // Amazon/eBay links written into the CMS description go through Geniuslink too.
   const descriptionHtml = affiliateHtmlLinks(product.cmsDescriptionHtml ?? '');
   const descriptionFaqs = descriptionHtml ? splitDescriptionFaqs(descriptionHtml).faqs : [];
 
