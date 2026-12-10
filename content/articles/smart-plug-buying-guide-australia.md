@@ -12,6 +12,38 @@ keyTakeaways: >-
   current rating against the appliance you are plugging in, and its physical
   size against your power point. Everything else — app, ecosystem, energy
   monitoring — is a preference. Those two are pass or fail.
+compare:
+  title: Wi-Fi, Thread and Z-Wave plugs at a glance
+  products:
+    - meross-smart-wi-fi-plug-mini-au-mss210
+    - eve-energy-smart-plug-matter-over-thread
+    - fibaro-wall-plug-z-wave-plus-au-plug
+  rows:
+    - label: Connection
+      values:
+        - Wi-Fi
+        - Thread, with Matter
+        - Z-Wave
+    - label: Suits
+      values:
+        - Homes with no hub and no plans for one
+        - Anyone wanting to survive ecosystem changes
+        - Homes already running a Z-Wave hub
+    - label: Why pick it
+      values:
+        - No hub, no protocol decision
+        - Runs locally, works across ecosystems
+        - Generally responds faster than Wi-Fi
+    - label: On your network
+      values:
+        - One more device on your Wi-Fi
+        - Acts as a Thread router for battery sensors
+        - Stays off Wi-Fi, repeats the Z-Wave mesh
+    - label: Main trade-off
+      values:
+        - Adds to the crowd on 2.4 GHz Wi-Fi
+        - Costs a little more
+        - Needs a hub
 coverImage:
   id: 964
   alt: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
@@ -131,6 +163,8 @@ _status: published
 Smart plugs are the cheapest way into home automation, and the category where the products look most alike. Two plugs photographed side by side can be identical white rectangles and behave completely differently once they are on the wall.
 
 Most of the differences do not matter much. Two of them decide whether the plug is fit for what you bought it for.
+
+::compare::
 
 ## Start with the load, not the features
 

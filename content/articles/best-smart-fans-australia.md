@@ -13,6 +13,32 @@ keyTakeaways: >-
   smart AC controller like the Sensibo Sky. Most of these are freestanding or
   clip onto an existing unit, which suits renters, but check your lease or
   strata by-laws before making any permanent changes.
+compare:
+  title: Dyson TP07 vs HP09 at a glance
+  products:
+    - dyson-purifier-cool-autoreact-tp07
+    - dyson-purifier-hot-cool-formaldehyde-hp09
+  rows:
+    - label: What it does
+      values:
+        - Air purifier and oscillating cooling fan
+        - Purifier and cooling fan, plus heating
+    - label: Air quality
+      values:
+        - Senses air quality and adjusts automatically
+        - HEPA H13 filtration and formaldehyde destruction
+    - label: Suits
+      values:
+        - Queensland and WA homes facing humidity and smoke
+        - Homes without ducted heating, or a hot-and-cold room
+    - label: Room size
+      values:
+        - Complements AC or ceiling fans in big rooms
+        - Room-level, not a reverse-cycle substitute
+    - label: Main trade-off
+      values:
+        - Hybrid, not a dedicated high-volume cooling fan
+        - Draws more power heating than as a fan
 coverImage:
   id: 975
   alt: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'
@@ -163,6 +189,8 @@ createdAt: '2026-09-24T03:45:01.920Z'
 _status: published
 ---
 Genuinely "smart" standalone fans are still a small category in Australia. So the most useful options are smart fan-purifiers like Dyson's Cool and Hot+Cool ranges, paired with a smart AC controller. That way airflow and your split system work together automatically based on room temperature, rather than running both on manual guesswork all summer.
+
+::compare::
 
 ## What Makes a Fan "Smart" in 2026
 

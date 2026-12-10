@@ -13,6 +13,38 @@ keyTakeaways: >-
   standalone cameras recording to their own microSD card (or an NVR) with no hub
   and no forced subscription. Eufy suits a multi-camera property, where a
   HomeBase hub stores footage locally for every camera in one place.
+compare:
+  title: Reolink vs Eufy cameras at a glance
+  products:
+    - reolink-argus-3-ultra-4k-solar-camera
+    - eufy-eufycam-3-s380-4k-solar-security-camera
+    - eufy-eufycam-2c-pro-2k-wireless-security-system
+    - eufy-security-solocam-s340-solar-pan-tilt
+  rows:
+    - label: Suits
+      values:
+        - A single outdoor spot, like a driveway or side gate
+        - Properties covering several entry points
+        - Two-camera kit when 4K isn't a priority
+        - Broad coverage of a driveway or courtyard
+    - label: Storage and hub
+      values:
+        - Own microSD card, no hub; NVR optional later
+        - Local storage on HomeBase 3
+        - Hub-based, local storage on HomeBase
+        - ''
+    - label: Power
+      values:
+        - Solar panel tops up internal battery
+        - Solar panel tops up internal battery
+        - Battery, stated 180-day life
+        - Solar-powered
+    - label: Stand-out feature
+      values:
+        - Spotlight and dual-band Wi-Fi
+        - 4K with BionicMind AI detection
+        - 2K resolution, fewer battery top-ups
+        - 360-degree pan-and-tilt tracking
 coverImage:
   id: 62
   legacyId: '7450'
@@ -166,6 +198,8 @@ createdAt: '2026-09-24T05:32:12.748Z'
 _status: published
 ---
 Reolink generally suits buyers who want standalone cameras with local SD card or NVR storage and no forced subscription. Eufy suits buyers happy to build a small ecosystem around a HomeBase hub for local storage across multiple cameras. Neither is universally "better" — the right pick depends on how many cameras you need and how you want footage stored.
+
+::compare::
 
 ## Reolink vs Eufy: The Core Difference
 

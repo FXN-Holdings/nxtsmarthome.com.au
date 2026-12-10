@@ -14,6 +14,50 @@ keyTakeaways: >-
   better with an energy-monitoring smart plug such as the TP-Link Tapo P110.
   Switchboard options like DIN-rail relays need installing by a licensed
   electrician.
+compare:
+  title: Smart energy monitor options at a glance
+  products:
+    - powersensor-energy-and-solar-monitoring-solution
+    - eve-energy-smart-plug-matter-over-thread
+    - shelly-pro-4pm-4-channel-din-rail-relay
+    - tp-link-tapo-p110-smart-plug-with-energy-monitoring
+  rows:
+    - label: Type
+      values:
+        - Whole-home and solar monitoring system
+        - Energy-monitoring smart plug
+        - DIN-rail relay in the switchboard
+        - Energy-monitoring smart plug
+    - label: What it monitors
+      values:
+        - Generation and consumption, multiple inverters in one app
+        - The one appliance plugged into it
+        - Up to four electrical loads
+        - The one appliance plugged into it
+    - label: Suits
+      values:
+        - Solar households wanting the full picture
+        - Apple Home and Matter households
+        - Homeowners wanting multi-circuit control
+        - Everyday appliance tracking and first-time buyers
+    - label: Install
+      values:
+        - More involved setup than a smart plug
+        - Plugs into a standard 240V outlet
+        - Licensed electrician needed
+        - Plugs into a 240V outlet, no wiring changes
+    - label: Renters
+      values:
+        - ''
+        - Plug-in, the safer starting point
+        - Fixed install, more likely to need approval
+        - Plug-in, the safer starting point
+    - label: Main trade-off
+      values:
+        - Monitors a whole system, not one device
+        - Ecosystem fit; Wi-Fi plugs suit non-Matter homes
+        - Fixed wiring, not a DIY job
+        - Only reports on what it is plugged into
 coverImage:
   id: 101
   legacyId: '7492'
@@ -169,6 +213,8 @@ createdAt: '2026-09-27T05:32:09.794Z'
 _status: published
 ---
 The best smart energy monitor for most Australian homes depends on what you want to measure. Solar households often prefer a whole-home monitoring solution like Powersensor, while renters and single-appliance trackers usually do better with an energy-monitoring smart plug such as the TP-Link Tapo P110. There's no single "best" option for everyone.
+
+::compare::
 
 ## What Is a Smart Energy Monitor, and Do You Need One?
 

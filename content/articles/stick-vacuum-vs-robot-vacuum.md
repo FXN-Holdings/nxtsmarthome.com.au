@@ -13,6 +13,38 @@ keyTakeaways: >-
   about it. Many homes with pets, kids or mixed flooring do best with both: the
   robot handles daily upkeep on open floors while the stick covers stairs,
   spills and deep cleans.
+compare:
+  title: Robot vacuum and mop options at a glance
+  products:
+    - eufy-clean-x10-pro-omni-robot-vacuum
+    - ecovacs-deebot-t30-pro-omni-robot-vacuum
+    - dreame-l10s-ultra-robot-vacuum-and-mop
+    - xiaomi-robot-vacuum-x20-self-cleaning
+  rows:
+    - label: Aimed at
+      values:
+        - Pet owners with mixed flooring
+        - Mixed flooring across a bigger floor plan
+        - Households wanting minimal manual intervention
+        - Pet owners with carpet and hard floors
+    - label: Cleaning
+      values:
+        - Vacuuming and mopping in one machine
+        - Automated vacuuming and mopping together
+        - Vacuuming and mopping with an automatic base station
+        - Vacuums and mops without swapping attachments
+    - label: Check before buying
+      values:
+        - Mopping is maintenance, not a deep-clean replacement
+        - How it handles carpet-to-tile transitions in your layout
+        - What the self-emptying, self-washing base costs to run
+        - Floor or bench space for the self-cleaning dock
+    - label: Ongoing costs
+      values:
+        - Filters, brush rolls and mopping pads
+        - Filters, brush rolls and mopping pads
+        - Filters, brush rolls and mopping pads
+        - Mopping pads and filters
 coverImage:
   id: 72
   legacyId: '7462'
@@ -189,6 +221,8 @@ Stick vacuums also make more sense if:
 - Your budget is tight and you'd rather spend once on a capable stick vacuum than manage an ongoing robot vacuum running cost.
 
 If a robot vacuum's persistent snagging sounds like your floor plan, it's worth reading through [common reasons robot vacuums get stuck](https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-keeps-getting-stuck) before assuming a robot will suit your home at all.
+
+::compare::
 
 ## When A Robot Vacuum Earns Its Place
 

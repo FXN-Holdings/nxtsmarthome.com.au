@@ -13,6 +13,36 @@ keyTakeaways: >-
   a self-emptying dock. In a pet home, add camera or structured-light obstacle
   avoidance and consider a square or D-shaped robot for corners. Check local
   warranty support and current listings before you buy.
+compare:
+  title: Dreame L10s Ultra vs Ecovacs Deebot X2 Omni at a glance
+  products:
+    - dreame-l10s-ultra-robot-vacuum-and-mop
+    - ecovacs-deebot-x2-omni-square-robot-vacuum
+  rows:
+    - label: Navigation and avoidance
+      values:
+        - RGB camera and 3D structured light
+        - AIVI 3D obstacle avoidance with a pet mode
+    - label: Onboard bin
+      values:
+        - 350mL, as listed by Dreame
+        - 420mL, as listed by Ecovacs
+    - label: Dock
+      values:
+        - Empties the bin, washes and hot-air dries the mops
+        - Empties the bin into a bag, hot-water mop wash, hot-air drying
+    - label: For pet homes
+      values:
+        - Brush design Dreame says makes long hair easy to detangle
+        - Pet mode avoids pets, food bowls and waste
+    - label: Corners
+      values:
+        - ''
+        - Square body and edge sensor for edge-to-edge cleaning
+    - label: Before you buy
+      values:
+        - Not in Dreame Australia's current line-up; check seller warranty
+        - Sold out at Ecovacs Australia when checked; compare retailers
 coverImage:
   id: 976
   alt: 'Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)'
@@ -146,6 +176,8 @@ _status: published
 Robot vacuums are one of the few smart home categories where the expensive models are usually, noticeably better than the cheap ones. But the price differences do not map neatly onto the features manufacturers advertise most loudly.
 
 Here is what actually determines whether you keep using one, including what changes when you share the house with a shedding dog or cat.
+
+::compare::
 
 ## Navigation is the whole ballgame
 

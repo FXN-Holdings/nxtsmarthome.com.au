@@ -13,6 +13,44 @@ keyTakeaways: >-
   cameras suit renters, strata and spots without cabling, at the cost of regular
   recharging, and solar models sit in between where the spot gets good sun.
   Check your lease or by-laws before mounting anything.
+compare:
+  title: Wired, battery and solar camera options at a glance
+  products:
+    - ring-floodlight-cam-plus-wired
+    - ring-stick-up-cam-battery
+    - eufy-eufycam-2c-pro-2k-wireless-security-system
+    - eufy-security-solocam-s340-solar-pan-tilt
+  rows:
+    - label: Power
+      values:
+        - Hardwired, so no battery to recharge
+        - Rechargeable battery
+        - Rechargeable battery, pitched at around 180 days per charge
+        - Solar, depending on sun and shading at your site
+    - label: Installation
+      values:
+        - Typically means engaging an electrician
+        - No cable run or electrician needed
+        - No cable run or electrician needed
+        - No power cables to the mounting spot
+    - label: Stand-out feature
+      values:
+        - Dual 2000-lumen LED floodlights
+        - Indoor or outdoor mounting options
+        - 2K resolution, dual-camera kit, local storage
+        - Continuous 360-degree tracking
+    - label: Good for
+      values:
+        - Driveway or side entrance
+        - Trialling a spot before committing
+        - Less frequent charging and no ongoing fees
+        - Sunny north-facing wall or open driveway
+    - label: Renters
+      values:
+        - Not realistic for most rentals without landlord approval
+        - Easy to reposition; check your lease first
+        - No wiring; check your lease first
+        - No wiring; check your lease first
 coverImage:
   id: 27
   legacyId: '7378'
@@ -136,6 +174,8 @@ createdAt: '2026-09-24T01:55:37.442Z'
 _status: published
 ---
 Wired cameras suit homeowners wanting permanent, maintenance-free coverage of entries and driveways, while battery cameras suit renters, strata properties and spots without existing cabling. Wired models need mains power (a licensed electrician for fixed wiring), while battery cameras trade convenience for regular recharging or battery swaps every few months.
+
+::compare::
 
 ## How Wired and Battery Cameras Actually Differ
 

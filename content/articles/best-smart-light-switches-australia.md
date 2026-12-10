@@ -13,6 +13,43 @@ keyTakeaways: >-
   choice and tends to work more consistently with LED bulbs; if not, look for a
   no-neutral switch made for Australian wall plates with the RCM mark. Renters
   are often better served by smart bulbs or battery-powered wireless dimmers.
+compare:
+  title: Smart switch, bulb or dimmer at a glance
+  products:
+    - kogan-smarterhome-smart-touch-single-light-switch
+    - tp-link-tapo-l530e-smart-wi-fi-light-bulb-e27
+    - philips-hue-smart-dimmer-switch-v2
+  rows:
+    - label: Type
+      values:
+        - Wired in-wall switch
+        - Smart Wi-Fi bulb (E27)
+        - Wireless dimmer for Hue bulbs
+    - label: Suits
+      values:
+        - Voice control of a single light circuit
+        - Homes already using Alexa or Google Assistant
+        - Homes already using Philips Hue bulbs
+    - label: Control
+      values:
+        - Google or Alexa voice, app scheduling
+        - 'App and voice: brightness and colour temperature'
+        - Physical dimmer alongside voice or app
+    - label: Install
+      values:
+        - Licensed electrician, as fixed wiring work
+        - No electrician or neutral wire needed
+        - Battery powered, no mains wiring
+    - label: Renters
+      values:
+        - Changes fixed wiring; check your lease
+        - Lower-friction option, no wiring changes
+        - Adhesive pads; check your lease first
+    - label: Main trade-off
+      values:
+        - No colour or dimming from the wall
+        - Wall switch must stay on
+        - Needs existing Hue bulbs
 coverImage:
   id: 81
   legacyId: '7504'
@@ -168,6 +205,8 @@ createdAt: '2026-09-27T21:32:07.326Z'
 _status: published
 ---
 Neutral-wire smart switches are generally the more straightforward choice when your wiring supports them, since they draw standby power the way the switch was designed to. No-neutral switches suit older homes without a spare wire in the switch box, but compatibility varies by brand and bulb type, so always have a licensed electrician confirm your wiring before buying either type.
+
+::compare::
 
 ## Why the Neutral Wire Matters in Smart Switches
 

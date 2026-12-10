@@ -14,6 +14,38 @@ keyTakeaways: >-
   compact bodies, and Dreame towards higher suction with extending mop pads.
   Choose based on your flooring mix, how much pet hair you deal with and your
   furniture clearance, not headline suction figures alone.
+compare:
+  title: Roborock vs Ecovacs vs Dreame at a glance
+  products:
+    - roborock-qrevo-master-robot-vacuum
+    - ecovacs-deebot-x2-omni-square-robot-vacuum
+    - ecovacs-deebot-t30-pro-omni-robot-vacuum
+    - dreame-x40-ultra-flagship-robot-vacuum
+  rows:
+    - label: Brand leans towards
+      values:
+        - All-round navigation and edge-reaching mopping
+        - Compact, low-profile bodies
+        - Tangle-resistant brushes for pet owners
+        - Higher suction and extending mop pads
+    - label: Stand-out feature
+      values:
+        - Dual spinning mop pads and an extending FlexiArm
+        - Square-ish chassis that cleans into corners
+        - ZeroTangle brush resists long hair wrap-around
+        - Extendable side brush and mop pads
+    - label: Suits
+      values:
+        - Tile and timber homes, L-shaped kitchens
+        - Low bed bases and low-slung couches
+        - Dogs or cats on carpet or rugs
+        - Larger homes mixing carpet and hard floors
+    - label: Worth knowing
+      values:
+        - Extra moving parts to maintain
+        - Still measure furniture clearance first
+        - Brush still needs periodic checks
+        - Flagship end of Dreame's range
 coverImage:
   id: 32
   legacyId: '7421'
@@ -167,6 +199,8 @@ createdAt: '2026-09-24T04:00:30.676Z'
 _status: published
 ---
 There isn't one winner between Roborock, Ecovacs and Dreame in 2026 — each brand tends to specialise. Roborock generally leans toward strong all-round navigation and mopping hardware, Ecovacs often focuses on tangle-resistant brushes and compact docks, and Dreame typically pushes suction power and edge-reaching mop extensions. The right pick depends on your floors, pets and furniture clearances.
+
+::compare::
 
 ## How the Three Brands Differ in Australia
 

@@ -13,6 +13,43 @@ keyTakeaways: >-
   accessories locally, and the SmartThings Station if you're a Samsung household
   that likes a built-in phone charger. None of the three supports Z-Wave out of
   the box.
+compare:
+  title: Aqara M3 vs Hue Bridge vs SmartThings Station at a glance
+  products:
+    - aqara-hub-m3-matter-zigbee-coordinator
+    - philips-hue-bridge-v2
+    - samsung-smartthings-station-with-15w-wireless-charger
+  rows:
+    - label: Best for
+      values:
+        - A wide mix of Zigbee sensors and Thread accessories
+        - Colour-changing lighting and room scenes
+        - Samsung SmartThings households
+    - label: Protocols
+      values:
+        - Zigbee and Matter coordinator, bridges Thread
+        - Zigbee, built around Hue lighting
+        - Matter and Zigbee
+    - label: Z-Wave
+      values:
+        - Not out of the box
+        - Not out of the box
+        - Not out of the box
+    - label: Stand-out feature
+      values:
+        - Local coordination across several brands
+        - Quick lighting scenes and voice control
+        - Built-in 15W wireless phone charger
+    - label: Main trade-off
+      values:
+        - Background utility; value is in what you connect
+        - Less flexible beyond lighting
+        - Leans on the SmartThings app
+    - label: Power and renters
+      values:
+        - Plugs into a 240V power point, no wiring
+        - Plugs into a 240V power point, no wiring
+        - Plugs into a 240V power point, no wiring
 coverImage:
   id: 126
   legacyId: '7522'
@@ -168,6 +205,8 @@ createdAt: '2026-09-29T05:32:06.078Z'
 _status: published
 ---
 For most Australian homes, the Philips Hue Bridge is the simplest choice if you're mainly after colour-changing lighting. The Aqara Hub M3 suits households wanting to connect a wide range of Zigbee sensors and Thread accessories locally. The SmartThings Station fits Samsung households wanting one device that also charges a phone.
+
+::compare::
 
 ## What Each Hub Actually Does
 
