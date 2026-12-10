@@ -179,6 +179,10 @@ It has had a turbulent history — a major platform migration frustrated long-ti
 
 **Australian note:** confirm any Z-Wave hub you buy is the Australia/New Zealand radio variant. Z-Wave frequencies are region-specific, and a US-model hub will not communicate with Australian Z-Wave devices.
 
+The Aeotec Smart Home Hub (SmartThings) runs Zigbee, Thread, Matter and Australian-frequency Z-Wave devices without a subscription, according to its listing. It suits a SmartThings setup built around one local hub.
+
+::product:aeotec-smart-home-hub-smartthings::
+
 ## Home Assistant
 
 **Best for:** anyone who wants actual control, and does not mind earning it.

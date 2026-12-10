@@ -140,6 +140,11 @@ Local storage has its own trade-off: if someone steals the doorbell, they may ta
 
 **For most Australian buyers, local storage or a hybrid is the better long-term call**, particularly if you are uneasy about household footage being processed offshore.
 
+The eufy Video Doorbell E340 Dual Camera is one example of the local approach: it has 8GB of built-in storage, which eufy says keeps recordings on the device without a subscription. Check the storage capacity and retention you actually need before buying.
+
+::product:eufy-video-doorbell-e340-dual-camera::
+
+
 ## Decision 2: wired or battery
 
 **Battery doorbells** are simple to install and work anywhere. No wiring, no electrician, and renters can use them.
@@ -155,6 +160,11 @@ The Australian complication is that existing doorbell wiring is inconsistent. Ma
 Check what you have before buying. If a new transformer or new wiring is needed, that is licensed electrician work, and it changes the economics.
 
 **A middle path:** several battery doorbells accept a trickle-charge connection to existing low-voltage wiring. You get instant response and no recharging, without needing the full power budget a truly wired unit demands.
+
+The Arlo Essential Wireless Video Doorbell 2K is a battery model that can also be hardwired to existing chime wiring, so it fits either approach. It suits buyers who want a wide 180-degree view and a battery option first, with wiring as a later upgrade.
+
+::product:arlo-essential-wireless-video-doorbell-2k::
+
 
 ## Decision 3: the chime
 

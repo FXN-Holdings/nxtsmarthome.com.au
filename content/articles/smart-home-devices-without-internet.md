@@ -148,6 +148,11 @@ Our [protocol comparison](/hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
 
 **Schedules already stored on a hub.** If the automation lives locally, the clock keeps running.
 
+A local hub is what makes this work across brands. The Homey Pro (2023) Smart Home Hub runs its automations on the hub itself, according to Athom, so they keep going during an internet dropout. It also handles Zigbee, Z-Wave, Matter and Thread devices on one hub, which suits mixed setups.
+
+::product:homey-pro-2023-smart-home-hub::
+
+
 ## What stops
 
 **Wi-Fi devices tied to a manufacturer cloud.** This is the largest category in most homes: budget plugs, bulbs, cameras and sensors that connect straight to your router and talk to a vendor server. When the internet goes, the app usually cannot reach them, even though your phone and the device are on the same Wi-Fi.
@@ -190,6 +195,8 @@ You do not need everything local. You need the right things local.
 
 **Fine to leave in the cloud:** novelties, seasonal lighting, anything you only ever operate deliberately while standing in front of it.
 
+If you are choosing a hub for the local-first part of your home, the Aqara Hub M3 Matter & Zigbee Coordinator is an alternative for Aqara Zigbee sensors and Matter accessories. It has 8 GB of encrypted local storage and runs automations without a subscription, according to Aqara's specifications.
+
 The practical middle path for most Australian homes is a hub that speaks Zigbee or Thread locally, with cloud devices layered on for the things that do not matter. That keeps the house functional during an outage without demanding you run a server.
 
 If you want to go further than that, the end point is a house where every decision that matters is made locally and the cloud is a convenience rather than a dependency. That is a bigger build, and a separate decision from the one this article is about.
@@ -204,3 +211,7 @@ If you want to go further than that, the end point is a house where every decisi
   - Pairs with local-only-smart-home-australia: this one answers the fear, that
     one is the build guide. Link them once that draft is published.
 -->
+
+::product:aqara-hub-m3-matter-zigbee-coordinator::
+
+

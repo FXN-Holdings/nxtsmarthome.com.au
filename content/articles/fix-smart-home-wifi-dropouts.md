@@ -152,6 +152,11 @@ Two failure modes:
 
 This one change resolves a large proportion of dropout complaints permanently, and makes every future device easier to add.
 
+Some devices make the rule explicit. The eufy Video Doorbell E340 Dual Camera works only on 2.4 GHz Wi-Fi, so it cannot join a 5 GHz-only network and needs a 2.4 GHz band on your router. Check the specification sheet for any device before you add it to your network.
+
+::product:eufy-video-doorbell-e340-dual-camera::
+
+
 ## Cause 2: router client limits
 
 Smart devices use negligible bandwidth. What they consume is connection slots and router memory.
@@ -161,6 +166,12 @@ A budget or ISP-supplied router that handled fifteen devices perfectly can becom
 **Test it:** count your connected clients in the router's admin page. Include phones, laptops, TVs, consoles, printers and every smart device. If you are past thirty on a budget router, this is very likely your problem.
 
 **The fix:** a better router or a mesh system. This is the single highest-value upgrade in most smart homes, and people usually make it years later than they should.
+
+A cheaper step is to take the hub off Wi-Fi altogether. The Aqara Hub M3 Matter & Zigbee Coordinator supports wired Ethernet with Power over Ethernet as well as dual-band Wi-Fi, so it needs one fewer Wi-Fi connection on a crowded router. Check that your router has a spare port and that the hub's Ethernet option suits your setup before you buy.
+
+::product:aqara-hub-m3-matter-zigbee-coordinator::
+
+
 
 ## Cause 3: mesh roaming and band steering
 

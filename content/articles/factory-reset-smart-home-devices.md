@@ -195,9 +195,20 @@ Google Nest speakers and displays typically use the Google Home app's device set
 
 Cameras and video doorbells usually have a small reset pinhole on the housing, held for 10–30 seconds until an LED flashes or the device beeps. Battery-powered doorbells may need to be removed from their mount first. Because cameras often store recorded footage locally or in the cloud, check the app for an option to clear stored recordings separately, as a factory reset doesn't always delete cloud-hosted footage tied to the account. If you're in a rental or strata property, it's worth reviewing your building's rules and being mindful of neighbours' privacy before reinstalling any camera. Expectations around exterior cameras can vary by building and aren't settled by a single blanket rule.
 
+Doorbells differ in how they store footage, and that changes what a reset removes. The eufy Video Doorbell E340 Dual Camera keeps recordings on its built-in 8GB storage, according to eufy, so check that local storage is cleared as well as the app account. Whichever doorbell you have, confirm where the footage lives before you reset it.
+
+::product:eufy-video-doorbell-e340-dual-camera::
+
+
 ## How to Factory Reset Zigbee and Z-Wave Hubs
 
 Hubs are usually the last thing to reset, since wiping one disconnects every paired device on that mesh. Most hubs have a recessed reset button held for 10 seconds or more, or a reset option inside the hub's own app that also clears the device database. Before resetting a hub, it's worth exporting or noting your automations if the platform supports it, since rebuilding a large mesh of Zigbee devices from scratch can be time-consuming, particularly in larger homes. If your routines are complex, revisiting our [beginner's guide to your first five automations](https://nxtsmarthome.com.au/setup-guides/smart-home-automation-routines-beginners) can help you prioritise which routines to rebuild first.
+
+The Aqara Hub M3 Matter & Zigbee Coordinator is a hub of this kind: it runs the Zigbee network for paired sensors and bulbs, so resetting it disconnects all of them. Note the device list and check Aqara's documentation for the reset steps before you start.
+
+::product:aqara-hub-m3-matter-zigbee-coordinator::
+
+
 
 ## After the Reset: Rebuilding Your Smart Home
 
