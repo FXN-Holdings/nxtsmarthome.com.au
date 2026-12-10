@@ -250,7 +250,7 @@ This is really the crux of the decision. Once you commit to Alexa or Google Assi
 
 ## Renters and Strata Considerations
 
-Both the Echo Show and Nest Hub are plug-in devices that don't require any fixed wiring, which makes them straightforward for renters and apartments under most strata by-laws, since you're not altering the property. If you later want to add hardwired smart lighting or in-wall speakers to complement your display setup, that's a different matter. Strata approval or a licensed electrician may be needed depending on the work involved. For lighting scenes that pair well with a smart display without touching the switchboard, see our guide on [movie night lighting scenes you can build without an electrician](https://nxtsmarthome.com.au/entertainment/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard).
+Both the Echo Show and Nest Hub are plug-in devices that don't require any fixed wiring, which makes them straightforward for renters and apartments under most strata by-laws, since you're not altering the property. If you later want to add hardwired smart lighting or in-wall speakers to complement your display setup, that's a different matter. Strata approval or a licensed electrician may be needed depending on the work involved. For lighting scenes that pair well with a smart display without touching the switchboard, see our guide on [movie night lighting scenes you can build without an electrician](https://nxtsmarthome.com.au/entertainment-and-audio/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard/).
 
 ## Setup and Power Tips for Australian Homes
 
@@ -258,7 +258,7 @@ Both devices run on standard 240V power through their supplied plug packs, so no
 
 - Position the display near a power point rather than relying on extension leads across walkways, particularly in a kitchen.
 - Check your home Wi-Fi coverage in the room you're planning to use it in, since video calls and camera streaming both need a stable connection.
-- If you're building out a home cinema setup alongside your display, our guide to [dimming lights automatically when a movie starts](https://nxtsmarthome.com.au/entertainment/home-cinema-lighting-automation) is a useful next read.
+- If you're building out a home cinema setup alongside your display, our guide to [dimming lights automatically when a movie starts](https://nxtsmarthome.com.au/entertainment-and-audio/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard/) is a useful next read.
 
 ## Sources
 

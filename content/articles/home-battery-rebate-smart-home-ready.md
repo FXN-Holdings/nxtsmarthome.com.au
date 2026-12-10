@@ -262,7 +262,7 @@ Some homes have a few high-draw circuits — think hot water, pool pumps or EV c
 
 ### Everyday Scheduling Around Solar and Battery Output
 
-On a smaller scale, simple Wi-Fi plugs can help shift flexible loads like washing machines or pool filtration pumps to daylight hours when solar is generating and your battery doesn't need to be drawn down. Our [smart plug buying guide](https://nxtsmarthome.com.au/energy/smart-plug-buying-guide-australia) and our piece on [whether smart plugs actually save money on Australian electricity](https://nxtsmarthome.com.au/energy/smart-plugs-energy-monitoring-australia) go into more detail on getting real savings out of this kind of setup. Both are worth a read alongside any battery decision.
+On a smaller scale, simple Wi-Fi plugs can help shift flexible loads like washing machines or pool filtration pumps to daylight hours when solar is generating and your battery doesn't need to be drawn down. Our [smart plug buying guide](https://nxtsmarthome.com.au/energy/smart-plug-buying-guide-australia) and our piece on [whether smart plugs actually save money on Australian electricity](https://nxtsmarthome.com.au/energy-and-solar/smart-plugs-energy-monitors-lower-power-bill-australia/) go into more detail on getting real savings out of this kind of setup. Both are worth a read alongside any battery decision.
 
 ## Common Mistakes to Avoid
 

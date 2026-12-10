@@ -30,7 +30,7 @@ coverImage:
 gallery: []
 postType: informative
 publishDate: '2026-08-23T00:42:16.749Z'
-dateModified: '2026-10-06T19:26:46.612Z'
+dateModified: '2026-12-10T00:00:00.000Z'
 publishedAt: '2026-10-06T22:52:21.075Z'
 featured: false
 tags:
@@ -102,6 +102,16 @@ faq:
       anything contentious. Practically, point cameras at your own property,
       avoid neighbours' windows and shared corridors, and talk to neighbours
       first.
+  - id: d070738548602c3ad381f6fe
+    question: How much footage history do I actually need?
+    answer: >-
+      It depends on how quickly you check. If you review clips soon after an
+      alert, a short rolling window of a day or two can be enough. If an
+      incident might only be noticed days later, such as a damaged car or a
+      missing parcel, or you want continuous recording for an insurance claim,
+      longer retention on local storage or an NVR hard drive is usually more
+      practical than a basic cloud tier. Check how many days each plan or card
+      size actually holds at your camera's resolution and recording mode.
 categories:
   - id: 8
     legacyId: a1agni04sox35zmd5s78oa85

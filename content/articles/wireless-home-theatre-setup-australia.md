@@ -230,7 +230,7 @@ Wi-Fi congestion is the other common issue. Older routers placed far from the li
 
 ### Pairing With Lighting and Scenes
 
-Once the audio side is sorted, many households look at automating the room further, dimming lights when a movie starts or setting a scene for game night. Two of our guides cover ways to extend a wireless home theatre setup into lighting, without any switchboard work. See [home cinema automation and dimming the lights when the movie starts](https://nxtsmarthome.com.au/entertainment/home-cinema-lighting-automation) and [movie night lighting scenes you can build without touching the switchboard](https://nxtsmarthome.com.au/entertainment/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard).
+Once the audio side is sorted, many households look at automating the room further, dimming lights when a movie starts or setting a scene for game night. Two of our guides cover ways to extend a wireless home theatre setup into lighting, without any switchboard work. See [home cinema automation and dimming the lights when the movie starts](https://nxtsmarthome.com.au/entertainment-and-audio/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard/) and [movie night lighting scenes you can build without touching the switchboard](https://nxtsmarthome.com.au/entertainment-and-audio/movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard/).
 
 ## Sources
 

@@ -267,4 +267,4 @@ Anything that involves opening the indoor unit or connecting to its control boar
 
 Smart control makes an air conditioner more convenient, and it can make it cheaper — but the savings come from *not running it* when nobody needs it, not from the gadget itself. The highest-value automations are the boring ones: off when the house is empty, no cooling rooms nobody is in, and sensible setpoints. Set up the geofence and schedule properly and the benefit is real. Use it only as a voice remote and you have bought convenience, which is fine — just go in with clear eyes.
 
-For the tariff side, our guide to [whether smart plugs actually save money](/energy-and-solar/smart-plugs-energy-monitoring-australia/) covers how load shifting works on Australian tariffs.
+For the tariff side, our guide to [whether smart plugs actually save money](/energy-and-solar/smart-plugs-energy-monitors-lower-power-bill-australia/) covers how load shifting works on Australian tariffs.

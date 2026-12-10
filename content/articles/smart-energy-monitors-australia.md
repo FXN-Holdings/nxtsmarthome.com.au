@@ -310,7 +310,7 @@ Buying the monitor is the easy part. Getting value from it usually comes down to
 
 Start by monitoring your biggest suspected culprits first, things like old fridges, pool pumps, electric hot water systems, or entertainment setups left on standby. Our guide to [standby power and which appliances cost the most to leave on](https://nxtsmarthome.com.au/energy/standby-power-costs-appliances-australia) is a good place to prioritise which devices to check first.
 
-Over a week or two, patterns tend to emerge, an appliance drawing more than expected, a habit like leaving something on overnight, or a solar system that's exporting more than it's offsetting. From there, you can decide whether scheduling, replacing an appliance, or simply changing a habit makes the most sense. If you're weighing up whether the investment is worthwhile at all, our article on [whether smart plugs actually save money on Australian electricity bills](https://nxtsmarthome.com.au/energy/smart-plugs-energy-monitoring-australia) walks through the realistic expectations.
+Over a week or two, patterns tend to emerge, an appliance drawing more than expected, a habit like leaving something on overnight, or a solar system that's exporting more than it's offsetting. From there, you can decide whether scheduling, replacing an appliance, or simply changing a habit makes the most sense. If you're weighing up whether the investment is worthwhile at all, our article on [whether smart plugs actually save money on Australian electricity bills](https://nxtsmarthome.com.au/energy-and-solar/smart-plugs-energy-monitors-lower-power-bill-australia/) walks through the realistic expectations.
 
 ## Sources
 

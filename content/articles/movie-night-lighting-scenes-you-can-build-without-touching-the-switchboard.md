@@ -31,7 +31,7 @@ coverImage:
 gallery: []
 postType: informative
 publishDate: '2026-08-23T00:43:16.569Z'
-dateModified: '2026-10-06T19:26:46.671Z'
+dateModified: '2026-12-10T00:00:00.000Z'
 publishedAt: '2026-10-06T22:52:20.973Z'
 featured: false
 tags:
@@ -97,6 +97,15 @@ faq:
       your streamer or soundbar reports playback state, playback starting can
       trigger the dim automatically - add an after-sunset condition so an
       afternoon podcast doesn't black out the room.
+  - id: 90bdab3b2908d2d0b52e0b82
+    question: Will smart bulbs still work if someone turns off the wall switch?
+    answer: >-
+      No. A smart bulb needs constant power, so if the wall switch is off it
+      drops off your network and the app, voice assistant and scenes can't reach
+      it until the switch is turned back on. Ask the household to leave that
+      switch on, or put a smart button or remote next to it. Replacing the wall
+      switch with a smart switch avoids the problem, but that is fixed wiring
+      and a job for a licensed electrician.
 categories:
   - id: 4
     legacyId: c5hknftxl6l8oaumjew123m5

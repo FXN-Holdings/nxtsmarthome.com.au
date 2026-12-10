@@ -216,7 +216,7 @@ Before automating anything, it helps to know which appliances are actually costi
 
 ::product:fibaro-wall-plug-z-wave-plus-au-plug::
 
-For a more general comparison of whether smart plugs and monitors actually move the needle on an Australian power bill, see [do smart plugs actually save you money on Australian electricity](https://nxtsmarthome.com.au/energy/smart-plugs-energy-monitoring-australia).
+For a more general comparison of whether smart plugs and monitors actually move the needle on an Australian power bill, see [do smart plugs actually save you money on Australian electricity](https://nxtsmarthome.com.au/energy-and-solar/smart-plugs-energy-monitors-lower-power-bill-australia/).
 
 ## Using Battery Backup to Dodge Price Spikes
 

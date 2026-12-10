@@ -63,7 +63,7 @@ gallery:
     height: 768
 postType: product-review
 publishDate: '2026-09-24T01:48:32.525Z'
-dateModified: '2026-10-06T19:26:46.536Z'
+dateModified: '2026-12-10T00:00:00.000Z'
 publishedAt: '2026-10-06T19:26:46.563Z'
 featured: false
 readingTimeMinutes: 7
@@ -126,6 +126,24 @@ faq:
       need the owner's or body corporate's approval. Tenancy rules and strata
       by-laws vary by state, so check your lease, your by-laws or your state's
       tenancy authority if you're unsure.
+  - id: 165e397d9b0774051cb2bde8
+    question: How much power does a smart plug use by itself?
+    answer: >-
+      A little, all the time. The plug's own electronics and Wi-Fi radio stay on
+      even when the appliance is switched off, and models with energy monitoring
+      tend to draw a bit more. The figure is usually on the spec sheet or in the
+      manual. It adds only a small amount to a year's bill, but it means a smart
+      plug on a device that already draws almost nothing on standby can cost
+      more than it saves. Put plugs on the appliances worth measuring or
+      scheduling.
+  - id: bc115dc8a81deef94b7be65f
+    question: Are smart plug energy readings accurate?
+    answer: >-
+      Accurate enough to rank your appliances and track changes over time, which
+      is what you need them for. Consumer smart plugs are not billing-grade
+      meters, and readings for very small loads are the least reliable. Your
+      electricity meter and your retailer's bill remain the record; use the plug
+      to find out which appliances are worth acting on.
 categories:
   - id: 3
     legacyId: x4x6ijm6yyzgidc7zrbnx1m2
@@ -182,7 +200,7 @@ Most Australian households have a rough idea of their biggest power users — th
 
 Set-top boxes, game consoles, microwaves, chargers left plugged in and stereos can keep drawing power while switched "off" — often called standby or phantom load. The Australian Government's energy advice site says [standby power can account for up to 3% of household energy use and cost up to $100 a year](https://www.energy.gov.au/households/appliances). It suggests switching appliances off at the wall or using smart plugs on timers. The exception is fridges, freezers and critical medical equipment, which should stay on.
 
-A monitoring smart plug lets you measure this rather than guess, and then decide whether a scheduled cut-off makes sense. Bear in mind the plug itself draws a little power to stay connected, so on a modern low-standby device it may not pay its way. We cover where that line sits in [whether smart plugs actually save money on Australian electricity](https://nxtsmarthome.com.au/energy-and-solar/smart-plugs-energy-monitoring-australia/).
+A monitoring smart plug lets you measure this rather than guess, and then decide whether a scheduled cut-off makes sense. Bear in mind the plug itself draws a little power to stay connected, so on a modern low-standby device it may not pay its way. The FAQ at the end covers how much a plug uses by itself and how far to trust its readings.
 
 ### The Appliances Worth Watching
 

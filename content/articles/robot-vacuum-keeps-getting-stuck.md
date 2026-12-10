@@ -192,7 +192,7 @@ Some robot vacuums are simply too tall for the gap under a bed base, TV unit or 
 
 ### 4. Keep the brush roll and wheels free of hair and debris
 
-Long hair, pet fur and carpet fluff wound tightly around the brush roll will eventually stop it turning altogether, which the robot reads as an obstruction. Pull the brush out weekly (check your manual for the release catch) and cut away any wound hair with scissors, then check the wheel wells for the same buildup. Households with shedding pets tend to hit this issue far more often. If this is a recurring frustration rather than a one-off, it's worth reading our <a href="https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australian-homes-pets">robot vacuum buying guide for homes with pets</a>.
+Long hair, pet fur and carpet fluff wound tightly around the brush roll will eventually stop it turning altogether, which the robot reads as an obstruction. Pull the brush out weekly (check your manual for the release catch) and cut away any wound hair with scissors, then check the wheel wells for the same buildup. Households with shedding pets tend to hit this issue far more often. If this is a recurring frustration rather than a one-off, it's worth reading our <a href="https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australia/">robot vacuum buying guide for homes with pets</a>.
 
 If tangling is the main reason your unit keeps stopping, the Ecovacs Deebot T30 Pro Omni Robot Vacuum uses an anti-tangle brush design rated for long pet hair. It's aimed specifically at reducing this kind of jam. It won't eliminate maintenance entirely, but it's built for households where hair wrap is the recurring problem rather than an occasional one.
 
