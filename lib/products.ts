@@ -325,13 +325,16 @@ export function isEmptyListing(product: TopProduct): boolean {
 }
 
 /**
- * Owner decision, 6 Nov 2026: every product page is indexed, overriding the
- * curated-only rule above (CLAUDE.md rule 3). Set to false to restore the
- * rule. This switch controls only the robots meta tag and sitemap membership;
- * isIndexableProduct still drives the on-page "price listing" label, the
- * homepage picks and the category pages.
+ * Owner decision, 6 Nov 2026: every product page was indexed, overriding the
+ * curated-only rule above (CLAUDE.md rule 3). Reversed 10 Dec 2026 for the
+ * AdSense review: set to false, so only pages passing isIndexableProduct are
+ * indexed and in the sitemap (216 curated pages; 163 listing-only pages are
+ * noindex, follow and out of the sitemap until each has a verdict). Set back to
+ * true to index everything again. This switch controls only the robots meta tag
+ * and sitemap membership; isIndexableProduct still drives the on-page "price
+ * listing" label, the homepage picks and the category pages.
  */
-export const INDEX_ALL_PRODUCT_PAGES = true;
+export const INDEX_ALL_PRODUCT_PAGES = false;
 
 /**
  * Should this product page carry index (and appear in the sitemap)?

@@ -52,12 +52,17 @@ DNS is unproxied A records to this server; TLS by Let's Encrypt (webroot `/var/w
 - Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, git-ignored. The R2 bucket `nxtsmarthome-com-au-media` still
   holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.
+- Gone pages (10 Dec 2026): `middleware.ts` returns **410** for old-site URL patterns with no page (`/prices-drop…`, numbered PrestaShop category paths, `*.html`, `/home/`, `/registration/`), so Search Console drops them. Redirects still run first. Keep the patterns narrow and check them against the sitemap before adding one.
 - Forms: `app/api/contact`, `app/api/comment` and `lib/mail-form.ts`, SMTP settings in `.env.local`. **Not delivering on 9 Dec 2026:** Google's
   SMTP relay refuses this server (550 5.7.1); needs a Google Workspace admin change. `contact/` is the old separate handler, unused.
 - The Cloudflare Pages project, R2 bucket and D1 database still exist, unused. Pages builds of `main` now fail; that is harmless.
 
-## Product page indexing (6 Nov 2026)
-Owner decision: all product pages are indexed and in the sitemap (empty listings under 50 words excepted), overriding the curated-only rule in CLAUDE.md rule 3. The switch is `INDEX_ALL_PRODUCT_PAGES` in `lib/products.ts`; set it to `false` to go back to indexing only curated pages (300+ words, bestFor, 3+ pros, 2+ cons). Pages that fail the curated rule still show the "price listing" label. Retailer logos for schema.org sellers live in `lib/retailer-logos.ts` and `public/images/retailers/`.
+## Google AdSense verification (10 Dec 2026)
+- `NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-…` in `.env.local` (git-ignored) is baked in at build time. It adds the `google-adsense-account` meta tag (`components/HeadScripts.tsx`) and serves `/ads.txt` (`app/(frontend)/ads.txt/route.ts`, 404 when unset). Change it, then `./deploy.sh`.
+- Ads are **not** shown. `NEXT_PUBLIC_ADSENSE_SHOW_ADS=1` (see `lib/ads.ts`) is set only after approval.
+
+## Product page indexing (6 Nov 2026; reversed 10 Dec 2026)
+Since 10 Dec 2026 only curated product pages are indexed and in the sitemap: 216 pages with a file in `content/products/`, bestFor, 3+ pros, 2+ cons and 300+ words of our own text. The other 163 product pages are `noindex, follow`, out of the sitemap, and labelled as price listings, until each gets a verdict (AdSense thin-content review). The switch is `INDEX_ALL_PRODUCT_PAGES` in `lib/products.ts` (currently `false`); set it to `true` to index every product page again (empty listings under 50 words are excepted either way). The 6 Nov 2026 decision had overridden the curated-only rule in CLAUDE.md rule 3. Pages that fail the curated rule still show the "price listing" label. Retailer logos for schema.org sellers live in `lib/retailer-logos.ts` and `public/images/retailers/`.
 
 ## URLs end in a slash (do not change this)
 
