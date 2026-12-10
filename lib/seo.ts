@@ -106,6 +106,22 @@ export function titleText(title: string | { absolute: string }): string {
 }
 
 /**
+ * openGraph for a page. Next replaces the root layout's openGraph object
+ * wholesale, so a page that sets none inherits the homepage's og:url and
+ * og:title. Every page that sets its own metadata must set this too.
+ */
+export function pageOpenGraph(path: string, title: string | { absolute: string }, description?: string) {
+  return {
+    type: 'website' as const,
+    siteName: site.name,
+    locale: site.locale,
+    url: abs(path),
+    title: titleText(title),
+    ...(description ? { description } : {}),
+  };
+}
+
+/**
  * `alternates` for a page: its canonical plus the RSS feed. A page's
  * `alternates` replaces the root layout's wholesale, so without repeating the
  * feed here the <link rel="alternate" type="application/rss+xml"> only

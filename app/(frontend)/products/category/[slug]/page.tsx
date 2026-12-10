@@ -10,7 +10,7 @@ import { articleHref, getAllArticles } from '@/lib/content';
 import { guideMentions } from '@/lib/product-mentions';
 import { getShoppableTopProducts, isIndexableProduct } from '@/lib/products';
 import { categories, getCategory, site } from '@/lib/site';
-import { metaDescription, pageAlternates, pageTitle } from '@/lib/seo';
+import { metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
 import { responsiveImg } from '@/lib/image'
 
 // The picks and guides come from the articles (content/articles/), read at build time.
@@ -39,13 +39,16 @@ export async function generateMetadata({
     (p) => p.categorySlug === category.slug && isIndexableProduct(p),
   ).length;
 
+  // No "best" or "top rated": these are listings, not tested rankings.
+  const title = pageTitle(`${category.name} Devices in Australia`);
+  const description = metaDescription(
+    `${category.name} devices sold by Australian retailers, with who each suits and where to check the price: Amazon AU, JB Hi-Fi, The Good Guys and more.`,
+  );
   return {
-    // No "best" or "top rated": these are listings, not tested rankings.
-    title: pageTitle(`${category.name} Devices in Australia`),
-    description: metaDescription(
-      `${category.name} devices sold by Australian retailers, with who each suits and where to check the price: Amazon AU, JB Hi-Fi, The Good Guys and more.`,
-    ),
+    title,
+    description,
     alternates: pageAlternates(`/products/category/${category.slug}/`),
+    openGraph: pageOpenGraph(`/products/category/${category.slug}/`, title, description),
     ...(indexableHere ? {} : { robots: { index: false, follow: true } }),
   };
 }

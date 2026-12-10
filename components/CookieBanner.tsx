@@ -112,7 +112,13 @@ export default function CookieBanner() {
         // Private mode, or storage blocked. Asking again on every visit is the
         // safe failure: it never assumes consent that was not given.
       }
-      setShow(stored !== 'granted' && stored !== 'denied');
+      if (stored === 'granted' || stored === 'denied') {
+        // Consent Mode defaults to denied on every page load, so re-apply a saved choice.
+        apply(stored);
+        setShow(false);
+      } else {
+        setShow(true);
+      }
     };
 
     // With AdSense on, first find out whether Google's consent message is in

@@ -24,7 +24,7 @@ export default function ProductPick({ product, guide }: { product: TopProduct; g
             // eslint-disable-next-line @next/next/no-img-element
             <img
               {...responsiveImg(product.image, 384, '(max-width: 640px) 50vw, 16rem')}
-              alt=""
+              alt={product.name}
               width={240}
               height={180}
               loading="lazy"

@@ -87,3 +87,16 @@ After changing any of this, rebuild and check that every target in `public/_redi
 - The Amazon smart-home banner and the eBay banner on the home page now go through `affiliateUrl()`. Before this they had no tag.
 - Non-AU Amazon/eBay listings were removed from product files (`ring-indoor-cam-2nd-gen`, `go-smart-bridge-home-automation-hub`, `sonoff-zigbee-3-0-usb-dongle`).
 - The disclosure page (CMS snapshot `data/snapshot/pages.json`) still needs Amazon's Associates statement; see Notion tasks.
+
+## Cookie consent and Google Analytics (10 Dec 2026)
+
+- Google Consent Mode defaults to `denied` for analytics and ad storage, set in the inline script in `app/(frontend)/layout.tsx` before `gtag.js` loads. GA no longer collects before a visitor chooses.
+- `components/CookieBanner.tsx` sends the visitor's Accept or Decline as a consent update, and re-applies a saved choice on every page load (stored under `nxt.consent.v2`).
+- Where Google's certified CMP reports GDPR applies (EEA, UK, Switzerland), the banner stands aside and Google's message is in charge.
+
+## SEO fixes from the 10 Dec 2026 audit
+
+- **openGraph on every CMS and listing page.** Next replaces the root layout's openGraph object wholesale, so pages without their own inherited the homepage's og:url and og:title. `pageOpenGraph()` in `lib/seo.ts` now sets them, used by `pageMetadata()` (`components/CmsPage.tsx`: About, Contact, legal pages), the category, product-category and author pages.
+- **Titles:** About and Contact `seoTitle` in `data/snapshot/pages.json` are more descriptive.
+- **Alt text:** homepage hero device photos (`components/home/HeroDevices.tsx`) and product photos in `ProductCatalogue.tsx` and `ProductPick.tsx` use the catalogue product name. Decorative icons keep `alt=""`.
+- **Content-Security-Policy-Report-Only** added to `scripts/gen-redirects.mjs`, which writes `public/_headers`. It only reports, and does not block. The allow-list covers Google Tag Manager, AdSense, Ahrefs, and VigLink/Sovrn. Enforcing it needs a review of the reports first.

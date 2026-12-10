@@ -125,15 +125,22 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang={site.language} className={`${inter.variable} ${urbanist.variable} ${outfit.variable}`} style={fontStyle} suppressHydrationWarning>
       <head>
-        {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-41QBPGL6SX" />
+        {/* Google tag (gtag.js). Consent Mode defaults to denied before the tag loads;
+            CookieBanner (components/CookieBanner.tsx) applies the visitor's saved choice. */}
         <script dangerouslySetInnerHTML={{ __html: `
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied'
+  });
   gtag('js', new Date());
 
   gtag('config', 'G-41QBPGL6SX');
 ` }} />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-41QBPGL6SX" />
         {/* Impact.com site verification. Written verbatim with `value`, as Impact provides it;
             the metadata API would rewrite `value` to `content`. */}
         <meta {...({ name: 'impact-site-verification', value: 'bd3b6178-4604-4ffc-870b-f0cb0bc2c48f' } as Record<string, string>)} />

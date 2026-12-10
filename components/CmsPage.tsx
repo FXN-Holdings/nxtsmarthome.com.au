@@ -6,14 +6,14 @@ import ContactForm from './ContactForm'
 import ContactPage from './ContactPage'
 import JsonLd from './JsonLd'
 import LegalSidebarTOC from './LegalSidebarTOC'
-import { infoPageJsonLd, metaDescription, pageAlternates, pageTitle } from '@/lib/seo'
+import { infoPageJsonLd, metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo'
 // Contact body classes are dropped: ContactPage styles the lifted header/aside itself.
 const TAGS=[...sanitizeHtml.defaults.allowedTags,'img','section','main','nav','header','aside','figure','figcaption','div','span']
 const unstyled=(h:string)=>sanitizeHtml(h,{allowedTags:TAGS,allowedAttributes:{'*':['id','aria-*'],a:['href','target','rel','title']}})
 const LEGAL_PAGE_SLUGS=new Set(['terms','privacy','cookies','affiliate-disclosure','how-we-test'])
 const LEGAL_PAGE_WRAPPER=/^<div class="container py-14 lg:py-20"><div class="lg:grid lg:grid-cols-1 lg:gap-12 items-start"><main class="min-w-0 max-w-3xl">([\s\S]*)<\/main><\/div><\/div>$/
 // Title: brand once (pageTitle strips a stored " | NXT Smart Home"); description capped at ~155 chars.
-export async function pageMetadata(slug:string){const p=await getPage(slug);return p?{title:pageTitle(p.seoTitle||p.title),description:metaDescription(p.seoDescription||undefined),alternates:pageAlternates(`/${slug}/`)}:{}}
+export async function pageMetadata(slug:string){const p=await getPage(slug);if(!p)return{};const title=pageTitle(p.seoTitle||p.title),description=metaDescription(p.seoDescription||undefined);return{title,description,alternates:pageAlternates(`/${slug}/`),openGraph:pageOpenGraph(`/${slug}/`,title,description)}}
 export default async function CmsPage({slug}:{slug:string}){
  const page=await getPage(slug);if(!page)notFound()
  let html=sanitizeHtml(page.bodyHtml,{allowedTags:TAGS,allowedAttributes:{'*':['class','id','role','aria-*'],a:['href','target','rel','title'],img:['src','srcset','sizes','alt','width','height','loading','decoding']},allowedSchemes:['http','https','mailto','tel'],allowProtocolRelative:false})
