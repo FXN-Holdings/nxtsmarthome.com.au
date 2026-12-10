@@ -1,4 +1,5 @@
 import AffiliateLink from './AffiliateLink';
+import CouponCodes from './CouponCodes';
 import type { ProductRef } from '@/lib/content';
 import { responsiveImg } from '@/lib/image'
 
@@ -154,6 +155,8 @@ export default function ProductBox({ product, subId, rank }: Props) {
                 ))}
               </p>
             )}
+
+            <CouponCodes retailers={all} brand={product.brand} compact />
           </div>
         );
       })() : null}

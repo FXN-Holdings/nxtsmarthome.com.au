@@ -122,6 +122,22 @@ longer has a price script or a price file of its own: `public/data/products.json
   - 47 history rows for 9 retailers with no AtroPIM `Retailer` record were skipped by the backfill and stay absent unless the
     backfill is re-run after those records exist.
 
+## Discount codes from Takedeals (since 10 Dec 2026)
+
+- **Source:** the Takedeals publisher API (`https://app.takedeals.com/public_api/v1`, docs at `/public_api/docs/swagger/` once
+  signed in). Credentials in `.env.local`: `TAKEDEALS_TOKEN` (API connection page) and `TAKEDEALS_NXTSMARTHOME` (Source ID,
+  My Sources). It is not the Takeads API, and the Affiliate Hub's coupon cache is not used (it was last refreshed 2 Dec 2026).
+- **Sync:** `node scripts/sync-takedeals-coupons.mjs` (`--dry` prints a summary only) writes `data/snapshot/coupons.json`
+  (generated, never hand-edited). It keeps only AU-active merchants that are a retailer in `merchants.json` or the brand of a
+  catalogue product, and only coupons for Australia (`AU`, or `WW` from an Australian store). Expired codes are dropped even
+  when Takedeals still flags them active, and again at render (`lib/coupons.ts`). At most 3 no-code offers per store.
+- **Daily:** the 05:00 price job (cronmanager `scripts/prices-nxtsmarthome.sh`) runs the sync after the AtroPIM export, so
+  new codes are committed and deployed with the prices. A failed sync is a warning and keeps the previous file.
+- **Where codes show:** `components/CouponCodes.tsx` under the price list on product pages (up to 3, one per store) and in
+  each inline `ProductBox` (1), with `components/RevealCode.tsx` ("Show code & open store", copies the code). No code, no box.
+  `/smart-home-deals/` lists every current code and offer; it is `noindex` and out of the sitemap until it holds 15 codes
+  (`indexDeals()` in `lib/coupons.ts`). Takedeals is named on `/affiliate-disclosure/`.
+
 ## Retailer logos from AtroPIM (10 Dec 2026)
 
 `lib/retailer-logos.ts` keeps its hand-picked marks first; retailers without one fall back to

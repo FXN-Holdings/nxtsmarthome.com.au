@@ -9,6 +9,7 @@ import ProductReviews from '@/components/ProductReviews';
 import RelatedProducts from '@/components/RelatedProducts';
 import RetailerPriceList from '@/components/RetailerPriceList';
 import RetailerPriceTable from '@/components/RetailerPriceTable';
+import CouponCodes from '@/components/CouponCodes';
 import JsonLd from '@/components/JsonLd';
 import { bulletsOf } from '@/lib/bullets';
 import { AFFILIATE_ENABLED, hasSponsoredLink } from '@/lib/affiliate';
@@ -452,6 +453,8 @@ export default async function ProductDetailPage({
                   pricesCheckedAt={product.pricesCheckedAt}
                 />
               </div>
+
+              <CouponCodes retailers={retailers} brand={product.brand} className="mb-5" />
 
               {ctaRetailer ? (
                 <AffiliateLink

@@ -4,6 +4,7 @@ import { articleHref, getAllArticles, type Article } from '@/lib/content';
 import { getIndexableTopProducts } from '@/lib/products';
 import { categories, site } from '@/lib/site';
 import { getAllAuthors, resolveAuthor } from '@/lib/authors';
+import { couponsCheckedAt, indexDeals } from '@/lib/coupons';
 
 // force-static: required for `output: 'export'` (no ISR in a static build).
 export const dynamic = 'force-static';
@@ -74,6 +75,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // The home page, /articles/ and the two indexes list articles.
     entry('/', newestArticle),
     entry('/articles/', newestArticle),
+    // Listed only once it is indexable (lib/coupons.ts indexDeals).
+    ...(indexDeals() ? [entry('/smart-home-deals/', toDate(couponsCheckedAt))] : []),
     entry('/all-topics/', newestArticle),
     entry('/sitemap/', latest([newestArticle, newestProduct])),
     // Only categories with something published; an empty one is noindex.
