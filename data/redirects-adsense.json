@@ -78,5 +78,10 @@
     "from": "/products/aqara-smart-light-switch-h1-eu-no-neutral/",
     "to": "/products/category/lighting/",
     "reason": "European-format switch (square EU backbox) switched off: the site places no EU/US-format products (content audit C3, 18 Oct 2026)"
+  },
+  {
+    "from": "/entertainment-and-audio/how-to-connect-soundbar-to-tv/",
+    "to": "/setup-guides/how-to-connect-soundbar-to-tv/",
+    "reason": "Beginner setup guide moved from Entertainment to Setup Guides (10 Dec 2026)"
   }
 ]

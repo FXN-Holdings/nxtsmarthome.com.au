@@ -82,13 +82,13 @@ faq:
       Plug them into the TV's other HDMI ports as usual. The TV then sends the
       sound from those devices to the soundbar through the ARC connection.
 categories:
-  - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
-    name: Entertainment
-    slug: entertainment
+  - id: 9
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    name: Setup Guides
+    slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
 author:
   id: 1

@@ -74,7 +74,7 @@ resolve every flag before publishing. No star ratings or "tested" claims (CLAUDE
 ## Beginner setup guides (since 10 Dec 2026)
 
 A series of easy, no-electrician setup guides (`postType: how-to-guide`), each built around catalogue products.
-First one: `how-to-connect-soundbar-to-tv`. The plan and the topic shortlist are in Notion (Getting Things Done →
+First one: `how-to-connect-soundbar-to-tv`. The series is filed under Setup Guides (`categories[0].slug: setup-guides`), so each guide shows in the home page's "Latest setup guides" row (`components/home/HomeLanding.tsx`) as well as the category page; the "Latest buying guides" row shows Buying Guides only. The plan and the topic shortlist are in Notion (Getting Things Done →
 Projects → "nxtsmarthome.com.au" → "Beginner setup guides"; the project page mirrors this README).
 
 - Drafts are written in the article engine (`/opt/projects/article-engine/drafts/nxtsmarthome.com.au/<slug>/`, git-ignored
@@ -85,6 +85,15 @@ Projects → "nxtsmarthome.com.au" → "Beginner setup guides"; the project page
 - Images: SVG diagrams (sources kept in the draft's `images/` folder, published to `public/media/uploads/`); product photos
   only from real sources (manufacturer media kits or AtroPIM); setup images only as clearly labelled illustrations or our
   own photos, never realistic AI photos implying hands-on testing. No 240V wiring diagrams: those steps say "licensed electrician".
+
+## Quarterly review of buying guides (since 10 Dec 2026)
+
+Product availability and prices go stale fast, so the 29 articles that recommend products to buy (`postType` `buying-guide`, `product-comparison`, `product-roundup`) are re-checked every 90 days.
+
+- `node scripts/review-guides.mjs` lists every guide with its last review date and what is due, then flags, for each due guide: products missing from the catalogue, inactive in AtroPIM, with no active offer, no current price, every offer out of stock, or a price check older than 14 days; every dollar figure in the body, key takeaways, compare table and FAQs; years older than the current one in titles and headings; and `[VERIFY]`. `--all` shows flags for every guide, `<slug>` for one, `--json` for scripts. It only reads.
+- Work through the checklist at the top of the script, fix the article, then `node scripts/review-guides.mjs --mark <slug>`. That sets `lastReviewed` (the review date, used for the schedule) and `dateModified` (shown to readers as "Updated ..." by `SingleMeta` and sent as schema.org `dateModified`), editing only those two front-matter lines. Never mark a guide that was not actually checked: a bare date bump makes a stale article look fresh.
+- Old `dateModified` values came from CMS edits, not reviews, so the schedule ignores them and only trusts `lastReviewed`.
+- Progress is tracked as a task on the Notion project page (Projects, nxtsmarthome.com.au).
 
 ## Products, offers, prices and history: AtroPIM is the source (since 3 Dec 2026)
 

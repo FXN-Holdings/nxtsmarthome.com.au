@@ -55,6 +55,8 @@ gallery:
     width: 1024
     height: 768
 postType: buying-guide
+lastReviewed: '2026-12-10'
+dateModified: '2026-12-10T00:00:00.000Z'
 publishedAt: '2026-10-16T21:40:57.974Z'
 featured: false
 readingTimeMinutes: 9
@@ -181,7 +183,7 @@ Not every smart home gift needs to be expensive to be genuinely useful. Several 
 
 A smart plug is one of the easiest smart home gifts going. It lets someone schedule or voice-control a lamp, fan or appliance without touching any wiring, and it works in rentals as easily as owned homes. Look for a plug that's approved for use in Australia and suits a standard 240V outlet — this matters more than brand name or app features.
 
-::product:philips-hue-smart-plug::
+::product:tp-link-tapo-p110-smart-plug-with-energy-monitoring::
 
 ::product:wiz-smart-plug::
 
@@ -189,6 +191,8 @@ A smart plug is one of the easiest smart home gifts going. It lets someone sched
 ### Smart Bulbs and Lighting Accessories
 
 Smart bulbs that screw into an existing light fitting are another low-cost option, giving colour-changing or dimmable lighting without any electrician involved. If the gift is for someone renting or in a share house, stick to bulb or plug-in lighting rather than anything that requires altering a wall switch or fixed wiring. That kind of work should only be done by a licensed electrician, and in many rentals it may not be allowed at all.
+
+::product:tp-link-tapo-l530e-smart-wi-fi-light-bulb-e27::
 
 For more ideas in this price range, our guide to [smart home devices under $50 in Australia](https://nxtsmarthome.com.au/buying-guides/smart-home-devices-under-50-australia) rounds up options that work well as gifts without blowing the budget.
 

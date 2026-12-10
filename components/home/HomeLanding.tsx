@@ -103,6 +103,10 @@ export default function HomeLanding({
   const buyingGuides = articles.filter((a) => a.categoryMeta?.slug === 'buying-guides');
   const [feature, ...rest] = buyingGuides;
   const rows = rest.slice(0, 5);
+  // Latest setup guides (10 Dec 2026): the beginner setup-guide series is not a
+  // buying guide, so it needs its own row to be seen from the home page.
+  const setupGuides = articles.filter((a) => a.categoryMeta?.slug === 'setup-guides');
+  const latestSetup = setupGuides.slice(0, 4);
   const bio = (editor.bio || '').split('. ').slice(0, 2).join('. ').replace(/\.?$/, '.');
 
   const services = [
@@ -272,6 +276,37 @@ export default function HomeLanding({
               ))}
             </ol>
           </div>
+        </section>
+      ) : null}
+
+      {/* Latest setup guides */}
+      {latestSetup.length ? (
+        <section aria-labelledby="home-latest-setup">
+          <SectionHead id="home-latest-setup" title="Latest setup guides" intro="Step-by-step help to get devices connected and working." href="/categories/setup-guides/" cta={`All ${setupGuides.length} setup guides`} />
+          <ol className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {latestSetup.map((a) => (
+              <li key={a.slug} className="min-w-0">
+                <Link href={articleHref(a)} className="group block">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    {...responsiveImg(coverFor(a), 320, '(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw')}
+                    alt=""
+                    width={640}
+                    height={400}
+                    loading="lazy"
+                    className="aspect-[16/10] w-full rounded-lg object-cover"
+                  />
+                  <div className={`${meta} mt-3 flex flex-wrap gap-x-2.5`}>
+                    <span>{formatDate(a.date)}</span>
+                    <span>{a.readingMinutes} min read</span>
+                  </div>
+                  <h3 className="mt-1 text-base leading-snug font-bold text-neutral-900 transition-colors group-hover:text-primary-600 dark:text-white dark:group-hover:text-primary-400">
+                    {a.title}
+                  </h3>
+                </Link>
+              </li>
+            ))}
+          </ol>
         </section>
       ) : null}
 
