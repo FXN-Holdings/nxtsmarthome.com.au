@@ -94,6 +94,18 @@ function articleRedirects() {
     // Both forms: the site sets trailingSlash, but indexed links exist without.
     lines.push(`/articles/${slug} ${target} 301`);
     lines.push(`/articles/${slug}/ ${target} 301`);
+
+    /*
+     * The category-key form (/security/<slug>/), used by in-body links and the
+     * article engine. The article route used to 308 it to the slug form, but
+     * since dynamicParams = false (9 Dec 2026) only the slug paths are built and
+     * the key form answered 404 (fixed 10 Dec 2026).
+     */
+    const key = data.category ?? data.categories?.[0]?.slug;
+    if (key && CATEGORY_SLUG[key] && CATEGORY_SLUG[key] !== key) {
+      lines.push(`/${key}/${slug} ${target} 301`);
+      lines.push(`/${key}/${slug}/ ${target} 301`);
+    }
   }
 
   return lines;
