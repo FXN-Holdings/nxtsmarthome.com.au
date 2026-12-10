@@ -39,7 +39,7 @@ Because the hardware runs on low-voltage USB power and uses line-of-sight infrar
 - https://solution.tuya.com/projects/CMa8f7dk0e3sb7
 - https://www.kogan.com/au/buy/toolsestore-tuya-smart-wifi-ir-air-conditioner-controller-thermostat-with-lcd-display-app-control-temperature-humidity-sensor-monitor-compatible-with-alexa-google-home-for-mini-split-portable-ac-h46235/
 - https://www.dicksmith.com.au/da/buy/toolsestore-tuya-smart-wifi-ir-air-conditioner-controller-thermostat-with-lcd-display-app-control-temperature-humidity-sensor-monitor-compatible-with-alexa-google-home-for-mini-split-portable-ac-h46235/
-- https://tuya-smarthome.co.za/shop/smart-air-conditioner-control-thermostat-wifi-tuya-smart-life/
+
 - https://moeshouse.com/products/wifi-ir-thermostat-with-ac-remote-and-sensor
-- https://m.banggood.com/S16-Pro-Tuya-WiFi-AC-Thermostat-with-LCD-Display-Universal-Air-Conditioner-IR-Remote-Controller-Smart-Life-Temperature-Thermostat-Built-in-Temperature-Humidity-Sensor-p-2026233.html
+
 - https://manuals.plus/asin/B0DX28ZBC3

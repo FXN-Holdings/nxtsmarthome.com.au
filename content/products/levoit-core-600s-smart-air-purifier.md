@@ -44,7 +44,7 @@ Connecting the purifier to the VeSync application requires a dedicated 2.4 GHz W
 - https://cleanandnative.com.au/air-purifiers/levoit-core-600s-review-australia-2026/
 - https://www.bunnings.com.au/levoit-core-600s-smart-true-hepa-air-purifier_p1200769
 - https://www.lasoo.com.au/products/gravitech/2010756/levoit-core-600s-smart-true-hepa-air-purifier-white
-- https://smarthomematrix.com/do-smart-air-purifiers-work-with-matter/
+
 - https://www.reddit.com/r/AirPurifiers/comments/1atyh8q/levoit_core_600s_with_the_white_regular_filter/
 - https://www.harveynorman.com.au/levoit-core-600s-air-purifier.html
 - https://www.binglee.com.au/products/core-600s-smart-hepa-air-purifier-for-home-large-room-covers-up-to-148m2-heapaplvsau0137y

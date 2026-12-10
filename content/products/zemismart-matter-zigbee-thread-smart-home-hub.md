@@ -48,4 +48,4 @@ Local warranty coverage varies by supplier. When bought from Australian retailer
 - https://manuals.plus/m/14087cc9060edcdaa0edd03be9b4637a183f561985e2e4079223468aa4ebcc5f
 - https://www.zemismart.com/products/m1
 - https://homekitnews.com/2023/12/23/zemismart-smart-matter-hub-w-thread-review/
-- https://passionhome.sg/product/zemismart-m1-matter-zigbee-smart-hub/
+

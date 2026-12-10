@@ -48,4 +48,4 @@ Wi-Fi connectivity is limited strictly to 2.4 GHz, so Australian households with
 - https://www.kitchenwarehouse.com.au/product/dreame-l40-plus-robot-vacuum-and-mop-white
 - https://www.domayne.com.au/dreame-l40-plus-robot-vacuum-and-mop.html
 - https://dreame.com.au/pages/robot-vacuum-accessories
-- https://www.harveynorman.co.nz/home-appliances/vacuums-and-floor-care/vacuum-cleaners/dreame-l40-plus-robotic-vacuum-and-mop-with-multifunctional-docking-station-white-dre-l40p.html
+

@@ -42,6 +42,6 @@ Official Australian stock available through retailers such as JB Hi-Fi, The Good
 - https://www.officeworks.com.au/noteworthy/post/work-best-office-gadgets-to-improve-productivity
 - https://www.thegoodguys.com.au/amazon
 - https://www.mobileciti.com.au/amazon-echo-show-10-hd-display-3rd-gen-charcoal
-- https://smartygear.com/products/echo-show-10-3rd-gen-hd-smart-display
+
 - https://matterdevices.io/thread/amazon-echo-show-10-3rd-gen/
 - https://www.youtube.com/watch?v=B2N6Bh3JDcM

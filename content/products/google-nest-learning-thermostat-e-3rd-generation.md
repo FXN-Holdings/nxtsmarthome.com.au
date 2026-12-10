@@ -42,7 +42,7 @@ Before purchasing, confirm whether your heating or cooling equipment provides co
 - https://support.google.com/googlehome/answer/9246656?hl=en-GB
 - https://www.desertcart.com.au/products/740416513-google-nest-learning-thermostat-e-3rd-generation-bundle
 - https://www.desertcart.com.au/products/655792465-nest-learning-thermostat-e-3rd-generation-bundle
-- https://linkdhome.com/articles/smart-thermostat-australia
+
 - https://www.youtube.com/watch?v=G1uwXklPigM
 - https://nest.com/support/images/misc-nest-thermostat/nest-thermostat-e-install-guide.pdf
 - https://www.reddit.com/r/smarthome/comments/10dwnwm/trying_to_install_a_nest_thermostat_any_ideas/

@@ -40,7 +40,7 @@ The lock connects over 2.4GHz Wi-Fi networks and Bluetooth, but does not support
 
 - https://service.eufy.com/au/article-description/How-to-Charge-eufy-Smart-Lock
 - https://www.mattblatt.com.au/mb/buy/itz-eufy-security-smart-lock-touch-wi-fi-deadbolt-fingerprint-bluetooth-weatherproof-365-day-battery-life-homefy6852/
-- https://www.crutchfield.com/p_318T8520J1/eufy-by-Anker-Smart-Lock-Touch-Wi-Fi.html
+
 - https://community.eufy.com/t/smart-lock-touch-now-with-wi-fi/833930
 - https://www.youtube.com/watch?v=811qrPqbGIk
 - https://www.ebay.com.au/itm/384905746475

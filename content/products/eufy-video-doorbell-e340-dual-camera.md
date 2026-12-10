@@ -42,7 +42,7 @@ The E340 operates strictly on 2.4GHz Wi-Fi, meaning strong reception is necessar
 - https://www.thegoodguys.com.au/eufy-e340-dualcam-solo-video-doorbell-t8214t11
 - https://www.camguardaustralia.com.au/products/eufy-security-e340-video-doorbell-dual-camera-2k-color-night-vision-brand-new
 - https://www.eufy.com/ca/products/t8214111?ref=navimenu_101_1_6_img&variant=42539234689189
-- https://www.xmart.jo/en/products/eufy-security-video-doorbell-e340-t8214311
+
 - https://www.eufy.com/uk/blogs/video-doorbell/5ghz-doorbell-camera
 - https://www.jbhifi.com.au/products/eufy-security-e340-dual-camera-video-doorbell
 - https://au.pcmag.com/home-security-cameras/103562/eufy-video-doorbell-e340

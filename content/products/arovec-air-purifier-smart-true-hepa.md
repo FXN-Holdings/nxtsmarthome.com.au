@@ -39,7 +39,7 @@ When buying small plug-in or rechargeable electronic appliances from Australian 
 
 ## Sources
 
-- https://www.fruugo.co.uk/smart-electronic-ozone-deodorizer-deodorant-fresh-guard-mini-deodorizer-refrigerator-cabinet-wardrobe-deodorization-deodorization-air/p-541794730
+
 - https://www.kmart.com.au/product/arovec-air-purifier-smart-h13-true-hepa-filter-black-110101836/
 - https://www.jbhifi.com.au/products/arovec-air-purifier-smart-h13-true-hepa-filter-cadr-160-m-h-black
 - https://arovec.com.au/products/arovec-true-hepa-air-purifier-av-p152-renew-like-new

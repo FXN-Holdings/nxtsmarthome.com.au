@@ -46,5 +46,5 @@ Nanoleaf Australia provides a two-year limited hardware warranty on the Essentia
 - https://www.bigw.com.au/product/nanoleaf-essentials-2m-led-lightstrip-expansion-pack-smart-extension-light-strip/p/9900071656
 - https://www.matteralpha.com/nanoleaf/nanoleaf-matter-lightstrip-p108
 - https://istorm.com.cy/en/products/nanoleaf-essentials-lightstrip-2m-matter
-- https://www.crutchfield.com/p_374NF032LS/Nanoleaf-Essentials-Matter-Lightstrip-Starter-Kit.html
+
 - https://www.pcworld.com/article/2007901/nanoleaf-essentials-matter-lightstrip-review.html

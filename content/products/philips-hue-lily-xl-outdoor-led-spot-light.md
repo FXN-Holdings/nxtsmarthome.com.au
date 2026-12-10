@@ -41,5 +41,5 @@ The fixture holds an IP65 rating for protection against water jets and dust, and
 - https://www.bunnings.com.au/brands/p/philips-hue
 - https://www.ebgames.com.au/product/electronics/307793-philips-hue-lily-xl-outdoor-spot-light-extension
 - https://reductionrevolution.com.au/products/philips-hue-lily
-- https://www.dedomoticastore.nl/philips-915005842601-hue-outdoor-lily-spot-xl-extension.html
+
 - https://www.jbhifi.business/smart-home/smart-lighting-and-power/smart-lighting

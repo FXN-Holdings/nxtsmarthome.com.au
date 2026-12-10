@@ -37,7 +37,7 @@ The purifier operates on standard 200–240V mains power at 50/60Hz with a rated
 ## Sources
 
 - https://www.mi.com/global/support/faq/details/KA-595230/
-- https://mstore.ie/xiaomi-mijia-smart-air-purifier-6/
+
 - https://www.fonearena.com/blog/490368/mijia-smart-air-purifier-6-purifier-4-compact-price-india-features.html
 - https://www.mi.com/in/product/mijia-smart-air-purifier-6/
 - https://nextrift.com/202542440/

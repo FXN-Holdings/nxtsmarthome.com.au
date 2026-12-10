@@ -44,4 +44,4 @@ ecobee does not officially distribute hardware in Australia or maintain a local 
 - https://centerpointenergymnshop.com/ecobee-smart-sensors-2-pack/
 - https://www.dell.com/en-us/shop/trending-electronics/apd/ecobee-smartsensor-2-pack/xp8kpy/eb-rshm2pk-01
 - https://support.ecobee.com/s/articles/How-to-add-a-SmartSensor
-- https://www.bestbuy.com/product/ecobee-smartsensor-2-pack-white/JXC53VLLKK/sku/6339178
+

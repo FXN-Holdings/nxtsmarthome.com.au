@@ -37,7 +37,7 @@ Networking is restricted to 2.4 GHz Wi-Fi (802.11 b/g/n), meaning your home rout
 ## Sources
 
 - https://eu.smartmiglobal.com/pages/smartmi-air-purifier
-- https://us.smartmiglobal.com/pages/smartmi-air-purifier
+
 - https://www.jbhifi.com.au/products/smartmi-air-purifier-c1-white
 - https://www.mobileciti.com.au/smartmi-air-purifier-c1-white
 - https://www.bunnings.com.au/smartmi-air-purifiers-c1-for-home-works-with-alexa-google-white_p0676236

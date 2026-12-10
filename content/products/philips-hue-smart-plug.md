@@ -41,7 +41,7 @@ At 60 mm wide and 64 mm high, the casing is relatively compact, though on some c
 - https://www.philips-hue.com/en-au/products/smart-light-accessories/what-is-a-smart-plug
 - https://www.philips-hue.com/en-au/support/product/smart-plug/100022
 - https://www.applehomeauthority.com/philips-hue-smart-plug-review/
-- https://www.bestbuy.com/site/questions/philips-hue-smart-plug-white/6367452
+
 - https://synced.com.au/switches/smart-plugs
 - https://www.bigw.com.au/product/philips-hue-bluetooth-smart-plug-au-nz-wall-power-socket-outlet-switch-white/p/9900243956
 - https://www.somfypro.com.au/find-a-product/-/e-cat/9028956/PHILIPS_HUE_SMART_PLUG

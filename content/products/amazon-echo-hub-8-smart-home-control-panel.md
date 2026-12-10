@@ -41,7 +41,7 @@ The Echo Hub is widely available through Australian retailers including JB Hi-Fi
 - https://catalogue.jbhifi.com.au/2024/03/7-03-mm/index.html
 - https://www.woolworths.com.au/shop/productdetails/1127336110/amazon-echo-hub-8-smart-home-control-panel-white
 - https://www.officeworks.com.au/shop/officeworks/p/amazon-echo-hub-white-syaehub8we
-- https://www.ubuy.sc/en/productuk/FMP3RBIGU-echo-hub-8-34-smart-home-control-panel-with-alexa-compatible-with-thousands-of-devices
+
 - https://au.pcmag.com/smart-displays/103937/amazon-echo-hub
 - https://www.gadgetguy.com.au/amazon-echo-hub-review/
-- https://www.ubuy.cy/en/productuk/FMP3RBIGU-echo-hub-8-34-smart-home-control-panel-with-alexa-compatible-with-thousands-of-devices
+

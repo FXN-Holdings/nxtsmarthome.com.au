@@ -42,7 +42,7 @@ In Australia, the Music Studio 7 is supplied with a standard detachable Australi
 - https://www.samsung.com/au/audio-devices/wireless-speaker/ls71h-white-hw-ls71h-xy/
 - https://www.jbhifi.com.au/products/samsung-music-studio-7-hw-ls70h-3-1-1ch-wifi-speaker-black-2026
 - https://www.bigw.com.au/product/samsung-music-studio-7-ls70h-wifi-bluetooth-wireless-speaker-2026-black-/p/9904200152
-- https://www.harveynorman.co.nz/tv-and-audio/audio/personal-home-audio/wireless-speakers-and-streaming-audio/samsung-music-studio-7-wireless-speaker-black-hw-ls70h-xy.html
+
 - https://www.jbhifi.com.au/products/samsung-music-studio-7-hw-ls71h-3-1-1ch-wifi-speaker-white-2026
 - https://www.engadget.com/2201889/samsung-music-studio-7-review/
 - https://news.samsung.com/au/a-new-reality-comes-to-light-samsung-australia-unveils-full-2026-ai-tv-line-up

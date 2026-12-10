@@ -45,6 +45,6 @@ For platform compatibility, the bridge supports Google Assistant and Amazon Alex
 - https://homey.app/en-au/homey-bridge/
 - https://homey.app/en-us/news/athom-reinvents-homey-as-a-free-service-and-introduces-homey-bridge/
 - https://thepihut.com/products/homey-bridge
-- https://www.vesternet.com/products/homey-bridge
+
 - https://www.verkkokauppa.com/en/product/930466/Athom-Homey-Bridge-Home-Automation-Controller
-- https://smarterhome.sk/en/hubs/homey-bridge-1156.html
+

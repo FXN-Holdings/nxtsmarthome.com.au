@@ -40,7 +40,7 @@ The globe features a standard B22 bayonet cap configured for Australian 220–24
 - https://www.jbhifi.com.au/products/wiz-colour-a60-b22-smart-bulb-gen-2
 - https://www.accesscomms.com.au/smart-home-and-business/wiz-colour-tunable-white-a60-b22-smart-bulb-gen-2/
 - https://www.accesscomms.com.au/smart-home-and-business/wiz-colour-tunable-white-a60-b22-smart-bulb-gen-2-mfkn/
-- https://www.mitre10.co.nz/shop/wiz-bulb-8-5-watt-806-lumens-b22-colour-rgb/p/2034118
+
 - https://auzzistore.com.au/products/wiz-a60-b22-led-smart-globe-8w-806lm-full-colour-app-controlled
 - https://macbookplus.com/product/wiz-colour-a60-b22-smart-bulb-gen-2/
 - https://www.accesscomms.com.au/smart-home-and-business/wiz-colour-tunable-white-90mm-downlight-gen-2/

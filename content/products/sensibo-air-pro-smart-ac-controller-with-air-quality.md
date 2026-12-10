@@ -44,7 +44,7 @@ Purchases through authorised Australian retailers come with a one-year manufactu
 - https://www.bunnings.com.au/sensibo-air-pro-smart-wi-fi-controller-air-quality-monitor-for-split-system-type-air-conditioners_p1107870
 - https://www.officeworks.com.au/shop/officeworks/p/sensibo-air-pro-wifi-split-system-air-conditioner-controller-apsensipro
 - https://www.binglee.com.au/products/air-pro-smart-ac-controller-with-a-built-in-air-quality-sensor-sensiboairpro
-- https://www.harveynorman.co.nz/networking-smart-home-and-home-phones/smart-home/smart-security/sensibo-air-pro-wi-fi-controller-for-heat-pump-white-sen-airq-crl-01.html
-- https://www.lifestylestore.se/produktfiler/sensiboairq-logisticspacking.pdf
+
+
 - https://www.gadgetguy.com.au/sensibo-air-pro-review-smart-ac-air-quality-monitor/
 - https://www.ozsmartthings.com.au/products/sensibo-air-pro

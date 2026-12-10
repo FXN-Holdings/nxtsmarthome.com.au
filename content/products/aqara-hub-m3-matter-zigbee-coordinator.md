@@ -44,4 +44,4 @@ Australian listings from retailers including Officeworks, Mobileciti, and Apple 
 - https://www.home-assistant.io/blog/2024/09/03/aqara-joins-works-with-home-assistant/
 - https://www.reddit.com/r/Aqara/comments/1cpi1aw/official_ama_aqara_m3_thirdparty_device_support/
 - https://forum.aqara.com/t/from-zigbee-to-matter-part-2/156672
-- https://www.aqarahome.nz/Products/Hub_M3.html
+

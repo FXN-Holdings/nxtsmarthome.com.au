@@ -46,6 +46,6 @@ Smart-home compatibility is extensive. The S8 MaxV Ultra includes native Matter 
 - https://www.lasoo.com.au/products/mobileciti/2193072/roborock-s8-maxv-ultra-robot-vacuum-w-cleaning-station-black-refur-excellent
 - https://www.matteralpha.com/beijing-roborock-technology-co-ltd/roborock-s8-maxv-ultra-p1757
 - https://www.the-ambient.com/news/roborock-is-ready-for-matter-but-still-playing-a-waiting-game/
-- https://www.smarthomio.com/robot-mops
+
 - https://www.reddit.com/r/Roborock/comments/t7i188/problems_connecting_roborock_app_to_google_home/
 - https://www.harveynorman.com.au/vacuum-laundry-appliances/vacuum-cleaners/robotic-vacuum-cleaners/roborock/993

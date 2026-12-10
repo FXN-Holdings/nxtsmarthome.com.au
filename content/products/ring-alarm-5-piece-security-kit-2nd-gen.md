@@ -47,6 +47,6 @@ Hardware provenance also matters. Ring primarily supplies this kit under North A
 - https://au.pcmag.com/wi-fi-mesh-networking-systems/91059/ring-alarm-pro
 - https://ring.com/gb/en/support/articles/6iui6/Ring-Alarm-Monitoring-Services-for-Your-Location
 - https://ring.com/au/en/support/plans
-- https://www.bestbuy.com/product/ring-alarm-security-kit-5-piece-2nd-gen-white/J36CLVS273
+
 - https://www.lowes.com/reviews/ring-4k11sz-0en0-home-security-systems/1002751874
 - https://www.reddit.com/r/Ring/comments/gaxg2p/wanting_to_buy_a_ring_security_system_gen_1_here/

@@ -40,7 +40,7 @@ The kit comes supplied with a 40W outdoor power supply unit built to plug direct
 - https://www.bunnings.com.au/diy-advice/home-improvement/smart-home/illuminate-your-home-with-philips-hue-lights
 - https://simply-leds.com.au/products/philips-hue-lily-outdoor-starter-kit
 - https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-lily-outdoor-spot-light/1741830P7
-- https://shop.dessyelettroforniture.it/fr/products/philips-hue-pack-pack-spotlight-3x-lily-kit-3-spotlights-lily-1741430p7-1
+
 - https://reductionrevolution.com.au/products/philips-hue-lily
 - https://zigbee.blakadder.com/Philips_1741530P7.html
 - https://www.jbhifi.business/smart-home/smart-lighting-and-power/smart-lighting

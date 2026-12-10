@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
+import { affiliateUrl } from '@/lib/affiliate'
 
 export default function AmazonSmartHomeBanner() {
   const [isHovered, setIsHovered] = useState(false)
@@ -19,9 +20,9 @@ export default function AmazonSmartHomeBanner() {
   return (
     <div className="flex justify-center w-full">
       <a
-        href={AMAZON_SMART_HOME_URL}
+        href={affiliateUrl(AMAZON_SMART_HOME_URL)}
         target="_blank"
-        rel="noopener noreferrer sponsored"
+        rel="noopener noreferrer sponsored noskim"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => {
           setIsHovered(false)

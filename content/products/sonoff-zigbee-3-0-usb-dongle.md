@@ -44,6 +44,5 @@ Running costs are just the power drawn by whatever device hosts it. The dongle n
 - https://itead.cc/product/sonoff-zigbee-3-0-usb-dongle-plus/
 - https://dongle.sonoff.tech/guide/zbdongle-e/introduction/
 - https://www.amazon.com.au/Gateway-Universal-Assistant-Zigbee2MQTT-Wireless/dp/B0B6P22YJC
-- https://www.amazon.com/SONOFF-EFR32MG24-Controller-Assistant-Zigbee2MQTT/dp/B0FMJD288B
 - https://www.home-assistant.io/integrations/zha/
 - https://www.zigbee2mqtt.io/guide/adapters/

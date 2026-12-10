@@ -43,4 +43,4 @@ Australian retailer listings from JB Hi-Fi and The Good Guys confirm the speaker
 - https://www.kogan.com/au/buy/horizon-store-sonos-era-100-sl-multi-room-wireless-smart-speaker-black-e10slau1blk/
 - https://en.community.sonos.com/what-to-get-228989/stereo-pair-for-tv-with-alexa-6933877
 - https://localsmarthomeguide.com/products/sonos-era-100-sl/
-- https://www.crutchfield.com/compare_616ERA1SL_806GA09978/Sonos-Era-100-SL-vs-Google-Home-Speaker.html
+

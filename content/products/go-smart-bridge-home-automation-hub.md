@@ -42,7 +42,6 @@ For power, the bridge requires a 5V DC / 1A supply. Manufacturer listings confir
 - https://neosmartblinds.com/smartcontroller/
 - https://gosmartblinds.com/pages/shipping-policy
 - https://www.u-buy.com.au/product/4EHRT7INM-neo-smart-controller-wifi-hub-for-home-automation-group-multiple-blinds-shades-set-schedules-scenes-compatible-with-alexa-and-google
-- https://www.ebay.com/itm/117442585400
 - https://gosmartblinds.com/pages/apple-home-integration
 - https://neosmartblinds.com/files/NeoSmartBlinds_Smart_Controller_Spec_Sheet_01_2024_EN.pdf
 - https://wholesale.neosmartblinds.com/products/smart-controller-c-br300

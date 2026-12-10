@@ -44,4 +44,4 @@ Because the camera and solar panel operate entirely on low-voltage DC power via 
 - https://www.harveynorman.com.au/swann-evo-wireless-2k-security-camera-with-solar-panel.html
 - https://www.bunnings.com.au/swann-evo-wireless-2k-security-camera-with-solar-panel_p0919786
 - https://im.com.au/security/swann-evo-2k-wireless-security-camera-affordable-local-storage-no-fees-review/
-- https://www.harveynorman.co.nz/networking-smart-home-and-home-phones/smart-home/smart-security/swann-evo-2k-indoor-outdoor-wireless-security-camera-with-solar-panel-white.html
+

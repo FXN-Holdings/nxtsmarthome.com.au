@@ -45,7 +45,5 @@ Network connectivity is restricted to 2.4 GHz Wi-Fi (802.11 b/g/n); Ring Austral
 - https://www.bunnings.com.au/ring-white-2nd-gen-indoor-camera_p0479739
 - https://www.bigw.com.au/product/ring-indoor-cam-2nd-gen-plug-in-security-camera-white/p/9904760772
 - https://www.officeworks.com.au/shop/officeworks/p/ring-indoor-cam-2nd-gen-black-rgindcambk?bvstate=pg:4/ct:r
-- https://www.jbhifi.co.nz/products/ring-indoor-cam-2nd-gen-black
 - https://marketplace.qantas.com/au/p/ring-indoor-cam-2nd-gen-au100266296/AU100266296
-- https://www.ebay.com/itm/227485371246
 - https://www.jbhifi.com.au/products/ring-indoor-camera-wired-security-camera-black

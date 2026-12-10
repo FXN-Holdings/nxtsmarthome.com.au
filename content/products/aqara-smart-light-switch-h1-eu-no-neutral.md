@@ -43,6 +43,6 @@ In terms of connectivity, the switch requires a compatible Zigbee 3.0 hub, such 
 - https://www.aqara.com/en/product/smart-wall-switch-h1-eu-no-neutral/specs/
 - https://www.chytrobot.cz/download/aqara-smart-wall-switch-h1-eu-no-neutral-single-rocker-specification-en.pdf/
 - https://www.aqara.com/en/product/smart-wall-switch-h1-eu-no-neutral/
-- https://www.vesternet.com/fi-eu/blogs/alykas-koti/aqara-smart-wall-switch-h1-vs-aqara-light-switch-h2-which-double-rocker-delivers-better-smart-control
+
 - https://www.reddit.com/r/homeassistant/comments/1aukwk4/aqara_smart_wall_switch_h1_eu_no_neutral_any/
 - https://www.aqara.com/en/security-certifications/

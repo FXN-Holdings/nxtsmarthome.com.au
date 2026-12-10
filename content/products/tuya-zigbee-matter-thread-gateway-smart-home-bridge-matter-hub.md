@@ -41,10 +41,10 @@ Before buying imported versions on online marketplaces like Amazon AU, check whe
 - https://shop.dialedin.com.au/products/moes-tuya-wired-zigbee-matter-thread-gateway
 - https://moeshouse.com/products/tuya-zigbee-matter-thread-gateway-smart-home-bridge-matter-hub
 - https://www.expert4house.com/en/smart-home/remote-hub/tuya-matter-smart-gateway-pro
-- https://isphome.co.za/shop/works-with-tuya-smart-life/tuya-zigbee-matter-wired-gateway-pro-thp10-z-x/
+
 - https://www.smarthome.com.au/product/zemismart-tuya-zigbee-matter-bridge/
 - https://www.zemismart.com/products/m1
 - https://slimhuisje.nl/en/products/moes-matter-gateway-zigbee-thread-hub
 - https://community.home-assistant.io/t/add-tuya-zigbee-devices-via-tuya-matter-hub/825577
 - https://manuals.plus/ae/1005006239235062
-- https://www.aliexpress.com/item/1005006868299132.html
+

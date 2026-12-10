@@ -1,4 +1,4 @@
-import { affiliateUrl, affiliateLinkAttrs, type Network } from '@/lib/affiliate';
+import { affiliateUrl, affiliateLinkAttrs, affiliateRelFor, type Network } from '@/lib/affiliate';
 
 interface Props {
   href: string;
@@ -15,7 +15,12 @@ interface Props {
  */
 export default function AffiliateLink({ href, network, subId, className, children }: Props) {
   return (
-    <a href={affiliateUrl(href, { network, subId })} className={className} {...affiliateLinkAttrs}>
+    <a
+      href={affiliateUrl(href, { network, subId })}
+      className={className}
+      target={affiliateLinkAttrs.target}
+      rel={affiliateRelFor(affiliateUrl(href, { network, subId }))}
+    >
       {children}
     </a>
   );

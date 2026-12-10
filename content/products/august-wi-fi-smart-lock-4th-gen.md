@@ -38,7 +38,7 @@ August does not maintain an Australian manufacturer product page or direct regio
 ## Sources
 
 - https://august.com/products/august-wifi-smart-lock
-- https://shopyalehome.com/products/august-wi-fi-smart-lock
+
 - https://support.august.com/how-do-i-request-a-refund-or-exchange-if-my-product-is-under-warranty--Hyl4FLxTV
 - https://smartgadgets.com.au/brand/august/
 - https://au.pcmag.com/smart-locks/67814/august-wi-fi-smart-lock

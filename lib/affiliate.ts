@@ -41,8 +41,11 @@ const EBAY_AU_ROTATION_ID = '705-53470-19255-0';
 /** EPN's documented default tool ID for a generic (non-API, non-app) link. */
 const EBAY_TOOL_ID = '10001';
 
-const AMAZON_HOST = /(^|\.)amazon\.[a-z.]+$/i;
-const EBAY_HOST = /(^|\.)ebay\.[a-z.]+$/i;
+// Only the AU marketplaces. The Associates AU tag and the EPN AU campaign are
+// valid only on amazon.com.au / ebay.com.au; tagging amazon.com, amazon.ca or
+// ebay.com would send the links to a programme the tag does not belong to.
+const AMAZON_HOST = /(^|\.)amazon\.com\.au$/i;
+const EBAY_HOST = /(^|\.)ebay\.com\.au$/i;
 
 export interface AffiliateOptions {
   /** Kept for compatibility with existing components. Links are no longer wrapped here. */
@@ -124,7 +127,7 @@ export function affiliateHtmlLinks(html: string): string {
     return tag
       .replace(m[0], ` href="${out.replace(/&/g, '&amp;')}"`)
       .replace(REL_TARGET_ATTR, '')
-      .replace(/^<a\b/i, `<a target="${affiliateLinkAttrs.target}" rel="${affiliateLinkAttrs.rel}"`);
+      .replace(/^<a\b/i, `<a target="${affiliateLinkAttrs.target}" rel="${affiliateRelFor(out)}"`);
   });
 }
 
@@ -157,3 +160,28 @@ export const affiliateLinkAttrs = {
   target: '_blank',
   rel: 'sponsored nofollow noopener noreferrer',
 } as const;
+
+/**
+ * Sovrn Commerce (VigLink) rewrites a link on click unless the link is marked
+ * `noskim` (or `norewrite`) in rel. Its script checks the rel of each link it
+ * would rewrite (isRewritable in vglnk.js). Our Amazon and eBay links carry
+ * their own affiliate tags, and a VigLink rewrite replaces them: Amazon's
+ * Associates terms bar another tool altering Amazon links. So each AU Amazon
+ * and eBay link is marked noskim. Other retailers stay open to Sovrn.
+ */
+export function isTaggedNetworkUrl(rawUrl: string): boolean {
+  let host: string;
+  try {
+    const u = new URL(rawUrl);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return false;
+    host = u.hostname;
+  } catch {
+    return false;
+  }
+  return (AMAZON_HOST.test(host) && Boolean(AMAZON_ASSOCIATE_TAG)) || (EBAY_HOST.test(host) && Boolean(EBAY_CAMPAIGN_ID));
+}
+
+/** rel for an outbound link to `url`: the standard set, plus noskim for tagged Amazon/eBay links. */
+export function affiliateRelFor(url: string): string {
+  return isTaggedNetworkUrl(url) ? `${affiliateLinkAttrs.rel} noskim` : affiliateLinkAttrs.rel;
+}

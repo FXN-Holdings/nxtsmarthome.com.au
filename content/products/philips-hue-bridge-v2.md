@@ -43,5 +43,5 @@ Retailers including JB Hi-Fi, Bunnings, and Officeworks stock the Hue Bridge V2 
 - https://talk.macpowerusers.com/t/newbie-wanting-to-set-up-philips-hue-lights-without-wired-internet-connection/15027
 - https://www.philips-hue.com/en-au/p/hue-bridge-pro/8720169155077
 - https://www.home-assistant.io/integrations/matter/
-- https://matter-smarthome.de/en/products/philips-hue-and-wiz-will-support-matter/
+
 - https://smarthomecompared.com/hubs/nabu-casa-home-assistant-green-vs-philips-hue-bridge

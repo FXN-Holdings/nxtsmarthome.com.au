@@ -41,7 +41,7 @@ While Airversa does not operate a direct local web storefront, the unit is avail
 - https://cleverhouseonline.com.au/products/airversa-purelle-smart-air-purifier
 - https://www.jbhifi.com.au/products/airversa-purelle-replacement-h13-filter-set
 - https://device.report/manual/3889100
-- https://www.shopabunda.com/products/airversa-homekit-air-purifier-over-thread-works-with-apple-home-apple-home-hub-required-3-stage-h13-true-hepa-smart-air-cleaner-1000-sq-ft-purelle-ap2
+
 - https://homekitnews.com/2022/07/29/airversa-purelle-air-purifier/
 - https://www.reddit.com/r/MatterProtocol/comments/1qc75f3/reccs_for_humidifier_air_purifier/
 - https://www.apple.com/au/home-app/accessories/

@@ -37,6 +37,6 @@ Because the T1 runs entirely on an included CR2032 button cell battery—rated b
 - https://www.officeworks.com.au/shop/officeworks/p/aqara-smart-temperature-and-humidity-sensor-t1-aqths02d
 - https://www.smarthome.com.au/product/aqara-zigbee-temperature-humidity-sensor-t1/
 - https://www.aqara.com/en/product/temperature-and-humidity-sensor-t1/temperature-and-humidity-sensor-t1-specs/
-- https://www.bestbuy.com/product/t1-temperature-and-humidity-sensor-requires-aqara-hub-supports-apple-homekit-alexa-google-smartthings-white/JJ8RHCJC7R
+
 - https://forum.aqara.com/t/aqara-temperature-and-humidity-sensor-t1-in-stock/316559
 - https://www.aqarastore.com.au/pages/aftersales

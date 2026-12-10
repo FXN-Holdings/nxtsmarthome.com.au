@@ -36,13 +36,13 @@ For local network connectivity, the breaker relies entirely on 2.4 GHz Wi-Fi (80
 ## Sources
 
 - https://solution.tuya.com/projects/CMa4sdudso0x8n
-- https://ozmarketplacestore.com/products/tuya-wifi-smart-circuit-breaker-power-metering-energy-meter-kwh-1p
+
 - https://www.ebay.com.au/itm/178309831772?_trkparms=itmf%3D1%26aid%3D1110018%26rkt%3D12%26pid%3D101429%26mech%3D2%26algv%3DCompVIDesktopATF2V2AndXaiHotClickWithCompV6WithEbertNRTRecallCpc%26pmt%3D1%26amclksrc%3DITM%26sd%3D206545653716%26sid%3DAQALAAAAEGelaT6RUJ5%2BjTDU8lIZsL8%3D%26itm%3D178309831772%26noa%3D0%26plcampt%3D0%3A165412217012%26algo%3DHOMESPLICE.COMPLISTINGS%26brand%3DUnbranded%26asc%3D20221018081743%26ao%3D1%26rk%3D10%26mehot%3Dnone%26lsid%3D15%26meid%3Ddd9af388069145d6ad14978b97c2e4b9%26pg%3D2332490&_trksid=p2332490.c101429.m2460&itmprp=cksum%3A178309831772dd9af388069145d6ad14978b97c2e4b9%7Cenc%3AAQALAAABMCMhjAKpbD6y5vRF%252FKHHF1CSSVdX0ycf%252BAjZiPdWFSrfbIgJSYSSrksRLO2Wj6RHVhcUJWeNx6gQtlyKqoJely6YDY0TpVqm8432vNVZNwQICUyEHjnQMiDonVyDnWTOg8SQ6sxbhga6Y53DSXeLqiMPiKs0c756EsnPdrEGBmxN7mQZQ4UO4U4iPnb%252BiDMOl7Dr6i%252Bloc77GlpQsXG1TslbFFL9r9nzjJAPAGYCWQpYmqYxUFKeWXoIWeKYy78dKNE18ZAE6H5YZNKNCIQeFgvsn%252BhrV%252Bp1189E3ZpWxgu7CRx8if%252BMzTbsaPdYKpsa2kbUIEh39RgvL3MFfasul3iqrjUxPrlFgCOAeSyoupNvhQo2P0I421aHQmJgY%252BzgJ35w8BlBQYINbGxE144Kf18%253D%7Campid%3APL_CLK%7Cclp%3A2332490&itmmeta=01M2AMFEGF48HSWHTSGXQ50W8Q
 - https://henractech.com.au/shop/smart-switch-circuit-breaker-rcbo-63a-2-pole-isolator-power-energy-monitoring-earth-leakage-wifi-tuya-smart-life/
 - https://www.facebook.com/chayo.smart/videos/tuya-wi-fi-smart-circuit-switch-with-meteringto-q-sy1-jwtit-is-a-versatile-devic/1724088678075752/
 - https://is.manuals.plus/ae/1005010435037197
 - https://www.ebay.com.au/itm/376962216875
-- https://www.xmart.jo/en/products/tuya-32a-wifi-smart-circuit-breaker-with-energy-meter
+
 - https://henractech.com.au/shop/smart-switch-circuit-breaker-mcb-16a-125a-1-pole-230vac-wifi-tuya-smart-life/
 - https://community.smartthings.com/t/tuya-smart-wifi-zigbee-electricity-kwh-meter-din-rail-single-phase-ac-110v-240v-50a-63a-ct-ac-meter-app-real-time-monitor-power/261713
 - https://community.smartthings.com/t/tuya-app-introduces-energy-metering/236622

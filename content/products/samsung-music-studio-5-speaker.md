@@ -40,7 +40,7 @@ Samsung Australia supplies the Music Studio 5 with a standard Australian 10A pow
 - https://www.samsung.com/au/audio-devices/wireless-speaker/ls51h-white-hw-ls51h-xy/
 - https://news.samsung.com/au/a-new-reality-comes-to-light-samsung-australia-unveils-full-2026-ai-tv-line-up
 - https://www.jbhifi.com.au/products/samsung-music-studio-5-hw-ls50h-2-0ch-wifi-speaker-black-2026
-- https://www.harveynorman.co.nz/tv-and-audio/audio/personal-home-audio/wireless-speakers-and-streaming-audio/samsung-music-studio-5-wireless-speaker-black-hw-ls50h-xy.html
+
 - https://www.videopro.com.au/product/samsung-music-studio-5-ls50h-wifi-bluetooth-wireless-speaker-2026-white/
 - https://www.bigw.com.au/product/samsung-music-studio-5-ls50h-wifi-bluetooth-wireless-speaker-2026-black-/p/9904200113
 - https://www.myer.com.au/p/samsung-music-studio-5-ls51h-wifi-bluetooth-wireless-speaker--2026-

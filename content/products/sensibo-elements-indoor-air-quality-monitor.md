@@ -44,6 +44,6 @@ When purchased through local retailers such as JB Hi-Fi or authorized Australian
 - https://warehouse.ampleair.com.au/products/sensibo-elements
 - https://www.yoursmartlifestore.com.au/products/sensibo-elements
 - https://m.media-amazon.com/images/I/B1KG2U9BIXL.pdf?ref=dp_product_quick_view
-- https://www.ubuy.co.tz/en/product/81604BRN2-sensibo-elements-smart-wifi-air-quality-monitor-humidity-meter-co-detector-air-pollution-indicator-co-monitor-temperature-sensor
+
 - https://support.sensibo.com/products/sky/
 - https://support.sensibo.com/community-integrations/homebridge-homekit/

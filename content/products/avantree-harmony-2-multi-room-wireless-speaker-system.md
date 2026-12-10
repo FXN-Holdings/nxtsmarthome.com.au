@@ -36,7 +36,7 @@ The transmitter and speakers charge using standard 5V/2A USB Type-C connections.
 ## Sources
 
 - https://avantree.com/products/harmony2-5308p-multiroom-audio-system
-- https://www.bestbuy.com/product/avantree-harmony-2-multi-room-wireless-speaker-system-with-bluetooth-wired-inputs-for-home-church-portable-speaker/CZ9V8VWFXH/sku/11388882
+
 - https://support.avantree.com/hc/en-us/sections/37701217872665-Harmony-2-WSSP-5308P
 - https://support.avantree.com/hc/en-us/articles/45271484949145-Harmony-2-Interactive-Setup-Guide-User-Manual
 - https://avantree.com/products/harmony-a2-auracast-speaker-system

@@ -43,5 +43,5 @@ Front-door camera placement also carries legal obligations in Australia. Positio
 - https://www.homesandgardens.com/solved/best-video-doorbells
 - https://mysmartlocks.com.au/products/philips-dda270x-2txs3
 - https://www.youtube.com/watch?v=VYQM08zxwJE
-- https://shop.brobible.com/sales/philips-7000-series-2k-dual-cam-video-doorbell
-- https://www.u-buy.co.uk/product/JV3TEMPW0-philips-dual-camera-video-doorbell-wireless-2k-with-hdr-delivery-guard-security-camera-wi-fi-video-doorbell-with-chime-no-monthly-fees-works
+
+
