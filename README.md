@@ -134,7 +134,7 @@ longer has a price script or a price file of its own: `public/data/products.json
 - **Daily:** the 05:00 price job (cronmanager `scripts/prices-nxtsmarthome.sh`) runs the sync after the AtroPIM export, so
   new codes are committed and deployed with the prices. A failed sync is a warning and keeps the previous file.
 - **Where codes show:** `components/CouponCodes.tsx` under the price list on product pages (up to 3, one per store) and in
-  each inline `ProductBox` (1), with `components/RevealCode.tsx` ("Show code & open store", copies the code). No code, no box.
+  each inline `ProductBox` (1), with `components/RevealCode.tsx` ("Copy code & open store"; the code is always visible). No code, no box.
   `/smart-home-deals/` lists every current code and offer; it is `noindex` and out of the sitemap until it holds 15 codes
   (`indexDeals()` in `lib/coupons.ts`). Takedeals is named on `/affiliate-disclosure/`.
 
