@@ -1,258 +1,116 @@
 ---
 id: 78
-legacyId: rknj404unj3z7xb0z0rjkrf7
-title: How to Connect Bluetooth Headphones to Your Smart TV
-slug: connect-bluetooth-headphones-smart-tv
-excerpt: >-
-  Most modern smart TVs can pair with Bluetooth headphones for private,
-  late-night viewing. Here's how to do it on Samsung, LG, Sony and Google TVs,
-  plus what to try if your TV won't cooperate.
-keyTakeaways: >-
-  Put your headphones into pairing mode, then on the TV open Settings and look
-  under Sound, Sound Output or Connected Devices for the Bluetooth list. Most
-  recent Samsung, LG, Sony, TCL and Hisense smart TVs support this directly. If
-  yours only uses Bluetooth for the remote, a transmitter plugged into the
-  optical, headphone or USB output adds the feature.
-coverImage:
-  id: 38
-  legacyId: '7509'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.193Z'
-  createdAt: '2026-10-16T16:37:22.804Z'
-  url: >-
-    /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg
-  filename: how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg
-  mimeType: image/jpeg
-  filesize: 75043
-  width: 1024
-  height: 576
-gallery:
-  - id: 39
-    legacyId: '7507'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.197Z'
-    createdAt: '2026-10-16T16:37:22.809Z'
-    url: >-
-      /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg
-    filename: how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg
-    mimeType: image/jpeg
-    filesize: 50634
-    width: 1024
-    height: 768
-  - id: 40
-    legacyId: '7508'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.202Z'
-    createdAt: '2026-10-16T16:37:22.817Z'
-    url: >-
-      /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg
-    filename: how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg
-    mimeType: image/jpeg
-    filesize: 67769
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-06T18:42:58.983Z'
+legacyId: "rknj404unj3z7xb0z0rjkrf7"
+title: "How to Connect Bluetooth Headphones to Your Smart TV"
+slug: "connect-bluetooth-headphones-smart-tv"
+excerpt: "Check that your TV supports Bluetooth audio, put the headphones in pairing mode, then open the right menu. Menu paths, pairing fixes and two-headphone options for Samsung, Google TV and Apple TV 4K."
+keyTakeaways: "To connect Bluetooth headphones to a smart TV, first check that your model supports Bluetooth audio. Then put the headphones in pairing mode and open the TV's sound or accessories menu. On recent Samsung TVs that menu is Sound Output. On Google TV it's Remote and accessories. Apple TV 4K handles AirPods and ordinary Bluetooth headphones."
+coverImage: {"id":38,"legacyId":"7509","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.193Z","createdAt":"2026-10-16T16:37:22.804Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg","mimeType":"image/jpeg","filesize":75043,"width":1024,"height":576}
+gallery: [{"id":39,"legacyId":"7507","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.197Z","createdAt":"2026-10-16T16:37:22.809Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg","mimeType":"image/jpeg","filesize":50634,"width":1024,"height":768},{"id":40,"legacyId":"7508","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.202Z","createdAt":"2026-10-16T16:37:22.817Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg","mimeType":"image/jpeg","filesize":67769,"width":1024,"height":768}]
+postType: "how-to-guide"
+publishedAt: "2026-10-06T18:42:58.983Z"
 featured: false
-readingTimeMinutes: 9
-seoTitle: How to Connect Bluetooth Headphones to Your Smart TV
-seoDescription: >-
-  Step-by-step guide to pairing Bluetooth headphones with Samsung, LG, Sony and
-  Google TVs, plus workarounds using transmitters and soundbars for Australian
-seoKeywords: >-
-  connect bluetooth headphones to smart tv, bluetooth headphones tv australia,
-  pair headphones with samsung tv, bluetooth audio transmitter tv, tv bluetooth
-  not working
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17ab9
-    question: Can I connect any Bluetooth headphones to a smart TV?
-    answer: >-
-      Most standard Bluetooth headphones will work if your TV has Bluetooth
-      audio output, since the pairing process uses the same basic Bluetooth
-      protocol across devices. Some specialised TV-specific headphones include
-      their own transmitter for lower lag and longer range, which can be worth
-      considering if you watch TV for long stretches or notice sync issues with
-      generic Bluetooth headphones.
-  - id: 6ad252dba25e2c0240e17aba
-    question: Why can't I find Bluetooth in my TV's settings menu?
-    answer: >-
-      Some TVs only use Bluetooth for the remote control and don't support
-      Bluetooth audio output at all, particularly older or budget models. Check
-      your TV's specifications or manual to confirm whether Bluetooth audio is
-      supported before assuming it's a settings issue — if it isn't listed, a
-      Bluetooth transmitter connected to the audio output is the usual
-      workaround.
-  - id: 6ad252dba25e2c0240e17abb
-    question: Is there a delay between the picture and sound with Bluetooth headphones?
-    answer: >-
-      A small delay is common with Bluetooth audio due to how the signal is
-      processed, though many people don't notice it during casual viewing. Some
-      TVs include an audio sync adjustment in the sound settings to compensate.
-      If lag is distracting during fast-moving content or gaming, a
-      lower-latency transmitter may reduce it, though results can vary between
-      devices.
-  - id: 6ad252dba25e2c0240e17abc
-    question: Can two people watch with separate Bluetooth headphones at the same time?
-    answer: >-
-      Most smart TVs only support one active Bluetooth audio connection, so
-      pairing a second set of headphones at the same time usually isn't possible
-      without extra hardware. Some transmitters are designed to broadcast to two
-      pairs of headphones simultaneously, which is worth looking for if shared,
-      silent viewing is something your household wants regularly.
-  - id: 6ad252dba25e2c0240e17abd
-    question: Do I need a soundbar as well as Bluetooth headphones?
-    answer: >-
-      Not necessarily — they solve different problems. Headphones suit private,
-      late-night listening, while a soundbar improves everyday TV sound for the
-      whole room. Some soundbars also include Bluetooth for music streaming,
-      which can be a useful bonus if you're upgrading TV audio generally rather
-      than solving a headphone-specific issue.
-  - id: 6ad252dba25e2c0240e17abe
-    question: Will renters have any issues setting this up?
-    answer: >-
-      Bluetooth headphones, transmitters and portable smart speakers are
-      generally plug-and-play with no fixed wiring, drilling or wall mounting
-      required, which makes them straightforward for renters and strata
-      apartments. If you're considering anything involving new powerpoints or
-      permanent wall fixtures, check your lease or strata by-laws first and use
-      a licensed electrician for any fixed wiring work.
-categories:
-  - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
-    name: Entertainment
-    slug: entertainment
-    order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
-    _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:32:29.065Z'
-createdAt: '2026-09-28T05:32:07.785Z'
-_status: published
+readingTimeMinutes: 5
+seoTitle: "Connect Bluetooth Headphones to a Smart TV"
+seoDescription: "How to pair Bluetooth headphones with Samsung, Google TV and Apple TV 4K: menu paths, fixes for pairing problems, audio lag and using two pairs at once."
+seoKeywords: ""
+source: "ai"
+faq: [{"question":"What happens when I switch my headphones off?","answer":"On a Samsung TV, [the sound output automatically changes back to the TV speakers](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/) when Bluetooth headphones are powered off. You don't need to go back into the menu."},{"question":"Can I keep a game controller connected alongside headphones on Google TV?","answer":"Yes. Google says you can [connect several Bluetooth devices, like headphones or game controllers](https://support.google.com/googletv/answer/10049908?hl=en-au). The limit applies only to audio devices."},{"question":"Why did my Samsung surround speakers stop when I connected headphones?","answer":"Samsung says you [can't use Bluetooth devices and the Wi-Fi Speaker Surround Setup or TV SoundConnect at the same time](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/)."}]
+categories: [{"id":4,"legacyId":"c5hknftxl6l8oaumjew123m5","name":"Entertainment","slug":"entertainment","order":0,"updatedAt":"2026-10-16T16:37:46.220Z","createdAt":"2026-08-13T00:43:41.808Z","_status":"published"}]
+author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
+updatedAt: "2026-12-10T08:33:36.609Z"
+createdAt: "2026-09-28T05:32:07.785Z"
+_status: "published"
+dateModified: "2026-12-10T08:33:36.609Z"
 ---
-Most smart TVs made in the last few years have built-in Bluetooth and can pair directly with Bluetooth headphones through the settings menu, usually under Sound or Accessory devices. If your TV is older or Bluetooth pairing fails, a Bluetooth audio transmitter or a Bluetooth-enabled soundbar can add the feature without replacing the television.
 
-## Why Bluetooth headphones don't always "just work" with smart TVs
+To connect Bluetooth headphones to a smart TV, first check that your model supports Bluetooth audio. Then put the headphones in pairing mode and open the TV's sound or accessories menu. On recent Samsung TVs that menu is Sound Output. On Google TV it's Remote and accessories. Apple TV 4K handles AirPods and ordinary Bluetooth headphones.
 
-Bluetooth headphones have become the easiest way to watch late-night television, sport or gaming without disturbing anyone else in the house. They're genuinely useful in apartments, share houses and homes with young kids asleep down the hall. But the process isn't identical across brands, and a chunk of Australian households still own TVs that either lack Bluetooth entirely or hide the feature somewhere unintuitive.
+**Quick decision guide**
 
-### Which TVs support Bluetooth audio natively
+- **Samsung TV from 2023 onwards:** use the Bluetooth Speaker List under Sound Output.
+- **Two people want headphones:** a Samsung made from 2022 onwards with Dual Audio can do it, and so can an Apple TV 4K with two pairs of compatible AirPods or Beats.
+- **TV runs Google TV:** pair through Remote and accessories, but only one audio device can be connected at a time.
+- **You own AirPods:** an Apple TV 4K works with them when it's signed in to the same Apple Account.
+- **Your TV has no Bluetooth audio:** look at adding a streaming box that supports headphones.
 
-Most Samsung, LG, Sony and TCL/Hisense smart TVs sold in Australia over the last several years include Bluetooth audio output, though the terminology varies. Samsung calls it Bluetooth Audio Devices, LG buries it in Sound Out, and Google TV models (Sony, TCL, Hisense) list it under Remotes & Accessories or Connected Devices. Older TVs, cheaper budget models, and some entry-level panels may only have Bluetooth for the remote, not for audio — worth checking before you assume the feature exists.
+## How do I check whether my TV supports Bluetooth audio?
 
-### Common reasons pairing fails
+Samsung tells owners to [check the specifications of their TV to confirm whether it has Bluetooth audio capabilities](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/). The same approach works for any brand. Look up your exact model number. Then look for Bluetooth audio in the spec sheet.
 
-A few things trip people up. The TV's Bluetooth might already be paired to a different device (like a soundbar or game controller) and refuse to add a second audio connection. The headphones might need to be put into pairing mode again rather than just switched on. Or the TV's software might need an update before Bluetooth audio appears as an option at all. Restarting both devices and checking for a pending software update solves more of these than people expect.
+Check the headphones too. Samsung notes that [some Bluetooth headphones are designed only for mobile devices and won't pair with a TV](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/). If yours were made for phones only, that could be why the TV never finds them, even when the TV itself is fine.
 
-## Step-by-step: pairing Bluetooth headphones directly to your TV
+## Where is the Bluetooth headphone setting?
 
-The exact menu wording differs by brand, but the general sequence is consistent enough to follow across most Australian smart TVs.
+The menu path depends on the platform. Put the headphones in pairing mode first so they show up in the list. Then follow the path for your TV.
 
-1. Put your headphones into pairing mode (usually a long press on the power button until an LED flashes).
-2. On the TV remote, open Settings, then look for Sound, Sound Output, or Connected Devices.
-3. Select Bluetooth Speaker List, Bluetooth Audio Devices, or similar wording.
-4. Choose your headphones from the list once they appear and confirm the pairing.
-5. Test with something with dialogue and music, since Bluetooth audio can introduce a slight lag that's more noticeable on quick cuts or live sport.
+**Samsung (2023 to 2026 models).** Go to [Settings > All Settings > Sound > Sound Output > Bluetooth Speaker List](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/). Choose your headphones once they appear.
 
-On Samsung TVs this sits under Settings > Sound > Sound Output > Bluetooth Speaker List. On LG webOS TVs it's Settings > Sound > Sound Out > LG Sound Sync/Bluetooth. On Google TV models (Sony Bravia, TCL, Hisense) it's usually Settings > Remotes & Accessories > Bluetooth. If your model differs, the search function within the settings menu can usually find "Bluetooth" faster than hunting through submenus.
+**Google TV models.** If your Sony, TCL or Hisense TV runs Google TV, open Settings and choose [Remote and accessories, then Pair remote or accessory](https://support.google.com/googletv/answer/10049908?hl=en-au). Select the headphones from the list.
 
-## What to do if your TV has no Bluetooth audio output
+**LG and other brands.** Menus differ between models and software versions. Your model's manual is the reliable reference here, alongside the spec check above.
 
-Not every TV plays along, and that's fairly common on older sets or cheaper models where Bluetooth was only ever built in for the remote control.
+## Why won't my headphones show up or pair?
 
-### Bluetooth transmitter dongles
+Work through these fixes in order. Each comes from Samsung or Google support.
 
-A small Bluetooth transmitter that plugs into the TV's optical audio output, headphone jack, or USB port is the most common workaround. Australian retailers like JB Hi-Fi, Officeworks and Bunnings stock a range of these. They receive the TV's audio and rebroadcast it to your headphones over Bluetooth, effectively adding the feature the TV was missing. They're cheap, simple, and don't require any changes to the TV itself — just check which audio output your TV actually has before buying one, since not all TVs offer optical out.
+1. **Move closer and rescan.** If a Samsung TV can't find the headphones, [place them closer to the TV and select Refresh/Scan](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/).
+2. **Disconnect devices you aren't using.** Google suggests that if several devices are paired with your TV, you [disconnect the ones you're not using](https://support.google.com/googletv/answer/10049908?hl=en-au).
+3. **Power-cycle the TV.** On Google TV, [unplug the TV for 10 seconds, plug it back in, then try pairing again](https://support.google.com/googletv/answer/10049908?hl=en-au) once it's on.
+4. **Confirm compatibility.** If nothing works, the headphones may be one of the [mobile-only models that won't pair with a TV](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/).
 
-### Soundbar workaround with Bluetooth pairing
+Do the headphones pair but keep dropping out? That's a different problem. Samsung warns that [using a Bluetooth device and Wi-Fi in the same frequency band may cause the device to disconnect and reconnect during use](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/). Our guide to [fixing smart home Wi-Fi dropouts](/setup-guides/fix-smart-home-wifi-dropouts) explains how to manage bands on a home network.
 
-If you're upgrading your TV's sound anyway, a soundbar that connects via HDMI ARC and also supports Bluetooth can solve two problems at once. The **Sony HTS100F Soundbar** is built for exactly this kind of compact upgrade. It connects to the TV over HDMI ARC for the main sound. Its Bluetooth also opens up music streaming from a phone or tablet when you're not watching TV at all. It won't turn your TV into a headphone-pairing device by itself. But for households weighing up "do we need a soundbar or headphones," it's worth considering as the broader audio upgrade rather than a single-purpose fix. For a wider look at building out a full audio setup around the TV, our [wireless home theatre setup guide for Australian living rooms](https://nxtsmarthome.com.au/entertainment/wireless-home-theatre-setup-australia) covers how soundbars, subwoofers and speakers fit together.
+## Can two pairs of headphones connect at the same time?
+
+It depends on the device.
+
+Samsung's Dual Audio lets you [pair two sets of Bluetooth earphones or two Bluetooth speakers to one TV at the same time](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/). There are two conditions. It's only on [Samsung smart TVs manufactured from 2022](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/). Both devices must also [support the standard Bluetooth A2DP profile](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/).
+
+Google TV is stricter. Google says you can [connect only one audio device at a time](https://support.google.com/googletv/answer/10049908?hl=en-au).
+
+Apple TV 4K can send audio to [up to two pairs of compatible AirPods or Beats headphones](https://support.apple.com/guide/airpods/share-audio-on-appletv-4k-dev28f39a9e7/web). Connect the first pair. Then open Control Center, [select Share Audio and follow the onscreen instructions](https://support.apple.com/guide/airpods/share-audio-on-appletv-4k-dev28f39a9e7/web) to add the second.
+
+## Why is there an audio delay, and can I reduce it?
+
+Samsung's own support page states plainly that [lip-sync errors may occur](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/) when you use Bluetooth audio devices with its TVs.
+
+Check your TV's sound menu and the manual for any audio sync option. If the delay keeps bothering you, the TV speakers or a soundbar connected by cable take Bluetooth out of the chain. Our guide on [how to connect a soundbar to your TV](/setup-guides/how-to-connect-soundbar-to-tv) covers the wired options.
 
 ::product:sony-hts100f-soundbar::
 
-Your TV may be old enough that neither Bluetooth pairing nor a modern soundbar connection is straightforward. If so, it may be time to look at a separate streaming box rather than replacing the whole television. Our guide to [choosing a streaming box in Australia](https://nxtsmarthome.com.au/entertainment/streaming-box-australia-free-to-air-catch-up-tv) walks through options that still work well alongside free-to-air and catch-up apps.
+## Will the TV speakers keep playing while headphones are connected?
 
-## Alternatives if headphones aren't quite the answer
+On Apple TV 4K, no. Apple says that [when you connect headphones, any other device speakers are turned off](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos).
 
-Headphones aren't the only way to keep late-night viewing considerate of everyone else in the house, and depending on your setup, one of these might suit better.
+Samsung gives you a choice. Its Multi-output Audio feature [plays through the TV speakers and a Bluetooth device together, with separate volumes](https://www.samsung.com/au/support/tv-audio-video/multi-output-audio-on-samsung-tvs/). You can set the headphones louder than the room speakers. If you want sound only in the headphones, [mute the TV speakers with the volume button on the remote](https://www.samsung.com/au/support/tv-audio-video/multi-output-audio-on-samsung-tvs/).
 
-### Portable smart speakers for a middle ground
+## How do I use AirPods with a smart TV or Apple TV?
 
-If headphones feel isolating but you still don't want to wake the household, try a portable smart speaker. Set to a lower volume in the room with you, it can be a reasonable middle ground. That's particularly true for casual background viewing rather than immersive movie nights. The **Sonos Move 2 Portable Smart Speaker** is designed for exactly this kind of flexibility — usable indoors or outdoors, and portable enough to bring into whichever room you're actually watching in. It's not a substitute for dedicated home theatre sound, and it won't give you the total privacy that headphones do. But for renters who don't want to commit to wall-mounted or wired speaker setups, it's a workable option. For a broader comparison of speaker options for TV and music, see our guide to [smart speakers and multi-room audio in Australia](https://nxtsmarthome.com.au/entertainment/smart-speakers-multiroom-audio-australia).
+Apple TV 4K sends audio to compatible AirPods or Beats [when it is signed in with the same Apple Account as the headphones](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos). If AirPods you share with family don't appear, check which account each device uses.
 
-::product:sonos-move-2-portable-smart-speaker::
+You don't need Apple headphones to use an Apple TV 4K. Apple confirms you can [also connect Bluetooth headphones](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos).
 
-### Reducing interference when you already own a lot of smart devices
+## What if my TV has no Bluetooth audio at all?
 
-Some households have steadily added Zigbee, Z-Wave, Wi-Fi and Bluetooth devices over time — smart bulbs, sensors, plugs, speakers. They sometimes notice more Bluetooth dropouts or stutter simply because the 2.4GHz band around the TV is busier than it used to be. This is more likely in apartments and townhouses where neighbouring Wi-Fi networks add to the congestion. Consolidating some of those devices under a single hub can reduce the number of separate radios competing for the same airspace. The **Homey Bridge**, for example, connects Zigbee, Z-Wave, Bluetooth and infrared devices through one controller. This may improve reliability for other Bluetooth accessories nearby, including headphones. It's a bigger step than most people need just to fix headphone pairing, but worth knowing about if you're already running a lot of smart home gear and troubleshooting has stalled.
+A streaming box can do the job instead. Plug an Apple TV 4K into a spare HDMI port, and the headphones connect to the box rather than the TV. Apple says it works with [ordinary Bluetooth headphones as well as AirPods and Beats](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos). This only covers what you watch through the box, though. Our guide to [choosing a streaming box in Australia](/entertainment/streaming-box-australia-free-to-air-catch-up-tv) explains which boxes handle catch-up and free-to-air apps.
 
-::product:homey-bridge-the-ultimate-home-automation-hub::
+::product:google-tv-streamer-4k::
 
-## Troubleshooting common issues
+If you'd rather fix the room sound than use headphones, see our [wireless home theatre setup guide](/entertainment/wireless-home-theatre-setup-australia).
 
-### Audio lag or sync problems
+## Useful resources
 
-A small delay between picture and sound is common with Bluetooth audio because of how the signal is compressed and transmitted. Some TVs offer an audio delay or sync adjustment in the sound settings that can nudge things back into alignment. If yours doesn't, a transmitter with lower-latency Bluetooth (often marketed for gaming) can help. Results vary by device, though, and aren't something we'd promise without testing your specific pairing.
-
-### Interference and range
-
-Bluetooth headphones typically work best within a few metres of the TV with a clear line of sight. Thick walls, other Bluetooth devices, and busy Wi-Fi networks can all shorten effective range or cause stutter. Are you consistently losing connection at normal viewing distances? Moving other 2.4GHz devices away from the TV, or trying a different pair of headphones, can help narrow down whether it's the TV, the headphones, or general interference.
-
-### Pairing multiple headphones or switching between devices
-
-Most TVs only support one active Bluetooth audio connection at a time. If a second household member wants to pair their own headphones, you'll usually need to un-pair the first set or select from a saved devices list. Check your TV's Bluetooth menu for a "forget device" or "remove" option to keep the list manageable, particularly if the household cycles through a few different pairs.
-
-## A note on power and safety
-
-Bluetooth transmitters and soundbars typically run on standard 240V power through a normal wall outlet, and setup doesn't usually involve any fixed wiring. You may be adding several new devices around the TV and find yourself relying on double-adapters or overloaded power boards. If so, it's worth using an AS/NZS-compliant power board rated for the load rather than daisy-chaining adapters. Speak to a licensed electrician if you're considering adding a new powerpoint near the entertainment unit rather than working around what's already there.
+- [Samsung: Connect a Bluetooth audio device](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/) - menu paths by model year and compatibility notes
+- [Samsung: Pair two Bluetooth headphones](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/) - Dual Audio requirements and setup
+- [Google TV Help: Connect Bluetooth devices](https://support.google.com/googletv/answer/10049908?hl=en-au) - pairing steps and troubleshooting for Google TV
+- [Apple: Use headphones with Apple TV 4K](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos) - connecting AirPods, Beats and other Bluetooth headphones
 
 ## Sources
 
-- [Bluetooth SIG: Bluetooth technology overview](https://www.bluetooth.com/learn-about-bluetooth/tech-overview/)
-- [EESS: The Regulatory Compliance Mark (RCM)](https://www.eess.gov.au/rcm/regulatory-compliance-mark-rcm-general/)
-
-<h2 id="where-to-buy">Where to buy</h2>
-
-<p>Retailers stocking the products in this guide. Prices and stock change often, so check the retailer before you buy. We may earn a commission from these links at no extra cost to you.</p>
-
-<ul class="where-to-buy">
-<li><strong>Sony HTS100F Soundbar</strong>: <a href="https://www.amazon.com.au/Sony-HT-S100F-Slim-Soundbar-Black/dp/B07CTF4MB2?source=ps-sl-shoppingads-lpcontext&amp;ref_=fplfs&amp;psc=1&amp;smid=ANEGB3WVEVKZB" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at Amazon AU</a> · <a href="https://www.thegoodguys.com.au/sony-20ch-120w-soundbar-hts100f?srsltid=AU7gw4VsBr3osvE2wchO29ZVCljpWAj6kS-8swAtjNwBuB4L33xpce1HpTI" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at The Good Guys</a> · <a href="https://www.harveynorman.com.au/sony-2-0-channel-soundbar-with-built-in-subwoofer.html?srsltid=AU7gw4WuH3UBD2XegV2yD_q_l0CF_zn9xBuEoVB0lUC98Dp1O_bJo2SiaFg" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at Harvey Norman</a></li>
-<li><strong>Sonos Move 2 Portable Smart Speaker</strong>: <a href="https://www.ebay.com.au/p/4034589051?iid=127905270324" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at eBay AU</a></li>
-<li><strong>Homey Bridge The ultimate home automation hub</strong>: <a href="https://www.amazon.com.au/Homey-Bridge-Ultimate-Automation/dp/B08FRLQH75?source=ps-sl-shoppingads-lpcontext&amp;ref_=fplfs&amp;psc=1&amp;smid=A3JCEYBC5L8UJ8" target="_blank" rel="sponsored nofollow noopener noreferrer">Check price at Amazon AU</a></li>
-</ul>
+- [Samsung: Connect a Bluetooth audio device to your TV](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/)
+- [Samsung: Pair two Bluetooth headphones to your TV](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/)
+- [Samsung: Multi-output Audio on Samsung TVs](https://www.samsung.com/au/support/tv-audio-video/multi-output-audio-on-samsung-tvs/)
+- [Google TV Help: Connect Bluetooth devices to Google TV](https://support.google.com/googletv/answer/10049908?hl=en-au)
+- [Apple: Use headphones with Apple TV 4K](https://support.apple.com/en-au/guide/tv/atvb9b4521cf/tvos)
+- [Apple: Share audio on Apple TV 4K](https://support.apple.com/guide/airpods/share-audio-on-appletv-4k-dev28f39a9e7/web)
