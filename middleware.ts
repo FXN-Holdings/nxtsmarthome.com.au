@@ -21,9 +21,12 @@ const GONE: RegExp[] = [
   /^\/registration(\/|$)/,
 ];
 
+/** Files in public/ that must be served despite matching GONE: affiliate-network verification files. */
+const KEEP: RegExp[] = [/^\/commission-factory-[a-f0-9]+\.html$/];
+
 export function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
-  if (GONE.some((re) => re.test(path))) {
+  if (!KEEP.some((re) => re.test(path)) && GONE.some((re) => re.test(path))) {
     return new NextResponse('Gone', {
       status: 410,
       headers: { 'Content-Type': 'text/plain; charset=utf-8', 'X-Robots-Tag': 'noindex' },
