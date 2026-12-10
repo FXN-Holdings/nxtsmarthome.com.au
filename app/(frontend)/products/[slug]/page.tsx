@@ -320,6 +320,8 @@ export default async function ProductDetailPage({
                     >
                       {cheapest ? `Buy at ${ctaRetailer.name}` : `Check price at ${ctaRetailer.name}`}
                     </AffiliateLink>
+                    {/* The right-hand panel (with its codes box) is hidden on phones. */}
+                    <CouponCodes retailers={retailers} brand={product.brand} className="mt-4" />
                   </div>
                 ) : null}
 
