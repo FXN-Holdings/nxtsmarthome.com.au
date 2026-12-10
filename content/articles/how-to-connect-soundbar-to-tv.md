@@ -37,8 +37,8 @@ coverImage:
     Diagram showing a soundbar connected by HDMI cable to the TV port labelled
     ARC or eARC
   caption: 'Diagram: NXT Smart Home'
-  url: /media/uploads/how-to-connect-soundbar-to-tv-cover-v2.jpg
-  filename: how-to-connect-soundbar-to-tv-cover-v2.jpg
+  url: /media/uploads/how-to-connect-soundbar-to-tv-cover-v3.jpg
+  filename: how-to-connect-soundbar-to-tv-cover-v3.jpg
   mimeType: image/jpeg
   width: 1600
   height: 900
