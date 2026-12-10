@@ -1,5 +1,5 @@
 {
-  "_comment": "Near-duplicate articles merged into one survivor. Each 'from' is excluded from every listing, the search index and the sitemap, and answers a 301 to 'to': in nginx (scripts/gen-redirects.mjs writes it into public/_redirects.map) and in the article route itself. Survivor = the longer article, unless the longer one is held back by [VERIFY] tags while the other is live. The loser's unique sections are listed in ADSENSE_CHANGES.md for moving into the survivor in Strapi; unpublish the loser there once they are. Paths are full site paths, category slug included.",
+  "_comment": "Near-duplicate articles merged into one survivor. Each from is excluded from every listing, the search index and the sitemap, and answers a 301 to to: in nginx (scripts/gen-redirects.mjs writes it into public/_redirects.map) and in the article route itself. The redirect needs only this entry, not the old article file. Finish a merge by moving any unique, publishable content into the survivor and then deleting the old file from content/articles/ (git keeps it). Done for the first two entries on 10 Dec 2026 (nothing unique left to move); the other entries still have their old files. Paths are full site paths, category slug included.",
   "merges": [
     {
       "from": "/security-and-cameras/how-to-keep-security-cameras-running-through-a-blackout-or-nbn-outage/",
