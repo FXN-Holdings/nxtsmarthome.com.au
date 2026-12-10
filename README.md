@@ -75,7 +75,7 @@ resolve every flag before publishing. No star ratings or "tested" claims (CLAUDE
 
 A series of easy, no-electrician setup guides (`postType: how-to-guide`), each built around catalogue products.
 First one: `how-to-connect-soundbar-to-tv`. The plan and the topic shortlist are in Notion (Getting Things Done →
-Projects → "nxtsmarthome.com.au: beginner setup guides").
+Projects → "nxtsmarthome.com.au" → "Beginner setup guides"; the project page mirrors this README).
 
 - Drafts are written in the article engine (`/opt/projects/article-engine/drafts/nxtsmarthome.com.au/<slug>/`, git-ignored
   and not backed up), checked against its style rules, then copied into `content/articles/` on approval. Article
