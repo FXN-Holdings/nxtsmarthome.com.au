@@ -7,6 +7,12 @@ excerpt: >-
   A brand-by-brand guide to setting up parental controls on Samsung, LG, Sony,
   Hisense and TCL smart TVs, plus how to lock down streaming apps and voice
   assistants for Australian families.
+keyTakeaways: >-
+  Set a PIN and a maximum Australian classification rating in your TV's settings
+  menu, and block apps and purchases there too; the menu name differs by brand.
+  That only covers the TV itself, so also set up kid profiles with a PIN-locked
+  adult profile inside Netflix, Disney+ and Prime Video, and check any smart
+  speaker or display in the room.
 coverImage:
   id: 108
   legacyId: '7447'

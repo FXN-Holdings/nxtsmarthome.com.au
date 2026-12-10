@@ -7,6 +7,12 @@ excerpt: >-
   Learn how smart door and window sensors work, which Australian-available kits
   suit different homes, and how to set up reliable entry alerts without voiding
   a rental agreement or breaching strata rules.
+keyTakeaways: >-
+  Stick a magnetic sensor on each door or window you want watched, pair it with
+  a compatible hub or app, then set push notifications for "open" and "open too
+  long" events. Most kits use adhesive pads and take under ten minutes per
+  sensor with no wiring, though renters should check their lease or strata
+  by-laws first.
 coverImage:
   id: 19
   legacyId: '7550'

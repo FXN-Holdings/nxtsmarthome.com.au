@@ -6,6 +6,12 @@ excerpt: >-
   Arrival and departure routines trigger smart home actions when you come or
   go—lights, garage doors, locks and climate control—using location, sensors or
   time schedules through a central hub or platform.
+keyTakeaways: >-
+  Pick a trigger, such as your phone crossing a geofence, a garage door contact
+  sensor or an entry motion sensor, and have a hub run the actions: lights on,
+  climate adjusted, doors locked or the garage closed. Pairing location with a
+  door sensor cuts false triggers, and a local hub with sensor-based triggers
+  keeps routines running if the internet drops.
 coverImage:
   id: 211
   alt: garage and entryway automation arrival and departu cover

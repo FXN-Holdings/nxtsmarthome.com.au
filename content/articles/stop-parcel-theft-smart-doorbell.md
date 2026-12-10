@@ -7,6 +7,12 @@ excerpt: >-
   Porch piracy is a real headache for Australian households ordering online.
   Here's how smart doorbells, package alerts and lockers work together to catch
   and deter parcel thieves, plus what to check before you buy.
+keyTakeaways: >-
+  Use a video doorbell with a wide or dual-camera view and package zones to
+  alert you, record evidence and let you talk to couriers, then add a lockable
+  parcel box so deliveries aren't left exposed. Renters and strata residents
+  should check their lease or by-laws before fixing a box to walls or common
+  property.
 coverImage:
   id: 78
   legacyId: '7477'

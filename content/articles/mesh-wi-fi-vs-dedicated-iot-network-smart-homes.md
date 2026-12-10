@@ -7,6 +7,12 @@ excerpt: >-
   with phones and laptops can slow everything down. Dedicated IoT networks keep
   smart devices separate, reducing congestion and improving security. Here's how
   to choose the right approach for your setup.
+keyTakeaways: >-
+  For five to ten smart devices, a modern mesh Wi-Fi system on its own is
+  usually fine. Once you run twenty or more, especially cameras or frequently
+  reporting sensors, move them onto a dedicated IoT network or a Zigbee or
+  Thread hub, which eases congestion and keeps a compromised device away from
+  your laptops and phones.
 coverImage:
   id: 991
   alt: Mesh Wi-Fi vs a Dedicated IoT Network for Smart Homes

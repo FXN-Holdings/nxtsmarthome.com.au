@@ -10,6 +10,12 @@ excerpt: >-
   problems and what adds complexity. Temperature monitoring, white noise
   automation, and motion sensors explained.", "seoKeywords": "nursery
   automation, smart nursery, baby monitor automation, nursery
+keyTakeaways: >-
+  The useful nursery automations are a temperature and humidity sensor with
+  alerts, white noise triggered by sound, and dim warm lighting that comes on
+  with motion overnight, all run locally on one hub. App-controlled mobiles,
+  smart nappy bins and AI camera monitors mostly add notifications rather than
+  solve real problems.
 coverImage:
   id: 206
   alt: nursery automation whats genuinely useful and what cover

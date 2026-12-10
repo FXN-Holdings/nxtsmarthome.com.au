@@ -7,6 +7,12 @@ excerpt: >-
   Tunable white smart bulbs let you shift from cool daylight tones to warm
   evening light on a schedule. Here's what circadian lighting can realistically
   do for your sleep routine, and how to set it up in an Australian home.
+keyTakeaways: >-
+  They can help as a routine aid, but there's no guaranteed improvement in
+  sleep. Tunable white bulbs let you shift from cool, bright light during the
+  day to warmer, dimmer light in the hour or two before bed, and app schedules
+  make that automatic. Light is only one factor in sleep, so treat them as a
+  comfort tool rather than a medical device.
 coverImage:
   id: 133
   legacyId: '7428'

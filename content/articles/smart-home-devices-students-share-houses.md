@@ -7,6 +7,12 @@ excerpt: >-
   Living with housemates or renting on a student budget? Here are the smart home
   devices that suit share houses best: cheap to buy, easy to split, and simple
   to take with you when the lease ends.
+keyTakeaways: >-
+  Stick to plug-in, portable gear: smart plugs for individual rooms, a shared
+  smart speaker for the kitchen or lounge, and a streaming device for the common
+  TV. They're cheap to split, need no drilling or wiring, and pack up easily at
+  the end of a lease. Most share houses with only a handful of devices are
+  better off skipping a hub.
 coverImage:
   id: 91
   legacyId: '7519'

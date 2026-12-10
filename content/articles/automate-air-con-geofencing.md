@@ -8,6 +8,12 @@ excerpt: >-
   when you leave, using your phone's location instead of a fixed timer. Here's
   how it works with Australian split systems, what gear you need, and the
   trade-offs worth knowing.
+keyTakeaways: >-
+  You need a wifi-enabled air conditioner or a retrofit controller that mimics
+  its remote, plus an app with geofencing and location permission set to
+  "Always". Set your home as the centre point, choose a radius (around 1 to 3
+  kilometres is a common suburban starting point), define arrival and departure
+  actions, then test the boundary a few times before relying on it.
 coverImage:
   id: 141
   legacyId: '7587'

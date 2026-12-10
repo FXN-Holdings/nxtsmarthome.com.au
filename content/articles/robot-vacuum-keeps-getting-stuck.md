@@ -7,6 +7,13 @@ excerpt: >-
   If your robot vacuum keeps stalling under the couch or tangling on rug
   tassels, the cause is usually fixable. Here are nine practical checks for
   Australian homes, plus which models handle tricky floors better.
+keyTakeaways: >-
+  It's usually the floor, not the machine: loose cables, fringed rugs, raised
+  thresholds and low furniture are the common traps, along with hair wound
+  around the brush roll and dusty sensors. Clear the floor, clean the brush,
+  wheels and sensors, set no-go zones and update the firmware. If it still
+  stalls on clear, open floor, contact the retailer or manufacturer under
+  warranty.
 coverImage:
   id: 137
   legacyId: '7424'

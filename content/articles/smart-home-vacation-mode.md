@@ -7,6 +7,12 @@ excerpt: >-
   Learn how to configure smart home vacation mode using presence simulation,
   automated lighting, plugs, and locks while staying compliant with Australian
   rules.
+keyTakeaways: >-
+  Set up a presence simulation routine that turns lights and plug-in lamps on
+  and off at varied times across several rooms, and use geofencing to arm indoor
+  cameras and switch climate control to eco when everyone leaves. Use smart
+  plugs and smart globes rather than touching fixed wiring, and run a test
+  evening at home a few days before you go.
 coverImage:
   id: 187
   legacyId: '8617'

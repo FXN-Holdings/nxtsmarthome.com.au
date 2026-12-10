@@ -7,6 +7,12 @@ excerpt: >-
   A practical guide to smart home devices that genuinely help a home office run
   better, covering energy monitoring, air quality, voice control and security,
   with buying and setup tips for Australian renters and homeowners.
+keyTakeaways: >-
+  Start with a smart plug with energy monitoring to track and switch off desk
+  gear, then add an air purifier suited to a small room, a smart speaker for
+  hands-free timers and reminders, and an indoor camera if you keep valuable
+  equipment there. All of them plug in without rewiring, so add one or two at a
+  time and keep what earns its place.
 coverImage:
   id: 94
   legacyId: '7460'

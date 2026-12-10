@@ -7,6 +7,12 @@ excerpt: >-
   Thread border routers quietly connect your smart home's Thread devices to the
   rest of your network. Here's what they do, which common Australian devices
   already act as one, and how to check yours.
+keyTakeaways: >-
+  It's the device that connects Thread gadgets such as locks and sensors to your
+  Wi-Fi and the internet, so you can control them from your phone, a voice
+  assistant or away from home. You may already own one: recent Apple TV 4K
+  models with Ethernet, some smart speakers and displays, and hubs like the
+  Aqara Hub M3 or Amazon Echo Hub include one.
 coverImage:
   id: 977
   alt: What Is a Thread Border Router (and Do You Already Own One)?

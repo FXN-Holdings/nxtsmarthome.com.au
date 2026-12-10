@@ -6,6 +6,12 @@ excerpt: >-
   Smart kettles, fridges and dishwashers promise convenience, but most add
   complexity without solving real problems. Learn which kitchen automation
   genuinely saves time and which devices deliver more hassle than help.
+keyTakeaways: >-
+  Automate the kitchen devices that run unattended, need scheduling or are worth
+  monitoring while you're away: leak sensors under the sink, smart plugs on slow
+  cookers or coffee machines with a mechanical switch, and dishwashers with
+  delay start on time-of-use plans. Smart kettles, screen fridges and
+  remote-preheat ovens mostly add cost and hassle.
 coverImage:
   id: 202
   alt: kitchen automation which smart devices actually ea cover

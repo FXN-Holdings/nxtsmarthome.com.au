@@ -7,6 +7,12 @@ excerpt: >-
   Most smart plugs, cameras and doorbells only work on 2.4GHz Wi-Fi. Here's how
   to find, split and connect to the right band on a dual-band router, plus fixes
   for devices that refuse to pair.
+keyTakeaways: >-
+  Most smart devices only work on 2.4GHz, so if your router combines both bands
+  under one network name, your phone can end up on 5GHz while the device sees
+  nothing. Turn off band steering or smart connect to split the bands, give the
+  2.4GHz network a distinct name, and select it deliberately in the device's
+  setup app.
 coverImage:
   id: 84
   legacyId: '7592'

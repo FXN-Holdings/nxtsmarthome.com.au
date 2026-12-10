@@ -8,6 +8,12 @@ excerpt: >-
   Australian homes in 2026, but they suit different floors, pets and layouts.
   Here's how the three brands actually differ and which models fit which
   household.
+keyTakeaways: >-
+  There is no single winner. Roborock leans towards all-round navigation and
+  edge-reaching mopping, Ecovacs towards tangle-resistant brushes and low,
+  compact bodies, and Dreame towards higher suction with extending mop pads.
+  Choose based on your flooring mix, how much pet hair you deal with and your
+  furniture clearance, not headline suction figures alone.
 coverImage:
   id: 32
   legacyId: '7421'

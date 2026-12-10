@@ -7,6 +7,12 @@ excerpt: >-
   Stick vacuums and robot vacuums solve different problems. Here's a practical,
   no-hype guide to which one actually suits your floors, your schedule and your
   Australian home.
+keyTakeaways: >-
+  Choose a stick vacuum for stairs, upholstery, quick spills and tight budgets,
+  and a robot vacuum if you want the floors cleaned most days without thinking
+  about it. Many homes with pets, kids or mixed flooring do best with both: the
+  robot handles daily upkeep on open floors while the stick covers stairs,
+  spills and deep cleans.
 coverImage:
   id: 72
   legacyId: '7462'

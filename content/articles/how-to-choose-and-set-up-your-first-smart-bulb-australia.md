@@ -6,6 +6,12 @@ slug: how-to-choose-and-set-up-your-first-smart-bulb-australia
 excerpt: >-
   Learn how to choose the right socket, voltage, and protocol for an Australian
   home, followed by a step-by-step setup guide for your first smart bulb.
+keyTakeaways: >-
+  Check your existing globe first: Australian fittings are usually B22 bayonet
+  or E27 screw, and you want a bulb rated for 220–240V that carries the RCM
+  mark. Wi-Fi bulbs need no hub but only pair on 2.4GHz, so separate your
+  router's bands if setup fails. Pair it in the maker's app, name it by room and
+  leave the wall switch on.
 coverImage:
   id: 150
   legacyId: '8582'

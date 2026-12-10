@@ -6,6 +6,12 @@ excerpt: >-
   A practical guide to the technical terms and jargon you'll encounter when
   setting up Australian smart home devices, from Wi-Fi bands and protocols to
   hubs and certifications.
+keyTakeaways: >-
+  The terms that matter most when buying are the wireless ones: most smart
+  devices in Australia need a 2.4 GHz Wi-Fi network, Zigbee devices need a
+  compatible hub, and Matter lets different brands work together, with Thread-
+  based Matter devices needing a Thread border router. For safety, look for the
+  RCM mark, which shows a product meets Australian electrical safety standards.
 coverImage:
   id: 995
   alt: 'Smart Home Terminology: A Plain-English Glossary'

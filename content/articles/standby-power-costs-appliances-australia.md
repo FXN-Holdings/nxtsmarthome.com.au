@@ -7,6 +7,12 @@ excerpt: >-
   Standby power quietly adds dollars to every Australian power bill. Here's
   which appliances are the worst offenders, how to measure the real cost, and
   which smart plugs make it easy to find out.
+keyTakeaways: >-
+  Entertainment setups are usually the worst, with game consoles in rest mode,
+  soundbars, subwoofers and pay TV boxes drawing power around the clock, while
+  printers, older TVs and idle pool pumps can also add up. Typical figures are
+  only a rough guide, so measure your own gear with an energy-monitoring smart
+  plug, and use a licensed electrician for anything hardwired.
 coverImage:
   id: 104
   legacyId: '7399'

@@ -6,6 +6,13 @@ slug: ndis-smart-home-technology-funding
 excerpt: >-
   Learn how NDIS funding covers smart home assistive technology, from low-cost
   smart plugs and hubs to automated blinds, smart locks, and sensor systems.
+keyTakeaways: >-
+  Smart home technology can be funded if it relates directly to your disability,
+  helps you reach your plan goals and meets the Section 34 reasonable and
+  necessary criteria. Low-risk items under $1,500, such as smart plugs, voice
+  speakers and blind motors, can often be bought from your Core budget, while
+  mid-cost items like automated door openers need an allied health assessment
+  and quotes.
 coverImage:
   id: 184
   legacyId: '8579'

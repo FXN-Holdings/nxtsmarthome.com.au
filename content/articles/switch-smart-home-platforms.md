@@ -7,6 +7,12 @@ excerpt: >-
   Thinking about moving from one smart home app to another? Here's how
   Australian households can switch platforms while keeping most of their
   existing lights, sensors and locks working.
+keyTakeaways: >-
+  Treat the hardware and the app as separate things. Keep Zigbee and Z-Wave
+  devices alive on a dedicated coordinator, use Matter to bring compatible
+  accessories across, and run the new platform alongside the old one while you
+  move devices in small batches. Expect to rebuild automations by hand and
+  re-pair app-locked Wi-Fi gear, and retire the old hub last.
 coverImage:
   id: 129
   legacyId: '7539'

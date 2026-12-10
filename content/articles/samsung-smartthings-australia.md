@@ -7,6 +7,12 @@ excerpt: >-
   A practical look at running Samsung SmartThings in Australian homes, covering
   setup, compatible devices, what it does well, and where its real-world limits
   sit for renters, strata residents and multi-brand households.
+keyTakeaways: >-
+  SmartThings is Samsung's free app-based platform for mixing brands across Wi-
+  Fi, Zigbee, Z-Wave and Matter, set up through the SmartThings app with a hub
+  plugged into your router. It suits mixed-brand Australian homes, but some
+  features depend on Samsung's cloud and the local hardware range is smaller
+  than in the US, so check Australian stock and warranty before buying.
 coverImage:
   id: 22
   legacyId: '7557'

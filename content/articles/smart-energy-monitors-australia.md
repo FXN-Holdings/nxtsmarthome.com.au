@@ -7,6 +7,13 @@ excerpt: >-
   Confused about which smart energy monitor suits your home? Here's a practical,
   Australian-focused guide to whole-home monitors, solar-friendly systems and
   smart plugs, with what to check before you buy.
+keyTakeaways: >-
+  It depends on what you want to measure. Solar households wanting the full
+  picture of generation and consumption tend to suit a whole-home system like
+  Powersensor, while renters and anyone tracking a single appliance usually do
+  better with an energy-monitoring smart plug such as the TP-Link Tapo P110.
+  Switchboard options like DIN-rail relays need installing by a licensed
+  electrician.
 coverImage:
   id: 101
   legacyId: '7492'

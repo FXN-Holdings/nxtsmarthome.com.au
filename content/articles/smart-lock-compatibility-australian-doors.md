@@ -7,6 +7,13 @@ excerpt: >-
   Not every smart lock suits every Australian door. Here's how to check your
   door type, deadbolt, and strata rules before you buy, plus which locks handle
   common fit issues well.
+keyTakeaways: >-
+  Probably, if it's a timber or solid-core door with a standard single-cylinder
+  deadbolt, which is what most smart locks sold here are built to retrofit onto.
+  Aluminium, uPVC and multi-point locking doors need careful checking, and
+  sliding doors are usually incompatible. Measure door thickness, backset and
+  handing against the product's specs, and renters or strata residents should
+  check their lease or by-laws first.
 coverImage:
   id: 7
   legacyId: '7381'

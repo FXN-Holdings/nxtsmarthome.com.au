@@ -7,6 +7,12 @@ excerpt: >-
   Most modern smart TVs can pair with Bluetooth headphones for private,
   late-night viewing. Here's how to do it on Samsung, LG, Sony and Google TVs,
   plus what to try if your TV won't cooperate.
+keyTakeaways: >-
+  Put your headphones into pairing mode, then on the TV open Settings and look
+  under Sound, Sound Output or Connected Devices for the Bluetooth list. Most
+  recent Samsung, LG, Sony, TCL and Hisense smart TVs support this directly. If
+  yours only uses Bluetooth for the remote, a transmitter plugged into the
+  optical, headphone or USB output adds the feature.
 coverImage:
   id: 38
   legacyId: '7509'

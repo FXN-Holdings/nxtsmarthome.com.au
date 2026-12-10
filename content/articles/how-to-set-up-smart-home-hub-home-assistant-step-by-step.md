@@ -7,6 +7,12 @@ excerpt: >-
   A step-by-step Australian guide to setting up a local Home Assistant smart
   home hub, covering hardware selection, Zigbee coordinators, and local
   compliance.
+keyTakeaways: >-
+  Connect a dedicated hub such as Home Assistant Green to your router with
+  Ethernet, power it up, then open homeassistant.local on port 8123 in a browser
+  to create your account and set your location and units. The Green has no
+  built-in radios, so add a USB adapter like the Connect ZBT-1 for Zigbee and
+  Thread. Setup takes roughly twenty minutes.
 coverImage:
   id: 156
   legacyId: '8590'

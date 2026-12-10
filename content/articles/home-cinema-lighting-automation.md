@@ -7,6 +7,12 @@ excerpt: >-
   Want your lounge room lights to dim the moment the movie starts? Here's how
   Australian homes can set up automated cinema lighting and sound without
   rewiring the house.
+keyTakeaways: >-
+  Put the room's lights on smart bulbs or a smart lighting platform and build a
+  one-tap "movie time" scene you trigger by voice, app button or remote, since
+  TVs and streaming boxes generally can't dim lights directly. Drop main lights
+  to a low warm level rather than off, and leave hardwired dimmer work to a
+  licensed electrician.
 coverImage:
   id: 175
   legacyId: '7436'

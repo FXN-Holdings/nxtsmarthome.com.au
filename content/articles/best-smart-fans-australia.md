@@ -7,6 +7,12 @@ excerpt: >-
   A practical guide to smart fans and fan-purifiers for Australian summers,
   covering bladeless Dyson options, pairing fans with smart AC control, and what
   renters and strata residents should check before buying.
+keyTakeaways: >-
+  Genuinely smart standalone fans are rare in Australia, so the most useful
+  setup is a fan-purifier such as Dyson's Cool or Hot+Cool range paired with a
+  smart AC controller like the Sensibo Sky. Most of these are freestanding or
+  clip onto an existing unit, which suits renters, but check your lease or
+  strata by-laws before making any permanent changes.
 coverImage:
   id: 975
   alt: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'

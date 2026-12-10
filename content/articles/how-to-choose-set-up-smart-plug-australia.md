@@ -7,6 +7,11 @@ excerpt: >-
   Learn how to choose an Australian-compliant 10A smart plug and connect it to
   your home network step by step, covering electrical safety, Wi-Fi, and rental
   advice.
+keyTakeaways: >-
+  Choose a 10A smart plug carrying the RCM mark that works with the platform you
+  already use. Plug it into a wall socket, make sure your phone is on the 2.4
+  GHz Wi-Fi band, pair it in the vendor app (or scan the Matter code), then give
+  it a clear name like "Lounge Floor Lamp" and test it before setting schedules.
 coverImage:
   id: 153
   legacyId: '8593'

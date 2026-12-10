@@ -7,6 +7,12 @@ excerpt: >-
   Weighing up a DIY alarm kit against a professionally monitored system for your
   Australian home? Here's how the costs, reliability and day-to-day experience
   actually compare, plus what to check before you buy.
+keyTakeaways: >-
+  Choose DIY if you want self-installed, removable gear with app alerts and no
+  monitoring contract, which suits many renters. Choose monitored if you want a
+  staffed centre to verify alarms and contact emergency services, for a
+  recurring fee. Many households mix the two, and it is worth asking your
+  insurer whether a monitored system is required.
 coverImage:
   id: 47
   legacyId: '7577'

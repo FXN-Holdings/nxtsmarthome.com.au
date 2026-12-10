@@ -8,6 +8,12 @@ excerpt: >-
   lighting scenes for the living room, kitchen, bedroom and office using
   colour-changing bulbs, lightstrips and wireless switches suited to Australian
   homes.
+keyTakeaways: >-
+  Set up a few scenes you'll actually use rather than dozens of presets: warm
+  light dimmed to around 30 to 40% for relaxing, dim bias lighting behind the TV
+  for movies, bright cool white for kitchen tasks and work, and a gradual
+  wind-down and morning wake in the bedroom. A wireless dimmer switch lets
+  everyone trigger them without the app.
 coverImage:
   id: 147
   legacyId: '7432'

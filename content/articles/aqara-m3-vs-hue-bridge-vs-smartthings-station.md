@@ -7,6 +7,12 @@ excerpt: >-
   Aqara Hub M3, Philips Hue Bridge and Samsung SmartThings Station all connect
   smart devices, but they suit different homes. Here's how they compare for
   Australian renters and owners.
+keyTakeaways: >-
+  Choose the Philips Hue Bridge if you mainly want colour-changing lighting, the
+  Aqara Hub M3 if you plan to connect a wide mix of Zigbee sensors and Thread
+  accessories locally, and the SmartThings Station if you're a Samsung household
+  that likes a built-in phone charger. None of the three supports Z-Wave out of
+  the box.
 coverImage:
   id: 126
   legacyId: '7522'

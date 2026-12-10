@@ -6,6 +6,13 @@ excerpt: >-
   Smart home devices sold in one country often fail in another due to mismatched
   electrical standards, regional wireless frequencies, geofencing by
   manufacturers, and cloud servers that block foreign accounts.
+keyTakeaways: >-
+  Usually because of mismatched voltage and plugs, region-specific radio
+  frequencies, cloud accounts locked to the region of sale, and missing
+  Australian safety certification. A 120V-only device isn't safe on Australia's
+  230V supply and an adapter won't fix that, while Z-Wave uses different
+  frequencies in each region. Look for a 100-240V rating, the RCM mark and an
+  Australian warranty.
 coverImage:
   id: 954
   alt: Why Smart Home Devices Sold in One Country Don't Work in Another

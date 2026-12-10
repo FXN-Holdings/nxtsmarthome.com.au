@@ -7,6 +7,12 @@ excerpt: >-
   A practical guide to setting up smart night lights and gentle wake-up lighting
   in Australian kids' rooms, covering bulb choice, colour, automations, and safe
   wall control for parents and children.
+keyTakeaways: >-
+  Use a dimmable smart bulb set to a very low warm or amber glow as the night
+  light, aimed at a wall or ceiling rather than the bed, and schedule a 15 to 30
+  minute dim-to-bright ramp before wake time. Add a battery-powered wireless
+  switch so nobody needs a phone at 2am, and keep the automations simple enough
+  for a babysitter.
 coverImage:
   id: 67
   legacyId: '7435'

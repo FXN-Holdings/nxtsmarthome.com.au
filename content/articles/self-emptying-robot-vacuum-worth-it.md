@@ -7,6 +7,12 @@ excerpt: >-
   Self-emptying docks cut down on manual bin runs, but they bring their own
   costs, noise and maintenance. Here's what actually changes day to day and
   whether it's worth paying more for.
+keyTakeaways: >-
+  Yes for busy households, multi-pet homes and larger floor plans that want
+  weeks between bin emptying. The dock adds upfront cost, ongoing bag or
+  consumable spend and ten to fifteen seconds of loud emptying noise, so if you
+  live in a small unit, vacuum small areas or are noise-sensitive, a standard
+  robot vacuum may suit you better.
 coverImage:
   id: 123
   legacyId: '7418'

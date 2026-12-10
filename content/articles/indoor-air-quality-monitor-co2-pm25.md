@@ -8,6 +8,12 @@ excerpt: >-
   fine particulate matter — smoke, dust, cooking fumes — is in the air you're
   breathing. Here's how to read the numbers on an Australian smart air quality
   monitor and what to actually do about them.
+keyTakeaways: >-
+  CO2 above roughly 1,000ppm usually means a room is stuffy and poorly
+  ventilated rather than dangerous, so open a window or run a fan. PM2.5 above
+  the low double digits (µg/m³) points to smoke, cooking fumes or dust; during
+  smoke events, close up the house and run a purifier instead. Neither number
+  alone diagnoses a health problem.
 coverImage:
   id: 56
   legacyId: '7405'

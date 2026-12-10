@@ -8,6 +8,11 @@ excerpt: >-
   Australian homes, but they take different approaches to storage, subscriptions
   and ecosystem lock-in. Here's how to work out which brand actually suits your
   property.
+keyTakeaways: >-
+  Neither is better across the board. Reolink suits you if you want one or two
+  standalone cameras recording to their own microSD card (or an NVR) with no hub
+  and no forced subscription. Eufy suits a multi-camera property, where a
+  HomeBase hub stores footage locally for every camera in one place.
 coverImage:
   id: 62
   legacyId: '7450'

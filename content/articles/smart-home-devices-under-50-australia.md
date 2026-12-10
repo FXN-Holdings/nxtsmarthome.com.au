@@ -7,6 +7,12 @@ excerpt: >-
   Looking for cheap smart home gear that actually works? Here's a practical,
   no-hype guide to the smart plugs, dongles, speakers and streaming devices
   Australians can pick up for around $50 or less.
+keyTakeaways: >-
+  A smart plug is usually the cheapest useful starting point: it needs no
+  wiring, suits renters and moves house with you. From there, a compact smart
+  speaker adds voice control, a streaming stick upgrades an older TV, and a
+  Zigbee USB dongle gives local control if you don't mind some setup. Check
+  Australian compliance markings and ecosystem compatibility before you buy.
 coverImage:
   id: 144
   legacyId: '7534'

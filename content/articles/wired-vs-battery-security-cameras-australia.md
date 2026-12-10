@@ -7,6 +7,12 @@ excerpt: >-
   Choosing between wired and battery security cameras depends on your home, your
   budget and how much maintenance you're willing to do. Here's how Australian
   renters and homeowners can decide.
+keyTakeaways: >-
+  Wired cameras suit homeowners wanting continuous, maintenance-free coverage of
+  a driveway or entry, but fixed wiring needs a licensed electrician. Battery
+  cameras suit renters, strata and spots without cabling, at the cost of regular
+  recharging, and solar models sit in between where the spot gets good sun.
+  Check your lease or by-laws before mounting anything.
 coverImage:
   id: 27
   legacyId: '7378'

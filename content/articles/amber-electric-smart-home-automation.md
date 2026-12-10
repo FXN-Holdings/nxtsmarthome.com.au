@@ -7,6 +7,13 @@ excerpt: >-
   Amber Electric passes on wholesale electricity prices, which can swing sharply
   through the day. Here's how Australian smart home gear can help you shift
   usage automatically, without watching the app all day.
+keyTakeaways: >-
+  Amber Electric charges close to the wholesale price, which changes every five
+  minutes, so automation lets flexible appliances such as pool pumps, storage
+  hot water, dishwashers and EV chargers run in cheap windows without you
+  watching the app. Start with an energy-monitoring smart plug on one or two
+  non-critical loads, set price caps, and use a licensed electrician for
+  anything in the switchboard.
 coverImage:
   id: 41
   legacyId: '7545'

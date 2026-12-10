@@ -7,6 +7,12 @@ excerpt: >-
   A practical 2026 gift guide to smart home presents for Australian households,
   covering budget-friendly picks, renter-safe options, bigger-ticket gifts and
   what to check before you buy.
+keyTakeaways: >-
+  Pick something useful and easy to set up that matches what the recipient
+  already uses: a smart plug or smart bulb is a safe low-cost choice, while a
+  robot vacuum or video doorbell suits a bigger budget. For renters, stick to
+  plug-in, battery or adhesive-mount gear, and check the device doesn't need a
+  hub they don't own.
 coverImage:
   id: 178
   legacyId: '7561'

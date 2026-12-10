@@ -6,6 +6,12 @@ excerpt: >-
   Automate your bedroom lighting to match your sleep schedule. This guide
   explains how to use smart lights, hubs and sensors to create bedtime dimming,
   wake-up routines and circadian schedules that work with your body clock.
+keyTakeaways: >-
+  Start with one light and a hub that runs time-based routines: fade from 1 per
+  cent warm white to full cool white in the 30 minutes before you wake, and dim
+  to about 5 per cent warm white in the 30 minutes before sleep. Test both for a
+  week, then add motion sensors, curtain motors or sunrise-linked timing once
+  the basics work.
 coverImage:
   id: 204
   alt: bedroom automation sleep wake and light scheduling cover

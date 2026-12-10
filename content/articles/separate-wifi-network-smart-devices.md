@@ -7,6 +7,12 @@ excerpt: >-
   Splitting your smart bulbs, plugs and speakers onto their own Wi-Fi network
   improves security and stops laggy streaming. Here's how Australian households
   can set one up using a standard router or mesh system.
+keyTakeaways: >-
+  Create a guest network or second SSID in your existing router's settings, give
+  it its own strong password, then reset and reconnect your Wi-Fi bulbs, plugs,
+  speakers and cameras to it. Turn client isolation off if devices need to talk
+  to each other locally, and test voice control and automations afterwards. With
+  only two or three plugs and no cameras, it's barely worth doing.
 coverImage:
   id: 35
   legacyId: '7490'

@@ -7,6 +7,12 @@ excerpt: >-
   Confused about neutral and no-neutral smart switches for your Australian home?
   Here's how to tell which type you need, which products suit each scenario, and
   when to call an electrician.
+keyTakeaways: >-
+  Have a licensed electrician check whether your switch box has a neutral wire
+  before you buy. If it does, a neutral-wire switch is the more straightforward
+  choice and tends to work more consistently with LED bulbs; if not, look for a
+  no-neutral switch made for Australian wall plates with the RCM mark. Renters
+  are often better served by smart bulbs or battery-powered wireless dimmers.
 coverImage:
   id: 81
   legacyId: '7504'

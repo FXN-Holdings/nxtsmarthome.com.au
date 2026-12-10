@@ -6,6 +6,13 @@ excerpt: >-
   Smart thermostats promise lower energy bills through automation and learning,
   but the evidence on actual savings is mixed. What you save depends on your
   usage habits, system compatibility and climate.
+keyTakeaways: >-
+  Sometimes, but not reliably. Research finds heating controls can save energy
+  when properly set up, yet some studies show smart thermostats save no more
+  than other control types. They pay off most for households with irregular
+  schedules or heating and cooling left running unnecessarily; if you already
+  run an efficient schedule, expect little change. Confirm compatibility with
+  your system before buying.
 coverImage:
   id: 985
   alt: Do Smart Thermostats Save Money? What the Evidence Shows

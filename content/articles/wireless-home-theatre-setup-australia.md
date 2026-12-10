@@ -7,6 +7,12 @@ excerpt: >-
   Skip the tangle of speaker cable. Here's how to build a wireless home theatre
   in an Australian living room, from soundbar and subwoofer choices to surround
   sound and multi-room control.
+keyTakeaways: >-
+  Start with a soundbar under the TV, add a wireless subwoofer for bass, then
+  pair wireless rear speakers if you want surround sound, all controlled from
+  one app. Before buying, check that your chosen soundbar, sub and speakers work
+  together, that each spot has a 240V powerpoint nearby, and that your Wi-Fi
+  reaches the living room reliably.
 coverImage:
   id: 59
   legacyId: '7442'

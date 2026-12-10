@@ -7,6 +7,12 @@ excerpt: >-
   Cloud, local and NVR storage each handle your security footage differently.
   Here's how Australian homeowners and renters can work out which option suits
   their budget, privacy needs and internet reliability.
+keyTakeaways: >-
+  Cloud storage suits people who want footage reachable from anywhere and accept
+  a subscription. Local SD card or hub storage avoids monthly fees but can be
+  lost if the camera is stolen, and an NVR suits multi-camera, continuous
+  recording with no storage fees but more setup. Choose based on budget,
+  internet reliability and how much control you want.
 coverImage:
   id: 181
   legacyId: '8575'

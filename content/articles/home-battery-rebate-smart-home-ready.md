@@ -8,6 +8,13 @@ excerpt: >-
   what 'smart-home-ready' actually means, and how renters without a fixed
   battery option can still build useful backup and monitoring with smart plugs
   and portable power.
+keyTakeaways: >-
+  Check the current federal and state rebate details on official sites such as
+  energy.gov.au before you sign, because discounts and approved product lists
+  change. A smart-home-ready battery should offer app monitoring, work with your
+  inverter and any retailer VPP you want to join, and make clear which circuits
+  stay powered in a blackout. Ask your installer to confirm eligibility in
+  writing.
 coverImage:
   id: 44
   legacyId: '7572'

@@ -7,6 +7,12 @@ excerpt: >-
   Voice assistants misfire far more often because of clumsy device names than
   faulty hardware. Here's how to name and organise your Australian smart home so
   'turn on the lounge lamp' actually works, every time.
+keyTakeaways: >-
+  Give each device a short, distinct name of two to four words that says what
+  and where it is, such as "Lounge Lamp" or "Study Fan", then group devices by
+  room in your assistant's app. Avoid numbers, symbols, brand names and near-
+  duplicates like "Bedroom Light" and "Bedroom Lamp", which are the usual reason
+  the wrong device responds.
 coverImage:
   id: 111
   legacyId: '7414'

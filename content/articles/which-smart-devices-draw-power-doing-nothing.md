@@ -7,6 +7,12 @@ excerpt: >-
   typically use less than 1 watt in standby, while hubs and voice assistants
   consume a few watts continuously. Understanding these loads helps you estimate
   the true running costs of your connected home.
+keyTakeaways: >-
+  Almost every mains-powered smart device draws some power while 'off'. Smart
+  bulbs typically use under 1 watt, Wi-Fi smart plugs 1 to 3 watts, hubs a few
+  watts, and voice assistants and wired cameras 2 to 6 watts, while battery
+  sensors add nothing to your bill. A typical setup might add $10 to $20 a year,
+  which smart plugs can often win back.
 coverImage:
   id: 1000
   alt: Which Smart Devices Draw Power Doing Nothing

@@ -9,6 +9,12 @@ excerpt: >-
   No solar panels? You can still trim your electricity bill using smart plugs
   and energy monitors. Here's how these affordable, plug-in devices help Aussie
   households find and fix wasted power.
+keyTakeaways: >-
+  Put two or three smart plugs with energy monitoring on likely culprits such as
+  a bar fridge, entertainment unit or pool pump, watch the usage for a week or
+  two, then schedule them off when they're not needed. Plug-level monitors need
+  no rewiring and suit renters; whole-home monitors connect at the switchboard
+  and need a licensed electrician.
 coverImage:
   id: 168
   legacyId: '7377'

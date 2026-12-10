@@ -7,6 +7,11 @@ excerpt: >-
   New to smart home automation? Start with these five practical routines -
   morning lighting, away mode, appliance scheduling, wind-down and security
   check-ins - using gear that suits Australian homes.
+keyTakeaways: >-
+  Start with five simple routines rather than a pile of gadgets: morning
+  lighting, an away mode, a scheduled smart plug, an evening wind-down and an
+  on-demand security check-in. Get each one reliable in a single app or hub
+  before adding conditions like sunset times or occupancy sensors.
 coverImage:
   id: 13
   legacyId: '7410'

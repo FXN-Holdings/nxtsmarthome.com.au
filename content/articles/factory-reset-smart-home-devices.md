@@ -7,6 +7,12 @@ excerpt: >-
   A practical, device-by-device guide to factory resetting smart plugs, bulbs,
   speakers, cameras and hubs in Australian homes, including what to check before
   you reset and how to rebuild your setup afterwards.
+keyTakeaways: >-
+  Most devices reset by holding a physical button for 5 to 15 seconds until the
+  light flashes, by switching power off and on a set number of times (common for
+  smart bulbs), or through a reset option in the manufacturer's app. The exact
+  method varies by brand, so check the app or manual first, and note your
+  automations and Wi-Fi details before you wipe anything.
 coverImage:
   id: 172
   legacyId: '7417'

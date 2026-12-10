@@ -7,6 +7,12 @@ excerpt: >-
   Learn how to control Tuya and Smart Life smart plugs, lights, and switches
   locally in Australia using Home Assistant, local keys, Matter, or Zigbee
   coordinators.
+keyTakeaways: >-
+  Yes, but not out of the box. Standard Tuya and Smart Life Wi-Fi devices rely
+  on Tuya's overseas cloud, so local control means Home Assistant community
+  integrations like tuya-local (which need each device's local key) or flashing
+  open-source firmware such as OpenBeken. Tuya Zigbee devices are the simpler
+  route, running locally through a Matter bridge or a USB Zigbee coordinator.
 coverImage:
   id: 159
   legacyId: '8614'

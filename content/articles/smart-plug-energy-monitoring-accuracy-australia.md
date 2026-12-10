@@ -7,6 +7,12 @@ excerpt: >-
   accuracy varies by model and method. Most consumer-grade plugs deliver results
   within 1-5% of calibrated meters when measuring steady loads, though accuracy
   drops with low-wattage devices or fluctuating consumption.
+keyTakeaways: >-
+  Accurate enough for spotting trends and comparing appliances, but not
+  billing-grade. Readings are most reliable on steady loads, and user reports
+  suggest typical plugs land within 2 to 5% of meter totals for appliances over
+  100W; below 5 to 10W, or with motors and other inductive loads, errors grow.
+  For bill disputes or solar export credits, rely on your meter.
 coverImage:
   id: 994
   alt: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'

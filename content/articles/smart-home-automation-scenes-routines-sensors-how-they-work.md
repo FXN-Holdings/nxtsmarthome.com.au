@@ -6,6 +6,12 @@ excerpt: >-
   Scenes, routines and sensors form the backbone of smart home automation. This
   guide explains what each does, how they differ, and how they work together to
   automate lights, climate and security without constant manual control.
+keyTakeaways: >-
+  A scene is a saved set of device states you trigger yourself, such as a "Movie
+  Night" that dims lights and closes blinds in one tap. A routine runs a scene
+  automatically when a trigger fires, like a time, your location or a sensor
+  event, with optional conditions. Sensors detect motion, doors opening,
+  temperature or humidity and report to the hub, which runs the routine.
 coverImage:
   id: 198
   alt: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work'

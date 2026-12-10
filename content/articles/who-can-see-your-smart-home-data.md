@@ -7,6 +7,13 @@ excerpt: >-
   biometric information. This guide explains who accesses that data, what
   Australian regulations require, and how to understand what your devices are
   sharing.
+keyTakeaways: >-
+  The device maker has the most access, since it runs the cloud servers that
+  store your usage history. The platform you control things through (Google,
+  Amazon, Apple or Samsung) and any third-party apps you've given permission to
+  can also see parts of it, and some data can shape the ads you see. Review your
+  privacy settings, prefer local control where you can, and check connected apps
+  regularly.
 coverImage:
   id: 980
   alt: Who Can See Your Smart Home Data and How It's Used

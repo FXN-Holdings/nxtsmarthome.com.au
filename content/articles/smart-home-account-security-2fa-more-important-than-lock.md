@@ -7,6 +7,12 @@ excerpt: >-
   protect every connected device at once. Physical locks secure one door;
   compromised cloud credentials can hand control of cameras, locks, sensors and
   lights to an attacker across your entire home network.
+keyTakeaways: >-
+  Your smart home account login controls every connected camera, lock and sensor
+  at once, so a stolen password can undo a good physical lock. Turn on
+  two-factor authentication using an authenticator app rather than SMS, start
+  with your email account, and use a unique password for each service stored in
+  a password manager.
 coverImage:
   id: 988
   alt: 'Account Security for Smart Homes: Why 2FA Matters More Than the Lock'

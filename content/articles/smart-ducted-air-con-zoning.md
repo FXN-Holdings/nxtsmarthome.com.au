@@ -7,6 +7,12 @@ excerpt: >-
   Ducted zoning can absolutely be made smarter with add-on thermostats and
   remote sensors, but it works differently to a split system retrofit. Here's
   what's realistic, what needs an electrician, and what to check before you buy.
+keyTakeaways: >-
+  Yes, but usually by pairing a compatible smart thermostat with your existing
+  zone controller and adding remote room sensors, not by plugging in a gadget.
+  Check the thermostat's compatibility list against your system's brand and
+  model first, and have a licensed electrician do the hardwired swap. Any split
+  systems in the home need their own smart controller.
 coverImage:
   id: 169
   legacyId: '7408'
