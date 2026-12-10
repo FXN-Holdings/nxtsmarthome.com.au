@@ -142,6 +142,11 @@ Gaming consoles, set-top boxes, phone chargers, and even some kitchen appliances
 
 Good candidates for monitoring include entertainment systems, second fridges or bar fridges, pool pumps, space heaters, and countertop appliances like air fryers or slow cookers. These tend to either run longer than needed or get left on by accident. Devices with a heating element, like heaters and electric blankets, are worth watching closely, though some should never be left on a timer-controlled smart plug unattended. If you're unsure what's safe to automate, this guide on [what you should never plug into a smart plug](https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia) is a useful starting point before you set anything up.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## How Smart Plugs Help You Cut Costs
 
 A smart plug sits between the wall outlet and your appliance, letting you control it from an app, voice assistant, or schedule. On its own it doesn't measure energy use, though many models sold in Australia now include basic monitoring features as well.

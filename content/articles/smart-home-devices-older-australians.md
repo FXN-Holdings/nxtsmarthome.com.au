@@ -206,3 +206,8 @@ Some assistive technology can be funded through the Support at Home program's [A
 For most households, in this order: automatic lighting in the hallway and bathroom route, a video doorbell, leak sensors under the wet areas, and a smart plug on the heater. That covers the common hazards, requires nothing to be learned, and costs less than a single premium camera.
 
 Add voice control if it is wanted. Add monitoring only if the person living there has asked for it — and buy a monitored alarm separately if that is what the situation actually calls for.
+
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+

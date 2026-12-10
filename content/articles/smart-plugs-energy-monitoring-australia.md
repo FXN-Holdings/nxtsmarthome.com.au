@@ -141,6 +141,11 @@ Meanwhile, the smart plug itself draws power continuously — typically between 
 
 That produces an uncomfortable conclusion: **a smart plug placed on a modern low-standby device can consume more electricity than it saves.** Putting smart plugs on phone chargers to "save standby power" is a net loss.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## Where smart plugs genuinely save money
 
 Three situations, in descending order of value.

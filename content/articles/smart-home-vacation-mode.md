@@ -184,9 +184,19 @@ Smart globes allow you to schedule room lighting directly without touching light
 
 Other lighting systems, like Philips Hue, offer dedicated "Mimic presence" automations that automatically cycle chosen room lights on and off within realistic morning and evening intervals. Hue operates over Zigbee via the Hue Bridge as well as Bluetooth, integrating with Apple Home, Google Home, Amazon Alexa, SmartThings, and Home Assistant, and includes a 2-year manufacturer warranty in Australia. Retailers stocking Hue include JB Hi-Fi, Bunnings, Officeworks, and Synced. To learn more about fitting standard fittings, check our guide on [how to choose and set up your first smart bulb in Australia](https://nxtsmarthome.com.au/setup-guides/how-to-choose-and-set-up-your-first-smart-bulb-australia/).
 
+::product:philips-hue-bridge::
+
+
 ### Smart plugs for plug-in lamps
 
 Smart plugs are one of the most practical additions for vacation routines. The TP-Link Tapo P100 and P110 smart plugs connect to standard 220–240V mains sockets without rewiring and support up to a 10A maximum load. They feature a built-in "Away Mode" that randomly cycles connected table lamps or radios on and off during preset intervals. These plugs connect over 2.4 GHz Wi-Fi without requiring a separate bridge, carry a 2-year Australian warranty, and require no paid subscription. In October 2026, Bunnings listed the Tapo P100 single pack at $20 AUD, and JB Hi-Fi listed the 4-pack at $79 AUD. For step-by-step instructions on adding these devices, see our walkthrough on [how to choose and set up your first smart plug in Australia](https://nxtsmarthome.com.au/setup-guides/how-to-choose-set-up-smart-plug-australia/).
+
+::product:philips-hue-smart-plug::
+
+::product:tp-link-tapo-p100-mini-smart-wi-fi-socket-plug::
+
+::product:wiz-smart-plug::
+
 
 ### Secure entry management
 

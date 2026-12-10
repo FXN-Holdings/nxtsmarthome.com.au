@@ -180,6 +180,11 @@ Our [full platform comparison](/hubs-and-platforms/best-smart-home-platform-aust
 
 **Wanting to see who is at the door.** A video doorbell — but read our [doorbell guide](/security-and-cameras/video-doorbell-buying-guide-australia/) first, because the subscription decision matters more than the hardware.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## The mistakes that cost the most
 
 **Buying a large bundle up front.** Covered above. It is the big one.

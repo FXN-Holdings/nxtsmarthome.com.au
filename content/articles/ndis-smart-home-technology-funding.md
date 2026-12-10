@@ -210,6 +210,15 @@ Several categories of smart hardware offer direct accessibility benefits, allowi
 | **Schlage Encode Plus** | Smart Deadbolt | Wi-Fi, Thread, Apple HomeKit | 4x AA battery, ANSI Grade 1 | Bunnings, Allegion Australia |
 | **Aqara Video Doorbell G4** | Video Doorbell | Wi-Fi (2.4 GHz) | 6x AA battery or low-voltage AC/DC | Bunnings, JB Hi-Fi |
 
+::product:apple-homepod-mini::
+
+::product:apple-homepod::
+
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ### Voice assistants and smart displays
 
 Central voice controllers act as the primary interface for individuals with limited fine motor control or mobility impairments.

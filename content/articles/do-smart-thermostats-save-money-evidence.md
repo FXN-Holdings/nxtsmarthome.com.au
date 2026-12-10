@@ -171,6 +171,11 @@ The key difference from a programmable thermostat is the learning capability and
 
 Many also track energy usage and provide reports on consumption patterns. Some respond to local weather forecasts to optimise heating and cooling before temperature changes arrive.
 
+::product:google-nest-smart-thermostat::
+
+::product:netatmo-smart-thermostat::
+
+
 ## What Does the Research Say About Savings?
 
 The evidence on energy savings is surprisingly mixed. A [research review published in Renewable and Sustainable Energy Reviews](https://www.sciencedirect.com/science/article/pii/S1364032118303381) found moderate quality evidence that heating controls can save energy when appropriately commissioned. However, the same review also found evidence that smart thermostats do not save energy compared to other control types.

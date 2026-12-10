@@ -143,6 +143,11 @@ That changes what is worth buying. The devices that matter are not the ones that
 
 **A reliable internet connection**, because every device above is useless without it. This is the genuine constraint on holiday-house automation. If the property has marginal connectivity, buy fewer cloud devices and more that work locally, and accept that remote monitoring may be intermittent.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## Check-in, without the key handover
 
 A **smart lock** solves the problem every short-stay host has: getting a key to someone arriving at 11pm. Codes that work only for the dates of a booking remove the handover entirely, and remove the lockbox that advertises to the street that nobody is home.

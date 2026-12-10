@@ -175,6 +175,11 @@ Not every smart home gift needs to be expensive to be genuinely useful. Several 
 
 A smart plug is one of the easiest smart home gifts going. It lets someone schedule or voice-control a lamp, fan or appliance without touching any wiring, and it works in rentals as easily as owned homes. Look for a plug that's approved for use in Australia and suits a standard 240V outlet — this matters more than brand name or app features.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ### Smart Bulbs and Lighting Accessories
 
 Smart bulbs that screw into an existing light fitting are another low-cost option, giving colour-changing or dimmable lighting without any electrician involved. If the gift is for someone renting or in a share house, stick to bulb or plug-in lighting rather than anything that requires altering a wall switch or fixed wiring. That kind of work should only be done by a licensed electrician, and in many rentals it may not be allowed at all.

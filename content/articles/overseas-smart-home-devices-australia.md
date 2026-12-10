@@ -145,6 +145,11 @@ This is the one category where importing is genuinely a bad idea rather than mer
 
 **Low-voltage devices that run from USB** sidestep the problem entirely, because the power supply is the only mains-connected part and you can use a local one.
 
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## 2. The radio, and the one protocol that cannot be fixed
 
 This is the failure that surprises people, because the device looks perfect and simply refuses to pair.

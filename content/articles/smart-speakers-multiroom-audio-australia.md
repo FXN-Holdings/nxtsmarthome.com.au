@@ -201,6 +201,9 @@ Apple's approach involves less cloud processing than Google's or Amazon's, which
 
 Buy one, put it in the kitchen, and live with it for a month before buying the rest. The assistant you find yourself actually talking to is the one to commit to — and that is not always the one that reviewed best.
 
+::product:apple-homepod-mini::
+
+
 ## Sources
 
 - [Apple: Privacy](https://www.apple.com/au/privacy/)
