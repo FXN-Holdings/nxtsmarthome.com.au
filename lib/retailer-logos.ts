@@ -14,10 +14,21 @@
  * so consumers put them on white, in dark mode too; `dark` marks (white
  * lettering) go on black instead.
  *
- * No imports: client components use it.
+ * Gaps are filled from data/snapshot/retailer-marks.json (generated from AtroPIM by
+ * sync/bin/export-nxtsmarthome-logos.mjs, 10 Dec 2026; never hand-edited): a wordmark
+ * where AtroPIM has one, else the retailer's square site icon, shown beside its name
+ * (retailerIconSrc). The hand-picked list below always wins.
+ *
+ * Only a JSON import: client components use it.
  */
+import PIM_MARKS from '@/data/snapshot/retailer-marks.json';
+
+type PimMark = { name: string; logo?: { src: string; ratio: number }; icon?: { src: string } };
+const pimMark = (name: string): PimMark | undefined =>
+  (PIM_MARKS as PimMark[]).find((m) => m.name.toLowerCase() === name.toLowerCase());
 // ratio: the file's own width ÷ height, so an <img> can carry width and height (no layout shift).
-const RETAILER_LOGOS: Array<{ match: string; src: string; ratio: number; dark?: boolean }> = [
+type Mark = { match: string; src: string; ratio: number; dark?: boolean };
+const RETAILER_LOGOS: Mark[] = [
   { match: 'jb hi-fi', src: '/images/retailers/jbhifi.png', ratio: 1.84 },
   { match: 'jbhifi', src: '/images/retailers/jbhifi.png', ratio: 1.84 },
   // White lettering: needs a dark backing, not the usual white.
@@ -51,21 +62,32 @@ const RETAILER_LOGOS: Array<{ match: string; src: string; ratio: number; dark?: 
   { match: 'reolink', src: '/images/retailers/reolink-au.svg', ratio: 1 },
 ];
 
+/** The hand-picked mark for a retailer, else its AtroPIM wordmark. */
+function findLogo(name: string): Mark | undefined {
+  const lower = name.toLowerCase();
+  const own = RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match));
+  if (own) return own;
+  const pim = pimMark(name)?.logo;
+  return pim ? { match: lower, src: pim.src, ratio: pim.ratio } : undefined;
+}
+
 /** Logo path for a retailer name, or null when there is no mark on file. */
 export function retailerLogoSrc(name: string): string | null {
-  const lower = name.toLowerCase();
-  return RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match))?.src ?? null;
+  return findLogo(name)?.src ?? null;
 }
 
 /** Width that keeps a retailer's mark in proportion at the given height, or null when there is no mark on file. */
 export function retailerLogoWidth(name: string, height: number): number | null {
-  const lower = name.toLowerCase();
-  const logo = RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match));
+  const logo = findLogo(name);
   return logo ? Math.round(height * logo.ratio) : null;
 }
 
 /** Whether a retailer's mark needs a dark backing (white lettering). */
 export function retailerLogoIsDark(name: string): boolean {
-  const lower = name.toLowerCase();
-  return Boolean(RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match))?.dark);
+  return Boolean(findLogo(name)?.dark);
+}
+
+/** The retailer's square site icon, for a retailer with no wordmark (shown beside its name), or null. */
+export function retailerIconSrc(name: string): string | null {
+  return findLogo(name) ? null : pimMark(name)?.icon?.src ?? null;
 }

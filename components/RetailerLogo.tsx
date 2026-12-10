@@ -1,4 +1,4 @@
-import { retailerLogoSrc, retailerLogoWidth } from '@/lib/retailer-logos';
+import { retailerIconSrc, retailerLogoSrc, retailerLogoWidth } from '@/lib/retailer-logos';
 
 interface Props {
   name: string;
@@ -104,9 +104,20 @@ export default function RetailerLogo({ name, className = '' }: Props) {
     );
   }
 
+  // Any other retailer with a mark on file (incl. AtroPIM's, via lib/retailer-logos.ts).
+  const src = retailerLogoSrc(name);
+  if (src) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={src} alt={name} width={retailerLogoWidth(name, 16) as number} height={16} className={`h-4 w-auto rounded-sm bg-white px-1 py-0.5 ${className}`} />
+    );
+  }
 
+  const icon = retailerIconSrc(name);
   return (
-    <div className={`inline-flex items-center justify-center bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-white px-1.5 py-0.5 rounded-sm font-semibold text-[10px] ${className}`}>
+    <div className={`inline-flex items-center justify-center gap-1 bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-white px-1.5 py-0.5 rounded-sm font-semibold text-[10px] ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      {icon && <img src={icon} alt="" width={12} height={12} className="h-3 w-3 rounded-[2px]" />}
       {name}
     </div>
   );

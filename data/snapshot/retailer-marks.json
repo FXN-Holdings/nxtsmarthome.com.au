@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Amazon AU",
+    "logo": {
+      "src": "/images/retailers/pim/amazon-logo.svg",
+      "ratio": 3.31
+    }
+  },
+  {
+    "name": "Anker AU",
+    "icon": {
+      "src": "/images/retailers/pim/ankersolix-icon.png"
+    }
+  },
+  {
+    "name": "Apple AU",
+    "icon": {
+      "src": "/images/retailers/pim/apple-icon.png"
+    }
+  },
+  {
+    "name": "Appliances Online",
+    "logo": {
+      "src": "/images/retailers/pim/appliances-online-logo.png",
+      "ratio": 5.95
+    }
+  },
+  {
+    "name": "Beacon Lighting",
+    "icon": {
+      "src": "/images/retailers/pim/beaconlighting-icon.png"
+    }
+  },
+  {
+    "name": "BIG W",
+    "logo": {
+      "src": "/images/retailers/pim/bigw-logo.png",
+      "ratio": 3.89
+    }
+  },
+  {
+    "name": "Bing Lee",
+    "logo": {
+      "src": "/images/retailers/pim/binglee-logo.png",
+      "ratio": 5.03
+    }
+  },
+  {
+    "name": "Bunnings",
+    "logo": {
+      "src": "/images/retailers/pim/bunnings-logo.png",
+      "ratio": 3.05
+    }
+  },
+  {
+    "name": "Dick Smith",
+    "icon": {
+      "src": "/images/retailers/pim/dicksmith-icon.png"
+    }
+  },
+  {
+    "name": "Domayne",
+    "icon": {
+      "src": "/images/retailers/pim/domayne-icon.png"
+    }
+  },
+  {
+    "name": "EB Games AU",
+    "logo": {
+      "src": "/images/retailers/pim/eb-games-au-logo.svg",
+      "ratio": 6.57
+    }
+  },
+  {
+    "name": "eBay AU",
+    "logo": {
+      "src": "/images/retailers/pim/ebay-logo.png",
+      "ratio": 2.5
+    }
+  },
+  {
+    "name": "eufy AU",
+    "icon": {
+      "src": "/images/retailers/pim/eufy-icon.png"
+    }
+  },
+  {
+    "name": "Harvey Norman",
+    "icon": {
+      "src": "/images/retailers/pim/harveynorman-icon.png"
+    }
+  },
+  {
+    "name": "Jaycar",
+    "icon": {
+      "src": "/images/retailers/pim/jaycar-icon.png"
+    }
+  },
+  {
+    "name": "JB Hi-Fi",
+    "logo": {
+      "src": "/images/retailers/pim/jbhifi-logo.png",
+      "ratio": 1.84
+    }
+  },
+  {
+    "name": "Kmart",
+    "icon": {
+      "src": "/images/retailers/pim/kmart-icon.png"
+    }
+  },
+  {
+    "name": "Kogan AU",
+    "logo": {
+      "src": "/images/retailers/pim/kogan-logo.png",
+      "ratio": 2.88
+    }
+  },
+  {
+    "name": "LIFX AU",
+    "logo": {
+      "src": "/images/retailers/pim/lifx-logo.png",
+      "ratio": 3.16
+    }
+  },
+  {
+    "name": "Mobileciti",
+    "icon": {
+      "src": "/images/retailers/pim/mobileciti-icon.png"
+    }
+  },
+  {
+    "name": "Mwave",
+    "logo": {
+      "src": "/images/retailers/pim/mwave-logo.png",
+      "ratio": 4.1
+    }
+  },
+  {
+    "name": "Officeworks",
+    "logo": {
+      "src": "/images/retailers/pim/officeworks-logo.png",
+      "ratio": 3.66
+    }
+  },
+  {
+    "name": "Reolink AU",
+    "icon": {
+      "src": "/images/retailers/pim/reolink-icon.png"
+    }
+  },
+  {
+    "name": "Scorptec",
+    "logo": {
+      "src": "/images/retailers/pim/scorptec-logo.png",
+      "ratio": 2.37
+    }
+  },
+  {
+    "name": "Sonos AU",
+    "logo": {
+      "src": "/images/retailers/pim/sonos-logo.png",
+      "ratio": 5.05
+    }
+  },
+  {
+    "name": "Telstra",
+    "logo": {
+      "src": "/images/retailers/pim/telstra-logo.svg",
+      "ratio": 3.63
+    }
+  },
+  {
+    "name": "The Good Guys",
+    "logo": {
+      "src": "/images/retailers/pim/thegoodguys-logo.png",
+      "ratio": 5.21
+    }
+  },
+  {
+    "name": "Videopro",
+    "icon": {
+      "src": "/images/retailers/pim/videopro-icon.png"
+    }
+  },
+  {
+    "name": "Woolworths",
+    "logo": {
+      "src": "/images/retailers/pim/woolworths-logo.png",
+      "ratio": 4.4
+    }
+  }
+]

@@ -43,6 +43,15 @@ longer has a price script or a price file of its own: `public/data/products.json
   - 47 history rows for 9 retailers with no AtroPIM `Retailer` record were skipped by the backfill and stay absent unless the
     backfill is re-run after those records exist.
 
+## Retailer logos from AtroPIM (10 Dec 2026)
+
+`lib/retailer-logos.ts` keeps its hand-picked marks first; retailers without one fall back to
+`data/snapshot/retailer-marks.json` (generated, never hand-edited): an AtroPIM wordmark, else the
+retailer's square site icon, shown beside its name (`retailerIconSrc`) in the price box, the
+"Where to Buy" table and product cards. Files are in `public/images/retailers/pim/` (git-ignored).
+Refresh: in the PIM repo, `node sync/bin/export-nxtsmarthome-logos.mjs` (dry run) then `--write`,
+then `./deploy.sh`. Retailers with nothing in AtroPIM keep the name tile.
+
 ## Comparison tables (`::compare::`, 10 Dec 2026)
 
 An article can carry a side-by-side table: a `compare:` block in its front matter (`title`, `products` as catalogue

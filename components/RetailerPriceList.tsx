@@ -1,6 +1,6 @@
 import AffiliateLink from './AffiliateLink';
 import type { TopProductRetailer } from '@/lib/products';
-import { retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
+import { retailerIconSrc, retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
 
 /**
  * Compact retailer price list for the product page's right column.
@@ -51,6 +51,17 @@ function RetailerMark({ name }: { name: string }) {
           loading="lazy"
           className="h-full w-full object-contain"
         />
+      </span>
+    );
+  }
+
+  // A site icon from AtroPIM, with the name under it, on the usual white backing.
+  const icon = retailerIconSrc(name);
+  if (icon) {
+    return (
+      <span className="flex h-9 w-20 shrink-0 flex-col items-center justify-center gap-0.5 rounded-md bg-white px-1 text-center text-[0.5625rem] font-bold leading-none text-slate-700 ring-1 ring-black/5">
+        <img src={icon} alt="" width={16} height={16} loading="lazy" className="h-4 w-4 object-contain" />
+        <span className="line-clamp-1">{name}</span>
       </span>
     );
   }

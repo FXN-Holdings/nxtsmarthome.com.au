@@ -1,6 +1,6 @@
 import AffiliateLink from './AffiliateLink';
 import type { TopProductRetailer } from '@/lib/products';
-import { retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
+import { retailerIconSrc, retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
 
 interface Props {
   productName: string;
@@ -98,6 +98,15 @@ export default function RetailerPriceTable({
                     className={`h-10 w-24 rounded-lg border border-slate-200 object-contain p-2 shadow-xs ${
                       retailerLogoIsDark(retailer.name) ? 'bg-[#111]' : 'bg-white'
                     }`}
+                    loading="lazy"
+                  />
+                ) : retailerIconSrc(retailer.name) ? (
+                  <img
+                    src={retailerIconSrc(retailer.name) as string}
+                    alt=""
+                    width={28}
+                    height={28}
+                    className="h-7 w-7 rounded-md border border-slate-200 bg-white object-contain p-0.5"
                     loading="lazy"
                   />
                 ) : (
