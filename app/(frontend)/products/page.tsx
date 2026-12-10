@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import ProductBrowser, { type BrowserCategory, type BrowserProduct } from '@/components/ProductBrowser';
+import StorefrontBanner from '@/components/StorefrontBanner';
 import { AFFILIATE_ENABLED } from '@/lib/affiliate';
 import { reviewSummary } from '@/lib/review-sources';
 import { FOCUS } from '@/components/category/shared';
@@ -221,6 +222,7 @@ export default async function ProductsPage() {
 
       <main className="container pb-20 lg:pb-28">
         <h2 className="sr-only">Every device</h2>
+        <StorefrontBanner />
         <ProductBrowser products={rows} categories={browserCategories} retailers={retailers} />
 
         <section aria-labelledby="checks-heading" className="mt-16 lg:mt-20">

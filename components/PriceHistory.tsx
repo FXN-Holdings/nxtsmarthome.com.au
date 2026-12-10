@@ -9,7 +9,8 @@ interface Props {
 
 type Point = { d: string; p: number }
 
-const DAYS = 30
+// Up to 12 months; the chart shows whatever has been recorded (from 19 Jul 2026).
+const DAYS = 365
 const aud = (n: number) => `$${n.toLocaleString('en-AU', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
 const dayLabel = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', timeZone: 'UTC' })
@@ -57,7 +58,7 @@ export default function PriceHistory({ productName, productSlug }: Props) {
           Price history: {productName}
         </h3>
         <p className="text-xs text-slate-600 dark:text-slate-400">
-          Lowest price we recorded across Australian retailers, last 30 days.
+          Lowest price we recorded across Australian retailers, up to the last 12 months.
         </p>
       </div>
 
@@ -66,8 +67,8 @@ export default function PriceHistory({ productName, productSlug }: Props) {
           <dl className="mb-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[
               ['Now', aud(last.p)],
-              ['30-day low', aud(lo)],
-              ['30-day high', aud(hi)],
+              ['Low', aud(lo)],
+              ['High', aud(hi)],
               ['Change', change === 0 ? 'No change' : `${change < 0 ? '−' : '+'}${aud(Math.abs(change))}`],
             ].map(([k, v]) => (
               <div key={k}>
