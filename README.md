@@ -43,6 +43,15 @@ longer has a price script or a price file of its own: `public/data/products.json
   - 47 history rows for 9 retailers with no AtroPIM `Retailer` record were skipped by the backfill and stay absent unless the
     backfill is re-run after those records exist.
 
+## Comparison tables (`::compare::`, 10 Dec 2026)
+
+An article can carry a side-by-side table: a `compare:` block in its front matter (`title`, `products` as catalogue
+slugs, `rows` of `label` + one `values` entry per product) and a `::compare::` line in the body where the table goes.
+`components/CompareTable.tsx` takes the photo, name, "Suits" line and buy button from the catalogue; every row cell
+comes from the front matter, so write only what the article itself says. Raw catalogue specs are not used: they are
+merchant data with US units and contradictions. No ratings or winner column (CLAUDE.md rule 5). The editorial guard
+checks the table text for `[VERIFY]` too. Example: `content/articles/echo-show-vs-nest-hub.md`.
+
 ## Hosting: Node.js on this server (since 9 Dec 2026)
 
 `nxtsmarthome-com-au.service` (`next start` on 127.0.0.1:3014) behind nginx (`/etc/nginx/sites-available/nxtsmarthome.com.au`).

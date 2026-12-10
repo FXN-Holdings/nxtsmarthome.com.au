@@ -7,6 +7,46 @@ excerpt: >-
   Comparing the Amazon Echo Show 10 and Google Nest Hub for Australian homes,
   covering ecosystem fit, bedside use, video calls, and how each pairs with
   cameras and speakers.
+keyTakeaways: >-
+  Neither is outright better, so pick the one that matches the voice assistant
+  your other devices already use. The Echo Show 10 suits Alexa households
+  wanting a screen that turns to follow you during video calls, while the
+  smaller Nest Hub suits Google Home users after a bedside display with sleep
+  sensing, though it has no camera for video calls.
+compare:
+  title: Echo Show 10 vs Nest Hub at a glance
+  products:
+    - amazon-echo-show-10-3rd-gen-hd-display
+    - google-nest-hub-2nd-gen-smart-display
+  rows:
+    - label: Voice assistant
+      values:
+        - Alexa
+        - Google Assistant
+    - label: Screen
+      values:
+        - 10.1-inch HD on a motorised base that turns to face you
+        - Smaller, fixed screen
+    - label: Video calls
+      values:
+        - 'Yes'
+        - No camera on the unit
+    - label: Stand-out feature
+      values:
+        - Screen follows you around the room
+        - Built-in sleep sensing
+    - label: Best spot
+      values:
+        - Kitchen or open-plan living area
+        - Bedside table
+    - label: Fits best with
+      values:
+        - Alexa routines and other Echo devices
+        - Lights, plugs and cameras already in Google Home
+    - label: Power and renters
+      values:
+        - Supplied 240V plug pack, no wiring needed
+        - Supplied 240V plug pack, no wiring needed
 coverImage:
   id: 28
   legacyId: '7440'
@@ -157,6 +197,8 @@ createdAt: '2026-09-24T05:08:25.258Z'
 _status: published
 ---
 The Amazon Echo Show 10 suits households already using Alexa who want a screen that turns to face you during video calls. The Google Nest Hub suits Google Home users after a compact bedside display with sleep sensing. Neither is outright better—the right pick depends on which voice assistant and smart home ecosystem your other devices already use.
+
+::compare::
 
 ## What a Smart Display Actually Does in an Australian Home
 

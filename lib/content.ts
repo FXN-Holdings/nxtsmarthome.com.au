@@ -52,6 +52,26 @@ export interface ProductRef {
   image?: string;
 }
 
+/**
+ * A side-by-side comparison written in the article's front matter:
+ *
+ *   compare:
+ *     title: Echo Show 10 vs Nest Hub at a glance
+ *     products: [slug-a, slug-b]
+ *     rows:
+ *       - label: Voice assistant
+ *         values: [Alexa, Google Assistant]
+ *
+ * Rows are editorial, not catalogue specs: the catalogue's spec fields are
+ * merchant data with US units and contradictions, so every cell must come from
+ * what the article itself says. One value per product, in `products` order.
+ */
+export interface ArticleCompare {
+  title?: string;
+  products: string[];
+  rows: { label: string; values: string[] }[];
+}
+
 export interface FaqItem {
   q: string;
   a: string;
@@ -76,6 +96,8 @@ export interface ArticleFrontmatter {
   gallery?: { src: string; alt?: string; caption?: string; width?: number; height?: number }[];
   /** Short takeaway rendered in a callout at the top of the article. */
   keyTakeaway?: string;
+  /** Comparison table placed by a `::compare::` marker in the body. */
+  compare?: ArticleCompare;
   products?: ProductRef[];
   faq?: FaqItem[];
   /** Drafted with the AI article writer; the article page says so above the body (content audit C10). */
@@ -332,6 +354,7 @@ async function fromStrapi(post: StrapiPost): Promise<Article | null> {
       .filter((m): m is Exclude<typeof m, number> => Boolean(m && typeof m === 'object' && m.url))
       .map((m) => ({ src: mediaUrl(m.url), alt: m.alt || m.alternativeText || undefined, caption: m.caption || undefined, width: m.width, height: m.height })),
     keyTakeaway: post.keyTakeaways || undefined,
+    compare: toCompare(post.compare),
     faq: (post.faq ?? [])
       .map((f) => ({ q: f.q ?? f.question ?? '', a: f.a ?? f.answer ?? '' }))
       .filter((f) => f.q && f.a),
@@ -659,3 +682,14 @@ export function formatDate(value: string): string {
 }
 
 export { slugify };
+
+/** Front-matter `compare` block to the article's table, or undefined when it is incomplete. */
+function toCompare(raw: StrapiPost['compare']): ArticleCompare | undefined {
+  const products = (raw?.products ?? []).map((p) => String(p).trim()).filter(Boolean);
+  if (products.length < 2) return undefined;
+  const rows = (raw?.rows ?? [])
+    .map((r) => ({ label: String(r?.label ?? '').trim(), values: (r?.values ?? []).map((v) => String(v ?? '').trim()) }))
+    .filter((r) => r.label && r.values.length === products.length);
+  if (!rows.length) return undefined;
+  return { title: raw?.title?.trim() || undefined, products, rows };
+}

@@ -18,7 +18,8 @@ import type { Product } from '@/lib/products';
  * raw token onto the page.
  */
 
-const MARKER = /<p>::product:([a-z0-9-]+)::<\/p>/g;
+// `::compare::` places the article's comparison table (components/CompareTable.tsx).
+const MARKER = /<p>::(?:product:([a-z0-9-]+)|compare)::<\/p>/g;
 
 interface Props {
   html: string;
@@ -32,12 +33,14 @@ interface Props {
    * never lands inside a heading, list, table or product box.
    */
   midSlot?: React.ReactNode;
+  /** The comparison table, rendered where the body has a `::compare::` marker. */
+  compareSlot?: React.ReactNode;
 }
 
-export default function ArticleBody({ html, products, subId, className, midSlot }: Props) {
+export default function ArticleBody({ html, products, subId, className, midSlot, compareSlot }: Props) {
   const bySlug = new Map(products.map((p) => [p.slug, p]));
 
-  const parts: Array<{ type: 'html'; value: string } | { type: 'product'; slug: string }> = [];
+  const parts: Array<{ type: 'html'; value: string } | { type: 'product'; slug: string } | { type: 'compare' }> = [];
   let lastIndex = 0;
   let m: RegExpExecArray | null;
 
@@ -46,7 +49,7 @@ export default function ArticleBody({ html, products, subId, className, midSlot 
     if (m.index > lastIndex) {
       parts.push({ type: 'html', value: html.slice(lastIndex, m.index) });
     }
-    parts.push({ type: 'product', slug: m[1] });
+    parts.push(m[1] ? { type: 'product', slug: m[1] } : { type: 'compare' });
     lastIndex = m.index + m[0].length;
   }
   if (lastIndex < html.length) {
@@ -121,6 +124,7 @@ export default function ArticleBody({ html, products, subId, className, midSlot 
             />
           );
         }
+        if (part.type === 'compare') return compareSlot ? <div key={`c-${i}`}>{compareSlot}</div> : null;
         const product = bySlug.get(part.slug);
         if (!product) return null;
         rank += 1;

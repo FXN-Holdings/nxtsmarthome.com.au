@@ -38,6 +38,8 @@ export interface StrapiPost {
   /** 'ai' for posts drafted by the article writer (scripts/writer), 'manual' otherwise. */
   source?: string;
   keyTakeaways?: string;
+  /** Side-by-side table for the `::compare::` marker (components/CompareTable.tsx). */
+  compare?: { title?: string; products?: string[]; rows?: { label?: string; values?: string[] }[] } | null;
   coverImage?: { url?: string; alternativeText?: string; caption?: string } | null;
   coverImageUrl?: string;
   coverImageAlt?: string;

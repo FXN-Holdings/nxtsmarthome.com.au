@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
 import ArticleBody from '@/components/ArticleBody';
+import CompareTable from '@/components/CompareTable';
 import CategoryBadgeList from '@/components/CategoryBadgeList';
 import Disclosure from '@/components/Disclosure';
 import Faq from '@/components/Faq';
@@ -122,6 +123,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
     new Set(Array.from(article.html.matchAll(/<p>::product:([a-z0-9-]+)::<\/p>/g), (m) => m[1])),
   );
   const inlineProducts = (await getProductsBySlugs(inlineSlugs));
+  // The comparison table's columns, when the article has one (front matter `compare`).
+  const compareProducts = article.compare ? await getProductsBySlugs(article.compare.products) : [];
   // Inline markers plus any front-matter products, deduped — the affiliate block
   // lists every retailer behind every product the article actually discusses.
   // Curated products placed inline, plus any defined inline in front matter.
@@ -273,6 +276,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                 products={inlineProducts}
                 subId={article.slug}
                 midSlot={<ReadAlso items={readAlso.length ? readAlso : relatedScored.slice(0, 2).map((r) => r.article)} />}
+                compareSlot={article.compare ? <CompareTable compare={article.compare} products={compareProducts} subId={article.slug} /> : undefined}
               />
             </div>
 
