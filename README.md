@@ -1,20 +1,90 @@
 # nxtsmarthome.com.au
 
-Independent Australian smart-home reviews and guides. Next.js server on this host:
-articles in Git (`content/articles/*.md`), catalogue and settings in `data/snapshot/*.json`,
-images in `public/` (not in Git). Hosting is described below. Content rules for writers are in [CLAUDE.md](CLAUDE.md).
+Independent Australian smart-home reviews, comparisons, buying guides and setup guides.
+Production: https://nxtsmarthome.com.au. Content rules for writers are in [CLAUDE.md](CLAUDE.md);
+audience and voice in [PRODUCT.md](PRODUCT.md); visual design in [DESIGN.md](DESIGN.md).
 
-No CMS: the site does not read Strapi or Payload at build or run time, and needs no CMS credentials
-(verified 31 Oct 2026 with Strapi unreachable). Old CMS sync scripts are in `scripts/retired-strapi/`.
+## Stack (10 Dec 2026)
+
+| Part | What |
+|---|---|
+| Framework | Next.js 16.3 (App Router, built with `next build --webpack`), React 19.2, TypeScript 5.7 |
+| Styling | Tailwind CSS 4 + `@tailwindcss/typography` |
+| Content | Markdown with front matter (`gray-matter`), rendered by unified / remark-gfm / rehype |
+| Images | `sharp` via the Next image optimiser; files in `public/` (not in Git) |
+| Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx |
+| Product data | AtroPIM (`pim.fxnstudio.com`), exported into `data/snapshot/*.json` (see below) |
+| CMS | None. Git is the editorial source; Strapi and Payload are retired (`scripts/retired-strapi/`) |
+
+The site needs no CMS credentials (verified 31 Oct 2026 with Strapi unreachable).
+
+## Setup
 
 ```bash
+nvm use                  # Node 24
 npm ci
+cp /path/to/.env.local . # git-ignored: SMTP, AdSense, DataForSEO, analytics settings (never commit it)
+npm run media:pull       # first time only: images from the R2 copy into public/
 npm run dev              # http://127.0.0.1:3022
+npm run typecheck
 ./deploy.sh              # build, swap, restart, health check, automatic rollback
 ```
 
-Article images get their width and height from `data/image-sizes.json` (the files are not in Git).
-After adding an image to an article, run `node scripts/image-sizes.mjs`.
+- `npm run dev` rewrites two tracked files: it appends a Next.js agent-rules block to `CLAUDE.md` and adds
+  `.next-dev` paths to `tsconfig.json`, and it creates `.next-dev/`. Revert those
+  (`git checkout CLAUDE.md tsconfig.json`) before committing: `./deploy.sh` refuses a dirty tree.
+- `prebuild` writes the search index, `public/_redirects` + `public/_headers`, navigation and authors.
+- Article images get their width and height from `data/image-sizes.json`. After adding an image to an article, run
+  `node scripts/image-sizes.mjs`.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `app/(frontend)/` | Routes: `[category]/[slug]` (articles), `products/`, categories, authors, search, legal pages, sitemap, feed, `llms.txt`, `ads.txt` |
+| `components/` | UI: `ArticleBody`, `ProductBox`, `CompareTable`, `RetailerPriceList` / `RetailerPriceTable`, `CookieBanner` ... |
+| `lib/` | `content.ts` (articles), `products.ts` (catalogue), `editorial-guard.mjs`, `retailer-logos.ts`, `seo.ts`, `affiliate.ts` |
+| `content/articles/*.md` | 111 published articles, one file each |
+| `content/products/*.md` | 224 curated product files (verdict, pros, cons) layered over the catalogue |
+| `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from AtroPIM |
+| `public/` | Images (`media/uploads`, `covers`, `images`, `heroes`), git-ignored |
+| `scripts/` | Build helpers (`gen-redirects`, `image-sizes`, `link-products`, `new-article`), audits, cover generation |
+| `deploy.sh` | The only way to publish |
+
+## Writing articles
+
+Each article is `content/articles/<slug>.md`. Copy an existing one to start. Front matter holds `title`, `slug`, `excerpt`,
+`postType` (`informative`, `how-to-guide`, `buying-guide`, `product-comparison`, `product-review`, `product-roundup`), `publishDate`, `dateModified`, `categories`, `author`,
+`coverImage`, `faq`, `seoTitle`, `seoDescription`, and:
+
+- `keyTakeaways`: the short-answer box at the top. Every article has one (all 111, added 10 Dec 2026).
+- `compare`: the side-by-side table (see "Comparison tables" below); 12 articles use it.
+
+In the body:
+
+- `::product:<slug>::` on its own line renders a `ProductBox` (photo, what it suits, buy buttons). Every article needs at
+  least two, for products it genuinely discusses (CLAUDE.md rule 8). `node scripts/link-products.mjs <slug>` previews
+  placements; `--write` applies them.
+- `::compare::` places the comparison table.
+- Diagrams and images: `<figure class="not-prose my-8">` with an `<img>` from `/media/uploads/` and a `<figcaption>`.
+
+`lib/editorial-guard.mjs` refuses to render a post containing `[VERIFY]`, TODO, TBD or placeholder text (it 404s), so
+resolve every flag before publishing. No star ratings or "tested" claims (CLAUDE.md rule 5).
+
+## Beginner setup guides (since 10 Dec 2026)
+
+A series of easy, no-electrician setup guides (`postType: how-to-guide`), each built around catalogue products.
+First one: `how-to-connect-soundbar-to-tv`. The plan and the topic shortlist are in Notion (Getting Things Done →
+Projects → "nxtsmarthome.com.au: beginner setup guides").
+
+- Drafts are written in the article engine (`/opt/projects/article-engine/drafts/nxtsmarthome.com.au/<slug>/`, git-ignored
+  and not backed up), checked against its style rules, then copied into `content/articles/` on approval. Article
+  generation never starts without an explicit go-ahead.
+- Format: short answer, "Difficulty · Time · Tools" line, comparison table, numbered steps, a "not working?" list, FAQs,
+  and linked manufacturer sources.
+- Images: SVG diagrams (sources kept in the draft's `images/` folder, published to `public/media/uploads/`); product photos
+  only from real sources (manufacturer media kits or AtroPIM); setup images only as clearly labelled illustrations or our
+  own photos, never realistic AI photos implying hands-on testing. No 240V wiring diagrams: those steps say "licensed electrician".
 
 ## Products, offers, prices and history: AtroPIM is the source (since 3 Dec 2026)
 
