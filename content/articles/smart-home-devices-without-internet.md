@@ -1,217 +1,154 @@
 ---
 id: 11
-legacyId: pe4wurwf69gcoh3dx0y7nltr
-title: Do Smart Home Devices Still Work When the Internet Drops?
-slug: smart-home-devices-without-internet
-excerpt: >-
-  Some smart home devices keep working during an outage and some become useless
-  plastic. The difference is where the decision is made, not what the box says.
-keyTakeaways: >-
-  It depends entirely on whether the device thinks locally or asks a server.
-  Zigbee, Z-Wave and Thread devices paired to a hub keep working with no
-  internet at all. Most Wi-Fi devices that talk to a manufacturer cloud stop
-  responding, including to their own wall switch in some cases.
-coverImage:
-  id: 958
-  alt: Do Smart Home Devices Still Work When the Internet Drops?
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.407Z'
-  createdAt: '2026-10-18T02:08:23.407Z'
-  url: /media/uploads/smart-home-devices-without-internet-cover-2026-10-18.webp
-  filename: smart-home-devices-without-internet-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 13850
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-devices-without-internet.webp'
-coverImageAlt: Do Smart Home Devices Still Work When the Internet Drops?
+legacyId: "pe4wurwf69gcoh3dx0y7nltr"
+title: "Do Smart Home Devices Still Work When the Internet Drops?"
+slug: "smart-home-devices-without-internet"
+excerpt: "Locally controlled Zigbee, Z-Wave, Thread and Matter devices keep working when the NBN drops. Cloud-dependent gear doesn't. Here's how to tell which is which and what to make local first."
+keyTakeaways: "Smart devices that are controlled locally keep working when the NBN drops. These include Zigbee, Z-Wave, Thread and Matter devices run through a hub in your home, such as Home Assistant. Devices that need a brand's own cloud can't be reached during an outage, even with your Wi-Fi still on."
+coverImage: {"id":958,"alt":"Do Smart Home Devices Still Work When the Internet Drops?","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.407Z","createdAt":"2026-10-18T02:08:23.407Z","url":"/media/uploads/smart-home-devices-without-internet-cover-2026-10-18.webp","filename":"smart-home-devices-without-internet-cover-2026-10-18.webp","mimeType":"image/webp","filesize":13850,"width":1024,"height":576}
+coverImageUrl: "https://nxtsmarthome.com.au/covers/smart-home-devices-without-internet.webp"
+coverImageAlt: "Do Smart Home Devices Still Work When the Internet Drops?"
 gallery: []
-postType: informative
-publishDate: '2026-08-03T00:00:00.000Z'
-dateModified: '2026-09-24T08:36:33.537Z'
-publishedAt: '2026-09-24T08:36:35.058Z'
+postType: "informative"
+publishDate: "2026-08-03T00:00:00.000Z"
+dateModified: "2026-12-10T07:03:30.735Z"
+publishedAt: "2026-09-24T08:36:35.058Z"
 featured: false
-tags:
-  - Local control
-  - Reliability
-  - Hubs
-  - Matter
-  - Australia
-readingTimeMinutes: 5
-seoTitle: Do Smart Home Devices Still Work When the Internet Drops?
-seoDescription: >-
-  Some smart home devices keep working during an outage and some become useless
-  plastic. The difference is where the decision is made, not what the box says.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/hubs-and-platforms/smart-home-devices-without-internet/
-source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17955
-    question: Will my smart lights still turn on if the internet goes down?
-    answer: >-
-      If they are Zigbee, Z-Wave or Thread bulbs paired to a local hub, yes,
-      including automations. If they are Wi-Fi bulbs that rely on a manufacturer
-      cloud, usually no from the app, though some brands offer a limited local
-      fallback on the same network. The physical wall switch always works if the
-      bulb still has power.
-  - id: 6ad252daa25e2c0240e17956
-    question: Does Matter fix this?
-    answer: >-
-      Largely, yes. Matter is designed around local control on your own network,
-      so a Matter device controlled by a local hub generally keeps working
-      without internet. You still lose remote access from outside the house, and
-      any vendor feature that lives in the manufacturer app rather than in
-      Matter.
-  - id: 6ad252daa25e2c0240e17957
-    question: What stops working first in an outage?
-    answer: >-
-      Voice assistants, remote access and anything involving a cloud-to-cloud
-      integration. Voice is the one people notice most, because the speaker
-      needs to send your request away to be understood.
-  - id: 6ad252daa25e2c0240e17958
-    question: Is Home Assistant the answer?
-    answer: >-
-      It is one answer. Running a local controller means the decision-making
-      happens in your house, so automations survive an outage. It is more setup
-      than most people want, and it introduces a single box you now depend on. A
-      mainstream hub with local Zigbee or Thread gets most of the benefit for
-      far less work.
-categories:
-  - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
-    name: Hubs & Platforms
-    slug: hubs-and-platforms
-    order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
-    _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.432Z'
-createdAt: '2026-08-13T00:43:45.212Z'
-_status: published
+tags: ["Local control","Reliability","Hubs","Matter","Australia"]
+readingTimeMinutes: 8
+seoTitle: "Do Smart Home Devices Work When the Internet Drops?"
+seoDescription: "Which smart home devices keep working during an NBN outage, why cloud-based gear drops off, and how to test your own devices for local control."
+sourceUrl: "https://nxtsmarthome.com.au/hubs-and-platforms/smart-home-devices-without-internet/"
+source: "ai"
+faq: [{"question":"Will I lose automations if I remove a Matter device and add it again?","answer":"Yes, in Google Home. Removing a Matter device from your home [resets its settings and any automations or routines](https://support.google.com/googlehome/answer/13127223?hl=en) set up for it. Note your routines before you remove it."},{"question":"Can one Matter device work with Google Home and Apple Home at the same time?","answer":"Yes. Under the Matter standard, each device should support [at least 5 controllers at once](https://www.home-assistant.io/connectivity/matter/). Remember that each app needs [its own Matter hub](https://support.google.com/googlehome/answer/13127223?hl=en)."},{"question":"Do Philips Hue lights lose features over Matter?","answer":"Some. Through Matter, Hue lights get [only basic controls](https://www.home-assistant.io/connectivity/matter/). Features like dynamic scenes and entertainment mode need the official Hue integration."},{"question":"Where does Apple Home camera footage go?","answer":"Apple says footage is processed [on your Apple Home hub or in Private Cloud Compute](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). For iCloud+ users, it's stored encrypted in iCloud for 10 days."}]
+categories: [{"id":5,"legacyId":"rdw596573jt32mz2tvel8fjw","name":"Hubs & Platforms","slug":"hubs-and-platforms","order":0,"updatedAt":"2026-10-16T16:37:46.228Z","createdAt":"2026-08-13T00:43:41.866Z","_status":"published"}]
+author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
+updatedAt: "2026-12-10T07:03:30.735Z"
+createdAt: "2026-08-13T00:43:45.212Z"
+_status: "published"
+seoKeywords: ""
 ---
-Australian internet has its moments. An NBN fault, a router reboot, a storm through the local exchange — and suddenly the question is whether your house still works.
 
-The answer is not the same for every device, and it has almost nothing to do with price or brand. It comes down to one thing: **where the decision gets made.**
+Smart devices that are controlled locally keep working when the NBN drops. These include Zigbee, Z-Wave, Thread and Matter devices run through a hub in your home, such as [Home Assistant](https://www.home-assistant.io/faq/works-without-internet/). Devices that need a brand's own cloud [can't be reached during an outage](https://www.home-assistant.io/faq/works-without-internet/), even with your Wi-Fi still on.
 
-## The only distinction that matters
+**Quick guide**
 
-When you tap a button, something has to decide what happens.
+- **You want the house to keep running through outages:** choose Matter, Zigbee, Z-Wave or Thread devices and control them from a hub inside the home.
+- **You already own a lot of app-controlled Wi-Fi gear:** run the test further down. Then replace the devices you would miss most.
+- **You mainly want to check things from work:** you need the internet for that, whichever setup you pick.
 
-**Local control** means the decision is made inside your home. Your hub receives the command, works out which device to talk to, and sends it over a local radio. Nothing leaves the house. No internet required.
+## What is the difference between local control and cloud control?
 
-**Cloud control** means the command travels to a manufacturer's server, which decides what should happen and sends an instruction back to the device. That round trip may cross the Pacific twice before your light comes on.
+The difference is where your command goes after you tap the app or speak to a speaker.
 
-Cloud control is not stupid. It makes devices cheap, setup simple, and remote access trivial. But it means an internet outage — or the vendor having a bad day — breaks control of hardware sitting three metres away from you.
+With cloud control, the command leaves your house. Google gives an example: a Nest Mini request to turn on a non-Matter "Works with Google Home" light [goes to Nest cloud services first, then on to the light maker's own cloud](https://support.google.com/googlehome/answer/12391458). Google also says that if your home isn't set up for Matter, [commands are sent over the internet](https://support.google.com/googlehome/answer/12391458). If that path is broken, the command never reaches the light.
 
-## What keeps working
+With local control, the command stays on your home network. Matter devices are the clearest example. Google says commands to them are [sent directly over your home wireless network](https://support.google.com/googlehome/answer/12391458) to the device.
 
-**Zigbee, Z-Wave and Thread devices paired to a local hub.** These protocols do not use your internet connection at all. The mesh runs on its own radio, the hub coordinates it, and automations continue firing. If your sensors and lights are on one of these, an outage is close to a non-event inside the house.
+The weak point is the cloud path. Home Assistant warns that when a brand depends on its own cloud service, [its integration cannot reach the device while your internet is down](https://www.home-assistant.io/faq/works-without-internet/).
 
-Our [protocol comparison](/hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/) covers how these differ if you are choosing.
+## Which devices keep working when the NBN goes down?
 
-**Matter devices with a local controller.** Matter was designed around local operation on your own network. A Matter light controlled by an Apple, Google or Amazon hub in the house generally keeps responding. See [what Matter actually delivers](/hubs-and-platforms/what-is-matter-smart-home-australia/) for the caveats.
+Anything that talks to a local hub over a local protocol. Home Assistant runs on [your own hardware at home](https://www.home-assistant.io/faq/works-without-internet/). That's why it can keep going during an outage. Devices connected to it over Zigbee, Z-Wave, Matter, Thread or ESPHome [need no internet connection at all](https://www.home-assistant.io/faq/works-without-internet/).
 
-**Anything physical.** Smart switches still work as switches. Smart bulbs still respond to the wall switch, provided the switch has not been permanently left on and hidden behind a wall plate. Smart locks still have a key or a keypad.
+::product:nabu-casa-home-assistant-green-plug-and-play-hub::
 
-**Schedules already stored on a hub.** If the automation lives locally, the clock keeps running.
+Matter devices also work locally with the big platforms. According to Home Assistant, Matter products [always allow local control](https://www.home-assistant.io/connectivity/matter/), with no need for the internet or a cloud service.
 
-A local hub is what makes this work across brands. The Homey Pro (2023) Smart Home Hub runs its automations on the hub itself, according to Athom, so they keep going during an internet dropout. It also handles Zigbee, Z-Wave, Matter and Thread devices on one hub, which suits mixed setups.
+Some newer hardware is built with outages in mind. Apple's press release for its Home Collection says the new LG cameras have built-in storage, so they [keep recording when Wi-Fi goes down](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). The same release describes the LG smart lock as working [entirely locally](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), so its core access functions keep running without internet. Those are the company's claims, not independent results.
 
-::product:homey-pro-2023-smart-home-hub::
+Remote access is one feature local devices still can't offer without internet. Home Assistant lists [remote access among the features that still need the internet](https://www.home-assistant.io/faq/works-without-internet/).
 
+## Do Matter devices work without internet, and does the hub need to be at home?
 
-## What stops
+Yes, Matter devices work without internet when you're at home. Yes, the hub has to be at home too.
 
-**Wi-Fi devices tied to a manufacturer cloud.** This is the largest category in most homes: budget plugs, bulbs, cameras and sensors that connect straight to your router and talk to a vendor server. When the internet goes, the app usually cannot reach them, even though your phone and the device are on the same Wi-Fi.
+Google explains that Matter commands you give [from within your home are carried out locally](https://support.google.com/googlehome/answer/13127223?hl=en). The Google Home hub in the house [sends the command straight to the device](https://support.google.com/googlehome/answer/13127223?hl=en) over your Wi-Fi or Thread network. When you're away, the same commands [go through the cloud over the internet](https://support.google.com/googlehome/answer/13127223?hl=en).
 
-Some brands include a local fallback that keeps same-network control alive. It is worth checking before you buy, and it is rarely advertised prominently.
+A few setup details decide whether this works in practice:
 
-**Voice assistants.** Almost universally cloud-dependent, because the speech recognition happens on a server. This is the outage people notice first — asking for the lights and getting silence.
-
-**Remote access.** Obviously. Checking a camera from work needs a path to the internet by definition.
-
-**Cloud-to-cloud integrations.** Anything of the form "when my doorbell sees someone, turn on my other brand's light" typically routes through two vendors' servers. Those break early and recover unpredictably.
-
-## The failure mode nobody warns you about
-
-There is a worse version of this than "the app does not work".
-
-Some Wi-Fi devices, when they cannot reach their server, do not simply refuse commands. They sit in a retry loop, become slow to respond to anything, or drop off the network entirely and need a power cycle to come back once the connection returns.
-
-That turns a thirty-minute outage into a job. It is also why an outage sometimes appears to "break" devices that were working fine — they did not break, they lost their conversation partner and handled it badly.
-
-If your devices already drop off Wi-Fi regularly, that is a related problem worth fixing first. Our guide on [devices that keep dropping off Wi-Fi](/setup-guides/fix-smart-home-wifi-dropouts/) covers the usual causes.
-
-## How to find out what you actually own
-
-You do not need documentation. Test it.
-
-1. Turn off the internet at the router — **not** the whole router, just the WAN connection, or unplug the NBN box. Your local Wi-Fi must stay up.
-2. Wait a minute.
-3. Try the app, try a wall switch, try an automation.
-
-Whatever still responds is local. Whatever does not is cloud-dependent. Ten minutes tells you more than any spec sheet, and it costs nothing.
-
-Worth doing before you expand a system rather than after.
-
-## What to do with the answer
-
-You do not need everything local. You need the right things local.
-
-**Worth insisting on local control:** lights on circulation paths, door locks, anything security-related, heating and cooling, and any automation that matters when you are asleep or away.
-
-**Fine to leave in the cloud:** novelties, seasonal lighting, anything you only ever operate deliberately while standing in front of it.
-
-If you are choosing a hub for the local-first part of your home, the Aqara Hub M3 Matter & Zigbee Coordinator is an alternative for Aqara Zigbee sensors and Matter accessories. It has 8 GB of encrypted local storage and runs automations without a subscription, according to Aqara's specifications.
-
-The practical middle path for most Australian homes is a hub that speaks Zigbee or Thread locally, with cloud devices layered on for the things that do not matter. That keeps the house functional during an outage without demanding you run a server.
-
-If you want to go further than that, the end point is a house where every decision that matters is made locally and the cloud is a convenience rather than a dependency. That is a bigger build, and a separate decision from the one this article is about.
-
-<!--
-  Editorial maintenance notes (not reader-facing):
-  - "Some brands include a local fallback" is deliberately unnamed. Name specific
-    brands only after confirming current firmware behaviour — it changes between
-    releases and a wrong claim here is the kind readers notice. Re-check before naming any.
-  - The local-control claim for each major Matter controller is stated as
-    "generally" for the same reason. Re-check before strengthening it.
-  - Pairs with local-only-smart-home-australia: this one answers the fear, that
-    one is the build guide. Link them once that draft is published.
--->
+- **One hub per app.** You need [a Matter-certified hub for each app](https://support.google.com/googlehome/answer/13127223?hl=en) you want to control the device from, such as Google Home or Apple Home.
+- **Thread needs a border router.** Thread-based Matter devices need a [Thread border router to finish setup](https://support.google.com/googlehome/answer/13127223?hl=en). In a home with a mix of Thread and Wi-Fi Matter devices, you need [a hub that also works as a Thread border router](https://support.google.com/googlehome/answer/12391458). Our guide to [Thread border routers](/hubs-and-platforms/what-is-thread-border-router) explains what that box does.
+- **IPv6 must be on.** Without IPv6 on your home network, Matter setup [may seem to work, but control eventually fails](https://support.google.com/googlehome/answer/12391458). Check your router settings before you blame the device.
+- **Some brands still want an account.** Home Assistant notes that some makers [require an account before Matter can be turned on](https://www.home-assistant.io/connectivity/matter/), especially on their own hubs and bridges.
+- **Check the logo.** A Thread logo [doesn't mean Matter support](https://www.home-assistant.io/connectivity/matter/). Look for the Matter logo itself.
 
 ::product:aqara-hub-m3-matter-zigbee-coordinator::
 
+## Do Zigbee, Z-Wave and Thread devices need the internet to run automations?
 
+No, as long as the automation runs on a hub in your home. Home Assistant states that Zigbee, Z-Wave and Thread devices connected to it [don't need any internet connection](https://www.home-assistant.io/faq/works-without-internet/). Because Home Assistant itself runs on your hardware, its automations keep running too.
+
+::product:sonoff-zigbee-3-0-usb-dongle::
+
+Thread has a second advantage during disruptions. In a Thread mesh, if one device goes down, [signals are rerouted through another device](https://support.google.com/googlehome/answer/12391458) in the network.
+
+The catch is where you trigger things from. Home Assistant's [Apple Home, Google Home and Amazon Alexa integrations all need the internet](https://www.home-assistant.io/faq/works-without-internet/). Automations stored on the hub will run. Asking a cloud assistant to start them may not. If you're building this from scratch, our [step-by-step Home Assistant setup guide](/setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step) walks through the hardware.
+
+## Do Google Home, Alexa or Siri work during an internet outage?
+
+Expect voice control to be unreliable. Apple says network and internet issues may stop HomePod from [completing Siri requests or controlling accessories in the Home app](https://support.apple.com/en-au/122539).
+
+For Google, the device type matters. A Nest Mini command to a non-Matter light [travels through Nest cloud services and the light maker's cloud](https://support.google.com/googlehome/answer/12391458). Neither leg works without internet.
+
+For Alexa, the sources here cover only one point: Home Assistant's [Amazon Alexa integration needs the internet](https://www.home-assistant.io/faq/works-without-internet/).
+
+In practice, treat voice as a convenience. Keep a physical switch, a local app or a hub dashboard for anything you need during an outage.
+
+## Why do Wi-Fi smart devices drop off during an outage, and how do I stop it?
+
+Two different problems look the same in the app.
+
+The first is a real internet outage. Google says that during a provider outage, Nest products [can't connect to the internet even if your Wi-Fi is working](https://support.google.com/googlehome/answer/9239960?hl=en). They'll also show as offline if [Google's Nest service is down](https://support.google.com/googlehome/answer/9239960?hl=en), which tells you they depend on the cloud. Nest products [try to reconnect on their own](https://support.google.com/googlehome/answer/9239960?hl=en) from time to time. If you have several and they're all offline, Google suggests you [restart your router](https://support.google.com/googlehome/answer/9239960?hl=en).
+
+The second is a fault on your own home network. Apple's HomePod support page lists a few common causes:
+
+- **Two DHCP servers.** A network should have only one. More than one can cause [IP address conflicts that stop some devices connecting](https://support.apple.com/en-au/122539).
+- **Double NAT.** If NAT is on in both your modem and your router, devices can [lose access to some network or internet resources](https://support.apple.com/en-au/122539).
+- **Guest networks.** These may [block the peer-to-peer traffic](https://support.apple.com/en-au/122539) devices use to talk to each other. Keep smart gear off the guest network.
+- **Weak signal.** Apple treats [two bars or fewer](https://support.apple.com/en-au/122539) on the HomePod Wi-Fi indicator as weak.
+
+Changing your Wi-Fi name or password can also knock devices off. Apple says its Home Collection products [update their network details automatically](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/) when that happens. Every device in the range also supports Thread to [stay connected if Wi-Fi drops](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). For dropouts that happen on normal days too, see our guide to [fixing smart home Wi-Fi dropouts](/setup-guides/fix-smart-home-wifi-dropouts).
+
+## How do I test which of my devices are local or cloud-dependent?
+
+You can find out with a simple test at home. Run it on a quiet afternoon, not when you need the heating.
+
+1. **Confirm your internet is up first.** Google's check is to [load google.com on a phone or computer on your Wi-Fi with mobile data turned off](https://support.google.com/googlehome/answer/9239960?hl=en).
+2. **Cut the internet but keep Wi-Fi running.** Unplug the network cable between your NBN connection box and your router. Or turn off the internet (WAN) connection in your router's settings. Your home Wi-Fi has to stay on.
+3. **Turn off mobile data on your phone** so the app can't reach the cloud another way.
+4. **Try each device three ways:** from its app, from its physical switch or button, and through an automation.
+5. **Write down what fails.** Anything that stops responding probably relies on a brand's cloud, the situation Home Assistant describes in its [outage FAQ](https://www.home-assistant.io/faq/works-without-internet/).
+6. **Reconnect and repeat for your hub's dashboard** if you use one.
+
+Before buying replacements, check the Works with Home Assistant program. It highlights [devices tested for local control](https://www.home-assistant.io/faq/works-without-internet/).
+
+## Which devices should you keep local first?
+
+Home Assistant calls local devices [the most reliable way to keep your smart home running](https://www.home-assistant.io/faq/works-without-internet/) through an outage. You don't need to replace everything at once. Start with whatever would cause trouble if it stopped responding at 2am.
+
+- **Locks.** A lock you can't operate is the worst outcome. As an example of what to look for, Apple's release says the LG lock's [core access functions continue without internet](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). It's listed from [US$349.95 in the US and Canada](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/) only, so it isn't an Australian option for now.
+- **Lights on paths you walk at night.** Hallways, stairs and bathrooms. Matter, Zigbee or Thread with a local hub covers these.
+- **Heating and cooling.** If a schedule lives in a brand's cloud, it may not run during an outage.
+- **Cameras.** Look for local storage. Our guide to [keeping security cameras running through a blackout or NBN outage](/security/keep-security-cameras-running-blackout-nbn-outage) covers the power side.
+- **Battery sensors.** Google says battery-powered Thread devices [last longer than battery-powered Wi-Fi devices](https://support.google.com/googlehome/answer/12391458), so Thread suits door and motion sensors.
+
+Seasonal lighting, novelty plugs and anything you only use while standing next to it can stay cloud-based.
+
+## Useful resources
+
+- [Home Assistant: Does it work without internet?](https://www.home-assistant.io/faq/works-without-internet/) - which protocols and features work offline, and which need the internet
+- [Home Assistant: Matter](https://www.home-assistant.io/connectivity/matter/) - how Matter handles local control, multiple controllers and logo checks
+- [Google: How Matter works in Google Home](https://support.google.com/googlehome/answer/13127223?hl=en) - hub, border router and away-from-home requirements
+- [Google: Nest products offline](https://support.google.com/googlehome/answer/9239960?hl=en) - how to tell a provider outage from a home network fault
+- [Apple: HomePod network troubleshooting](https://support.apple.com/en-au/122539) - DHCP, double NAT, guest network and signal checks
+
+## Sources
+
+- [Home Assistant: Works without internet FAQ](https://www.home-assistant.io/faq/works-without-internet/)
+- [Home Assistant: Matter](https://www.home-assistant.io/connectivity/matter/)
+- [Apple Support: HomePod network issues](https://support.apple.com/en-au/122539)
+- [Apple Newsroom: Introducing Apple Home Collection](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)
+- [Google Nest Help: Nest products offline](https://support.google.com/googlehome/answer/9239960?hl=en)
+- [Google Home Help: Matter in Google Home](https://support.google.com/googlehome/answer/13127223?hl=en)
+- [Google Home Help: Matter and Thread explained](https://support.google.com/googlehome/answer/12391458)
