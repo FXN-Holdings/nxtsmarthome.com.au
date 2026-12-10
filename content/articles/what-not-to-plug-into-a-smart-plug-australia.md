@@ -1,230 +1,133 @@
 ---
 id: 23
-legacyId: y98w8jba1385is568tebas5l
-title: What You Should Never Plug Into a Smart Plug
-slug: what-not-to-plug-into-a-smart-plug-australia
-excerpt: >-
-  Smart plugs are cheap, useful and occasionally a genuinely bad idea. The
-  appliances to keep off them, why the current rating matters more than anything
-  else, and where the real risk sits.
-keyTakeaways: >-
-  Two kinds of appliance do not belong on a smart plug: anything that draws
-  close to the plug is rated for, and anything where an unexpected switch-off
-  causes a problem. A heater is the first. A freezer or a medical device is the
-  second.
-coverImage:
-  id: 969
-  alt: What You Should Never Plug Into a Smart Plug
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.829Z'
-  createdAt: '2026-10-18T02:08:23.829Z'
-  url: >-
-    /media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
-  filename: what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 27928
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/what-not-to-plug-into-a-smart-plug-australia.webp
-coverImageAlt: What You Should Never Plug Into a Smart Plug
+legacyId: "y98w8jba1385is568tebas5l"
+title: "What You Should Never Plug Into a Smart Plug"
+slug: "what-not-to-plug-into-a-smart-plug-australia"
+excerpt: "Find out which appliances are unsuitable for a smart plug, including motor loads, devices needing uninterrupted power and wired equipment."
+keyTakeaways: "TP-Link says its Tapo/Kasa smart plug is primarily designed for resistive loads, not high-power motor-driven appliances or devices requiring uninterrupted power. Before connecting anything, compare the appliance and exact plug ratings, and check the manual for switching restrictions. TP-Link’s guidance does not set limits for every smart plug. Read TP-Link’s load guidance."
+coverImage: {"id":969,"alt":"What You Should Never Plug Into a Smart Plug","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.829Z","createdAt":"2026-10-18T02:08:23.829Z","url":"/media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp","filename":"what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":27928,"width":1024,"height":576}
+coverImageUrl: "https://nxtsmarthome.com.au/covers/what-not-to-plug-into-a-smart-plug-australia.webp"
+coverImageAlt: "What You Should Never Plug Into a Smart Plug"
 gallery: []
-postType: informative
-publishDate: '2026-08-05T00:00:00.000Z'
-dateModified: '2026-09-24T08:10:19.989Z'
-publishedAt: '2026-10-06T18:43:00.280Z'
+postType: "informative"
+publishDate: "2026-08-05T00:00:00.000Z"
+dateModified: "2026-12-10T03:55:32.619Z"
+publishedAt: "2026-10-06T18:43:00.280Z"
 featured: false
-tags:
-  - Energy
-  - Smart plugs
-  - Safety
-  - Buying advice
-readingTimeMinutes: 5
-seoTitle: What You Should Never Plug Into a Smart Plug
-seoDescription: >-
-  Smart plugs are useful, but some appliances should never be connected. Learn
-  why current ratings matter and where the real risks lie in Australian homes.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia/
-source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17989
-    question: Can I run a portable heater from a smart plug?
-    answer: >-
-      It is the appliance most often warned against, for two reasons.
-      High-output heaters draw current close to the limit of a standard 10 amp
-      plug, and a heater that switches on remotely can come on in an empty room
-      with something resting against it. Heater manuals sold in Australia
-      commonly say not to use the heater with a programmer, timer or any other
-      device that switches it on automatically, because of the fire risk if it
-      is covered or positioned incorrectly. Check the manual for your specific
-      appliance before you do it.
-  - id: 6ad252daa25e2c0240e1798a
-    question: Is it safe to plug a power board into a smart plug?
-    answer: >-
-      It defeats the point of the plug's rating. The smart plug is rated for a
-      single load, and a power board invites several. It is also the arrangement
-      most likely to end up overloaded quietly, because nobody adds up what is
-      connected. Plug appliances directly.
-  - id: 6ad252daa25e2c0240e1798b
-    question: What about a fridge or freezer?
-    answer: >-
-      The risk is not electrical, it is silent failure. A plug that drops off
-      the network, gets switched off by an automation, or loses power during
-      setup takes the appliance with it, and you may not notice until food has
-      spoiled. If you want to monitor a fridge, use an energy monitor that
-      reports without switching.
-  - id: 6ad252daa25e2c0240e1798c
-    question: Can smart plugs handle motors and pumps?
-    answer: >-
-      Motors draw a surge of current when they start, well above their running
-      draw. Some plugs handle it, some do not, and some relays fail closed over
-      time under repeated switching. Check the manufacturer's guidance for the
-      specific plug and appliance rather than assuming.
-  - id: 6ad252daa25e2c0240e1798d
-    question: Is any of this different in Australia?
-    answer: >-
-      The principle is the same everywhere, but the numbers are ours. Standard
-      Australian power points are 10 amp outlets on a nominal 230 volt supply,
-      and smart plugs sold here are generally rated to 10 amps, though the
-      maximum wattage differs between models. Advice written for 120 volt
-      markets does not translate directly.
-categories:
-  - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
-    name: Energy
-    slug: energy
-    order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
-    _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.838Z'
-createdAt: '2026-08-13T00:43:46.776Z'
-_status: published
+tags: ["Energy","Smart plugs","Safety","Buying advice"]
+readingTimeMinutes: 6
+seoTitle: "What Not to Plug Into a Smart Plug"
+seoDescription: "Learn which appliances smart plugs are unsuitable for, how load ratings work and when Australian homeowners should check wiring or appliance instructions."
+sourceUrl: "https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia/"
+source: "ai"
+faq: [{"question":"Does a power threshold shut-off make an overloaded setup safe?","answer":"The Tapo P110M can automatically switch off a connected device when its power exceeds a set threshold. [See the Tapo P110M threshold feature](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).\n\nThat feature does not replace checking the plug’s rated limits, the appliance manual or any motor-load rating."},{"question":"Can a schedule make an appliance suitable for a smart plug?","answer":"The Tapo P110M supports schedules that automatically turn connected plugs on and off. [See the Tapo P110M schedule information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).\n\nSuitability still depends on the exact appliance rating and the plug’s stated limits. Check for startup current and motor-load limits before scheduled use."},{"question":"What should I check before buying a smart plug?","answer":"Check the appliance’s manual and rating, then compare them with the exact smart plug’s stated limits. Look for a separate motor or inductive-load rating if the appliance has a motor or compressor.\n\nOur [smart plug setup guide](/setup-guides/how-to-choose-set-up-smart-plug-australia) covers the next steps for choosing and setting one up."}]
+categories: [{"id":3,"legacyId":"x4x6ijm6yyzgidc7zrbnx1m2","name":"Energy","slug":"energy","order":0,"updatedAt":"2026-10-16T16:37:46.212Z","createdAt":"2026-08-13T00:43:41.748Z","_status":"published"}]
+author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
+updatedAt: "2026-12-10T03:55:32.619Z"
+createdAt: "2026-08-13T00:43:46.776Z"
+_status: "published"
+seoKeywords: ""
 ---
-Smart plugs are the least glamorous and most useful thing in most smart homes. They are also the device most often used in a way the manufacturer did not intend, because they cost very little and look like they will run anything.
 
-They will not. There are two categories of appliance to keep off them, and they fail in completely different ways.
+TP-Link says its Tapo/Kasa smart plug is primarily designed for resistive loads, not high-power motor-driven appliances or devices requiring uninterrupted power. Before connecting anything, compare the appliance and exact plug ratings, and check the manual for switching restrictions. TP-Link’s guidance does not set limits for every smart plug. [Read TP-Link’s load guidance](https://www.tp-link.com/au/support/faq/4324/).
 
-## Everything starts with the current rating
+## Quick decision guide
 
-A smart plug carries the full load of whatever is plugged into it. Standard Australian power points are 10 amp outlets, and smart plugs sold here are generally rated to match — the Australian specifications for TP-Link's Tapo P110M, for example, list a [maximum load of 10A and 2300W](https://www.tapo.com/au/product/smart-plug/tapo-p110m/). That figure is printed on the plug body and stated in its specifications, and it is a limit, not a target.
+- **Motor or compressor appliance:** Check for a separate motor or inductive-load rating. TP-Link warns that startup current from some motor-driven appliances can exceed its plug rating and damage the plug. [TP-Link’s motor-load explanation](https://www.tp-link.com/au/support/faq/4324/).
+- **Appliance must keep running:** TP-Link does not recommend using its plug with devices that require uninterrupted power. [TP-Link’s safety guidance](https://www.tp-link.com/au/support/faq/4324/).
+- **Manual prohibits switching:** Follow the manual. Eufy specifically says not to use a dimmer switch or timer with its Floodlight Cam E340. [See Eufy’s installation guidance](https://service.eufy.com/article-description/A-Step-by-Step-Guide-to-Installing-Floodlight-Cam-E340?ref=Home_Page).
+- **Fixed wiring needed:** Check the exact installation instructions and work involved. Confirm the electrical work and licensing requirements for your state or territory before work begins. 
 
-Most household electronics are nowhere near it. A television, a lamp, a phone charger, a router, a fan — all trivial loads.
+For help comparing plug features, see our [Australian smart plug buying guide](/energy/smart-plug-buying-guide-australia).
 
-The appliances that get close are the ones that make heat or turn a motor. That is the whole list worth worrying about, and it is where the rest of this article sits.
+## What current and wattage limits apply?
 
-## Category one: anything that draws near the limit
-
-**Portable heaters.** Fan heaters, oil column heaters, radiant heaters. High-output models draw current close to the rating of a standard plug, and they do it continuously rather than in bursts. Heater manuals commonly warn against exactly this. The Australian manuals for Kmart's [2000W fan heater](https://www.kmart.com.au/wcsstore/Kmart/pdfs/43506712_Manual.pdf) and [2400W oil column heater](https://www.kmart.com.au/wcsstore/Kmart/pdfs/43230013_Manual.pdf) both say not to use the heater with a programmer, timer or any other device that switches it on automatically. That is because of the fire risk if it is covered or positioned incorrectly. Both also steer you away from running it through anything other than the wall socket. One rules out external adaptors and extension leads; the other says power boards are not rated for high-wattage appliances. Check the manual for the specific appliance, because the wording varies by model.
-
-**Portable air conditioners.** Same problem, plus a compressor that surges on start-up.
-
-**Kettles, toasters and portable cooktops.** Short duty cycles, but high draw while running. There is also very little reason to automate them.
-
-**Clothes dryers and anything similar.** If it heats a room-sized volume of air, it is not a smart plug load.
-
-The failure here is not subtle. An undersized or marginal connection carrying a heavy load generates heat at the connection point, and heat at a connection point is how electrical fires start. This is the part of the article worth taking literally.
-
-## Category two: anything that must not switch off unexpectedly
-
-This second group is not about current at all. These appliances may draw almost nothing. The problem is that a smart plug introduces a new way for them to lose power — a firmware update, a dropped network, a mistyped automation, a voice command misheard in another room.
-
-**Fridges and freezers.** The classic example. Nothing dramatic happens when the power goes; you simply find out days later.
-
-**Medical equipment.** CPAP machines, oxygen concentrators, anything a household depends on. Do not put a remotely switchable device in that path.
-
-**Aquarium and pond pumps, reptile heat lamps.** Living things on a timer that can silently fail.
-
-**Anything mid-cycle.** A dishwasher, a washing machine or a 3D printer cut off partway through does not resume gracefully.
-
-**Network gear you rely on.** There is an argument for putting a router on a smart plug so it can be power-cycled remotely. Think it through first: if the router is down, the plug that controls it is unreachable too, unless it is Zigbee or Z-Wave on a hub with its own connection.
-
-## The arrangement to avoid entirely
-
-Do not plug a power board or an extension lead into a smart plug.
-
-The plug is rated for one load. A power board is an invitation to connect several, and nobody adds up the total. It is the single easiest way to exceed a rating without noticing. It is worse because the smart plug is doing the switching — repeatedly making and breaking a connection under a load it was never specified for.
-
-Daisy-chaining a smart plug into another smart plug is the same mistake with extra steps.
-
-## Motors deserve their own note
-
-Motors draw a surge when they start — well above their steady running draw. A pool pump, a compressor, a workshop tool.
-
-Some plugs cope with this. Some do not. And a relay switching a motor thousands of times may eventually fail, sometimes stuck closed, which means the plug reports "off" while the appliance runs. That is a failure mode worth knowing about before you rely on a plug to turn something off.
-
-If you want to switch a large motor load on a schedule, that is a job for properly rated equipment. In most cases it is fixed wiring — which is a job for a licensed electrician. Regulators such as [Energy Safe Victoria](https://www.energysafe.vic.gov.au/electrical-ddiy-dont-do-it-yourself) are clear that electrical work is not a DIY job; check your own state or territory's electrical safety regulator for the rules where you live.
-
-## What smart plugs are genuinely good for
-
-The list is long and boring, which is the point:
-
-- Lamps and floor lighting, especially in rented homes where wiring is not an option
-- Televisions, media gear and consoles with meaningful standby draw
-- Fans and air purifiers
-- Christmas lights and anything seasonal that would otherwise stay on
-- Chargers you would rather not leave live all day
-- Measuring what an appliance actually uses, before deciding whether to do something about it
-
-That covers almost everything people want a smart plug for. The exceptions above are exceptions precisely because they are unusual.
-
-For those jobs, a compact plug sold for the Australian market is all that is needed. Plugs sold here are generally rated to 10A, but the maximum wattage and any separate motor rating differ between models. The Tapo P110M's Australian specifications, for instance, list a [motor limit of 1/10 HP](https://www.tapo.com/au/product/smart-plug/tapo-p110m/) alongside its 2300W maximum. Check the rating printed on the body against the appliance's rating plate before you commit to it, whichever you buy.
+Use the rating printed on the specific plug or given in its product information. Don’t treat a number from one model or market as a universal smart-plug limit.
 
 ::product:meross-smart-wi-fi-plug-mini-au-mss210::
 
-If part of the reason is finding out what an appliance actually costs to run, a plug with energy monitoring answers that question directly. It is also a far better use of a plug than switching something that should never be switched. Our guide to [using smart plugs and energy monitors to cut your power bill](https://nxtsmarthome.com.au/energy-and-solar/smart-plugs-energy-monitors-lower-power-bill-australia/) covers what to measure first.
+For example, TP-Link lists the EU Tapo P100 as unsupported for loads above 10A or 2300W, and for inductive loads above 1/10HP. TP-Link presents those figures as an example for that model, not as limits for every smart plug. [Read TP-Link’s load guidance](https://www.tp-link.com/au/support/faq/4324/).
 
-::product:tp-link-tapo-p110-smart-plug-with-energy-monitoring::
+Current and wattage are both relevant. The appliance’s rating needs to fit within the smart plug’s stated limits. If the plug gives a separate motor or inductive-load rating, check that as well. A general wattage figure may not answer whether a motor is supported.
 
-For anything larger or permanently installed, the honest answer is that it is not a plug-in job at all. In-wall relays exist for exactly that, and fitting one means working on fixed wiring, which is a job for a licensed electrician. [Energy Safe Victoria](https://www.energysafe.vic.gov.au/electrical-ddiy-dont-do-it-yourself) warns that even small jobs such as changing power points or light switches are not DIY. Check your state or territory's electrical safety regulator for the rules where you live.
+For continuous, long-term use, TP-Link recommends keeping a Tapo/Kasa plug’s connected load at or below 80% of its maximum rated power. That is its guidance for those plugs, not a universal rule for every brand. [TP-Link’s continuous-use guidance](https://www.tp-link.com/au/support/faq/4324/).
 
-::product:shelly-1pm-gen3-wi-fi-power-relay::
+## Do motors and compressors need a different rating?
 
-## If you are unsure
+They can. TP-Link says its Tapo/Kasa plug is designed primarily for resistive loads, including heaters, kettles and irons. It warns against high-power motor-driven appliances, including air conditioners, refrigerators and washing machines. Startup inrush current may exceed the plug’s rated current, risking plug damage and a voided warranty. [TP-Link’s explanation of motor loads](https://www.tp-link.com/au/support/faq/4324/).
 
-Check three things, in this order:
+That startup surge is why a motor’s normal running draw is not the whole check. Look for an explicit motor, inductive or horsepower rating on the exact smart plug.
 
-1. **The appliance manual.** If it says do not use a timer or remote switch, that settles it.
-2. **The plug's rating**, against the appliance's draw. If it is close, do not. Our [smart plug buying guide](https://nxtsmarthome.com.au/energy-and-solar/smart-plug-buying-guide-australia/) explains how to check ratings before you buy.
-3. **What happens if it switches off at the worst moment.** If the answer is "spoiled food", "an unheated aquarium" or "a medical device stops", the plug is the wrong tool regardless of the electrical maths.
+The EU Tapo P100 example has a separate unsupported limit for inductive loads above 1/10HP, alongside its load limits. Those figures should not be applied to another model without checking its specifications. [TP-Link’s P100 example](https://www.tp-link.com/au/support/faq/4324/).
 
-None of this makes smart plugs a risky product. It makes them a product with a specified limit, sold at a price that encourages people to ignore it.
+TP-Link also cautions against devices with high startup current, including certain 60–75W power adapters or USB chargers without power factor correction. Their startup current may damage the plug when its relay switches on. [TP-Link’s guidance on startup current](https://www.tp-link.com/us/support/faq/4324/).
 
-## Related guides
+A modest-looking wattage is not proof that a device is suitable.
 
-- [How to Set Up Your First Smart Plug in Australia, Step by Step](/setup-guides/how-to-choose-set-up-smart-plug-australia/)
-- [Standby Power: Which Appliances Cost the Most to Leave On?](/energy-and-solar/standby-power-costs-appliances-australia/)
+## What if the appliance manual bans timers or adaptors?
+
+Follow the instructions for that exact appliance. Eufy says not to use a dimmer switch or timer with its Floodlight Cam E340. [See Eufy’s installation guidance](https://service.eufy.com/article-description/A-Step-by-Step-Guide-to-Installing-Floodlight-Cam-E340?ref=Home_Page).
+
+That product-specific instruction shows why the manual belongs in the decision process. A plug may fit the socket while the appliance manufacturer forbids an external switching device.
+
+Check the appliance manual for any adaptor or extension-lead restriction. 
+
+## What about heaters, high-load appliances and power boards?
+
+TP-Link describes its plugs as primarily designed for resistive loads, including heaters, kettles and irons. That description is not blanket approval for every heater or high-draw appliance. Check the plug’s limits and the appliance manual before use. [TP-Link’s resistive-load guidance](https://www.tp-link.com/au/support/faq/4324/).
+
+TP-Link does not recommend connecting power strips to its plug. It also says a connected power strip or extension socket’s combined rated load must not exceed the smart plug’s maximum rated power. [TP-Link’s power-strip guidance](https://www.tp-link.com/au/support/faq/4324/).
+
+Those points are compatible. A load total within the limit does not turn a power strip into a recommended setup.
+
+Your state or territory electrical-safety regulator can tell you what applies to portable heaters, high-load appliances and power boards. 
+
+For permanently installed switching, see our guide to [smart-home electrical work in Australia](/setup-guides/smart-home-electrical-work-australia-legal).
+
+## Which appliances should not lose power unexpectedly?
+
+TP-Link does not recommend using its plug with devices that require uninterrupted power or outside the product’s specified operating conditions. [TP-Link’s safety guidance](https://www.tp-link.com/au/support/faq/4324/).
+
+Think about what the appliance’s manufacturer says must remain powered. Also consider what happens if power is cut while it is operating.
+
+The available facts do not establish the consequences for individual appliances. Do not assume a smart plug is a safe backup or control method for critical equipment. Check the appliance maker’s instructions for the specific equipment. 
+
+TP-Link’s recommendation is about devices that need uninterrupted power. It does not mean every appliance is unsuitable. The deciding question is whether an unexpected cut-off is acceptable for that particular device and use.
+
+## Will a smart plug still work if the router goes offline?
+
+The Tapo P110M product page says connected devices on the local network remain accessible through the Tapo app when the household goes offline. [See the Tapo P110M connectivity information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).
+
+::product:tp-link-tapo-p110m-mini-smart-wi-fi-plug::
+
+The Tapo P110 page gives the same local-network access information. [See the Tapo P110 connectivity information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110/).
+
+Neither statement establishes that a plug remains reachable if the router itself has lost power.
+
+Check the manufacturer’s documentation for how the plug is controlled and what happens when the router is offline. 
+
+For more on local control, see [smart-home devices without internet](/hubs-and-platforms/smart-home-devices-without-internet).
+
+## When does switching need fixed electrical work?
+
+A plug-in device and a wired installation are different jobs. Eufy says installation and wiring for its Floodlight Cam E340 outside North America must be performed by a licensed electrician and comply with local codes. It also advises contacting a licensed electrician if the wiring cannot be connected properly. [Read Eufy’s wiring instructions](https://service.eufy.com/article-description/A-Step-by-Step-Guide-to-Installing-Floodlight-Cam-E340?ref=Home_Page).
+
+Those instructions apply to that wired product. They are not a complete statement of Australian rules for every installation.
+
+If the intended solution involves switching a permanently wired appliance, do not treat a smart plug as a substitute for fixed electrical work. Check whether your state or territory rules require a licensed electrician for the installation. 
+
+## Useful resources
+
+- [TP-Link load and safety guidance](https://www.tp-link.com/au/support/faq/4324/) - load limits, motor startup current and power-strip guidance.
+- [TP-Link startup current guidance](https://www.tp-link.com/us/support/faq/4324/) - high-startup-current devices.
+- [Tapo P110M product information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/) - schedules, local-network access and power-threshold shut-off.
+- [Tapo P110 product information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110/) - local-network access and auto-off timer.
+- [Eufy Floodlight Cam E340 installation guidance](https://service.eufy.com/article-description/A-Step-by-Step-Guide-to-Installing-Floodlight-Cam-E340?ref=Home_Page) - timer restrictions and wiring instructions.
+
+## Sources
+
+- [TP-Link Tapo/Kasa load guidance](https://www.tp-link.com/au/support/faq/4324/)
+- [TP-Link startup current guidance](https://www.tp-link.com/us/support/faq/4324/)
+- [Tapo P110M product information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/)
+- [Tapo P110 product information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110/)
+- [Eufy Floodlight Cam E340 installation guidance](https://service.eufy.com/article-description/A-Step-by-Step-Guide-to-Installing-Floodlight-Cam-E340?ref=Home_Page)
