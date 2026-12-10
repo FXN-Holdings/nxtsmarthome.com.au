@@ -320,7 +320,7 @@ export default async function ProductDetailPage({
                     >
                       {cheapest ? `Buy at ${ctaRetailer.name}` : `Check price at ${ctaRetailer.name}`}
                     </AffiliateLink>
-                    {/* The right-hand panel (with its codes box) is hidden on phones. */}
+                    {/* Phones: codes here, by the buy button (the panel's copy further down is lg-only). */}
                     <CouponCodes retailers={retailers} brand={product.brand} className="mt-4" />
                   </div>
                 ) : null}
@@ -456,7 +456,7 @@ export default async function ProductDetailPage({
                 />
               </div>
 
-              <CouponCodes retailers={retailers} brand={product.brand} className="mb-5" />
+              <CouponCodes retailers={retailers} brand={product.brand} className="mb-5 hidden lg:block" />
 
               {ctaRetailer ? (
                 <AffiliateLink
