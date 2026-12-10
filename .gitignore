@@ -30,3 +30,6 @@ scratch/
 .next-prev
 .next-failed
 .next-check
+
+# next dev build cache
+.next-dev/

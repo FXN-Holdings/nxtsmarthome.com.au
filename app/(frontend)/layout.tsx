@@ -101,7 +101,8 @@ const defaultMetadata: Metadata = {
       'msvalidate.01': '057158952120360611CA2F41AD7D5B50',
       'verify-admitad': 'd39c912cae',
       'Takeads-verification': '2b77af23-a140-4f74-9d19-742b03a689a6',
-      'commission-factory-verification': '5d21522c449a4d1a94bdcb50338f49e7',
+      // Two Commission Factory codes: the original one and the one added on 10 Dec 2026.
+      'commission-factory-verification': ['5d21522c449a4d1a94bdcb50338f49e7', 'b8aa072b02d245eca608b241f39170b8'],
       'mitgo-verification': '5e49272a-d1ea-4f62-b433-d3d715423f9f',
     },
   },
