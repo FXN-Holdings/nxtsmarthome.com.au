@@ -206,7 +206,14 @@ Most cloud camera systems store footage on overseas servers. For a household cam
 
 If that concerns you, local storage — a microSD card, a base station, or a network video recorder — keeps footage in the house. Systems that process detection locally rather than uploading everything to be analysed offer a middle ground.
 
+The eufy Video Doorbell E340 Dual Camera is one example of local storage, which eufy describes on its product page as recording to built-in storage without a subscription. Check the storage and subscription details on eufy's official page before you buy. The Aqara Doorbell Camera G4 Matter is another option: Aqara says its chime hub takes a microSD card for subscription-free local storage, so compare the two on the details that matter to you.
+
 There is also a straightforward security dimension: a cloud camera account is a target. Use a unique password and enable two-factor authentication. Camera account compromises are common, and they are usually credential reuse rather than a breach of the vendor.
+
+::product:aqara-doorbell-camera-g4-matter::
+
+::product:eufy-video-doorbell-e340-dual-camera::
+
 
 ## A short checklist
 

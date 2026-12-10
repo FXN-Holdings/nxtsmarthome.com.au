@@ -158,6 +158,13 @@ That leaves an enormous amount of smart home territory open:
 
 You can build a genuinely capable smart home entirely from this list. Many people do.
 
+Smart plugs are the clearest example. The Philips Hue Smart Plug and the WiZ Smart Plug both sit between a standard power point and a lamp or small appliance. Check your state's electrical safety regulator for what counts as electrical work where you live, and check each plug's rated load on its label before connecting anything with a high draw, such as a heater or air conditioner.
+
+::product:philips-hue-smart-plug::
+
+::product:wiz-smart-plug::
+
+
 ## Why this actually matters
 
 It is tempting to treat this as a technicality. Three reasons not to.
