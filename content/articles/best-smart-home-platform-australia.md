@@ -1,223 +1,123 @@
 ---
 id: 1
-legacyId: h8brlfxglq9inv3q3cw4d2qn
-title: Which Smart Home Platform Should You Choose in Australia?
-slug: best-smart-home-platform-australia
-excerpt: >-
-  Apple Home, Google Home, Alexa, SmartThings or Home Assistant — an honest
-  comparison of the five real options, what each one is genuinely good at, and
-  how they behave on Australian internet.
-keyTakeaways: >-
-  Pick based on the phones your household already uses and how much tinkering
-  you enjoy. Apple Home for privacy and reliability with an iPhone household,
-  Google Home for the best voice assistant, Alexa for the widest device support
-  and cheapest speakers, Home Assistant if you want real control and do not mind
-  the learning curve.
-coverImage:
-  id: 957
-  alt: Which Smart Home Platform Should You Choose in Australia?
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.347Z'
-  createdAt: '2026-10-18T02:08:23.345Z'
-  url: /media/uploads/best-smart-home-platform-australia-cover-2026-10-18.webp
-  filename: best-smart-home-platform-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 20864
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp'
-coverImageAlt: Which Smart Home Platform Should You Choose in Australia?
+legacyId: "h8brlfxglq9inv3q3cw4d2qn"
+title: "Which Smart Home Platform Should You Choose in Australia?"
+slug: "best-smart-home-platform-australia"
+excerpt: "Compare Apple Home, Google Home, Amazon Alexa, SmartThings and Home Assistant by hub needs, camera costs, privacy checks and Zigbee or Z-Wave support for Australian homes."
+keyTakeaways: "This guide does not rank Apple Home, Google Home, Amazon Alexa, SmartThings or Home Assistant. The right fit depends on the phones in your household, whether you want camera recording, and how much setup you want to manage. Matter makes the choice less permanent, because one device can work with several apps. You still pick the app you open every day."
+coverImage: {"id":957,"alt":"Which Smart Home Platform Should You Choose in Australia?","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.347Z","createdAt":"2026-10-18T02:08:23.345Z","url":"/media/uploads/best-smart-home-platform-australia-cover-2026-10-18.webp","filename":"best-smart-home-platform-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":20864,"width":1024,"height":576}
+coverImageUrl: "https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp"
+coverImageAlt: "Which Smart Home Platform Should You Choose in Australia?"
 gallery: []
-postType: buying-guide
-publishDate: '2026-02-03T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-06T18:42:59.551Z'
+postType: "buying-guide"
+publishDate: "2026-02-03T00:00:00.000Z"
+dateModified: "2026-12-10T04:41:08.969Z"
+publishedAt: "2026-10-06T18:42:59.551Z"
 featured: true
-tags:
-  - Platforms
-  - Apple Home
-  - Google Home
-  - Alexa
-  - Home Assistant
-  - Buying advice
-readingTimeMinutes: 7
-seoTitle: Which Smart Home Platform Should You Choose in Australia?
-seoDescription: >-
-  A comparison of Apple Home, Google Home, Alexa, SmartThings and Home
-  Assistant, covering how they perform and integrate in Australian homes.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/
-source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17929
-    question: Can I run more than one platform at once?
-    answer: >-
-      Yes, and many people do. Matter devices can be shared with several
-      platforms simultaneously through multi-admin, and Home Assistant can
-      bridge almost anything into Apple, Google or Alexa. Running two voice
-      assistants in the same room is annoying, but running one platform for
-      automations and another for voice is a common and sensible setup.
-  - id: 6ad252daa25e2c0240e1792a
-    question: Which platform works best when the internet drops out?
-    answer: >-
-      Home Assistant, by a wide margin, because it runs entirely on your own
-      hardware. Apple Home is next, since a home hub processes most automations
-      locally. Google and Alexa lean more heavily on the cloud, and lose more
-      functionality during an outage. This matters more in Australia than in
-      markets with more reliable connections.
-  - id: 6ad252daa25e2c0240e1792b
-    question: Do I need to pay a subscription?
-    answer: >-
-      Not for the core platforms — Apple Home, Google Home, Alexa, SmartThings
-      and Home Assistant are all free to use. Subscriptions appear at the device
-      level, mainly for camera cloud recording, and those add up fast. Budget
-      for them separately when comparing cameras.
-  - id: 6ad252daa25e2c0240e1792c
-    question: Is Home Assistant too hard for a normal person?
-    answer: >-
-      It is genuinely harder than the others, but less than it used to be. If
-      you are comfortable following a detailed setup guide and occasionally
-      reading documentation, you can run it. If you want something that works
-      without ever thinking about it, choose one of the big four instead.
-categories:
-  - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
-    name: Hubs & Platforms
-    slug: hubs-and-platforms
-    order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
-    _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.375Z'
-createdAt: '2026-08-13T00:43:43.003Z'
-_status: published
+tags: ["Platforms","Apple Home","Google Home","Alexa","Home Assistant","Buying advice"]
+readingTimeMinutes: 5
+seoTitle: "Which Smart Home Platform Should You Choose in Australia?"
+seoDescription: "Compare Apple Home, Google Home, Alexa, SmartThings and Home Assistant by hub needs, camera storage, privacy and Matter support for Australian homes."
+sourceUrl: "https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/"
+source: "ai"
+faq: [{"question":"Do Matter devices need IPv6?","answer":"Google says that without IPv6 enabled on your home wireless network, setup may appear to succeed at times. Control and other functions can still fail later ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Check that IPv6 is enabled before you rely on Matter devices."},{"question":"Do I need a Thread border router?","answer":"Google says a Thread border router is needed for homes that mix Thread and Wi-Fi Matter devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Google also says battery-powered Thread devices last longer than battery-powered Wi-Fi devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG))."}]
+categories: [{"id":5,"legacyId":"rdw596573jt32mz2tvel8fjw","name":"Hubs & Platforms","slug":"hubs-and-platforms","order":0,"updatedAt":"2026-10-16T16:37:46.228Z","createdAt":"2026-08-13T00:43:41.866Z","_status":"published"}]
+author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
+updatedAt: "2026-12-10T04:41:08.969Z"
+createdAt: "2026-08-13T00:43:43.003Z"
+_status: "published"
+seoKeywords: ""
 ---
-The platform you choose matters more than any individual device you buy. It determines how you control everything, how automations behave, what happens when the internet drops, and how much of your home's data leaves the country.
 
-Since Matter arrived, this decision is thankfully less permanent than it used to be — most new hardware works with all of them. But the platforms themselves remain genuinely different, and the differences show up daily.
+This guide does not rank Apple Home, Google Home, Amazon Alexa, SmartThings or Home Assistant. The right fit depends on the phones in your household, whether you want camera recording, and how much setup you want to manage. Matter makes the choice less permanent, because one device can work with several apps. You still pick the app you open every day.
 
-Here are the five real options.
+## Which section should you read first?
 
-## Apple Home
+- Want camera recording through Apple? Start with the cost section.
+- Already own Zigbee or Z-Wave devices? Read the Zigbee and Z-Wave section.
+- Want to run the system yourself? Read the Home Assistant section.
 
-**Best for:** households already on iPhone who value privacy and reliability over flexibility.
+## Do you still need to pick one ecosystem?
 
-Apple Home is the most conservative option and, for many people, the most pleasant to live with. Automations run locally on a home hub — an Apple TV or HomePod — which means they keep working when your connection drops. Data handling is the strictest of the major platforms, and camera footage processed through HomeKit Secure Video is analysed on your own hub rather than in a cloud somewhere.
+Google says Matter devices can be controlled at the same time from several Matter-certified apps, including Google Home, Apple Home and Amazon Alexa ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Home Assistant can also share a Matter device that was added to Apple Home or Google Home, so you can control it from both ([Home Assistant Matter page](https://www.home-assistant.io/integrations/matter/)).
 
-The interface is clean and the reliability is good. Once something is set up, it tends to stay working.
+Matter is a standard, not a promise about every product. Check each device's Matter support before you buy. Check the product listing for Matter support and the apps it works with before you buy.
 
-The trade-offs are real. The automation engine is the least capable of the five — conditional logic is limited, and anything genuinely clever requires a third-party app like Controller or Shortcuts gymnastics. Siri remains the weakest voice assistant for general questions. And if anyone in the household is on Android, they are locked out entirely.
+::product:aqara-hub-m100::
 
-**Australian note:** everything Apple Home does is available here, and HomeKit Secure Video's local processing is a genuine advantage if you are uneasy about camera footage leaving the country.
+## What hub does each platform need?
 
-::product:apple-homepod::
+- **Apple Home:** HomeKit Secure Video needs a home hub. Apple's page names HomePod, HomePod mini, Apple TV or iPad ([Apple's HomeKit Secure Video setup page](https://support.apple.com/guide/icloud/set-up-homekit-secure-video-mm7c90d21583/icloud)).
+- **Google Home:** Matter devices need a Matter-enabled hub on your home wireless network before you can add them ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). For Wi-Fi-only Matter devices, Google lists speakers, displays, Wi-Fi routers and streamers.
+- **SmartThings:** SmartThings hubs can connect Matter Wi-Fi and Thread devices ([SmartThings developer documentation](https://developer.smartthings.com/devices/hub-connected)).
+- **Home Assistant:** Home Assistant recommends running its Matter app on Home Assistant OS, and says this is the only supported option ([Home Assistant Matter page](https://www.home-assistant.io/integrations/matter/)).
+- **Amazon Alexa:** Check Amazon's current hub requirements for Matter devices before you buy.
 
-## Google Home
+## Will automations keep working during an NBN outage?
 
-**Best for:** Android households, and anyone who uses voice control constantly.
+Google says Matter devices work locally over your existing home wireless network, without needing to connect to the cloud over the internet ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). That describes how commands reach devices inside your home.
 
-Google Assistant is still the best voice assistant for natural language. It handles compound requests, follow-up questions and general knowledge better than Siri or Alexa, and it understands Australian accents and place names well.
+Whether a given automation keeps running during an outage depends on where it runs. Check each platform's documentation for which automations keep running without internet. SmartThings' developer documentation says hub-connected devices run locally on the hub ([SmartThings developer documentation](https://developer.smartthings.com/devices/hub-connected)).
 
-Google Home's automation capability sits in the middle of the pack — better than Apple's, less powerful than SmartThings or Home Assistant. The app has been through several redesigns of varying quality, which long-time users will have opinions about.
+For a camera-specific plan, see [how to keep security cameras running through a blackout or NBN outage](/security/keep-security-cameras-running-blackout-nbn-outage).
 
-The main concern is philosophical: Google's business is data, and a Google smart home means Google knows a great deal about your household's patterns. How much that bothers you is a personal call, but it should be a conscious one.
+## How do the platforms handle privacy?
 
-**Australian note:** Nest hardware availability here has been patchy over the years, with some products launching late or not at all. Check current local availability rather than assuming a US announcement applies.
+Apple says a home hub analyses camera video on-device to decide whether it should be recorded to iCloud ([Apple HomeKit Secure Video guide](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud)). You can view the last 10 days of activity in the Home app ([Apple HomeKit Secure Video guide](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud)).
 
-## Amazon Alexa
+Home Assistant says communication between its Matter controller and Matter devices is encrypted ([Home Assistant Matter page](https://www.home-assistant.io/integrations/matter/)).
 
-**Best for:** the widest device compatibility and the cheapest entry point.
+eSafety warns that data you share with a smart device may be used for advertising ([eSafety smart home gift guide](https://www.esafety.gov.au/parents/resources/gift-guide/smart-home)). It also advises updating software regularly and checking that security and privacy settings do not reset to default when you do ([eSafety smart home gift guide](https://www.esafety.gov.au/parents/resources/gift-guide/smart-home)).
 
-Alexa supports more third-party devices than anything else, largely because Amazon spent years making integration easy for manufacturers. If you have an obscure brand, Alexa is the most likely to support it.
+CHOICE says buyers should check whether video goes to offshore servers for processing or storage ([CHOICE smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)). For voice data and camera footage, read each platform's privacy policy for where recordings are stored and whether data is used for advertising.
 
-Echo speakers are also routinely the cheapest smart speakers available, and go on sale constantly. Filling a house with Alexa speakers costs meaningfully less than doing the same with HomePods or Nest speakers.
+## Can I use Zigbee or Z-Wave devices?
 
-The downsides: the app is cluttered, "Skills" are an inconsistent mess of quality, and Alexa's routines are functional but not sophisticated. Alexa also leans heavily on the cloud, so an outage takes more with it than on Apple.
+SmartThings hubs can connect Zigbee and Z-Wave devices through Edge Drivers ([SmartThings developer documentation](https://developer.smartthings.com/devices/hub-connected)).
 
-**Australian note:** Alexa's Australian localisation is good, though some US-only features and Skills never make it here.
+For the other platforms, check each hub's listing for Zigbee or Z-Wave support. For how these protocols differ from Thread and Wi-Fi, see [Zigbee vs Z-Wave vs Thread vs Wi-Fi](/hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi).
 
-## Samsung SmartThings
+::product:sonoff-zigbee-3-0-usb-dongle::
 
-**Best for:** people who want serious automation without running their own server.
+## Is Home Assistant worth the effort?
 
-SmartThings occupies a useful middle ground. Its automation engine is genuinely capable, it supports Zigbee, Z-Wave and Thread natively in the hub hardware, and it acts as a Matter controller and bridge. If you want to bring a mixed collection of older devices into a modern setup, SmartThings does it with less effort than anything else.
+Home Assistant can share a Matter device already added to Apple Home or Google Home, so you can control it from both apps ([Home Assistant Matter page](https://www.home-assistant.io/integrations/matter/)). The other people in your home can keep their usual app for those devices.
 
-It has had a turbulent history — a major platform migration frustrated long-time users, and Samsung's commitment has waxed and waned. It is in a good state now, but it carries more platform risk than Apple, Google or Amazon.
+Cameras are a narrower case. Home Assistant supports cameras that use Matter 1.5 or later ([Home Assistant Matter page](https://www.home-assistant.io/integrations/matter/)).
 
-**Australian note:** confirm any Z-Wave hub you buy is the Australia/New Zealand radio variant. Z-Wave frequencies are region-specific, and a US-model hub will not communicate with Australian Z-Wave devices.
+Whether the effort is worth it depends on how much of the system you want to run yourself. A [step-by-step guide to setting up Home Assistant as a hub](/setup-guides/how-to-set-up-smart-home-hub-home-assistant-step-by-step) is on this site.
 
-The Aeotec Smart Home Hub (SmartThings) runs Zigbee, Thread, Matter and Australian-frequency Z-Wave devices without a subscription, according to its listing. It suits a SmartThings setup built around one local hub.
+::product:nabu-casa-home-assistant-green-plug-and-play-hub::
 
-::product:aeotec-smart-home-hub-smartthings::
+## What does each platform cost on top of the devices?
 
-## Home Assistant
+Apple's camera recording has the clearest costs in the sources used here. HomeKit Secure Video needs an iCloud+ subscription held by you or someone in your Family Sharing group ([Apple HomeKit Secure Video setup page](https://support.apple.com/guide/icloud/set-up-homekit-secure-video-mm7c90d21583/icloud)). Footage does not count toward your iCloud storage ([Apple HomeKit Secure Video guide](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud)).
 
-**Best for:** anyone who wants actual control, and does not mind earning it.
+The 50 GB plan supports a single camera. The 200 GB plan supports up to five cameras ([Apple HomeKit Secure Video guide](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud)).
 
-Home Assistant is open-source software you run yourself, on a Raspberry Pi, a mini PC or a purpose-built box. It supports effectively everything, integrates with devices the commercial platforms ignore, and its automation engine is limited only by your patience.
+For Google Home, Amazon Alexa, SmartThings and Home Assistant, check current subscription and hub prices for each platform in Australia before you buy.
 
-Everything runs locally. Your data stays in your house. When the NBN goes down, your home keeps working. For Australians on flaky connections — and for anyone who has watched a cloud service get discontinued — this is the strongest argument for it.
+Doorbells follow a similar pattern. CHOICE says cloud storage for doorbell footage often requires a monthly subscription fee ([CHOICE smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)). It also notes that some brands sell optional smart hubs that connect to the doorbell through your home network ([CHOICE smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)).
 
-The cost is time. Setup takes an afternoon, not ten minutes. Updates occasionally break things. You will read documentation. Household members who did not choose this may find it frustrating when something needs fixing and only you know how.
+## Are there Australian laws I need to know about for cameras and audio?
 
-A pragmatic pattern many people land on: run Home Assistant as the brain. Then bridge everything to Apple Home or Google Home so the rest of the household gets a simple app and voice control that always works.
+CHOICE's summary says every state and territory except Queensland and Victoria requires consent from all parties to record a private conversation ([CHOICE smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)). CHOICE also says recording video is typically fine on your own property, provided the camera does not capture private conversations or locations ([CHOICE smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)).
 
-## The five platforms at a glance
+recording rules differ by state and territory, so check an official source before you record at home, including if you rent. For more detail, see [Australian privacy law for smart home cameras](/security/smart-home-privacy-cameras-australia-law).
 
-Every row below is drawn from the sections above — nothing here is a spec sheet
-claim we have not explained in context.
+## Useful resources
 
-| | Apple Home | Google Home | Amazon Alexa | SmartThings | Home Assistant |
-|---|---|---|---|---|---|
-| **Best for** | iPhone households that value privacy and reliability over flexibility | Android households, and constant voice control | The widest device compatibility and the cheapest entry point | Serious automation without running your own server | Actual control, if you do not mind earning it |
-| **Automation engine** | The least capable of the five | Middle of the pack | Functional but not sophisticated | Genuinely capable | Limited only by your patience |
-| **The Australian catch** | None — everything Apple Home does is available here | Nest hardware availability has been patchy; check before assuming a US launch applies | Localisation is good, but some US-only features and Skills never arrive | Confirm the hub is the AU/NZ Z-Wave radio variant, not the US model | None — and it keeps running when the NBN drops |
+- [Apple: HomeKit Secure Video](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud) - Storage plans, camera limits, encryption and activity history.
+- [Google Home: Matter devices](https://support.google.com/googlehome/answer/12391458?hl=en-SG) - Cross-app control, IPv6 and hub requirements.
+- [Home Assistant: Matter integration](https://www.home-assistant.io/integrations/matter/) - Matter app setup and sharing devices with Apple Home or Google Home.
+- [CHOICE: smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells) - Offshore server questions, recording consent and cloud subscription notes.
 
-## How to actually decide
+## Sources
 
-**Start with the phones.** If everyone is on iPhone, Apple Home is a strong default. If the household is mixed, avoid Apple Home as the primary — it will strand someone.
-
-**Be honest about tinkering.** Home Assistant is enormously rewarding if you enjoy the process. If configuring things is a chore rather than a hobby, you will resent it, and a half-maintained Home Assistant is worse than a well-used Google Home.
-
-**Think about internet reliability.** If your connection is unreliable — and plenty of Australian connections are — weight local processing heavily. There is nothing more irritating than a light switch that does not work because a data centre overseas is having a bad day.
-
-**Consider who else lives there.** The best platform is the one everyone can use. A technically superior setup that only one person understands is a liability, not an achievement.
-
-## You are not as locked in as you think
-
-Thanks to Matter's multi-admin support, a single device can belong to several platforms at once. You can genuinely try Google Home and Apple Home side by side with the same hardware before committing.
-
-That is a significant change from a few years ago, and it means this decision — while important — is no longer irreversible. Start with the one that fits your household, and adjust as you learn what you actually want. If you have not read up on Matter yet, [start here](/hubs-and-platforms/what-is-matter-smart-home-australia/).
+- [Apple: HomeKit Secure Video (iCloud guide)](https://support.apple.com/guide/icloud/icloud-homekit-secure-video-mme054c72692/icloud)
+- [Apple: Set up HomeKit Secure Video](https://support.apple.com/guide/icloud/set-up-homekit-secure-video-mm7c90d21583/icloud)
+- [Google Home: Matter devices](https://support.google.com/googlehome/answer/12391458?hl=en-SG)
+- [SmartThings developer documentation: hub-connected devices](https://developer.smartthings.com/devices/hub-connected)
+- [Home Assistant: Matter integration](https://www.home-assistant.io/integrations/matter/)
+- [eSafety: smart home gift guide](https://www.esafety.gov.au/parents/resources/gift-guide/smart-home)
+- [CHOICE: smart doorbell buying guide](https://www.choice.com.au/home-improvement/safety-and-security/home-security/buying-guides/smart-doorbells)
