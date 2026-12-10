@@ -9,6 +9,7 @@ import Footer from '@/components/Footer/Footer';
 import Header2 from '@/components/Header/Header2';
 import ThemeProvider from './theme-provider';
 import VigLink from '@/components/VigLink';
+import Skimlinks from '@/components/Skimlinks';
 import CookieBanner from '@/components/CookieBanner';
 import FlyonuiScript from '@/components/FlyonuiScript';
 import HeadScripts from '@/components/HeadScripts';
@@ -191,6 +192,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <FlyonuiScript />
         {/* Sovrn Commerce (VigLink), just before </body> as Sovrn's install asks. */}
         <VigLink />
+        {/* Skimlinks, just before </body> as Skimlinks' install asks. */}
+        <Skimlinks />
       </body>
     </html>
   );
