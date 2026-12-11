@@ -99,8 +99,10 @@ Product availability and prices go stale fast, so the 29 articles that recommend
 
 Directus (`directus.fxnstudio.com`, channel `nxtsmarthome.com.au`) is the source of this site's offers, prices and price history
 since 11 Dec 2026. AtroPIM held them from 3 Dec 2026; its copy is frozen, and every AtroPIM script for this site refuses to run
-(`ALLOW_ATROPIM_NXTSMARTHOME=1` overrides that for an emergency). Product text, editorial and specs (`products.json`) are still
-edited in this repo until they move to Directus as well. The site no
+(`ALLOW_ATROPIM_NXTSMARTHOME=1` overrides that for an emergency). **Since 11 Dec 2026 (stage 2) products are edited in Directus
+too:** `products.json`, `offers.json` and `merchants.json` are written from Directus by every daily run, so a hand edit to any of
+them here is overwritten. Edit the product (name, description, best for, pros, cons, editorial, specs, ...) in Directus
+(`products`, channel nxtsmarthome.com.au; fields in `directus.fxnstudio.com/README.md`). The site no
 longer has a price script or a price file of its own: `public/data/products.json`, `scripts/weekly-prices.sh` and
 `scripts/refresh-prices-dataforseo.mjs` were deleted. Do not recreate them, and do not edit prices by hand.
 
