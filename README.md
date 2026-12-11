@@ -95,26 +95,30 @@ Product availability and prices go stale fast, so the 29 articles that recommend
 - Old `dateModified` values came from CMS edits, not reviews, so the schedule ignores them and only trusts `lastReviewed`.
 - Progress is tracked as a task on the Notion project page (Projects, nxtsmarthome.com.au).
 
-## Products, offers, prices and history: AtroPIM is the source (since 3 Dec 2026)
+## Offers, prices and history: Directus is the source (since 11 Dec 2026)
 
-AtroPIM (`pim.fxnstudio.com`) is the single source of this site's products, offers, prices and price history. The site no
+Directus (`directus.fxnstudio.com`, channel `nxtsmarthome.com.au`) is the source of this site's offers, prices and price history
+since 11 Dec 2026. AtroPIM held them from 3 Dec 2026; its copy is frozen, and every AtroPIM script for this site refuses to run
+(`ALLOW_ATROPIM_NXTSMARTHOME=1` overrides that for an emergency). Product text, editorial and specs (`products.json`) are still
+edited in this repo until they move to Directus as well. The site no
 longer has a price script or a price file of its own: `public/data/products.json`, `scripts/weekly-prices.sh` and
 `scripts/refresh-prices-dataforseo.mjs` were deleted. Do not recreate them, and do not edit prices by hand.
 
 - **`data/snapshot/*.json` is generated.** `offers.json` and `merchants.json` are written by `sync/bin/export-nxtsmarthome.mjs`
   in the PIM repo; `products.json` is read by that export but never changed by it. Hand edits to `offers.json` or
-  `merchants.json` are overwritten by the next run. Change a price, offer or retailer in AtroPIM instead.
-- **Daily run:** cronmanager runs `/opt/projects/cronmanager-dashboard/scripts/prices-nxtsmarthome.sh` at 05:00. It calls
-  `/opt/projects/pim.fxnstudio.com/sync/bin/prices-nxtsmarthome.sh` (backup, DataForSEO Google Shopping Sellers check into AtroPIM,
-  export to `data/snapshot`), stops if any offer moved more than 50% or vanished, otherwise commits
+  `merchants.json` are overwritten by the next run. Change a price, offer or retailer in Directus instead.
+- **Daily run:** cronmanager runs `/opt/projects/cronmanager-dashboard/scripts/prices-nxtsmarthome.sh` at 05:00 UTC (13:00 Perth).
+  It calls `/opt/projects/pim.fxnstudio.com/sync/bin/prices-nxtsmarthome-directus.sh` (Directus backup, DataForSEO Google Shopping
+  Sellers check into Directus, `export-nxtsmarthome.mjs --from-directus` to `data/snapshot`), stops if any offer moved more than 50% or vanished, otherwise commits
   `data/snapshot`, runs `./deploy.sh` and pushes. About $0.25 a run. Cronmanager job #86.
   `PLAN=1` on either script shows the cost and spends nothing. DataForSEO credentials are in the PIM repo's `.env.dataforseo`
   (and `.env.local` here, git-ignored); they are never written to files in git.
-- **Price history** (`history` on each offer) is the full AtroPIM series, backfilled on 3 Dec 2026 (14,588 rows, 19 Jul to 3 Dec 2026).
+- **Price history** (`history` on each offer) is the full series, backfilled into AtroPIM on 3 Dec 2026 (14,588 rows, 19 Jul to 3 Dec 2026)
+  and copied to Directus `price_history` on 11 Dec 2026 (17,699 rows).
   `components/PriceHistory.tsx` charts the lowest price of the last 30 days through
   `/api/price-history/`, which reads `data/snapshot/price-history.json` (written by the same export; it replaced Cloudflare D1).
-- **Known, intended differences from AtroPIM:**
-  - AtroPIM's channel holds 394 products against the site's 397. `apple-homepod`, `aqara-hub-m3` and `philips-hue-bridge` were
+- **Known, intended differences from the Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
+  - The channel holds 394 products against the site's 397. `apple-homepod`, `aqara-hub-m3` and `philips-hue-bridge` were
     deliberately not imported because none has a `googleProductId`, so none can be priced. The export leaves a product AtroPIM
     does not know unchanged. This is permanent; it is not a bug to fix.
   - Reebelo AU's price history is frozen in the site file, not sourced from AtroPIM: it is a refurbished-goods marketplace outside
