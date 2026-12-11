@@ -15,7 +15,9 @@ import { responsiveImg } from '@/lib/image'
 
 // The picks and guides come from the articles (content/articles/), read at build time.
 export const revalidate = false;
-export const dynamicParams = false;
+// true (11 Dec 2026): Next 16 answers 404 for a fallback-false page once /api/revalidate/ marks it stale. Unknown slugs still
+// get notFound() below; known ones are prerendered at build and re-rendered after a daily data publish (lib/live-data.ts).
+export const dynamicParams = true;
 
 const PICKS = 4;
 const GUIDES = 5;

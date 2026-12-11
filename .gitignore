@@ -33,3 +33,7 @@ scratch/
 
 # next dev build cache
 .next-dev/
+
+# Published copy of data/snapshot the running site reads (lib/live-data.ts, scripts/publish-live-data.sh)
+/data/live/
+/data/live-prev/

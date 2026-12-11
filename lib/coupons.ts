@@ -6,7 +6,8 @@
  * built yesterday must not show a code that ended overnight. Nothing here invents a code or a discount: an empty
  * list renders nothing.
  */
-import data from '@/data/snapshot/coupons.json';
+import bundled from '@/data/snapshot/coupons.json';
+import { readDataJson } from './live-data';
 
 export interface Coupon {
   id: string;
@@ -27,12 +28,14 @@ export interface Coupon {
   updatedAt: string | null;
 }
 
-const file = data as { generatedAt: string; coupons: Coupon[] };
+type CouponFile = { generatedAt: string; coupons: Coupon[] };
+// Read at runtime (data/live/coupons.json, published daily without a deploy); the build's copy is the fallback.
+const couponFile = (): CouponFile => readDataJson<CouponFile>('coupons.json', bundled as CouponFile);
 
-export const couponsCheckedAt: string = file.generatedAt;
+export const couponsCheckedAt = (): string => couponFile().generatedAt;
 
 function current(now = Date.now()): Coupon[] {
-  return (file.coupons || []).filter(
+  return (couponFile().coupons || []).filter(
     (c) => (!c.endsAt || Date.parse(c.endsAt) > now) && (!c.startsAt || Date.parse(c.startsAt) <= now),
   );
 }

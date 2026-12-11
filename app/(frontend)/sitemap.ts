@@ -76,7 +76,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry('/', newestArticle),
     entry('/articles/', newestArticle),
     // Listed only once it is indexable (lib/coupons.ts indexDeals).
-    ...(indexDeals() ? [entry('/smart-home-deals/', toDate(couponsCheckedAt))] : []),
+    ...(indexDeals() ? [entry('/smart-home-deals/', toDate(couponsCheckedAt()))] : []),
     entry('/all-topics/', newestArticle),
     entry('/sitemap/', latest([newestArticle, newestProduct])),
     // Only categories with something published; an empty one is noindex.

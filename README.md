@@ -46,7 +46,8 @@ npm run typecheck
 | `lib/` | `content.ts` (articles), `products.ts` (catalogue), `editorial-guard.mjs`, `retailer-logos.ts`, `seo.ts`, `affiliate.ts` |
 | `content/articles/*.md` | 111 published articles, one file each |
 | `content/products/*.md` | 224 curated product files (verdict, pros, cons) layered over the catalogue |
-| `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from AtroPIM |
+| `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from Directus (git) |
+| `data/live/` | The copy of the published files the running site reads (git-ignored; `scripts/publish-live-data.sh`, `lib/live-data.ts`) |
 | `public/` | Images (`media/uploads`, `covers`, `images`, `heroes`), git-ignored |
 | `scripts/` | Build helpers (`gen-redirects`, `image-sizes`, `link-products`, `new-article`), audits, cover generation |
 | `deploy.sh` | The only way to publish |
@@ -106,19 +107,26 @@ them here is overwritten. Edit the product (name, description, best for, pros, c
 longer has a price script or a price file of its own: `public/data/products.json`, `scripts/weekly-prices.sh` and
 `scripts/refresh-prices-dataforseo.mjs` were deleted. Do not recreate them, and do not edit prices by hand.
 
-- **`data/snapshot/*.json` is generated.** `offers.json` and `merchants.json` are written by `sync/bin/export-nxtsmarthome.mjs`
-  in the PIM repo; `products.json` is read by that export but never changed by it. Hand edits to `offers.json` or
-  `merchants.json` are overwritten by the next run. Change a price, offer or retailer in Directus instead.
+- **`data/snapshot/*.json` is generated.** `products.json`, `offers.json` and `merchants.json` are written from Directus by
+  `sync/bin/export-nxtsmarthome.mjs` in the PIM repo (product reviews too: rows of Directus `reviews`). Hand edits to them are
+  overwritten by the next run. Change a product, review, price, offer or retailer in Directus instead.
 - **Daily run:** cronmanager runs `/opt/projects/cronmanager-dashboard/scripts/prices-nxtsmarthome.sh` at 05:00 UTC (13:00 Perth).
   It calls `/opt/projects/pim.fxnstudio.com/sync/bin/prices-nxtsmarthome-directus.sh` (Directus backup, DataForSEO Google Shopping
   Sellers check into Directus, `export-nxtsmarthome.mjs --from-directus` to `data/snapshot`), stops if any offer moved more than 50% or vanished, otherwise commits
-  `data/snapshot`, runs `./deploy.sh` and pushes. About $0.25 a run. Cronmanager job #86.
+  `data/snapshot`, publishes it live and pushes. About $0.25 a run. Cronmanager job #86.
+- **Live data, no deploy (11 Dec 2026):** the running site reads products, offers, stores, price history and coupons from
+  `data/live/` (`lib/live-data.ts`, re-read when a file changes). The daily job copies the committed snapshot there with
+  `scripts/publish-live-data.sh --revalidate`, which also calls `POST /api/revalidate/` (secret `REVALIDATE_SECRET` in
+  `.env.local`): the pages re-render with the new prices on their next visit. Only data that passed the price guard and was
+  committed is published. `./deploy.sh` publishes `data/live` before each build too (and puts the old copy back on a rollback).
+  Still needs a deploy: code, articles, the sitemap's product list, redirects. The product, category and article routes allow
+  re-rendering (`dynamicParams = true`); unknown slugs still 404.
   `PLAN=1` on either script shows the cost and spends nothing. DataForSEO credentials are in the PIM repo's `.env.dataforseo`
   (and `.env.local` here, git-ignored); they are never written to files in git.
 - **Price history** (`history` on each offer) is the full series, backfilled into AtroPIM on 3 Dec 2026 (14,588 rows, 19 Jul to 3 Dec 2026)
   and copied to Directus `price_history` on 11 Dec 2026 (17,699 rows).
   `components/PriceHistory.tsx` charts the lowest price of the last 30 days through
-  `/api/price-history/`, which reads `data/snapshot/price-history.json` (written by the same export; it replaced Cloudflare D1).
+  `/api/price-history/`, which reads `data/live/price-history.json` at runtime (written by the same export; it replaced Cloudflare D1).
 - **Known, intended differences from the Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
   - The channel holds 394 products against the site's 397. `apple-homepod`, `aqara-hub-m3` and `philips-hue-bridge` were
     deliberately not imported because none has a `googleProductId`, so none can be priced. The export leaves a product AtroPIM
@@ -167,7 +175,7 @@ checks the table text for `[VERIFY]` too. Example: `content/articles/echo-show-v
 `nxtsmarthome-com-au.service` (`next start` on 127.0.0.1:3014) behind nginx (`/etc/nginx/sites-available/nxtsmarthome.com.au`).
 DNS is unproxied A records to this server; TLS by Let's Encrypt (webroot `/var/www/certbot-webroot`).
 
-- Deploy: `./deploy.sh` from branch `main`. A `git push` alone publishes nothing.
+- Deploy: `./deploy.sh` from branch `main`. A `git push` alone publishes nothing (prices and product data publish daily without one).
 - Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, git-ignored. The R2 bucket `nxtsmarthome-com-au-media` still
   holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.

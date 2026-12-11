@@ -31,9 +31,12 @@ function brandedName(product: { brand?: string | null; name: string }): string {
   return product.name.toLowerCase().startsWith(brand.toLowerCase()) ? product.name : `${brand} ${product.name}`;
 }
 
-// Fixed at build time: re-rendering would publish data/snapshot changes the price guard has held back for review.
+// Built at deploy and re-rendered only on demand: /api/revalidate/ after the daily job published data/live (lib/live-data.ts),
+// which holds only data the price guard passed, never a data/snapshot change held back for review.
 export const revalidate = false;
-export const dynamicParams = false;
+// true (11 Dec 2026): Next 16 answers 404 for a fallback-false page once /api/revalidate/ marks it stale. Unknown slugs still
+// get notFound() below; known ones are prerendered at build and re-rendered after a daily data publish (lib/live-data.ts).
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   const products = (await getAllTopProducts());

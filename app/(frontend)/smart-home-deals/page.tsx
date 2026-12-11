@@ -62,7 +62,7 @@ export default function SmartHomeDealsPage() {
   const groups = [...stores.entries()].sort(
     (a, b) => b[1].filter((c) => c.code).length - a[1].filter((c) => c.code).length || b[1].length - a[1].length,
   );
-  const checked = new Date(couponsCheckedAt).toLocaleDateString('en-AU', {
+  const checked = new Date(couponsCheckedAt()).toLocaleDateString('en-AU', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',

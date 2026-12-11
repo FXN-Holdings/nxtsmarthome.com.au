@@ -11,6 +11,7 @@ import { memo } from './memo'
  * The function names and returned shapes are unchanged, so lib/strapi.ts, lib/catalogue.ts and the
  * prebuild scripts did not have to change. Files are read at build time only.
  */
+import { LIVE_FILES, readDataJson } from './live-data'
 const ROOT = process.cwd()
 const ARTICLES = path.join(ROOT, 'content', 'articles')
 const SNAPSHOT = path.join(ROOT, 'data', 'snapshot')
@@ -23,6 +24,8 @@ export async function cmsDocuments(collection: string, { includeScheduled = fals
 
 function load(collection: string, includeScheduled: boolean): any[] {
  if (collection === 'posts') return loadPosts(includeScheduled)
+ // products, offers and merchants come from the published copy in data/live when there is one (lib/live-data.ts).
+ if (LIVE_FILES.includes(`${collection}.json`)) return readDataJson<any[]>(`${collection}.json`, [])
  const file = path.join(SNAPSHOT, `${collection}.json`)
  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : []
 }

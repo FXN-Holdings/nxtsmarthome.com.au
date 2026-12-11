@@ -7,7 +7,9 @@ import { categories, getCategory, isGuideCategory } from '@/lib/site';
 
 // Listings are built from content/articles/ at build time, like the article pages.
 export const revalidate = false;
-export const dynamicParams = false;
+// true (11 Dec 2026): Next 16 answers 404 for a fallback-false page once /api/revalidate/ marks it stale. Unknown slugs still
+// get notFound() below; known ones are prerendered at build and re-rendered after a daily data publish (lib/live-data.ts).
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   return categories.map((category) => ({ slug: category.slug }));
