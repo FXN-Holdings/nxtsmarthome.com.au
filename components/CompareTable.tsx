@@ -51,7 +51,7 @@ export default function CompareTable({ compare, products, subId }: Props) {
                   {p.image && (
                     <img
                       {...responsiveImg(p.image, 96, '64px')}
-                      alt=""
+                      alt={p.name}
                       width={64}
                       height={64}
                       loading="lazy"

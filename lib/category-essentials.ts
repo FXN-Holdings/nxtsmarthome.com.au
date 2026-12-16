@@ -23,6 +23,10 @@ export const crossTopicMatch: Record<string, RegExp> = {
 };
 
 export const categoryEssentials: Record<string, Essential[]> = {
+  'smart-door-locks': [
+    { slug: 'smart-lock-compatibility-australian-doors', why: 'Identify your lock type, measure the door and check the mounting template before you buy.' },
+    { slug: 'garage-entryway-automation-arrival-departure-routines', why: 'Plan what the lights and lock should do when someone arrives or the last person leaves.' },
+  ],
   'security-and-cameras': [
     { slug: 'video-doorbell-buying-guide-australia', why: 'What matters in a doorbell before you buy one.' },
     { slug: 'wired-vs-battery-security-cameras-australia', why: 'The first choice for any camera: how it gets power.' },

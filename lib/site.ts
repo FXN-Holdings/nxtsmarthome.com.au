@@ -94,7 +94,7 @@ export const categories: Category[] = [
     name: 'Security & Cameras',
     slug: 'security-and-cameras',
     emoji: '🔒',
-    icon3d: '/images/category-3d/security-camera.png',
+    icon3d: '/images/category-3d/security-camera.webp',
     iconSvg: '/images/icons/outdoor-cam-7984135.svg',
     blurb: 'Cameras, video doorbells, sensors and alarms.',
     intro:
@@ -108,11 +108,19 @@ export const categories: Category[] = [
     metaDescription:
       'Smart door locks for Australian homes: retrofit deadbolts, keypads, guest PIN codes, remote access and HomeKey, and fitting them to timber and aluminium doors.',
     emoji: '🔐',
-    icon3d: '/images/category-3d/smart-lock-door.png',
+    icon3d: '/images/category-3d/smart-lock-door.webp',
     iconSvg: '/images/icons/door-lock-7984128.svg',
     blurb: 'Keyless entry deadbolts, fingerprint keypads, and smart door locks.',
     intro:
-      'Smart door locks offer keyless entry, remote access, guest PIN codes, and HomeKey integration for Australian homes. This section covers retrofit deadbolts, mortise locks, keypads, and smart lock installation on timber and aluminium doors.',
+      'Before choosing a smart lock, check whether your door has a separate deadbolt above the handle or a mortise lock built into its edge. A narrow aluminium frame can also limit the space available for a keypad. Measure the door thickness and the distance from its edge to the centre of the lock, then compare both with the model’s fitting template. Once you have a shortlist that fits, decide how each person will get in: a physical key, a guest PIN or a phone. Check which methods still work when the router is offline.',
+    overview: {
+      heading: 'Three checks before choosing a smart lock',
+      paragraphs: [
+        'Start with a photo of the door edge while the door is open. A separate deadbolt above the handle and a mortise lock with the handle and bolt in one assembly take different hardware. Compare the shape of the lock body and the position of the existing holes with the manufacturer’s fitting template. On a narrow frame, check that the inside thumb turn and the outside keypad both clear the handle through its full travel.',
+        'Work out how each person will enter on an ordinary day and how they will get in when something fails. A visitor with a guest PIN should be able to use it without borrowing your phone. If keeping an existing key matters, confirm that the proposed retrofit keeps the outside cylinder. Ask separately about unlocking at the door and unlocking from another suburb: the second function may need an additional bridge. Check the model’s instructions for a flat battery before relying on it as your only way in.',
+        'Try a departure routine with a notification first. Leave with your phone while another person stays at home, then repeat when everyone leaves. Compare the time of the notification with the moment the door actually closes. That simple trial shows whether the trigger follows one phone or the whole household before you let it operate the lock.',
+      ],
+    },
     subcategories: ['Keypad Locks', 'Biometric Locks', 'HomeKey Locks', 'Retrofit Locks'],
   },
   {
@@ -122,7 +130,7 @@ export const categories: Category[] = [
     metaDescription:
       'Smart bulbs or smart switches, B22 vs E27 fittings, dimmer compatibility and safe smart switch wiring under AS/NZS rules: smart lighting for Australian homes.',
     emoji: '💡',
-    icon3d: '/images/category-3d/smart-bulb.png',
+    icon3d: '/images/category-3d/smart-bulb.webp',
     iconSvg: '/images/icons/smart-light-7984142.svg',
     blurb: 'Smart bulbs, switches, strips and lighting automation.',
     intro:
@@ -136,7 +144,7 @@ export const categories: Category[] = [
     metaDescription:
       'Energy monitoring, smart plugs, hot water and pool pump control, and automations that work around Australian time-of-use and solar feed-in tariffs.',
     emoji: '⚡',
-    icon3d: '/images/category-3d/smart-plug.png',
+    icon3d: '/images/category-3d/smart-plug.webp',
     iconSvg: '/images/icons/home-automation-7984119.svg',
     blurb: 'Smart plugs, energy monitoring, solar and load shifting.',
     intro:
@@ -150,7 +158,7 @@ export const categories: Category[] = [
     metaDescription:
       'Smart speakers, multi-room audio and streaming boxes for Australian homes: what works with local free-to-air and streaming services, and which assistant to use.',
     emoji: '🔊',
-    icon3d: '/images/category-3d/smart-tv.png',
+    icon3d: '/images/category-3d/smart-tv.webp',
     iconSvg: '/images/icons/home-control-system-7984151.svg',
     blurb: 'Speakers, streaming, multi-room audio and TV integration.',
     intro:
@@ -164,7 +172,7 @@ export const categories: Category[] = [
     metaDescription:
       'Smart split systems, thermostats, ceiling fan control, and humidity and air quality monitoring for Australian heat, damp winters and bushfire smoke.',
     emoji: '🌡️',
-    icon3d: '/images/category-3d/smart-thermostat.png',
+    icon3d: '/images/category-3d/smart-thermostat.webp',
     iconSvg: '/images/icons/smarthome-7984136.svg',
     blurb: 'Air conditioning, heating, fans, sensors and air quality.',
     intro:
@@ -176,7 +184,7 @@ export const categories: Category[] = [
     name: 'Hubs & Platforms',
     slug: 'hubs-and-platforms',
     emoji: '🧠',
-    icon3d: '/images/category-3d/smart-home-hub.png',
+    icon3d: '/images/category-3d/smart-home-hub.webp',
     iconSvg: '/images/icons/wireless-security-system-7984144.svg',
     blurb: 'Matter, Thread, Zigbee, Z-Wave, Home Assistant and the big ecosystems.',
     intro:
@@ -188,7 +196,7 @@ export const categories: Category[] = [
     name: 'Robot Vacuums',
     slug: 'robot-vacuums',
     emoji: '🤖',
-    icon3d: '/images/category-3d/smart-vacuum-robot.png',
+    icon3d: '/images/category-3d/smart-vacuum-robot.webp',
     iconSvg: '/images/icons/home-protection-7984120.svg',
     blurb: 'Robot vacuums, mops and self-emptying docks.',
     intro:
@@ -200,7 +208,7 @@ export const categories: Category[] = [
     name: 'Setup Guides',
     slug: 'setup-guides',
     emoji: '🛠️',
-    icon3d: '/images/category-3d/setup-guides.png',
+    icon3d: '/images/category-3d/setup-guides.webp',
     iconSvg: '/images/icons/phone-control-7984141.svg',
     blurb: 'Step-by-step installation, configuration and troubleshooting.',
     intro:
@@ -219,7 +227,7 @@ export const categories: Category[] = [
     name: 'Buying Guides',
     slug: 'buying-guides',
     emoji: '🛒',
-    icon3d: '/images/category-3d/buying-guides.png',
+    icon3d: '/images/category-3d/buying-guides.webp',
     iconSvg: '/images/icons/home-insurance-paper-7984126.svg',
     blurb: 'What to buy, what to skip, and how to compare.',
     intro:

@@ -81,6 +81,7 @@ export interface ArticleFrontmatter {
   title: string;
   description: string;
   category: string;
+  secondaryCategories?: string[];
   type: ArticleType;
   date: string;
   updated?: string;
@@ -326,6 +327,7 @@ async function fromStrapi(post: StrapiPost): Promise<Article | null> {
     seoTitle: post.seoTitle?.trim() || undefined,
     seoDescription: post.seoDescription?.trim() || undefined,
     category: categoryKey,
+    secondaryCategories: post.categories?.slice(1).map((c) => categoryKeyFromSlug(c.slug)).filter(Boolean),
     type: articleType(post.postType) as Article['type'],
     // A scheduled post dates from its release (showFrom), not from when it was written.
     date: post.showFrom ?? post.publishDate ?? post.publishedAt ?? '',
@@ -454,9 +456,13 @@ export async function getArticle(slug: string): Promise<Article | undefined> {
   return all.find((a) => a.slug === slug);
 }
 
+export function belongsToCategory(article: Article, key: string): boolean {
+  return article.category === key || Boolean(article.secondaryCategories?.includes(key));
+}
+
 export async function getArticlesByCategory(categoryKey: string): Promise<Article[]> {
   const all = await getAllArticles();
-  return all.filter((a) => a.category === categoryKey);
+  return all.filter((a) => belongsToCategory(a, categoryKey));
 }
 
 export async function getArticlesByTag(tag: string): Promise<Article[]> {
@@ -656,7 +662,7 @@ export function categoryHeroFor(slug: string, kind: 'post' | 'product'): string 
 export function categoriesWithCounts(articles: Article[]) {
   return categories.map((category) => ({
     ...category,
-    count: articles.filter((a) => a.category === category.key).length,
+    count: articles.filter((a) => belongsToCategory(a, category.key)).length,
   }));
 }
 

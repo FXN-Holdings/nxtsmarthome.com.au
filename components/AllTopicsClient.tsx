@@ -283,7 +283,7 @@ export default function AllTopicsClient({ categories, posts }: AllTopicsClientPr
                 }`}
               >
                 {cat.iconSvg ? (
-                  <img src={cat.iconSvg} alt=""
+                  <img src={cat.iconSvg} alt="" loading="lazy"
                     width={16}
                     height={16} className="size-4 shrink-0 object-contain" />
                 ) : (
@@ -352,7 +352,8 @@ export default function AllTopicsClient({ categories, posts }: AllTopicsClientPr
                     <span className="flex size-10 items-center justify-center p-0 m-0 bg-transparent shrink-0 transition-transform duration-300 group-hover:scale-110">
                       {c.icon3d ? (
                         <img
-                          {...responsiveImg(c.icon3d, 72, '72px')}
+                          {...responsiveImg(c.icon3d, 40, '40px')}
+                          loading="lazy"
                           alt={c.name}
                           width={40}
                           height={40}

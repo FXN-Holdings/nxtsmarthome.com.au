@@ -6,7 +6,8 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://analytics.ahrefs.com https://*.viglink.com https://*.sovrn.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://analytics.ahrefs.com https://pagead2.googlesyndication.com https://*.viglink.com https://*.sovrn.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.viglink.com; object-src 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'self'
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://analytics.ahrefs.com https://*.viglink.com https://*.sovrn.com https://s.skimresources.com https://commerce-js.sovrn.co; style-src 'self' 'unsafe-inline' https://commerce-js.sovrn.co; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://analytics.ahrefs.com https://pagead2.googlesyndication.com https://*.viglink.com https://*.sovrn.com https://r.skimresources.com https://t.skimresources.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.viglink.com; object-src 'none'; base-uri 'self'; form-action 'self'
 
 # Build assets carry a content hash in the filename, so they can be cached
 # forever — a changed file gets a different name.

@@ -116,6 +116,7 @@ export function pageOpenGraph(path: string, title: string | { absolute: string }
     siteName: site.name,
     locale: site.locale,
     url: abs(path),
+    images: [site.ogImage],
     title: titleText(title),
     ...(description ? { description } : {}),
   };
@@ -131,6 +132,18 @@ export function pageAlternates(canonical: string) {
   return {
     canonical,
     types: { 'application/rss+xml': [{ url: '/feed.xml', title: `${site.name} — latest guides` }] },
+  };
+}
+
+/** Shared metadata for directory and utility pages with a fixed title. */
+export function listingMetadata(path: string, heading: string, description: string) {
+  const title = pageTitle(heading);
+  return {
+    title,
+    description,
+    alternates: pageAlternates(path),
+    openGraph: pageOpenGraph(path, title, description),
+    twitter: { card: 'summary_large_image' as const, title: titleText(title), description, images: [site.ogImage] },
   };
 }
 

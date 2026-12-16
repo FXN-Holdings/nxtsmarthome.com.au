@@ -5,7 +5,7 @@ import FlyonAccordion from '@/components/flyonui/FlyonAccordion';
 import { getCategories } from '@/data/categories';
 import { toTPost } from '@/data/posts';
 import { getAllArticles } from '@/lib/content';
-import { breadcrumbJsonLd, pageAlternates, pageTitle } from '@/lib/seo';
+import { breadcrumbJsonLd, listingMetadata } from '@/lib/seo';
 import { getShoppableTopProducts } from '@/lib/products';
 import { getCategory, site } from '@/lib/site';
 import Link from 'next/link';
@@ -17,9 +17,11 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
   // The root template appends " | NXT Smart Home"; the brand is not repeated here.
-  title: pageTitle('Smart Home Topics & Categories'),
-  description: DESCRIPTION,
-  alternates: pageAlternates('/all-topics/'),
+  ...listingMetadata(
+    '/all-topics/',
+    'Smart Home Topics & Categories',
+    DESCRIPTION,
+  ),
 };
 
 // Topic counts and the per-topic rows are fixed at build time, like the articles.

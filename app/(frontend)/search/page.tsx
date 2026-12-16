@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import SearchClient from '@/components/SearchClient';
-import { pageAlternates, pageTitle } from '@/lib/seo';
+import { listingMetadata } from '@/lib/seo';
 
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: pageTitle('Search'),
-  description: 'Search every smart home guide, review and comparison on NXT Smart Home.',
-  alternates: pageAlternates('/search/'),
+  ...listingMetadata(
+    '/search/',
+    'Search Smart Home Guides and Reviews',
+    'Search every smart home guide, review and comparison on NXT Smart Home.',
+  ),
   robots: { index: false, follow: true },
 };
 

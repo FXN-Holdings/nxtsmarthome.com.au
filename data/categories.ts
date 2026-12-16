@@ -1,7 +1,7 @@
 /**
  * Ncmaz category/tag shapes, backed by lib/site.ts categories and article tags.
  */
-import { categoryHeroFor, coverFor, getAllArticles, getAllTags } from '@/lib/content'
+import { belongsToCategory, categoryHeroFor, coverFor, getAllArticles, getAllTags } from '@/lib/content'
 import { categories, getCategory, type Category } from '@/lib/site'
 import type { TPost } from './posts'
 import { toTPost } from './posts'
@@ -52,7 +52,7 @@ export function categoryColor(key: string): TBadgeColor {
 }
 
 async function toTCategory(category: Category): Promise<TCategory> {
-  const articles = (await getAllArticles()).filter((a) => a.category === category.key)
+  const articles = (await getAllArticles()).filter((a) => belongsToCategory(a, category.key))
   // Newest article's cover: the category banners carry baked-in text that
   // crops badly in the template's square cards.
   const thumb = articles[0] ? coverFor(articles[0]) : (categoryHeroFor(category.slug, 'post') ?? '/og-default.png')
@@ -75,7 +75,7 @@ export async function getCategories(): Promise<TCategory[]> {
 export async function getCategoryByHandle(handle: string): Promise<(TCategory & { posts: TPost[] }) | undefined> {
   const category = getCategory(handle)
   if (!category) return undefined
-  const articles = (await getAllArticles()).filter((a) => a.category === category.key)
+  const articles = (await getAllArticles()).filter((a) => belongsToCategory(a, category.key))
   return { ...(await toTCategory(category)), posts: articles.map(toTPost) }
 }
 
@@ -84,7 +84,7 @@ export async function getCategoriesWithPosts(): Promise<TCategory[]> {
   const list = await getCategories()
   return list.map((c) => ({
     ...c,
-    posts: all.filter((a) => a.categoryMeta?.slug === c.handle).map(toTPost),
+    posts: all.filter((a) => belongsToCategory(a, getCategory(c.handle)!.key)).map(toTPost),
   }))
 }
 

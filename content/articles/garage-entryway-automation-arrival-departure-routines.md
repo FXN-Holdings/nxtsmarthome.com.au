@@ -115,6 +115,8 @@ categories:
     updatedAt: '2026-10-16T16:37:46.228Z'
     createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
+  - name: Smart Door Locks
+    slug: smart-door-locks
 author:
   id: 1
   legacyId: ud61ood1bcell6r9unpjogs1

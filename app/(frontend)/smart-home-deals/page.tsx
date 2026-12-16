@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import PageHeader from '@/components/PageHeader';
 import RevealCode from '@/components/RevealCode';
 import { allCoupons, couponsCheckedAt, formatEnds, indexDeals, type Coupon } from '@/lib/coupons';
-import { pageAlternates, pageTitle } from '@/lib/seo';
+import { listingMetadata } from '@/lib/seo';
 
 export const revalidate = false;
 
@@ -13,10 +13,11 @@ export const revalidate = false;
 
 export function generateMetadata(): Metadata {
   return {
-    title: pageTitle('Smart Home Discount Codes and Deals in Australia'),
-    description:
+    ...listingMetadata(
+      '/smart-home-deals/',
+      'Smart Home Discount Codes and Deals in Australia',
       'Current discount codes and store offers for Australian smart home retailers and brands we cover, refreshed daily and removed when they end.',
-    alternates: pageAlternates('/smart-home-deals/'),
+    ),
     ...(indexDeals() ? {} : { robots: { index: false, follow: true } }),
   };
 }

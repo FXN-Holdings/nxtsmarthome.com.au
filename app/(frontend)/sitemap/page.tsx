@@ -5,7 +5,7 @@ import PageHeader from '@/components/PageHeader';
 import { articleHref, categoriesWithCounts, getAllArticles } from '@/lib/content';
 import { getAllAuthors, resolveAuthor } from '@/lib/authors';
 import { getShoppableTopProducts } from '@/lib/products';
-import { breadcrumbJsonLd, pageAlternates, pageTitle } from '@/lib/seo';
+import { breadcrumbJsonLd, listingMetadata } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 /**
@@ -24,9 +24,11 @@ const DESCRIPTION =
   'Every page on NXT Smart Home in one place — articles by topic, the product catalogue, contributors and site information.';
 
 export const metadata: Metadata = {
-  title: pageTitle('Sitemap'),
-  description: DESCRIPTION,
-  alternates: pageAlternates('/sitemap/'),
+  ...listingMetadata(
+    '/sitemap/',
+    'Sitemap for Smart Home Guides and Products',
+    DESCRIPTION,
+  ),
 };
 
 const SITE_PAGES: Array<{ href: string; label: string }> = [

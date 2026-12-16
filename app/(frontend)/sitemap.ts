@@ -1,6 +1,6 @@
 import { cmsDocuments } from '@/lib/cms';
 import type { MetadataRoute } from 'next';
-import { articleHref, getAllArticles, type Article } from '@/lib/content';
+import { articleHref, belongsToCategory, getAllArticles, type Article } from '@/lib/content';
 import { getIndexableTopProducts } from '@/lib/products';
 import { categories, site } from '@/lib/site';
 import { getAllAuthors, resolveAuthor } from '@/lib/authors';
@@ -81,7 +81,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry('/sitemap/', latest([newestArticle, newestProduct])),
     // Only categories with something published; an empty one is noindex.
     ...categories.flatMap((category) => {
-      const inCategory = articles.filter((a) => a.category === category.key);
+      const inCategory = articles.filter((a) => belongsToCategory(a, category.key));
       if (!inCategory.length) return [];
       return [entry(`/categories/${category.slug}/`, latest(inCategory.map(articleModified)))];
     }),

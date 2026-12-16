@@ -1,4 +1,13 @@
+# Search and model-training crawlers may use public pages.
 User-Agent: *
+User-Agent: OAI-SearchBot
+User-Agent: Claude-SearchBot
+User-Agent: PerplexityBot
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Allow: /api/media/file/
 Disallow: /admin/
