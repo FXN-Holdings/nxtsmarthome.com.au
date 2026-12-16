@@ -19,6 +19,7 @@ const POST_TYPE: Record<string, string> = {
   informative: 'explainer',
   'buying-guide': 'buying-guide',
   pillar: 'pillar',
+  'product-review': 'review',
   review: 'review',
 };
 

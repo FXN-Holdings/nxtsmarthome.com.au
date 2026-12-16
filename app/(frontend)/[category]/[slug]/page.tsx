@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import StorefrontBanner, { AMAZON_STOREFRONT_URL } from '@/components/StorefrontBanner';
 import { notFound, permanentRedirect } from 'next/navigation';
 import ArticleBody from '@/components/ArticleBody';
 import CompareTable from '@/components/CompareTable';
@@ -298,6 +299,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                 ))}
               </section>
             ) : null}
+
+            {['buying-guide', 'comparison', 'review', 'roundup'].includes(article.type) &&
+              !article.html.includes(AMAZON_STOREFRONT_URL) && <StorefrontBanner />}
 
             {article.tags?.length ? (
               <div className="mt-10 flex flex-wrap gap-2">

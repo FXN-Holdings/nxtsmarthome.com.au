@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import StorefrontBanner, { AMAZON_STOREFRONT_URL } from '@/components/StorefrontBanner';
 import { notFound } from 'next/navigation';
 import AffiliateLink from '@/components/AffiliateLink';
 import ProductAccordion from '@/components/ProductAccordion';
@@ -12,7 +13,7 @@ import CouponCodes from '@/components/CouponCodes';
 import JsonLd from '@/components/JsonLd';
 import { bulletsOf } from '@/lib/bullets';
 import { AFFILIATE_ENABLED, hasSponsoredLink } from '@/lib/affiliate';
-import { getAllProducts, getAllTopProducts, getCuratedProduct, getProductBySlug, getShoppableTopProducts, getTopProductBySlug, isIndexableProduct, isIndexedProductPage } from '@/lib/products';
+import { getAllProducts, getAllTopProducts, getCuratedProduct, getProductBySlug, getShoppableTopProducts, getTopProductBySlug, hasOffer, isEmptyListing, isIndexableProduct, isIndexedProductPage } from '@/lib/products';
 import { editorialParts, ProductResearchNotes, ProductSources } from '@/components/ProductEditorial';
 import { breadcrumbJsonLd, metaDescription, pageAlternates, pageTitle, productJsonLd } from '@/lib/seo';
 import { retailerReviews, reviewSummary } from '@/lib/review-sources';
@@ -487,6 +488,11 @@ export default async function ProductDetailPage({
           subId={`detail-table-${product.slug}`}
           pricesCheckedAt={product.pricesCheckedAt}
         />
+
+        {hasOffer(product) && !isEmptyListing(product) &&
+          !retailers.some((retailer) => retailer.url.includes(AMAZON_STOREFRONT_URL)) && (
+            <StorefrontBanner />
+          )}
 
         {guides.length > 0 && (
           <section aria-labelledby="product-guides" className="my-10">
