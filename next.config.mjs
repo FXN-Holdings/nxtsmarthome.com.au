@@ -1,7 +1,7 @@
 /**
  * Node server (next start behind nginx on this host; see README). Moved back from Cloudflare Pages + R2 on 9 Dec 2026.
  * public/_redirects and public/_headers (written by scripts/gen-redirects.mjs in prebuild) are read here and applied by Next.
- * Rules that point at the old R2 media host are dropped: the images are served from public/ now.
+ * Old media links redirect to the R2 custom domain.
  */
 import { headerRules, redirectRules } from './scripts/lib/pages-compat.mjs';
 
@@ -17,7 +17,7 @@ const nextConfig = {
     outputFileTracingExcludes: { '/*': ['./public/**/*', './data/live*/**/*'] },
     outputFileTracingIncludes: {
       '/*': [
-        './data/netlify-assets.json', './data/merged-articles.json', './lib/nav-cache.json',
+        './data/merged-articles.json', './lib/nav-cache.json',
         './data/snapshot/*.json', './content/articles/*.md', './content/authors/*.md',
       ],
     },
@@ -29,7 +29,7 @@ const nextConfig = {
   env: { NEXT_PUBLIC_IMAGES_UNOPTIMISED: '1' },
   images: { unoptimized: true },
   async redirects() {
-    return redirectRules(root, { dropIfDestinationContains: ['media.nxtsmarthome.com.au'] });
+    return redirectRules(root);
   },
   async headers() {
     return headerRules(root);

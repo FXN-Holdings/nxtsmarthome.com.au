@@ -15,9 +15,13 @@ public/search-index.json
 public/_redirects
 public/_redirects.map
 
-# Netlify builds from Git, including all public images.
+# R2 originals stay on disk. Keep interface icons in Git.
 .netlify/
-/data/netlify-assets.json
+public/media/uploads/
+public/covers/
+public/heroes/
+public/images/*
+!public/images/icons/
 
 # Price refresh reports and products.json backups (scripts/refresh-prices-dataforseo.mjs)
 scratch/

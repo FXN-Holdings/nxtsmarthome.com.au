@@ -1,3 +1,4 @@
+import { mediaUrl } from '../lib/media.ts';
 import { cmsDocuments, closeCMS } from '../lib/cms.ts';
 /**
  * Generates public/search-index.json for the client-side search page.
@@ -48,27 +49,11 @@ function toPlainText(markdown) {
     .trim();
 }
 
-/**
- * Cover URL with the same content-hash cache-buster coverFor() applies in
- * lib/content.ts. Without it the modal's thumbnails keep serving a stale image
- * from the 30-day cache after a cover is regenerated.
- */
-/** Media paths are root-relative; the build rewrites them to R2 (scripts/r2-media.mjs). */
-function mediaUrl(url) {
-  if (!url) return '';
-  return url;
-}
-
+const { versions } = JSON.parse(fs.readFileSync(path.join(root, 'data/r2-media.json'), 'utf8'));
 function coverUrl(slug) {
   for (const ext of ['webp', 'png']) {
-    try {
-      const file = path.join(root, 'public', 'covers', `${slug}.${ext}`);
-      const { size, mtimeMs } = fs.statSync(file);
-      const v = (size ^ Math.round(mtimeMs)).toString(36).slice(-6);
-      return `/covers/${slug}.${ext}?v=${v}`;
-    } catch {
-      /* try the next extension */
-    }
+    const key = `covers/${slug}.${ext}`;
+    if (versions[key]) return `/${key}?v=${versions[key]}`;
   }
   return `/covers/${slug}.png`;
 }
@@ -124,7 +109,7 @@ const docs = rows
       // coverImageUrl, then a generated file in public/covers. Before this the
       // uploaded image was ignored and 23 of 48 results pointed at a missing
       // /covers/<slug>.png.
-      cover: mediaUrl(a.coverImage?.url) || a.coverImageUrl || coverUrl(a.slug),
+      cover: mediaUrl(a.coverImage?.url || a.coverImageUrl || coverUrl(a.slug)),
       body: body.slice(0, 1200),
     };
   })

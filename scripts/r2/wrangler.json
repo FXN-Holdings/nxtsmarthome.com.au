@@ -1,0 +1,5 @@
+{
+  "name": "nxtsmarthome-r2-sync",
+  "compatibility_date": "2026-12-01",
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "nxtsmarthome-com-au-media", "remote": true }]
+}

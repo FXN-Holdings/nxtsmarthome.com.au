@@ -21,6 +21,7 @@
  *
  * Only a JSON import: client components use it.
  */
+import { mediaUrl } from '@/lib/media';
 import PIM_MARKS from '@/data/snapshot/retailer-marks.json';
 
 type PimMark = { name: string; logo?: { src: string; ratio: number }; icon?: { src: string } };
@@ -73,7 +74,7 @@ function findLogo(name: string): Mark | undefined {
 
 /** Logo path for a retailer name, or null when there is no mark on file. */
 export function retailerLogoSrc(name: string): string | null {
-  return findLogo(name)?.src ?? null;
+  return mediaUrl(findLogo(name)?.src) || null;
 }
 
 /** Width that keeps a retailer's mark in proportion at the given height, or null when there is no mark on file. */
@@ -89,5 +90,5 @@ export function retailerLogoIsDark(name: string): boolean {
 
 /** The retailer's square site icon, for a retailer with no wordmark (shown beside its name), or null. */
 export function retailerIconSrc(name: string): string | null {
-  return findLogo(name) ? null : pimMark(name)?.icon?.src ?? null;
+  return findLogo(name) ? null : mediaUrl(pimMark(name)?.icon?.src) || null;
 }

@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media';
 import Link from 'next/link';
 import type { Article } from '@/lib/content';
 import { articleHref, coverFor, formatDate, typeLabels } from '@/lib/content';
@@ -38,7 +39,7 @@ const ICON: Record<string, string> = {
   'buying-guides': 'buying-guides',
   'smart-door-locks': 'smart-lock-door',
 };
-const icon = (name: string) => `/images/category-3d/${name}.webp`;
+const icon = (name: string) => mediaUrl(`/images/category-3d/${name}.webp`);
 
 const card =
   'rounded-lg border border-neutral-200 bg-white transition-colors hover:border-primary-600 dark:border-[#313131] dark:bg-[#222324] dark:hover:border-primary-400';

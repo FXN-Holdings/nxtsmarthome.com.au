@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media';
 import { cache } from 'react'
 import { cmsDocuments } from './cms'
 import { memo } from './memo'
@@ -22,6 +23,8 @@ async function loadCatalogue() {
   if(latestCheck)row.pricesCheckedAt=latestCheck
   for(const key of Object.keys(row))if(row[key]===null)delete row[key]
   if(doc.imageUpload&&typeof doc.imageUpload==='object')row.image=`/media/uploads/${encodeURIComponent(doc.imageUpload.filename)}`
+  if (row.image) row.image = mediaUrl(row.image)
+  if (Array.isArray(row.images)) row.images = row.images.map((image: unknown) => typeof image === 'string' ? mediaUrl(image) : image)
   delete row.sourceData;delete row.imageUpload
   return row
  })

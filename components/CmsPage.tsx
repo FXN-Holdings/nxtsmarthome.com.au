@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media'
 import { notFound } from 'next/navigation'
 import sanitizeHtml from 'sanitize-html'
 import { getPage } from '@/lib/site-content'
@@ -16,7 +17,9 @@ const LEGAL_PAGE_WRAPPER=/^<div class="container py-14 lg:py-20"><div class="lg:
 export async function pageMetadata(slug:string){const p=await getPage(slug);if(!p)return{};const title=pageTitle(p.seoTitle||p.title),description=metaDescription(p.seoDescription||undefined);return{title,description,alternates:pageAlternates(`/${slug}/`),openGraph:pageOpenGraph(`/${slug}/`,title,description)}}
 export default async function CmsPage({slug}:{slug:string}){
  const page=await getPage(slug);if(!page)notFound()
- let html=sanitizeHtml(page.bodyHtml,{allowedTags:TAGS,allowedAttributes:{'*':['class','id','role','aria-*'],a:['href','target','rel','title'],img:['src','srcset','sizes','alt','width','height','loading','decoding']},allowedSchemes:['http','https','mailto','tel'],allowProtocolRelative:false})
+ let html=sanitizeHtml(page.bodyHtml,{
+  transformTags: { img: (tagName, attribs) => ({tagName, attribs: {...attribs, src: mediaUrl(attribs.src)}}) },
+  allowedTags:TAGS,allowedAttributes:{'*':['class','id','role','aria-*'],a:['href','target','rel','title'],img:['src','srcset','sizes','alt','width','height','loading','decoding']},allowedSchemes:['http','https','mailto','tel'],allowProtocolRelative:false})
  html=affiliateHtmlLinks(html) // Sovrn affiliates supported retailer links on click.
  const title=sanitizeHtml(page.title,{allowedTags:[],allowedAttributes:{}})
  html=/<h1\b/i.test(html)?html.replace(/(<h1\b[^>]*>)[\s\S]*?<\/h1>/i,(_,start)=>`${start}${title}</h1>`):`<h1>${title}</h1>${html}`

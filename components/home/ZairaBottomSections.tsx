@@ -1,5 +1,6 @@
 'use client'
 
+import { mediaUrl } from '@/lib/media';
 import React from 'react'
 import Link from 'next/link'
 import LocalDate from '@/components/LocalDate'
@@ -179,7 +180,7 @@ function SmartGearShowcaseWidget() {
               >
                 <div className="relative size-14 shrink-0 overflow-hidden rounded-lg bg-neutral-50 dark:bg-neutral-800 p-1 border border-neutral-200 dark:border-neutral-800 flex items-center justify-center">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={item.image} alt={item.title} className="h-full w-auto object-contain" loading="lazy" />
+                  <img src={mediaUrl(item.image)} alt={item.title} className="h-full w-auto object-contain" loading="lazy" />
                 </div>
                 <div className="flex-1 min-w-0 space-y-0.5">
                   <span className="inline-block text-[9px] font-extrabold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">

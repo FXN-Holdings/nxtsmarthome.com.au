@@ -5,7 +5,7 @@
   "description": "NXT Smart Home AU — Next.js server behind nginx (articles in Git, images in public/)",
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3022",
-    "prebuild": "node scripts/netlify-assets.mjs && tsx scripts/build-search-index.mjs && node scripts/gen-redirects.mjs && tsx scripts/fetch-nav.mjs && tsx scripts/fetch-authors.mjs",
+    "prebuild": "tsx scripts/build-search-index.mjs && node scripts/gen-redirects.mjs && tsx scripts/fetch-nav.mjs && tsx scripts/fetch-authors.mjs",
     "build": "next build --webpack",
     "lint": "next lint",
     "audit:content": "tsx --env-file=.env.local scripts/audit-content.mjs",
@@ -14,7 +14,8 @@
     "new:article": "node scripts/new-article.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start -H 127.0.0.1 -p 3014",
-    "media:pull": "node scripts/r2-media.mjs pull",
+    "media:upload": "node scripts/r2/upload.mjs",
+    "media:pull": "node scripts/r2-media.mjs",
     "media:webp": "node scripts/webp-media.mjs"
   },
   "dependencies": {

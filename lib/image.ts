@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media';
 /**
  * Responsive attributes for a raw <img>, served through Next's image optimiser
  * (/_next/image: resized, WebP, cached a year; next.config.mjs `images`).
@@ -35,7 +36,7 @@ export function responsiveImg(
   max: number,
   sizes: string,
 ): { src: string; srcSet?: string; sizes?: string } {
-  const value = src ?? '';
+  const value = mediaUrl(src);
   if (!optimisable(value)) return { src: value };
   const widths = WIDTHS.filter((w) => w <= max * 2);
   const base = WIDTHS.find((w) => w >= max) ?? WIDTHS[WIDTHS.length - 1];

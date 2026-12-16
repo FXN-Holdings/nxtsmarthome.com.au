@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media';
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
@@ -89,7 +90,7 @@ export function getAllAuthors(): Author[] {
         name: String(data.name),
         role: cleanRole(data.role),
         initials: String(data.initials ?? initialsFor(String(data.name))),
-        avatar: data.avatar ? String(data.avatar) : undefined,
+        avatar: data.avatar ? mediaUrl(String(data.avatar)) : undefined,
         bio: data.bio ? String(data.bio) : undefined,
         links: Array.isArray(data.links) ? (data.links as AuthorLink[]) : undefined,
         note: content.trim() || undefined,

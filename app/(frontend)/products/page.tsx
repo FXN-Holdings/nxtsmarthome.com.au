@@ -1,3 +1,4 @@
+import { mediaUrl } from '@/lib/media';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
@@ -138,7 +139,7 @@ const CHECK_ICON: Record<string, string> = {
   'Matter support': 'setup-guides',
   'Wired work': 'smart-lock-door',
 };
-const icon = (name: string) => `/images/category-3d/${name}.webp`;
+const icon = (name: string) => mediaUrl(`/images/category-3d/${name}.webp`);
 
 export default async function ProductsPage() {
   // Empty listings are never listed; their pages still resolve (isEmptyListing).

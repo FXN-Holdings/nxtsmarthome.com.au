@@ -58,11 +58,7 @@ export function articleType(postType?: string): string {
   return POST_TYPE[String(postType ?? '')] ?? 'explainer';
 }
 
-/** Media paths are root-relative; the build rewrites them to R2 (scripts/r2-media.mjs). */
-export function mediaUrl(url?: string | null): string {
-  if (!url) return '';
-  return url;
-}
+export { mediaUrl } from './media';
 
 /**
  * Every published post.

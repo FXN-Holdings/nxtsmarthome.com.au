@@ -65,7 +65,7 @@ function categoryUrlSlug(raw) {
 }
 
 const MEDIA_URL = process.env.MEDIA_URL || 'https://media.nxtsmarthome.com.au';
-const MEDIA_PREFIXES = ['media/uploads', 'uploads', 'covers', 'images', 'heroes'];
+const MEDIA_PREFIXES = ['media/uploads', 'covers', 'heroes', 'images/about', 'images/category-3d', 'images/covers', 'images/products', 'images/retailers'];
 const VARIANTS_FILE = path.join(ROOT, 'content', 'product-variant-redirects.txt');
 
 function articleRedirects() {
@@ -234,9 +234,9 @@ const redirects = [
   '/categories/:slug/page/:n /categories/:slug/ 301',
   '/categories/:slug/page/:n/ /categories/:slug/ 301',
   '',
-  '# Images are in Cloudflare R2 (scripts/r2-media.mjs). The build rewrites HTML to point there; these forward the',
-  '# paths that stay in the React flight data, and any old link. Keep in step with PREFIXES in r2-media.mjs.',
-  ...(process.env.NETLIFY === 'true' ? [] : MEDIA_PREFIXES).map((prefix) => `/${prefix}/* ${MEDIA_URL}/${prefix}/:splat 301`),
+  '# Preserve old image links after migration to R2.',
+  '/uploads/* https://media.nxtsmarthome.com.au/media/uploads/:splat 301',
+  ...MEDIA_PREFIXES.map((prefix) => `/${prefix}/* ${MEDIA_URL}/${prefix}/:splat 301`),
   '',
 ].join('\n');
 

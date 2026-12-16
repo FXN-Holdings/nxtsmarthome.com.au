@@ -1,3 +1,4 @@
+import mediaManifest from '@/data/r2-media.json';
 import fs from 'node:fs';
 import path from 'node:path';
 import { articleType, listPosts, mediaUrl, type StrapiPost } from './strapi';
@@ -294,7 +295,10 @@ async function renderMarkdown(markdown: string) {
     .use(rehypeAutolinkHeadings, { behavior: 'wrap' })
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(markdown);
-  return { html: affiliateHtmlLinks(String(file)), headings };
+  // Markdown may contain raw figure HTML as well as Markdown image nodes.
+  const html = String(file).replace(/(<img\b[^>]*?\bsrc=["'])([^"']+)/gi,
+    (_, prefix, src) => prefix + mediaUrl(src));
+  return { html: affiliateHtmlLinks(html), headings };
 }
 
 /**
@@ -350,7 +354,7 @@ async function fromStrapi(post: StrapiPost): Promise<Article | null> {
      * URL pointing back at this site's own /covers/ file, so the upload lost to
      * the very asset it was meant to replace.
      */
-    image: mediaUrl(post.coverImage?.url) || post.coverImageUrl || undefined,
+    image: mediaUrl(post.coverImage?.url || post.coverImageUrl) || undefined,
     imageAlt: post.coverImageAlt || post.coverImage?.alternativeText || undefined,
     imageCaption: post.coverImage?.caption || undefined,
     // Unpopulated (id-only) or file-less entries are skipped.
@@ -596,33 +600,13 @@ export interface SearchDoc {
  */
 export { articleHref } from './urls';
 
-/**
- * First existing file from `candidates`, cache-busted by its own content.
- *
- * Covers keep the same filename when regenerated and nginx serves images with
- * max-age=2592000 — without the ?v= hash a regenerated cover stays invisible in
- * browsers and at the CDN edge for up to 30 days.
- */
-const assetManifest = path.join(process.cwd(), 'data/netlify-assets.json');
-const deployedAssets: Record<string, string> | null = fs.existsSync(assetManifest)
-  ? JSON.parse(fs.readFileSync(assetManifest, 'utf8'))
-  : null;
-
+// The uploader records cover and hero versions so a Git build needs no local originals.
 function assetUrl(candidates: string[], fallback: string): string {
   for (const rel of candidates) {
-    if (deployedAssets) {
-      if (deployedAssets[rel]) return `/${rel}?v=${deployedAssets[rel]}`;
-      continue;
-    }
-    try {
-      const { size, mtimeMs } = fs.statSync(path.join(process.cwd(), 'public', rel));
-      const v = (size ^ Math.round(mtimeMs)).toString(36).slice(-6);
-      return `/${rel}?v=${v}`;
-    } catch {
-      /* try the next one */
-    }
+    const version = (mediaManifest.versions as Record<string, string>)[rel];
+    if (version) return mediaUrl(`/${rel}?v=${version}`);
   }
-  return fallback;
+  return mediaUrl(fallback);
 }
 
 /**
@@ -637,7 +621,7 @@ function assetUrl(candidates: string[], fallback: string): string {
  * one still renders.
  */
 export function squareCoverFor(article: { slug: string; image?: string }): string {
-  if (article.image) return article.image;
+  if (article.image) return mediaUrl(article.image);
   return assetUrl(
     [`covers/square/${article.slug}.webp`, `covers/square/${article.slug}.png`],
     coverFor(article),
@@ -645,7 +629,7 @@ export function squareCoverFor(article: { slug: string; image?: string }): strin
 }
 
 export function coverFor(article: { slug: string; image?: string }): string {
-  if (article.image) return article.image;
+  if (article.image) return mediaUrl(article.image);
   // WebP is what the composer writes now; the PNG entry keeps any cover that has
   // not been regenerated yet working.
   return assetUrl(

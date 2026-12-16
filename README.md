@@ -11,7 +11,7 @@ audience and voice in [PRODUCT.md](PRODUCT.md); visual design in [DESIGN.md](DES
 | Framework | Next.js 16.3 (App Router, built with `next build --webpack`), React 19.2, TypeScript 5.7 |
 | Styling | Tailwind CSS 4 + `@tailwindcss/typography` |
 | Content | Markdown with front matter (`gray-matter`), rendered by unified / remark-gfm / rehype |
-| Images | Static files in `public/`, tracked in Git |
+| Images | Cloudflare R2 at `media.nxtsmarthome.com.au`. Branding and small interface icons live in Git. |
 | Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx, on `devserver` (94.23.205.188) |
 | Product data | AtroPIM (`pim.fxnstudio.com`), exported into `data/snapshot/*.json` (see below) |
 | CMS | None. Git is the editorial source; Strapi and Payload are retired (`scripts/retired-strapi/`) |
@@ -36,6 +36,22 @@ npm run typecheck
 - Article images get their width and height from `data/image-sizes.json`. After adding an image to an article, run
   `node scripts/image-sizes.mjs`.
 
+## Cloudflare R2 media
+
+The public bucket `nxtsmarthome-com-au-media` serves images at `https://media.nxtsmarthome.com.au`.
+Keep site-relative paths in Markdown and the catalogue. The app maps them to the media domain.
+The site logo, favicon, interface icons and default social card stay with the site.
+
+1. On the upload host, install the separate upload tool once with `npm ci --prefix scripts/r2`.
+   Use an authenticated Wrangler session (`scripts/r2/node_modules/.bin/wrangler login` if needed).
+2. Save public images under `public/media/uploads`, `public/covers`, `public/heroes` or the existing
+   image subfolders in `public/images`. Keep private files out of these directories.
+3. Run `npm run media:upload` before publishing. The command uploads new and changed files,
+   checks their object hashes, and updates `data/r2-media.json`. It never deletes remote files.
+   For immediately visible replacements use new filenames. Existing URLs can be cached for a day.
+4. Commit the manifest with the content. Use `npm run media:pull` to restore missing local originals.
+   Builds read cover and hero versions from the manifest and work without those originals.
+
 ## Netlify
 
 Import `FXN-Holdings/nxtsmarthome.com.au` from GitHub with production branch `main` and the repository root as the base.
@@ -45,8 +61,7 @@ The contact and comment routes, price history and middleware need the server run
 - Set `NEXT_PUBLIC_ADSENSE_CLIENT` for builds so verification and `/ads.txt` work.
 - Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` for production functions
   in Netlify. Keep mailbox credentials out of Git and untrusted preview builds. Leave other server secrets on the original host.
-- Commit updated images with the articles. On Netlify, `scripts/netlify-assets.mjs` records cover and hero versions in a small
-  manifest so server functions can resolve filenames without bundling the entire public directory.
+- Netlify builds need no R2 credentials. Commit the media manifest with the corresponding content changes.
 - Netlify builds read the committed `data/snapshot/` files. Push approved price changes to the production branch with
   automatic builds enabled. Local changes to `data/live/` and calls to the original server's revalidation route cannot update Netlify.
 - Test the Netlify hostname before moving DNS. Check images, search, price history, redirects, `/ads.txt` and email delivery.
@@ -63,7 +78,7 @@ The contact and comment routes, price history and middleware need the server run
 | `content/products/*.md` | 224 curated product files (verdict, pros, cons) layered over the catalogue |
 | `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from Directus (git) |
 | `data/live/` | The copy of the published files the running site reads (git-ignored; `scripts/publish-live-data.sh`, `lib/live-data.ts`) |
-| `public/` | Images (`media/uploads`, `covers`, `images`, `heroes`), tracked in Git |
+| `public/` | Local media originals, branding and interface assets |
 | `scripts/` | Build helpers (`gen-redirects`, `image-sizes`, `link-products`, `new-article`), audits, cover generation |
 | `deploy.sh` | Deploy to the self-hosted Node server |
 
@@ -173,7 +188,7 @@ longer has a price script or a price file of its own: `public/data/products.json
 `lib/retailer-logos.ts` keeps its hand-picked marks first; retailers without one fall back to
 `data/snapshot/retailer-marks.json` (generated, never hand-edited): an AtroPIM wordmark, else the
 retailer's square site icon, shown beside its name (`retailerIconSrc`) in the price box, the
-"Where to Buy" table and product cards. Files are in `public/images/retailers/pim/` (tracked in Git).
+"Where to Buy" table and product cards. Files are in `public/images/retailers/pim/` (sync to R2).
 Refresh: in the PIM repo, `node sync/bin/export-nxtsmarthome-logos.mjs` (dry run) then `--write`,
 then `./deploy.sh`. Retailers with nothing in AtroPIM keep the name tile.
 
@@ -202,12 +217,11 @@ certificate issued 8 Dec 2026, renews there).
 - Monthly SEO checks: `nxtsmarthome-seo-monitor.timer` (tenth of the month, 05:30 UTC) runs `/usr/local/libexec/nxtsmarthome-seo-monitor`
   and writes to `/var/lib/nxtsmarthome-seo-monitor/<date>`. It moved with the site on 17 Dec 2026 and is enabled on the new server only.
 - Deploy: `./deploy.sh` from branch `main`. A `git push` alone does not deploy to the Node server (prices and product data publish daily without one).
-- Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, tracked in Git. The R2 bucket `nxtsmarthome-com-au-media` still
-  holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.
+- Images are served directly by Cloudflare R2. The old paths redirect to the matching bucket keys.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.
 - Gone pages (10 Dec 2026): `middleware.ts` returns **410** for old-site URL patterns with no page (`/prices-drop…`, numbered PrestaShop category paths, `*.html`, `/home/`, `/registration/`), so Search Console drops them. Redirects still run first. Keep the patterns narrow and check them against the sitemap before adding one.
 - Forms: `app/api/contact`, `app/api/comment` and `lib/mail-form.ts`, SMTP settings in `.env.local`. The site authenticates to Google Workspace at `smtp.gmail.com:587` using STARTTLS, `SMTP_USER` and `SMTP_PASS` (app password). `CONTACT_FROM_EMAIL` is the sending mailbox or an authorised alias and `CONTACT_TO_EMAIL` receives submissions. The reader's email is used for Reply-To. The standalone handler in `contact/` is obsolete.
-- The Cloudflare Pages project, R2 bucket and D1 database still exist, unused. Pages builds of `main` now fail; that is harmless.
+- The old Cloudflare Pages project and D1 database are unused. Pages builds of `main` now fail; that is harmless.
 
 ## Google AdSense verification (10 Dec 2026)
 - `NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-…` in `.env.local` (git-ignored) is baked in at build time. It adds the `google-adsense-account` meta tag (`components/HeadScripts.tsx`) and serves `/ads.txt` (`app/(frontend)/ads.txt/route.ts`, 404 when unset). Change it, then `./deploy.sh`.
