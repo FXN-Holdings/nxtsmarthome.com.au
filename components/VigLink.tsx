@@ -1,3 +1,7 @@
+'use client';
+
+// Keep the inline loader in the initial HTML without serializing its source
+// a second time in the React Server Components payload.
 import { VIGLINK_KEY } from '@/lib/affiliate';
 
 // Register before CookieBanner hydrates and replays a saved choice. Only fetch
