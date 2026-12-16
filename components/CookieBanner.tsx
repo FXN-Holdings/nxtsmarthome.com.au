@@ -159,20 +159,15 @@ export default function CookieBanner() {
 
   if (!show) return null;
 
-  /*
-   * Mobile: a flat bottom bar, copy beside two side-by-side buttons, about 70-90px
-   * tall (audit: the stacked card took 327px, 39% of a phone screen). From sm up:
-   * the full card with the longer explanation. The consent logic above is
-   * unchanged; only the layout and the mobile wording differ.
-   */
+  // Leave the bottom 64px clear for the Netlify badge, including on narrow screens.
   return (
     <div
       role="dialog"
       aria-modal="false"
       aria-labelledby="cookie-banner-heading"
-      className="fixed inset-x-0 bottom-0 z-50 sm:p-6"
+      className="fixed inset-x-0 bottom-[68px] z-50 max-h-[calc(100dvh-72px)] overflow-y-auto px-2 sm:px-6"
     >
-      <div className="mx-auto flex max-w-[1366px] flex-row items-center gap-3 border-t border-slate-200 bg-white px-4 py-3 shadow-lg sm:gap-8 sm:rounded-lg sm:border sm:p-7 dark:border-card-edge dark:bg-card">
+      <div className="mx-auto flex max-w-[1366px] flex-col sm:flex-row items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3 shadow-lg sm:gap-8 sm:rounded-lg sm:border sm:p-7 dark:border-card-edge dark:bg-card">
         <div className="min-w-0 flex-1">
           <h2
             id="cookie-banner-heading"
@@ -181,7 +176,7 @@ export default function CookieBanner() {
             Cookies on this site
           </h2>
           {/* Short copy on phones; the full explanation from sm up. */}
-          <p className="text-xs leading-snug text-slate-600 sm:hidden dark:text-slate-300">
+          <p className="text-sm leading-snug text-slate-700 sm:hidden dark:text-slate-300">
             {ADS_ENABLED
               ? 'Choose your analytics and advertising preferences.'
               : 'Choose your analytics preferences.'}{' '}

@@ -46,7 +46,9 @@ async function loadCatalogue() {
   return (products as any[]).map((doc) => {
     const retailers = byProduct.get(doc.id) ?? []
     const row = {
-      ...(doc.sourceData ?? {}),
+      // Amazon import metadata includes marketplace availability, galleries,
+      // seller copy and badges. Never pass that raw payload to the browser.
+      ...(doc.sourceData?.source === 'dataforseo-amazon-au' ? {} : doc.sourceData ?? {}),
       ...doc,
       id: doc.legacyId || doc.slug,
       retailers,

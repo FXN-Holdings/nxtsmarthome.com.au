@@ -8,6 +8,7 @@ let amazon = 0,
   ebay = 0,
   priced = 0
 for (const product of products) {
+  assert(!('isAmazonChoice' in product) && !('isAvailable' in product), product.slug)
   for (const offer of product.retailers) {
     assert(!('history' in offer), product.slug)
     assert(!/walmart/i.test(offer.name))
