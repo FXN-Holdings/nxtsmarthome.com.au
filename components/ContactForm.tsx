@@ -2,30 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-/**
- * Contact form for a statically exported site.
- *
- * There is no server behind these pages — `output: 'export'` means nginx serves
- * files and nothing else — so the form posts to a small handler of our own at
- * NEXT_PUBLIC_CONTACT_ENDPOINT rather than to a Next route handler, which
- * cannot exist here.
- *
- * Two things guard it, neither of which asks the reader to prove they are human:
- *
- *   A honeypot field, hidden from people and left empty by them, filled in by
- *   most naive bots. Named `company` rather than anything with "bot" or "hp" in
- *   it, since the name is visible in the DOM.
- *
- *   A render timestamp. A submission that arrives within a couple of seconds of
- *   the page rendering was not typed by a person.
- *
- * Both are checked server-side. Doing it here only would stop nothing.
- *
- * The topic is chosen first, as a set of options that each say what to include,
- * so the guidance sits next to the form instead of in notes beside it. The
- * topic values sent to the handler are unchanged.
- */
-
 const ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || '/api/contact/';
 
 type State = 'idle' | 'sending' | 'sent' | 'error';
@@ -58,7 +34,7 @@ const TOPICS = [
   {
     value: 'Something else',
     label: 'Something else',
-    summary: 'Feedback, questions about the site, anything.',
+    summary: 'Feedback and other questions.',
     guidance: 'Anything else about the site. We read everything that arrives.',
     placeholder: '',
   },
@@ -96,7 +72,7 @@ export default function ContactForm() {
         body: JSON.stringify({
           name: String(data.get('name') ?? '').trim(),
           email: String(data.get('email') ?? '').trim(),
-          topic: String(data.get('topic') ?? ''),
+          topic: topic,
           message: String(data.get('message') ?? '').trim(),
           company: String(data.get('company') ?? ''), // honeypot
           elapsedMs: Date.now() - renderedAt,
@@ -150,99 +126,83 @@ export default function ContactForm() {
   const label = 'block font-semibold text-neutral-900 dark:text-white';
 
   return (
-    <form onSubmit={onSubmit} className="space-y-8">
-      <fieldset>
-        <legend className="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white">What is this about?</legend>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {TOPICS.map((t) => {
-            const checked = topic === t.value;
-            return (
-              <label
-                key={t.value}
-                className={`flex cursor-pointer gap-3 rounded-xl border px-4 py-3.5 transition-colors has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary-500 ${
-                  checked
-                    ? 'border-primary-600 bg-primary-50 dark:border-primary-400 dark:bg-primary-900/30'
-                    : 'border-neutral-300 hover:border-neutral-900 dark:border-neutral-700 dark:hover:border-white'
-                }`}
-              >
-                <input
-                  type="radio"
-                  name="topic"
-                  value={t.value}
-                  checked={checked}
-                  onChange={() => setTopic(t.value)}
-                  className="mt-1 size-4 shrink-0 accent-primary-600 focus:outline-none"
-                />
-                <span>
-                  <span className="block font-semibold text-neutral-900 dark:text-white">{t.label}</span>
-                  <span className="mt-0.5 block text-sm text-neutral-700 dark:text-neutral-300">{t.summary}</span>
-                </span>
-              </label>
-            );
-          })}
-        </div>
-        <p
-          id="topic-guidance"
-          aria-live="polite"
-          className="mt-4 max-w-[68ch] border-t border-neutral-200 pt-4 leading-relaxed text-neutral-700 dark:border-neutral-800 dark:text-neutral-300"
-        >
-          {current.guidance}
-        </p>
+    <form onSubmit={onSubmit} className="grid items-start gap-6 border-t border-neutral-300 pt-6 lg:grid-cols-[minmax(15rem,1fr)_minmax(0,2fr)] lg:gap-16 lg:pt-10 dark:border-neutral-700">
+      <fieldset className="hidden min-w-0 lg:block">
+        <legend className="mb-4 text-xl font-semibold">Choose a topic</legend>
+        {TOPICS.map((item) => (
+          <label key={item.value} className="flex cursor-pointer items-baseline gap-3 border-b border-neutral-200 px-3 py-4 has-[:checked]:rounded has-[:checked]:border-transparent has-[:checked]:bg-brand-50 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-brand-500 dark:border-neutral-700 dark:has-[:checked]:bg-brand-900/40">
+            <input type="radio" name="topic-choice" checked={topic === item.value} value={item.value} onChange={() => setTopic(item.value)} className="size-4 shrink-0 accent-brand-600" />
+            <span>
+              <span className="block font-semibold">{item.label}</span>
+              <span className="mt-1 block text-sm text-neutral-600 dark:text-neutral-300">{item.summary}</span>
+            </span>
+          </label>
+        ))}
       </fieldset>
+      <div className="lg:hidden">
+        <label className={label} htmlFor="contact-topic">Choose a topic</label>
+        <select id="contact-topic" className={field} value={topic} onChange={(event) => setTopic(event.target.value)}>
+          {TOPICS.map((item) => <option value={item.value} key={item.value}>{item.label}</option>)}
+        </select>
+      </div>
+      <div className="min-w-0 space-y-5">
+        <h2 className="text-2xl tracking-tight sm:text-3xl">Write to the editors</h2>
+        <p id="topic-guidance" aria-live="polite" className="max-w-[66ch] leading-relaxed text-neutral-700 dark:text-neutral-300">{current.guidance}</p>
 
-      <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className={label}>
-            Name
+          <label htmlFor="message" className={label}>
+            Message
           </label>
-          <input id="name" name="name" type="text" required autoComplete="name" className={field} />
+          <textarea
+            id="message"
+            name="message"
+            required
+            rows={5}
+            aria-describedby="topic-guidance"
+            placeholder={current.placeholder || undefined}
+            className={field}
+          />
         </div>
-        <div>
-          <label htmlFor="email" className={label}>
-            Email
-          </label>
-          <input id="email" name="email" type="email" required autoComplete="email" className={field} />
-          <p className="mt-1.5 text-sm text-neutral-600 dark:text-neutral-400">Only used to reply to you.</p>
+
+        <div className="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label htmlFor="name" className={label}>
+              Name
+            </label>
+            <input id="name" name="name" type="text" required autoComplete="name" className={field} />
+          </div>
+          <div>
+            <label htmlFor="email" className={label}>
+              Email
+            </label>
+            <input id="email" name="email" type="email" required autoComplete="email" className={field} />
+            <p className="mt-1.5 text-sm text-neutral-600 dark:text-neutral-400">Only used to reply to you.</p>
+          </div>
         </div>
-      </div>
 
-      <div>
-        <label htmlFor="message" className={label}>
-          Message
-        </label>
-        <textarea
-          id="message"
-          name="message"
-          required
-          rows={8}
-          aria-describedby="topic-guidance"
-          placeholder={current.placeholder || undefined}
-          className={field}
-        />
-      </div>
-
-      {/* Honeypot. Hidden from people, not from bots. */}
-      <div aria-hidden="true" className="absolute left-[-9999px] h-0 w-0 overflow-hidden">
-        <label htmlFor="company">Company</label>
-        <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" />
-      </div>
-
-      {state === 'error' && (
-        <div role="alert" className="rounded-lg border border-red-600/40 px-4 py-3 text-red-800 dark:border-red-400/40 dark:text-red-300">
-          {/* The server's message already tells the reader what to do next -
-              appending advice here produced "Please email us instead. You can
-              also email us directly." */}
-          {error}
+        {/* Honeypot. Hidden from people, not from bots. */}
+        <div aria-hidden="true" className="absolute left-[-9999px] h-0 w-0 overflow-hidden">
+          <label htmlFor="company">Company</label>
+          <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" />
         </div>
-      )}
 
-      <button
-        type="submit"
-        disabled={state === 'sending'}
-        className={`inline-flex items-center justify-center rounded-lg bg-brand-600 px-5 py-2.5 font-semibold text-white transition hover:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-60 ${FOCUS}`}
-      >
-        {state === 'sending' ? 'Sending…' : 'Send message'}
-      </button>
+        {state === 'error' && (
+          <div role="alert" className="rounded-lg border border-red-600/40 px-4 py-3 text-red-800 dark:border-red-400/40 dark:text-red-300">
+            {/* The server's message already tells the reader what to do next -
+                appending advice here produced "Please email us instead. You can
+                also email us directly." */}
+            {error}
+          </div>
+        )}
+
+        <button
+          type="submit"
+          disabled={state === 'sending'}
+          className={`inline-flex items-center justify-center rounded-lg bg-brand-600 px-5 py-2.5 font-semibold text-white transition hover:bg-brand-700 disabled:cursor-not-allowed disabled:opacity-60 ${FOCUS}`}
+        >
+          {state === 'sending' ? 'Sending…' : 'Send message'}
+        </button>
+      </div>
     </form>
   );
 }

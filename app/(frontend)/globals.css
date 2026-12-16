@@ -1123,83 +1123,41 @@
     > :first-child { margin-top: 0; }
   }
 
-  /*
-   * /contact/ (components/ContactPage.tsx). The h1, intro and notes come from
-   * the Payload page body with their classes stripped, so they are styled by
-   * element here, matching the /about/ hero and feature cards.
-   */
   .contact-hero h1 {
-    margin-top: 0.75rem;
     line-height: 1.1;
-    letter-spacing: -0.025em;
-    color: var(--color-neutral-900);
+    letter-spacing: -0.03em;
   }
   .contact-hero p {
-    margin-top: 1.5rem;
-    max-width: 68ch;
-    font-size: 1rem;
-    line-height: 1.625;
-    color: var(--color-neutral-600);
-  }
-  .contact-notes section {
-    border: 1px solid var(--color-neutral-200);
-    border-radius: 1rem;
-    background: #fff;
-    padding: 1.5rem;
-  }
-  .contact-notes h2 {
-    font-size: 1.125rem;
-    line-height: 1.4;
-    color: var(--color-neutral-900);
-  }
-  .contact-notes p,
-  .contact-notes li {
-    font-size: 1rem;
-    line-height: 1.625;
-    color: var(--color-neutral-600);
-  }
-  .contact-notes p { margin-top: 0.5rem; }
-  .contact-notes ul {
-    display: grid;
-    gap: 0.5rem;
     margin-top: 0.75rem;
+    max-width: 65ch;
+  }
+  :is(.contact-hero, .contact-notes) p,
+  .contact-notes li {
+    color: var(--color-neutral-700);
+    line-height: 1.6;
+  }
+  .dark :is(.contact-hero p, .contact-notes p, .contact-notes li) {
+    color: var(--color-neutral-300);
+  }
+  .contact-notes h2 { font-size: 1.25rem; line-height: 1.3; }
+  .contact-notes p, .contact-notes ul { margin-top: 0.75rem; }
+  .contact-notes li + li { margin-top: 0.5rem; }
+  .contact-notes [aria-labelledby="correction-heading"] {
+    background: var(--color-brand-50);
+    border-radius: 8px;
+    padding: 1.25rem;
+  }
+  .dark .contact-notes [aria-labelledby="correction-heading"] {
+    background: var(--color-neutral-800);
   }
   :is(.contact-hero, .contact-notes) a {
+    color: var(--color-brand-600);
     font-weight: 600;
-    color: var(--color-primary-600);
     text-decoration: underline;
-    text-underline-offset: 4px;
+    text-underline-offset: 0.2em;
+    overflow-wrap: anywhere;
   }
-  .dark :is(.contact-hero h1, .contact-notes h2) { color: #fff; }
-  .dark .contact-hero p { color: var(--color-neutral-300); }
-  .dark :is(.contact-notes p, .contact-notes li) { color: var(--color-neutral-300); }
-  .dark .contact-notes section {
-    border-color: var(--color-neutral-800);
-    background: var(--color-neutral-900);
-  }
-  .dark :is(.contact-hero, .contact-notes) a { color: var(--color-primary-400); }
-
-  .contact-notes section[aria-labelledby="correction-heading"] {
-    border-inline-start: 4px solid var(--color-brand-600);
-    background: var(--color-brand-50);
-  }
-  .dark .contact-notes section[aria-labelledby="correction-heading"] {
-    background: var(--color-neutral-900);
-    border-inline-start-color: var(--color-brand-400);
-  }
-  .contact-notes #correction-heading { font-size: 1.375rem; }
-  .contact-notes [aria-labelledby="correction-heading"] ul {
-    gap: 1rem;
-    margin-block: 1rem;
-    list-style: disc;
-    padding-inline-start: 1.25rem;
-  }
-  .contact-notes [aria-labelledby="correction-heading"] li::marker { color: var(--color-brand-600); }
-  .contact-notes [aria-labelledby="correction-heading"] p {
-    border-top: 1px solid var(--color-neutral-400);
-    padding-top: 0.875rem;
-    font-size: 0.875rem;
-  }
+  .dark :is(.contact-hero, .contact-notes) a { color: var(--color-brand-400); }
 
   /*
    * Related-story card titles rendered by Card7 inside the single-post
