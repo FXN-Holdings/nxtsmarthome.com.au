@@ -1179,6 +1179,28 @@
   }
   .dark :is(.contact-hero, .contact-notes) a { color: var(--color-primary-400); }
 
+  .contact-notes section[aria-labelledby="correction-heading"] {
+    border-inline-start: 4px solid var(--color-brand-600);
+    background: var(--color-brand-50);
+  }
+  .dark .contact-notes section[aria-labelledby="correction-heading"] {
+    background: var(--color-neutral-900);
+    border-inline-start-color: var(--color-brand-400);
+  }
+  .contact-notes #correction-heading { font-size: 1.375rem; }
+  .contact-notes [aria-labelledby="correction-heading"] ul {
+    gap: 1rem;
+    margin-block: 1rem;
+    list-style: disc;
+    padding-inline-start: 1.25rem;
+  }
+  .contact-notes [aria-labelledby="correction-heading"] li::marker { color: var(--color-brand-600); }
+  .contact-notes [aria-labelledby="correction-heading"] p {
+    border-top: 1px solid var(--color-neutral-400);
+    padding-top: 0.875rem;
+    font-size: 0.875rem;
+  }
+
   /*
    * Related-story card titles rendered by Card7 inside the single-post
    * related-posts section. Scoped to .single-post-page so it does not affect

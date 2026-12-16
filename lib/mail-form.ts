@@ -1,6 +1,5 @@
 /**
- * Contact and comment forms (/api/contact/, /api/comment/): emails the message through the Google Workspace SMTP relay,
- * which accepts mail from this host's IPs without a login.
+ * Contact and comment forms (/api/contact/, /api/comment/): send mail through the configured Google Workspace SMTP server.
  * Settings in .env.local: SMTP_HOST, SMTP_PORT, SMTP_USER + SMTP_PASS (optional), CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL.
  */
 import nodemailer from 'nodemailer'

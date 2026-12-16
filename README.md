@@ -180,8 +180,7 @@ DNS is unproxied A records to this server; TLS by Let's Encrypt (webroot `/var/w
   holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.
 - Gone pages (10 Dec 2026): `middleware.ts` returns **410** for old-site URL patterns with no page (`/prices-drop…`, numbered PrestaShop category paths, `*.html`, `/home/`, `/registration/`), so Search Console drops them. Redirects still run first. Keep the patterns narrow and check them against the sitemap before adding one.
-- Forms: `app/api/contact`, `app/api/comment` and `lib/mail-form.ts`, SMTP settings in `.env.local`. **Not delivering on 9 Dec 2026:** Google's
-  SMTP relay refuses this server (550 5.7.1); needs a Google Workspace admin change. `contact/` is the old separate handler, unused.
+- Forms: `app/api/contact`, `app/api/comment` and `lib/mail-form.ts`, SMTP settings in `.env.local`. The site authenticates to Google Workspace at `smtp.gmail.com:587` using STARTTLS, `SMTP_USER` and `SMTP_PASS` (app password). `CONTACT_FROM_EMAIL` is the sending mailbox or an authorised alias and `CONTACT_TO_EMAIL` receives submissions. The reader's email is used for Reply-To. The standalone handler in `contact/` is obsolete.
 - The Cloudflare Pages project, R2 bucket and D1 database still exist, unused. Pages builds of `main` now fail; that is harmless.
 
 ## Google AdSense verification (10 Dec 2026)
