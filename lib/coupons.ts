@@ -36,7 +36,7 @@ export const couponsCheckedAt = (): string => couponFile().generatedAt;
 
 function current(now = Date.now()): Coupon[] {
   return (couponFile().coupons || []).filter(
-    (c) => (!c.endsAt || Date.parse(c.endsAt) > now) && (!c.startsAt || Date.parse(c.startsAt) <= now),
+    (c) => !/amazon|ebay|walmart/i.test(c.merchantDomain + ' ' + c.merchant) && (!c.endsAt || Date.parse(c.endsAt) > now) && (!c.startsAt || Date.parse(c.startsAt) <= now),
   );
 }
 

@@ -318,7 +318,7 @@ export function HomeFaq() {
       id: 'au-retailers',
       question: 'Where can I buy genuine Australian-certified smart home gear?',
       answer:
-        'Major authorized Australian retailers include JB Hi-Fi, Bunnings Warehouse, Officeworks, The Good Guys, and Amazon AU. Buying RCM-certified models locally ensures 230V compliance, official firmware updates, and protection under Australian Consumer Law (ACL) warranties.',
+        'Check the seller, Australian model number, compatibility and warranty terms before buying from a store or marketplace.',
       link: { href: '/products/', label: 'Compare Product Prices & Retailers' },
     },
     {
@@ -444,7 +444,7 @@ export function HomeProducts({ products }: { products: TopProduct[] }) {
             Researched Products & Prices
           </h2>
           <p className="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
-            Comparing prices across Australian retailers including JB Hi-Fi, Bunnings, and Amazon AU.
+            Compare prices from Australian retailers including JB Hi-Fi and Bunnings.
           </p>
         </div>
         <Link href="/products/" className="btn btn-sm btn-primary font-bold rounded-xl shrink-0">

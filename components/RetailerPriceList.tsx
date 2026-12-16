@@ -134,11 +134,11 @@ export default function RetailerPriceList({
 
       {updated ? (
         <p className="mt-2.5 text-[0.6875rem] text-[#8a8a8f] dark:text-slate-400">
-          Last price update was: {updated}
+          Latest check {updated}. Prices can change. Confirm at checkout.
         </p>
       ) : (
         <p className="mt-2.5 text-[0.6875rem] text-[#8a8a8f] dark:text-slate-400">
-          Prices are checked at the retailer — confirm before buying.
+          Confirm prices at checkout.
         </p>
       )}
     </div>

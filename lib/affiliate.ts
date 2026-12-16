@@ -70,6 +70,7 @@ export function affiliateUrl(rawUrl: string, options: AffiliateOptions = {}): st
   } catch {
     return rawUrl;
   }
+  if (u.searchParams.get('afsrc') === '1') return rawUrl;
   if (AMAZON_HOST.test(u.hostname) && AMAZON_ASSOCIATE_TAG) {
     u.searchParams.set('tag', AMAZON_ASSOCIATE_TAG);
     return u.toString();
@@ -113,6 +114,7 @@ export function affiliateHtmlLinks(html: string): string {
     if (!m) return tag;
     // The Markdown renderer emits numeric ampersands in multi-parameter URLs.
     const raw = m[2].replace(/&(?:amp|#0*38|#x0*26);/gi, '&');
+    if (/^https?:\/\/(?:[a-z0-9-]+\.)*walmart\.(?:com|ca)(?:\/|$)/i.test(raw)) return '<a>';
     const out = affiliateUrl(raw);
     if (out === raw && !isTaggedNetworkUrl(raw)) {
       let host = '';
@@ -121,9 +123,11 @@ export function affiliateHtmlLinks(html: string): string {
       } catch {
         return tag;
       }
-      if (!VIGLINK_KEY || !RETAILER_HOST.test(host)) return tag;
+      if (!VIGLINK_KEY || !RETAILER_HOST.test(host)) return noRewrite(tag);
     }
-    return tag
+    const protectedLink = protectFromRewrite(out);
+    const anchor = protectedLink ? noRewrite(tag) : tag;
+    return ' <small class="font-medium">(Ad · We may earn commission)</small> ' + anchor
       .replace(m[0], ` href="${out.replace(/&/g, '&amp;')}"`)
       .replace(REL_TARGET_ATTR, '')
       .replace(/^<a\b/i, `<a target="${affiliateLinkAttrs.target}" rel="${affiliateRelFor(out)}"`);
@@ -157,7 +161,7 @@ export const AFFILIATE_ENABLED = Boolean(VIGLINK_KEY || AMAZON_ASSOCIATE_TAG || 
 /** Attributes every outbound commercial link must carry. */
 export const affiliateLinkAttrs = {
   target: '_blank',
-  rel: 'sponsored nofollow noopener noreferrer',
+  rel: 'sponsored nofollow noopener',
 } as const;
 
 /**
@@ -182,5 +186,18 @@ export function isTaggedNetworkUrl(rawUrl: string): boolean {
 
 /** rel for an outbound link to `url`: the standard set, plus noskim for tagged Amazon/eBay links. */
 export function affiliateRelFor(url: string): string {
-  return isTaggedNetworkUrl(url) ? `${affiliateLinkAttrs.rel} noskim` : affiliateLinkAttrs.rel;
+  return protectFromRewrite(url) ? `${affiliateLinkAttrs.rel} noskim` : affiliateLinkAttrs.rel;
+}
+
+export function protectFromRewrite(url: string): boolean {
+  try {
+    const u = new URL(url);
+    return /(^|\.)(amazon\.com(\.au)?|ebay\.com(\.au)?|walmart\.(com|ca)|tdwarp\.com)$/i.test(u.hostname)
+      || u.searchParams.get('afsrc') === '1';
+  } catch { return true; }
+}
+function noRewrite(tag: string): string {
+  return /\sclass=["']/.test(tag)
+    ? tag.replace(/(\sclass=["'])/, '$1norewrite ')
+    : tag.replace(/^<a\b/i, '<a class="norewrite"');
 }

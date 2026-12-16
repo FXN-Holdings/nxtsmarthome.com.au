@@ -1,4 +1,4 @@
-import { affiliateUrl, affiliateLinkAttrs, affiliateRelFor, type Network } from '@/lib/affiliate';
+import { protectFromRewrite, affiliateUrl, affiliateLinkAttrs, affiliateRelFor, type Network } from '@/lib/affiliate';
 
 interface Props {
   href: string;
@@ -18,7 +18,7 @@ export default function AffiliateLink({ href, network, subId, className, childre
   return (
     <a
       href={url}
-      className={className}
+      className={protectFromRewrite(url) ? 'norewrite ' + (className ?? '') : className}
       target={affiliateLinkAttrs.target}
       rel={affiliateRelFor(url)}
     >

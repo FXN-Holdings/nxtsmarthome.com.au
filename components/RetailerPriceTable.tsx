@@ -28,6 +28,7 @@ const retailerLogoPresets: Array<{
 ];
 
 function getRetailerLogo(retailer: TopProductRetailer): string | null {
+  if (/amazon|ebay|walmart/i.test(retailer.name)) return null;
   if (retailer.logo) return retailer.logo;
 
   const normalized = retailer.name.toLowerCase();
@@ -75,8 +76,8 @@ export default function RetailerPriceTable({
           Where to Buy {productName} in Australia
         </h3>
         <p className="text-xs text-slate-600 dark:text-slate-400">
-          Compare stock availability and AUD pricing across verified Australian retailers.
-          {checked ? ` Prices checked ${checked} — confirm on the retailer's site.` : ''}
+          We may earn a commission when you buy through these links. Confirm prices, stock and delivery at checkout.
+          {checked ? ` Latest price check ${checked} — confirm on the retailer's site.` : ''}
         </p>
       </div>
 
@@ -119,11 +120,7 @@ export default function RetailerPriceTable({
                 <span className="font-semibold text-slate-900 dark:text-white">
                   {retailer.name}
                 </span>
-                {retailer.primary && (
-                  <span className="ml-2 inline-block rounded-sm bg-primary-100 px-2 py-0.5 text-[10px] font-bold text-primary-800 dark:bg-primary-900/80 dark:text-primary-300">
-                    Official AU Stock
-                  </span>
-                )}
+
               </div>
             </div>
 
@@ -134,7 +131,7 @@ export default function RetailerPriceTable({
                 </span>
               ) : (
                 <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                  Check Store Price
+                  Check price
                 </span>
               )}
 
@@ -143,7 +140,7 @@ export default function RetailerPriceTable({
                 subId={subId}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-primary-600 px-4 py-1.5 text-xs font-semibold text-white shadow-2xs transition hover:bg-primary-700"
               >
-                <span>View Deal</span>
+                <span>Visit store</span>
                 <span aria-hidden="true">→</span>
               </AffiliateLink>
             </div>

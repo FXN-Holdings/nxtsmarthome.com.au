@@ -6,7 +6,7 @@ import Link from 'next/link'
 import React from 'react'
 import CookieSettingsLink from '../CookieSettingsLink'
 import { ADS_ENABLED } from '@/lib/ads'
-import { AFFILIATE_ENABLED } from '@/lib/affiliate'
+import { AMAZON_ASSOCIATE_TAG, AFFILIATE_ENABLED } from '@/lib/affiliate'
 
 export interface WidgetFooterMenu {
   id: string
@@ -221,6 +221,7 @@ const Footer = async () => {
             : ADS_ENABLED
               ? 'The site shows advertising; it is labelled and never decides what we write.'
               : 'No brand or retailer pays for coverage or decides what we write.'}{' '}
+          {AMAZON_ASSOCIATE_TAG && 'As an Amazon Associate I earn from qualifying purchases. '}
           See our{' '}
           <Link href="/affiliate-disclosure/" className="underline underline-offset-2 hover:text-primary-600">
             affiliate disclosure

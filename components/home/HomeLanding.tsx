@@ -129,7 +129,7 @@ export default function HomeLanding({
       icon: 'smart-plug',
       title: 'Price comparison',
       tag: `${productCount} products`,
-      text: `Current prices from ${retailerCount} Australian retailers, including Amazon AU, JB Hi-Fi, Bunnings and Officeworks, so you can see where each device is sold.`,
+      text: `Find links to ${retailerCount} retailers, including Amazon AU. Compare published prices from other stores and check the final price at checkout.`,
       href: '/products/',
     },
     {

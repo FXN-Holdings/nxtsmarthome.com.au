@@ -62,6 +62,7 @@ export default function ProductPick({ product, guide }: { product: TopProduct; g
         </p>
       ) : null}
 
+      {retailer && <p className="mt-3 text-sm">We may earn commission on purchases.</p>}
       <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-4 sm:pt-5">
         {retailer ? (
           <AffiliateLink

@@ -42,7 +42,7 @@ export default function CouponCodes({
         })}
       </ul>
       <p className="mt-2 text-[0.6875rem] text-slate-500 dark:text-slate-400">
-        Codes from Takedeals, checked daily, not tested by us. Store conditions apply.{' '}
+        We may earn commission on purchases. Check Takedeals codes at checkout. Store conditions apply.{' '}
         <a href="/smart-home-deals/" className="underline underline-offset-2">All current codes</a>
       </p>
     </div>

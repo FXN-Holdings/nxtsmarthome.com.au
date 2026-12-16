@@ -16,7 +16,7 @@ export function generateMetadata(): Metadata {
     ...listingMetadata(
       '/smart-home-deals/',
       'Smart Home Discount Codes and Deals in Australia',
-      'Current discount codes and store offers for Australian smart home retailers and brands we cover, refreshed daily and removed when they end.',
+      'Current discount codes and store offers for Australian smart home retailers and brands we cover. Check the terms and expiry date before buying.',
     ),
     ...(indexDeals() ? {} : { robots: { index: false, follow: true } }),
   };
@@ -41,8 +41,8 @@ function Row({ c }: { c: Coupon }) {
           <a
             href={c.trackingUrl}
             target="_blank"
-            rel="sponsored nofollow noopener noreferrer"
-            className="inline-flex min-h-9 items-center rounded-md border border-slate-300 px-3 text-xs font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-600 dark:text-slate-100 dark:hover:bg-slate-700"
+            rel="sponsored nofollow noopener noskim"
+            className="norewrite inline-flex min-h-9 items-center rounded-md border border-slate-300 px-3 text-xs font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-600 dark:text-slate-100 dark:hover:bg-slate-700"
           >
             No code needed: open {store}
           </a>
@@ -79,7 +79,7 @@ export default function SmartHomeDealsPage() {
         intro={
           <>
             Current codes and offers from Australian stores we link to and smart home brands we cover. They come from
-            the Takedeals affiliate network, are checked daily and disappear on their end date. We have not tested each
+            the Takedeals affiliate network. We may earn commission on purchases. Confirm availability at checkout. We have not tested each
             code, and the store&apos;s conditions apply. See our{' '}
             <a href="/affiliate-disclosure/" className="underline underline-offset-2">affiliate disclosure</a>.
           </>

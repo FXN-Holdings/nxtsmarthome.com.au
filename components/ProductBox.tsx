@@ -125,6 +125,7 @@ export default function ProductBox({ product, subId, rank, detailHref }: Props) 
         return (
           <div className="border-t border-slate-100 px-5 py-4 dark:border-slate-700">
             <div className="flex flex-wrap gap-2">
+              <p className="w-full text-sm">We may earn a commission when you buy through these links.</p>
               {primary.map((retailer) => (
                 <AffiliateLink
                   key={retailer.name + retailer.url}
@@ -133,7 +134,7 @@ export default function ProductBox({ product, subId, rank, detailHref }: Props) 
                   className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-700"
                 >
                   <span>Check price at {retailer.name}</span>
-                  {retailer.price && (
+                  {retailer.price && !/amazon|walmart/i.test(retailer.name + retailer.url) && (
                     <span className="rounded-sm bg-white/20 px-1.5 py-0.5 text-xs">
                       {retailer.price}
                     </span>

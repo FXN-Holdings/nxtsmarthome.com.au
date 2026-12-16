@@ -21,7 +21,7 @@ import { VIGLINK_KEY } from '@/lib/affiliate';
  * gdprApplies is false or the API is absent, and this banner works as before.
  */
 
-export const CONSENT_KEY = 'nxt.consent.v2';
+export const CONSENT_KEY = 'nxt.consent.v3';
 
 /** Only wait for Google's consent message when ads are actually switched on (lib/ads.ts). */
 const ADSENSE_ON = ADS_ENABLED;
@@ -67,6 +67,7 @@ function apply(choice: Choice) {
     gtag?: (...args: unknown[]) => void;
   };
 
+  window.dispatchEvent(new CustomEvent('nxt:affiliate-consent', { detail: choice }));
   w.gtag?.('consent', 'update', {
     ad_storage: choice,
     ad_user_data: choice,
@@ -184,6 +185,7 @@ export default function CookieBanner() {
             {ADS_ENABLED
               ? 'Choose your analytics and advertising preferences.'
               : 'Choose your analytics preferences.'}{' '}
+            {VIGLINK_KEY && 'Accept to enable Sovrn affiliate tracking. Direct retailer links may still earn commission. '}
             <Link
               href="/cookies/"
               className="font-semibold text-brand-700 underline underline-offset-2 dark:text-brand-400"
@@ -203,7 +205,7 @@ export default function CookieBanner() {
                 Google Analytics tells us which guides get read. <strong>Choose your analytics preferences below.</strong>
               </>
             )}{' '}
-            {VIGLINK_KEY && 'Sovrn Commerce (VigLink) may also affiliate outbound retailer links. '}Read our{' '}
+            {VIGLINK_KEY && 'Accept to enable Sovrn Commerce to track eligible retailer clicks. Direct retailer links may still earn us commission if you decline. '}Read our{' '}
             <Link
               href="/cookies/"
               className="font-semibold text-brand-700 underline underline-offset-2 hover:text-brand-800 dark:text-brand-400 dark:hover:text-brand-300"

@@ -596,8 +596,8 @@ export default function ZairaBottomSections({ posts, categories = [] }: Props) {
         <a
           href={affiliateUrl('https://www.ebay.com.au/b/Smart-Home-Devices/185044/bn_7117565452', { subId: 'homeBanner' })}
           target="_blank"
-          rel="noopener noreferrer sponsored noskim"
-          className="group relative flex w-full max-w-5xl overflow-hidden rounded-2xl border border-neutral-200/80 bg-slate-950 p-4 sm:p-6 text-white transition-all duration-500 dark:border-neutral-800 hover:border-amber-500/60 hover:shadow-xl hover:shadow-amber-500/10 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
+          rel="noopener nofollow sponsored noskim"
+          className="norewrite group relative flex w-full max-w-5xl overflow-hidden rounded-2xl border border-neutral-200/80 bg-slate-950 p-4 sm:p-6 text-white transition-all duration-500 dark:border-neutral-800 hover:border-amber-500/60 hover:shadow-xl hover:shadow-amber-500/10 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
         >
           {/* Ambient Multi-Color Gradient Glows */}
           <div className="absolute -left-16 -top-16 size-72 rounded-full bg-blue-600/15 blur-3xl transition-opacity duration-700 group-hover:opacity-100" />
@@ -626,16 +626,7 @@ export default function ZairaBottomSections({ posts, categories = [] }: Props) {
             {/* Left Block: eBay Logo & Category Info */}
             <div className="space-y-2 max-w-lg">
               <div className="flex items-center gap-2.5">
-                <div className="flex items-center text-amber-400 h-5 w-auto">
-                  <svg className="h-5 w-auto" viewBox="0 0 100 30">
-                    <text x="0" y="24" fontFamily="sans-serif" fontSize="24" fontWeight="900">
-                      <tspan fill="#E53238">e</tspan>
-                      <tspan fill="#0064D2">b</tspan>
-                      <tspan fill="#F5AF02">a</tspan>
-                      <tspan fill="#86B817">y</tspan>
-                    </text>
-                  </svg>
-                </div>
+                <span className="font-semibold text-white">eBay AU</span>
                 <span className="h-3.5 w-px bg-neutral-700" />
                 <span className="text-[11px] font-extrabold uppercase tracking-widest text-amber-400">
                   Retail Deals
@@ -646,8 +637,8 @@ export default function ZairaBottomSections({ posts, categories = [] }: Props) {
                 Find Smart Home Tech Deals on eBay AU
               </h3>
 
-              <p className="text-xs text-neutral-300 line-clamp-1 sm:line-clamp-2 leading-relaxed">
-                Shop verified Australian sellers offering Smart Locks, Cameras, Matter Hubs & Sensors with local delivery.
+              <p className="text-sm text-neutral-200 leading-relaxed">
+                We may earn a commission when you buy through this eBay link.
               </p>
             </div>
 

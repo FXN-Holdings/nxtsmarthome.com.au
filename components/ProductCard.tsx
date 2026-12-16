@@ -86,8 +86,9 @@ export default function ProductCard({ product, rank }: Props) {
         {topRetailers.length > 0 && (
           <div className="mb-4 rounded-xl bg-neutral-50 p-2.5 dark:bg-neutral-800/60 border border-neutral-100 dark:border-neutral-800">
             <div className="mb-2 text-[10px] font-extrabold tracking-wider text-neutral-500 uppercase dark:text-neutral-400">
-              Available at
+              Retailer links
             </div>
+            <p className="mb-2 text-xs">We may earn commission on purchases.</p>
             <div className="grid grid-cols-2 gap-2">
               {topRetailers.map((ret, i) => (
                 <AffiliateLink

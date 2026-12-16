@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/price-version.mjs && npm run build"
+  command = "node_modules/.bin/tsx scripts/audit-affiliates.mts && node scripts/price-version.mjs && npm run build"
   publish = ".next"
 
 [build.environment]

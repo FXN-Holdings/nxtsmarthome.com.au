@@ -16,14 +16,7 @@ export default function RetailerLogo({ name, className = '' }: Props) {
     );
   }
 
-  if (cleanName.includes('amazon')) {
-    return (
-      <div className={`inline-flex items-center justify-center font-bold text-xs text-slate-900 dark:text-white leading-none ${className}`}>
-        <span>amazon</span>
-        <span className="text-[9px] font-normal text-amber-500">.com.au</span>
-      </div>
-    );
-  }
+  if (/amazon|ebay/i.test(name)) return <span className={className}>{name}</span>;
 
   if (cleanName.includes('good guys')) {
     return (
@@ -77,16 +70,7 @@ export default function RetailerLogo({ name, className = '' }: Props) {
     );
   }
 
-  if (cleanName.includes('ebay')) {
-    return (
-      <div className={`inline-flex items-center justify-center font-black text-xs leading-none ${className}`}>
-        <span className="text-[#E53238]">e</span>
-        <span className="text-[#0064D2]">b</span>
-        <span className="text-[#F5AF02]">a</span>
-        <span className="text-[#86B817]">y</span>
-      </div>
-    );
-  }
+
 
   if (cleanName.includes('scorptec')) {
     return (

@@ -21,7 +21,7 @@ export default function RevealCode({ code, href, store }: { code: string; href: 
       <a
         href={href}
         target="_blank"
-        rel="sponsored nofollow noopener noreferrer"
+        rel="sponsored nofollow noopener noskim"
         onClick={() => {
           setShown(true);
           navigator.clipboard?.writeText(code).then(
@@ -29,7 +29,7 @@ export default function RevealCode({ code, href, store }: { code: string; href: 
             () => setCopied(false),
           );
         }}
-        className="inline-flex min-h-9 items-center rounded-md bg-primary-600 px-3 text-xs font-semibold text-white transition hover:bg-primary-700"
+        className="norewrite inline-flex min-h-9 items-center rounded-md bg-primary-600 px-3 text-xs font-semibold text-white transition hover:bg-primary-700"
       >
         {shown ? `Open ${store}` : `Copy code & open ${store}`}
       </a>

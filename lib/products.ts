@@ -141,7 +141,8 @@ export interface TopProduct {
 function isLiveRetailerUrl(url: unknown): boolean {
   if (typeof url !== 'string' || !/^https?:\/\//i.test(url)) return false;
   try {
-    return Boolean(new URL(url).hostname);
+    const host = new URL(url).hostname;
+    return Boolean(host) && !/(^|\.)walmart\.(com|ca)$/i.test(host);
   } catch {
     return false;
   }
@@ -369,7 +370,7 @@ export async function getListableTopProducts(): Promise<TopProduct[]> {
  * send a reader to.
  */
 export function hasOffer(product: TopProduct): boolean {
-  return typeof product.priceAud === 'number' || product.retailers.some((r) => typeof r.priceAud === 'number');
+  return typeof product.priceAud === 'number' || product.retailers.some((r) => typeof r.priceAud === 'number' || (r.deepLink && /amazon\.com\.au/i.test(r.url)));
 }
 
 /**

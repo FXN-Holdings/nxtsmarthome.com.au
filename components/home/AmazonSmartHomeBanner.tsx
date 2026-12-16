@@ -22,14 +22,14 @@ export default function AmazonSmartHomeBanner() {
       <a
         href={affiliateUrl(AMAZON_SMART_HOME_URL)}
         target="_blank"
-        rel="noopener noreferrer sponsored noskim"
+        rel="noopener nofollow sponsored noskim"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => {
           setIsHovered(false)
           setActiveNode(null)
         }}
-        aria-label="Shop Amazon AU Smart Home Category"
-        className="group relative flex w-full max-w-5xl overflow-hidden rounded-2xl border border-neutral-200/80 bg-neutral-900 p-4 sm:p-6 text-white transition-all duration-500 dark:border-neutral-800 hover:border-amber-500/60 hover:shadow-xl hover:shadow-amber-500/10 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
+        aria-label="Shop Amazon AU smart home devices. We may earn commission."
+        className="norewrite group relative flex w-full max-w-5xl overflow-hidden rounded-2xl border border-neutral-200/80 bg-neutral-900 p-4 sm:p-6 text-white transition-all duration-500 dark:border-neutral-800 hover:border-amber-500/60 hover:shadow-xl hover:shadow-amber-500/10 focus:outline-none focus:ring-2 focus:ring-amber-500/50"
       >
         {/* Deep Slate / Cyber Navy Background Grid Layer */}
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900 to-indigo-950" />
@@ -72,29 +72,8 @@ export default function AmazonSmartHomeBanner() {
           <div className="space-y-2 max-w-lg">
             {/* Amazon AU Minimal Logo Header */}
             <div className="flex items-center gap-2.5">
-              {/* Amazon Smile Icon SVG */}
-              <div className="flex items-center text-amber-400">
-                <svg className="h-6 w-auto fill-current" viewBox="0 0 100 30">
-                  {/* Amazon Text Mark */}
-                  <text x="0" y="20" fontFamily="sans-serif" fontSize="20" fontWeight="800" fill="#FFFFFF">
-                    amazon
-                  </text>
-                  <text x="74" y="20" fontFamily="sans-serif" fontSize="13" fontWeight="700" fill="#FF9900">
-                    .com.au
-                  </text>
-                  {/* Smile Arrow Path */}
-                  <path
-                    d="M 12 23 C 35 32, 60 30, 78 22"
-                    fill="none"
-                    stroke="#FF9900"
-                    strokeWidth="2.5"
-                    strokeLinecap="round"
-                  />
-                  <path d="M 76 20 L 80 23 L 75 25.5 Z" fill="#FF9900" />
-                </svg>
-              </div>
-
-              <span className="h-3.5 w-px bg-neutral-700" />
+              <span className="font-semibold text-white">Amazon AU</span>
+                <span className="h-3.5 w-px bg-neutral-700" />
               <span className="text-[11px] font-extrabold uppercase tracking-widest text-cyan-400">
                 Smart Home Hub
               </span>
@@ -106,8 +85,8 @@ export default function AmazonSmartHomeBanner() {
             </h3>
 
             {/* Minimal Description */}
-            <p className="text-xs text-neutral-300 line-clamp-1 sm:line-clamp-2 leading-relaxed">
-              Explore Australian deals on Alexa Echo Displays, Matter Security, Smart Lights & Automated Hubs.
+            <p className="text-sm text-neutral-200 leading-relaxed">
+              As an Amazon Associate I earn from qualifying purchases.
             </p>
           </div>
 

@@ -65,6 +65,7 @@ const RETAILER_LOGOS: Mark[] = [
 
 /** The hand-picked mark for a retailer, else its AtroPIM wordmark. */
 function findLogo(name: string): Mark | undefined {
+  if (/amazon|ebay|walmart/i.test(name)) return undefined;
   const lower = name.toLowerCase();
   const own = RETAILER_LOGOS.find((l) => lower === l.match || lower.includes(l.match));
   if (own) return own;
@@ -90,5 +91,5 @@ export function retailerLogoIsDark(name: string): boolean {
 
 /** The retailer's square site icon, for a retailer with no wordmark (shown beside its name), or null. */
 export function retailerIconSrc(name: string): string | null {
-  return findLogo(name) ? null : mediaUrl(pimMark(name)?.icon?.src) || null;
+  return /amazon|ebay|walmart/i.test(name) || findLogo(name) ? null : mediaUrl(pimMark(name)?.icon?.src) || null;
 }

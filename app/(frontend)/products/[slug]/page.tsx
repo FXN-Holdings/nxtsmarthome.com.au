@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import AffiliateLink from '@/components/AffiliateLink';
 import ProductAccordion from '@/components/ProductAccordion';
-import PriceHistory from '@/components/PriceHistory';
 import ProductHighlights from '@/components/ProductHighlights';
 import ProductReviews from '@/components/ProductReviews';
 import RelatedProducts from '@/components/RelatedProducts';
@@ -480,8 +479,6 @@ export default async function ProductDetailPage({
           </aside>
         </div>
 
-        {/* Price history: lowest recorded price per day, above the retailer table */}
-        {retailers.length ? <PriceHistory productName={brandedName(product)} productSlug={product.slug} /> : null}
 
         {/* Retailer Price Comparison Table */}
         <RetailerPriceTable

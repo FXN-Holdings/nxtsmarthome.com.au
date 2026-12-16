@@ -90,7 +90,7 @@ export default function CompareTable({ compare, products, subId }: Props) {
             ))}
             <tr>
               <th scope="row" className={label}>
-                Where to buy
+                Where to buy <span className="block text-xs font-normal">We may earn commission on purchases.</span>
               </th>
               {shown.map((p) => {
                 const r = p.retailers?.find((x) => x.primary) ?? p.retailers?.[0];
