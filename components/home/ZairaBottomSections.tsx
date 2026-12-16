@@ -593,7 +593,7 @@ export default function ZairaBottomSections({ posts, categories = [] }: Props) {
       {/* 2. BOTTOM PROMO BANNER (Resized to match top section banner) */}
       <div className="flex justify-center w-full">
         <a
-          href={affiliateUrl('https://www.ebay.com.au/b/Smart-Home-Devices/185044/bn_7117565452')}
+          href={affiliateUrl('https://www.ebay.com.au/b/Smart-Home-Devices/185044/bn_7117565452', { subId: 'homeBanner' })}
           target="_blank"
           rel="noopener noreferrer sponsored noskim"
           className="group relative flex w-full max-w-5xl overflow-hidden rounded-2xl border border-neutral-200/80 bg-slate-950 p-4 sm:p-6 text-white transition-all duration-500 dark:border-neutral-800 hover:border-amber-500/60 hover:shadow-xl hover:shadow-amber-500/10 focus:outline-none focus:ring-2 focus:ring-amber-500/50"

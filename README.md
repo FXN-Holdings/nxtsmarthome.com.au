@@ -209,7 +209,7 @@ serve it. It was dropped in the move to the Pages static export and restored on 
 After changing any of this, rebuild and check that every target in `public/_redirects` answers 200 and every sitemap entry should match its page's own canonical.
 
 ## Amazon and eBay affiliate links (10 Dec 2026)
-- `lib/affiliate.ts` tags only `amazon.com.au` links (`tag` = Associates AU ID) and `ebay.com.au` links (EPN `campid`, rotation and tool IDs). Other Amazon/eBay domains (amazon.com, amazon.ca, ebay.com) are left untouched, because the AU tag is valid only on the AU marketplace.
+- `lib/affiliate.ts` embeds the configured EPN campaign on eBay Australia and US links, using the destination marketplace’s rotation ID. Product buttons and the homepage eBay banner also include a placement ID for EPN reporting. Amazon Associates tagging is limited to amazon.com.au.
 - The Amazon smart-home banner and the eBay banner on the home page now go through `affiliateUrl()`. Before this they had no tag.
 - Non-AU Amazon/eBay listings were removed from product files (`ring-indoor-cam-2nd-gen`, `go-smart-bridge-home-automation-hub`, `sonoff-zigbee-3-0-usb-dongle`).
 - The disclosure page (CMS snapshot `data/snapshot/pages.json`) still needs Amazon's Associates statement; see Notion tasks.

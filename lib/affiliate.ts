@@ -33,19 +33,15 @@ export const AMAZON_ASSOCIATE_TAG = (process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TA
  * stops tagging eBay links.
  */
 export const EBAY_CAMPAIGN_ID = (process.env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID ?? '5339057923').trim();
-/**
- * EPN rotation ID for the AU marketplace (ebay.com.au). Fixed per marketplace,
- * not per publisher — developer.ebay.com/api-docs/buy/static/ref-epn-link.html.
- */
-const EBAY_AU_ROTATION_ID = '705-53470-19255-0';
-/** EPN's documented default tool ID for a generic (non-API, non-app) link. */
-const EBAY_TOOL_ID = '10001';
+/** Rotation IDs for the eBay marketplaces linked by this site. */
+function ebayRotationId(host: string): string | undefined {
+  if (/(^|\.)ebay\.com\.au$/i.test(host)) return '705-53470-19255-0';
+  if (/(^|\.)ebay\.com$/i.test(host)) return '711-53200-19255-0';
+  return undefined;
+}
 
-// Only the AU marketplaces. The Associates AU tag and the EPN AU campaign are
-// valid only on amazon.com.au / ebay.com.au; tagging amazon.com, amazon.ca or
-// ebay.com would send the links to a programme the tag does not belong to.
+const EBAY_TOOL_ID = '10001';
 const AMAZON_HOST = /(^|\.)amazon\.com\.au$/i;
-const EBAY_HOST = /(^|\.)ebay\.com\.au$/i;
 
 export interface AffiliateOptions {
   /** Kept for compatibility with existing components. Links are no longer wrapped here. */
@@ -67,7 +63,6 @@ export function detectNetwork(rawUrl: string): Network {
  * is also returned unchanged.
  */
 export function affiliateUrl(rawUrl: string, options: AffiliateOptions = {}): string {
-  void options;
   let u: URL;
   try {
     u = new URL(rawUrl);
@@ -79,12 +74,15 @@ export function affiliateUrl(rawUrl: string, options: AffiliateOptions = {}): st
     u.searchParams.set('tag', AMAZON_ASSOCIATE_TAG);
     return u.toString();
   }
-  if (EBAY_HOST.test(u.hostname) && EBAY_CAMPAIGN_ID) {
+  const rotationId = ebayRotationId(u.hostname);
+  if (rotationId && EBAY_CAMPAIGN_ID) {
     u.searchParams.set('mkevt', '1');
     u.searchParams.set('mkcid', '1');
-    u.searchParams.set('mkrid', EBAY_AU_ROTATION_ID);
+    u.searchParams.set('mkrid', rotationId);
     u.searchParams.set('campid', EBAY_CAMPAIGN_ID);
     u.searchParams.set('toolid', EBAY_TOOL_ID);
+    const placement = options.subId?.replace(/[^a-z0-9]/gi, '').slice(0, 256);
+    if (placement) u.searchParams.set('customid', placement);
     return u.toString();
   }
   return rawUrl;
@@ -113,9 +111,10 @@ export function affiliateHtmlLinks(html: string): string {
   return html.replace(A_TAG, (tag) => {
     const m = tag.match(HREF_ATTR);
     if (!m) return tag;
-    const raw = m[2].replace(/&amp;/g, '&');
+    // The Markdown renderer emits numeric ampersands in multi-parameter URLs.
+    const raw = m[2].replace(/&(?:amp|#0*38|#x0*26);/gi, '&');
     const out = affiliateUrl(raw);
-    if (out === raw) {
+    if (out === raw && !isTaggedNetworkUrl(raw)) {
       let host = '';
       try {
         host = new URL(raw).hostname;
@@ -166,7 +165,7 @@ export const affiliateLinkAttrs = {
  * `noskim` (or `norewrite`) in rel. Its script checks the rel of each link it
  * would rewrite (isRewritable in vglnk.js). Our Amazon and eBay links carry
  * their own affiliate tags, and a VigLink rewrite replaces them: Amazon's
- * Associates terms bar another tool altering Amazon links. So each AU Amazon
+ * Associates terms bar another tool altering Amazon links. So each tagged Amazon
  * and eBay link is marked noskim. Other retailers stay open to Sovrn.
  */
 export function isTaggedNetworkUrl(rawUrl: string): boolean {
@@ -178,7 +177,7 @@ export function isTaggedNetworkUrl(rawUrl: string): boolean {
   } catch {
     return false;
   }
-  return (AMAZON_HOST.test(host) && Boolean(AMAZON_ASSOCIATE_TAG)) || (EBAY_HOST.test(host) && Boolean(EBAY_CAMPAIGN_ID));
+  return (AMAZON_HOST.test(host) && Boolean(AMAZON_ASSOCIATE_TAG)) || (Boolean(ebayRotationId(host)) && Boolean(EBAY_CAMPAIGN_ID));
 }
 
 /** rel for an outbound link to `url`: the standard set, plus noskim for tagged Amazon/eBay links. */

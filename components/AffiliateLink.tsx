@@ -14,12 +14,13 @@ interface Props {
  * rel attributes Google requires on paid links.
  */
 export default function AffiliateLink({ href, network, subId, className, children }: Props) {
+  const url = affiliateUrl(href, { network, subId });
   return (
     <a
-      href={affiliateUrl(href, { network, subId })}
+      href={url}
       className={className}
       target={affiliateLinkAttrs.target}
-      rel={affiliateRelFor(affiliateUrl(href, { network, subId }))}
+      rel={affiliateRelFor(url)}
     >
       {children}
     </a>
