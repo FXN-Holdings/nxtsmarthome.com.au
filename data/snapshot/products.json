@@ -225731,7 +225731,22 @@
    },
    "previousShortDescription": "【Next-level roller innovation】:The industry-first OZMO ROLLER 3.0 technology redefines deep floor cleaning. With 4,000 Pa downward pressure and 220 RPM high-speed scrubbing, it delivers powerful stain removal while its pioneering extended roller design covers more surface in each pass for greater"
   },
-  "editorial": {},
+  "editorial": {
+   "enabled": true,
+   "name": "ECOVACS DEEBOT X12S OmniCyclone",
+   "brand": "ECOVACS",
+   "bestFor": "A larger mixed-floor home whose owner values automated roller mopping, edge cleaning and a station that reduces routine bin and mop work.",
+   "pros": [
+    "The continuously washed roller targets sticky hard-floor messes without dragging the same dirty surface through the whole room.",
+    "The roller lifts and gains a cover over carpet, reducing contact between wet mop material and carpet fibres.",
+    "The station handles several routine cleaning tasks, including mop care, for a household that runs frequent schedules."
+   ],
+   "cons": [
+    "The station needs floor space, water access for refills and periodic cleaning despite its automation.",
+    "The high suction figure is a manufacturer laboratory claim and cannot establish performance on a particular rug or floor plan."
+   ],
+   "note": "## Where this model fits\n\nThe X12S OmniCyclone is worth considering when hard floors need frequent mopping and the home also contains carpet. Its OZMO ROLLER 3.0 uses a roller that is rinsed during the cleaning run. That design is relevant to kitchens and entries where a mop may otherwise carry a spill into the next room. ECOVACS also describes a stain pre-treatment spray for selected zones. Think about whether those are recurring jobs in your home. A household with mostly carpet and little hard flooring may get less value from the elaborate mopping system.\n\nThe mixed-floor transition deserves attention. ECOVACS says the roller lifts by 15 mm and a cover shields it during carpet cleaning. That is a useful design response to the question of damp carpet, although the height of the pile and any rug tassels still matter. Measure the thresholds between rooms and check the manufacturer's stated 2.5 cm obstacle crossing against the actual shape of each threshold. A rounded door strip and a sharp-edged step of the same height can present different problems.\n\n## Plan for the station\n\nThe OmniCyclone station automates several tasks, but it still needs a sensible position. Leave space for the robot to approach, remove water containers and reach the parts that need cleaning. In a small laundry or narrow hall, check the station footprint and lid clearance before purchase. The robot's 98 mm quoted height is also worth comparing with the gap beneath the furniture you expect it to clean. The station may reduce daily intervention while filters, brushes and the roller remain consumables to maintain.\n\nECOVACS quotes 27,000 Pa suction and several mop pressure figures on its Australian product page. These are product specifications, not a substitute for a result in your house. For an expensive cleaner, compare the retailer's exact X12S OmniCyclone listing, included accessories and return conditions. The product page also offers bundles and a differently named Pro Omni model, so confirm the model and station before comparing prices.\n\n## Source\n\n[ECOVACS Australia X12S OmniCyclone product information](https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-x12s-omnicyclone)"
+  },
   "sourceData": {
    "url": "https://www.amazon.com.au/dp/B0H9KPB36P",
    "asin": "B0H9KPB36P",
@@ -233188,7 +233203,7 @@
   "priceAud": 79,
   "currency": "AUD",
   "description": "About this item:\n• Whole-home coverage : keep devices connected at all times through robust wireless network\n• Low-power wireless protocol : make connected devices operate energy-efficiently\n• Smart alarm and doorbell : customize your chimes for specific notifications and doorbells\n• Local storage : save your stored video clips by inserting a microSD card and replaying on Tapo App\n• TP-Link is the World’s No.1 Wi-Fi Product Provider. Industry leading 1-year warranty and 24/7 technical support.\n•   See more product details",
-  "shortDescription": "The TP-Link Tapo IoT Hub with Chime is a dual-band Wi-Fi hub designed to connect compatible smart home devices. The brand says it maintains whole-home coverage and supports energy-efficient operation across security cameras, smart buttons, sensors, switches and video doorbells. It offers local microSD card storage for video clips, customisable chimes for notifications, and app-based control.",
+  "shortDescription": "The Tapo H200 hub connects compatible Tapo sensors, switches, buttons and selected cameras or doorbells. It can sound alerts and chimes and store recordings from supported cameras on a separately purchased microSD card. Check model and regional Sub-1G compatibility before buying.",
   "cmsDescriptionHtml": "<p><em>Features and specifications in this description are as the brand describes them.</em></p>\n<h3>Overview</h3><p>The TP-Link Tapo H200 is a smart home hub with an integrated chime, designed to connect and manage compatible Tapo devices including security cameras, video doorbells, smart buttons, sensors and switches. It provides whole-home coverage through a wireless network and uses a low-power wireless protocol to help connected devices operate more efficiently.</p><p>The hub connects via Wi-Fi and is controlled through the Tapo app. It includes a microSD card slot for local storage of video clips, which can be replayed within the app. The brand states it supports up to 64 devices plus 4 additional connections.</p><h3>Key features</h3><ul><li><strong>Integrated chime:</strong> the hub includes a built-in chime that can be customised for specific notifications and doorbell alerts from connected devices.</li><li><strong>Local video storage:</strong> a microSD card slot allows users to store video clips locally and replay them through the Tapo app without cloud dependency.</li><li><strong>Low-power protocol:</strong> the manufacturer says the hub uses a low-power wireless protocol to help connected devices run more efficiently.</li><li><strong>Multi-device support:</strong> it is listed with support for up to 64 devices plus 4 additional connections, compatible with Tapo security cameras, doorbells, buttons, sensors and switches.</li><li><strong>Wi-Fi 4 connectivity:</strong> operates on 2.4 GHz with 802.11n wireless compatibility and app or voice control options.</li></ul>",
   "specifications": [
    {
@@ -233360,7 +233375,22 @@
    },
    "previousShortDescription": "Whole-home coverage : keep devices connected at all times through robust wireless network Low-power wireless protocol : make connected devices operate"
   },
-  "editorial": {},
+  "editorial": {
+   "enabled": true,
+   "name": "Tapo H200 Smart Hub with Chime",
+   "brand": "TP-Link",
+   "bestFor": "A household building a compatible Tapo sensor and camera setup that needs one hub for alerts, a doorbell chime and local camera storage.",
+   "pros": [
+    "One hub can coordinate compatible Tapo sensors and up to four supported cameras or doorbells.",
+    "Built-in chime offers 19 ringtones and can act as an alarm for configured events.",
+    "A microSD card in the hub can store footage from supported Tapo cameras and doorbells."
+   ],
+   "cons": [
+    "Compatibility is model and region specific, so an existing Tapo device should be checked against the H200 support list before purchase.",
+    "The microSD card is sold separately and a single hub is another device that needs power and a working connection."
+   ],
+   "note": "## Who the H200 suits\n\nThe H200 makes sense when a Tapo home is growing beyond one camera or one button. A doorbell chime, sensor alert and camera storage can then share a hub rather than relying on the sound from a phone. Before ordering, list every device you expect to pair. Tapo's Australian product page identifies compatible camera and doorbell models, including the C420, C400 and D230. It also describes a limit of four supported cameras or doorbells alongside up to 64 control units for sensors, switches and buttons. A two-gang switch or a sensor with two measurements can count as more than one unit, so the headline number needs context.\n\nThe hub is a practical choice if local recording matters. It accepts a microSD card of up to 512 GB for footage from compatible cameras and doorbells. Include the card in the budget and decide where the hub will sit. A card in the hub keeps storage away from a camera mounted at the front door, though you still need a way to back up an important clip. A 19-tone chime can make a doorbell useful to someone who does not carry a phone around the house.\n\n## Check the radio and the device list\n\nThe Australian H200 page specifies regional Sub-1G frequencies for paired low-power devices. It does not promise that every Tapo or imported sensor works with this hub. Check the exact model and region of each sensor before buying an overseas bundle. The manufacturer's compatibility notes are especially relevant if you already have devices bought in another market.\n\nA household with only Wi-Fi plugs may have little reason to add this hub. If the goal is to connect a supported Tapo doorbell, several sensors and local recordings, the H200 has a clearer role. Decide how alerts should behave when someone is at home, then choose a location where the chime can actually be heard.\n\n## Source\n\n[Tapo Australia H200 product and compatibility information](https://www.tapo.com/au/product/smart-hub/tapo-h200/)"
+  },
   "sourceData": {
    "url": "https://www.amazon.com.au/dp/B0C8BJ9ZLB",
    "asin": "B0C8BJ9ZLB",
