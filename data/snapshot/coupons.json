@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:34:01.275Z",
+  "generatedAt": "2026-12-16T05:23:39.230Z",
   "source": "takedeals",
   "coupons": [
     {
@@ -32,7 +32,7 @@
       "startsAt": "2026-11-15T14:35:35.655981Z",
       "endsAt": "2026-12-16T18:45:23.465924Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db84796508f0016a",
-      "updatedAt": "2026-12-14T15:04:45.466484Z"
+      "updatedAt": "2026-12-15T08:39:12.872745Z"
     },
     {
       "id": "8d89aa9e-b5dc-4fe7-94a0-f1a40f3e99c6",
@@ -48,7 +48,7 @@
       "startsAt": "2026-11-15T14:35:35.902860Z",
       "endsAt": "2026-12-16T18:45:23.862143Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db8479baea13f462",
-      "updatedAt": "2026-12-14T13:57:31.564431Z"
+      "updatedAt": "2026-12-15T10:09:34.214782Z"
     },
     {
       "id": "d364f7eb-fbae-454c-bad3-3b4ce9eb502f",
@@ -64,7 +64,7 @@
       "startsAt": "2026-11-15T14:35:36.552688Z",
       "endsAt": "2026-12-16T18:45:24.094402Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db8479f41113f9ce",
-      "updatedAt": "2026-12-14T10:44:06.140015Z"
+      "updatedAt": "2026-12-15T13:54:18.015935Z"
     },
     {
       "id": "826bfe61-24a2-4c42-872c-d1be9c325018",
@@ -80,7 +80,7 @@
       "startsAt": "2026-11-15T14:35:37.366749Z",
       "endsAt": "2026-12-16T18:45:26.892961Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db847953a3cf2d46",
-      "updatedAt": "2026-12-14T13:06:13.024341Z"
+      "updatedAt": "2026-12-15T05:44:42.997111Z"
     },
     {
       "id": "356713de-31c1-428b-818b-ce8d818d6ec6",
@@ -112,7 +112,7 @@
       "startsAt": "2024-09-12T11:41:34Z",
       "endsAt": "2030-01-01T00:00:00Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d54ab2a4d114bf5f1e576",
-      "updatedAt": "2026-12-14T08:24:59.148903Z"
+      "updatedAt": "2026-12-15T12:54:18.755293Z"
     },
     {
       "id": "35d827a1-730c-4347-aa65-788ee4251671",
@@ -128,7 +128,7 @@
       "startsAt": "2024-09-12T11:40:57Z",
       "endsAt": "2030-01-01T00:00:00Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d54ab2a4d116eb0ce54f2",
-      "updatedAt": "2026-12-14T13:29:43.298177Z"
+      "updatedAt": "2026-12-15T09:46:07.610279Z"
     },
     {
       "id": "a01479d5-de19-4963-bdb6-1f6750dff183",
@@ -144,7 +144,7 @@
       "startsAt": "2026-11-15T14:31:30.475477Z",
       "endsAt": "2026-12-16T18:43:09.039942Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d4dcc7315e6e1110ce65f",
-      "updatedAt": "2026-12-14T11:57:24.124983Z"
+      "updatedAt": "2026-12-15T05:36:14.285335Z"
     },
     {
       "id": "7cf04c14-0ca9-495b-a774-fdce994330f0",
@@ -176,7 +176,7 @@
       "startsAt": "2026-11-15T14:31:29.581878Z",
       "endsAt": "2026-12-16T18:43:10.404130Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d4dcc7315e6a5c35ba19c",
-      "updatedAt": "2026-12-14T17:36:01.081289Z"
+      "updatedAt": "2026-12-15T13:19:27.198380Z"
     },
     {
       "id": "e1a609ee-9c57-4575-ad95-9d0953a94d49",
@@ -192,7 +192,7 @@
       "startsAt": "2026-11-15T14:35:37.575456Z",
       "endsAt": "2026-12-16T18:45:24.275710Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db84793f4db18b65",
-      "updatedAt": "2026-12-14T16:55:40.955591Z"
+      "updatedAt": "2026-12-15T10:37:34.344306Z"
     },
     {
       "id": "dbac319c-6457-411f-bd87-cbdc2db3ab41",
@@ -208,7 +208,7 @@
       "startsAt": "2026-11-15T14:35:37.762168Z",
       "endsAt": "2026-12-16T18:45:35.536202Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2d25db8479df61c90563",
-      "updatedAt": "2026-12-14T13:40:56.576307Z"
+      "updatedAt": "2026-12-15T05:50:08.169308Z"
     },
     {
       "id": "4b897a36-928f-4e40-95a2-fac362001fa2",
@@ -240,7 +240,7 @@
       "startsAt": "2026-11-15T12:37:35.510719Z",
       "endsAt": "2027-01-05T12:50:26.085410Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2a7d30bc2d9929b695c2",
-      "updatedAt": "2026-12-14T15:35:52.003505Z"
+      "updatedAt": "2026-12-15T09:25:48.242613Z"
     },
     {
       "id": "2e2edd90-8f9a-4dc7-b6a5-d02ba02a4338",
@@ -256,7 +256,7 @@
       "startsAt": "2026-11-15T12:37:35.819622Z",
       "endsAt": "2027-01-05T12:50:27.238786Z",
       "trackingUrl": "https://tr.tdwarp.com/b4dfaa662d2a7d30bc2d781a2b8b5b",
-      "updatedAt": "2026-12-14T10:41:11.165770Z"
+      "updatedAt": "2026-12-15T06:45:15.430292Z"
     }
   ]
 }
