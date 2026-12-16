@@ -188679,7 +188679,22 @@
    },
    "previousShortDescription": "Solar Charging: Keeps the battery full, so you don't have to. 3 hours of sunlight daily keeps it running. Day and Night Clarity: Infrared LEDs and an f/1.6 aperture allow more to be seen for excellent night"
   },
-  "editorial": {},
+  "editorial": {
+   "enabled": true,
+   "name": "eufy Security SoloCam S220",
+   "brand": "eufy",
+   "bestFor": "Homes monitoring one sunny outdoor entrance with an existing 2.4 GHz Wi-Fi signal and a preference for recordings stored at the camera.",
+   "pros": [
+    "An integrated solar panel reduces the need to bring a suitably positioned camera indoors to charge.",
+    "Internal storage lets a single camera record without a separate base station.",
+    "The Australian single-camera listing provides a distinct model number for comparing offers."
+   ],
+   "cons": [
+    "The solar panel and lens share a housing, which limits how independently they can be aimed.",
+    "The internal 8 GB storage has no card slot for increasing capacity at the camera."
+   ],
+   "note": "Take a look at the entrance from the position where the camera would actually sit. At a recessed front door the view may be ideal while the top of the camera spends the entire day under an eave. Moving the unit out to catch sunlight may change how clearly it sees a visitor at the door. A useful check before drilling is to inspect the same position in the morning and afternoon. Include nearby trees and the angle of the roof in that assessment.\n\nLook separately at the network connection. A phone connected to a fast five gigahertz network inside the house tells you little about the signal available to this camera outside. Check that your router provides a 2.4 GHz network and try the camera at the proposed position while you can still move it. Open the live view from indoors and walk through the area you intend to watch. Those checks help decide on a mounting point without relying on a quoted wireless range.\n\nThink about where you need the footage to stay. With the standalone setup the storage travels with the camera. That makes it a simple purchase for watching deliveries, but it matters if the mounting spot is within reach and the recording itself would be hard to replace. Decide how you would keep a copy of an important event before choosing between this camera and a system with a separate recorder.\n\nWhen comparing Australian offers, look for model T8134C21 and check the contents of the carton. The single-camera listing and a bundle including a HomeBase answer different questions about where recordings are stored. A higher bundle price can make sense for someone planning several cameras. Someone who only wants to see one gate should first check whether that gate has the sunlight, the signal and the viewing angle this design needs.\n\n## Sources\n\n- https://www.eufy.com/au/products/s220-solocam\n- https://service.eufy.com/au/article-description/eufy-S220-SoloCam-FAQ\n- https://www.harveynorman.com.au/eufy-security-solocam-s220-2k-wireless-outdoor-camera.html"
+  },
   "sourceData": {
    "url": "https://www.amazon.com.au/dp/B0BZ55JZ4S",
    "asin": "B0BZ55JZ4S",
@@ -239333,7 +239348,22 @@
    },
    "previousShortDescription": "Home Automation - Automatically turns on/off home electronics when settings fall outside their preset ranges. Fast & Accurate Monitoring - Detects temperature and humidity with high-accuracy Swiss-made sensor. Obtaining and update data every 2 seconds. (Accuracy: ±0.3 °C, ±3%"
   },
-  "editorial": {},
+  "editorial": {
+   "enabled": true,
+   "name": "Tapo T310 Temperature and Humidity Sensor",
+   "brand": "Tapo",
+   "bestFor": "Households with a Tapo H100 hub who want to see how one room changes through the day and get an alert when it crosses a chosen threshold.",
+   "pros": [
+    "App history lets you compare a room before and after a change such as opening the blinds.",
+    "Temperature and humidity can both trigger a Tapo automation.",
+    "Shelf placement and magnetic mounting let you try different positions before fixing it in place."
+   ],
+   "cons": [
+    "Budget for the H100 hub if this is your first Tapo sensor.",
+    "There is no room readout to glance at as you walk past. For a shared display, compare the T315."
+   ],
+   "note": "## What it can tell you about one room\n\nThe T310 is useful when your question has a time attached. Perhaps a study feels comfortable at breakfast but warms up before the afternoon sun reaches the desk. A spot reading when you finish work tells you very little about when that change starts. Leave the T310 in one place over several comparable afternoons and check the temperature graph against the times you opened the window or lowered the blind. You can then choose an alert that gives you time to act. Keep a note of what changed in the room so you can interpret the graph afterwards.\n\nGive some thought to what you actually want to measure before mounting the sensor. A shelf beside the window answers a different question from a shelf beside your chair. If your goal is comfort at the desk, start near the desk, away from direct sun and the air conditioner's outlet. For a comparison between positions, change one thing at a time and let the reading settle. A humidity change alone cannot tell you which activity caused it.\n\n## Choosing between an alert and a display\n\nThe appeal of the T310 is that you can check the room without being in it. If a visitor or another member of the household needs to read the temperature on the wall, look instead at the [Tapo T315 monitor with display](/products/tp-link-tapo-smart-temperature-humidity-monitor/). If you already use the Tapo app, try a phone alert before setting up an automatic action. You can see whether normal fluctuations trigger too many notifications and adjust the threshold before linking it to another device.\n\nCheck the bundle contents when comparing Australian offers. The Australian manufacturer page specifies an H100 hub, so the sensor price alone can understate the cost of monitoring your first room. If your only requirement is an occasional reading while you are standing there, a standalone room thermometer with a display is a simpler purchase.\n\n## Sources\n\n[Tapo Australia: T310 specifications, installation options and hub requirement](https://www.tapo.com/au/product/smart-sensor/tapo-t310/)"
+  },
   "sourceData": {
    "url": "https://www.amazon.com.au/dp/B0BLRQ5HTT",
    "asin": "B0BLRQ5HTT",
@@ -243874,7 +243904,22 @@
    },
    "previousShortDescription": "AX3000 Dual Band WiFi - Super-fast WiFi 6 with speeds up to 3.0 Gbps 4 Streams, Less Lag - 2×2/HE160 2402 Mbps + 2×2 574"
   },
-  "editorial": {},
+  "editorial": {
+   "enabled": true,
+   "name": "TP-Link Deco X55 three-pack",
+   "brand": "TP-Link",
+   "bestFor": "Households extending Wi-Fi across several rooms who can place two additional nodes near power and have Ethernet between floors or space for a wireless link.",
+   "pros": [
+    "Ethernet between nodes frees the wireless link for clients.",
+    "Three Ethernet ports on each unit let a desk or TV cabinet connect wired devices.",
+    "Support for both 2.4 GHz and 5 GHz suits a mix of older smart devices and newer computers."
+   ],
+   "cons": [
+    "Gigabit ports cap the speed available over any single wired connection.",
+    "The pack uses two wireless bands, so a wireless link between nodes shares spectrum with household devices."
+   ],
+   "note": "Start by mapping the rooms where the present router still gives a useful signal. A three-pack gives you three placement decisions. The first Deco sits near the internet connection. A sensible starting position for the second is somewhere between that point and the room with unreliable reception. Put the third where it serves a different part of the home. A distant node needs a way back to the first one, even if a phone next to it shows full signal.\n\nIn a house with Ethernet already installed, the decision changes. For example, a wall socket in a study and another upstairs can carry the links between the Decos. That leaves placement more dependent on where people actually use their devices. Count the ports you need before ordering. A cable back to the network takes up one port on the satellite, and a television, console and desktop would already need three more. A small switch may belong in the budget for that room.\n\nConsider what the AX3000 label means for the equipment you own. TP-Link lists separate maximum radio rates for the two bands. A single device uses one band for its connection. The laptop beside a satellite, a camera at the back gate and a wired desktop can therefore see very different results. For a household whose concern is one unreliable video call upstairs, the stability of the link between nodes matters more than the largest number on the carton.\n\nIf you expect to move soon, sketch the likely layout there as well. Three identical units give flexibility when rooms change roles, but the third unit only earns its place when it has a useful location and a power outlet. Check the retailer's pack description carefully because TP-Link also lists the X55 as a single unit.\n\n## Sources\n\n- https://www.tp-link.com/au/home-networking/deco/deco-x55/"
+  },
   "sourceData": {
    "url": "https://www.amazon.com.au/dp/B09FPPVPRM",
    "asin": "B09FPPVPRM",
