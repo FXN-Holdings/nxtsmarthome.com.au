@@ -175,7 +175,7 @@ Thread deserves its own explanation because it is where most Matter confusion st
 
 Thread is a low-power wireless mesh built on the same 802.15.4 radio standard as Zigbee. Battery-powered devices use it because it sips power — a Thread door sensor can run for years on a coin cell, which a Wi-Fi sensor never could.
 
-Thread devices need a **border router** to reach the rest of your network. You very likely already own one without knowing it. Apple HomePod mini, Apple TV 4K (later models), Google Nest Hub (2nd gen), Nest Wifi Pro, several Amazon Echo models and the SmartThings hub all act as Thread border routers.
+Thread devices need a **border router** to reach the rest of your network. You very likely already own one without knowing it. [Apple HomePod mini](/products/apple-homepod-mini/), Apple TV 4K (later models), [Google Nest Hub (2nd gen)](/products/google-nest-hub-2nd-gen-smart-display/), Nest Wifi Pro, several Amazon Echo models and the SmartThings hub all act as Thread border routers.
 
 Two practical implications:
 

@@ -161,7 +161,7 @@ Zigbee's other historical weakness was interoperability — manufacturers implem
 
 Thread uses the same 802.15.4 radio as Zigbee, so it shares the low-power mesh characteristics. The difference is that Thread is IP-based — every device gets its own IPv6 address and is addressable directly on your network, without a hub translating.
 
-Thread needs a **border router** to bridge the mesh onto your home network. You may already own one: Apple HomePod mini, Apple TV 4K, Google Nest Hub (2nd gen), several Echo models and the SmartThings hub all provide this.
+Thread needs a **border router** to bridge the mesh onto your home network. You may already own one: [Apple HomePod mini](/products/apple-homepod-mini/), Apple TV 4K, [Google Nest Hub (2nd gen)](/products/google-nest-hub-2nd-gen-smart-display/), several Echo models and the SmartThings hub all provide this.
 
 Thread is the low-power transport for Matter, which means it is where the industry is heading for sensors, locks and buttons. If you are buying new battery devices today and have a border router, Thread is the sensible default.
 
