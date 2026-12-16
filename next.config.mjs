@@ -12,6 +12,16 @@ const nextConfig = {
   // Verification builds set NEXT_DIST_DIR so they never overwrite the default .next.
   distDir: process.env.NEXT_DIST_DIR || (process.env.NODE_ENV === 'development' ? '.next-dev' : '.next'),
   reactStrictMode: true,
+  ...(process.env.NETLIFY === 'true' && {
+    // Serve images from the CDN without also packing them into the SSR function.
+    outputFileTracingExcludes: { '/*': ['./public/**/*', './data/live*/**/*'] },
+    outputFileTracingIncludes: {
+      '/*': [
+        './data/netlify-assets.json', './data/merged-articles.json', './lib/nav-cache.json',
+        './data/snapshot/*.json', './content/articles/*.md', './content/authors/*.md',
+      ],
+    },
+  }),
   // No "x-powered-by: Next.js" header (audit L2): it only advertises the stack.
   poweredByHeader: false,
   trailingSlash: true,

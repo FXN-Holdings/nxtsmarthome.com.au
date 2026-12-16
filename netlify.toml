@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "24"
+  NEXT_TELEMETRY_DISABLED = "1"
+
+[[redirects]]
+  from = "https://www.nxtsmarthome.com.au/*"
+  to = "https://nxtsmarthome.com.au/:splat"
+  status = 301
+  force = true

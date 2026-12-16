@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Where to mount a battery Ring doorbell</title>
+  <desc id="d">A front door seen from outside. The doorbell sits on the door frame on the handle side, about 1.2 metres above the ground. Notes: mount it on the frame or wall, never on glass; keep a clear view of the doorstep that a security screen door doesn't block; check the Wi-Fi signal at that spot before you fix anything.</desc>
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker>
+  </defs>
+  <!-- wall and ground -->
+  <rect x="60" y="70" width="560" height="510" fill="#f8fafc"/>
+  <g stroke="#e2e8f0" stroke-width="2">
+    <path d="M60 130 H620 M60 190 H620 M60 250 H620 M60 310 H620 M60 370 H620 M60 430 H620 M60 490 H620 M60 550 H620"/>
+  </g>
+  <path d="M40 580 H640" stroke="#334155" stroke-width="4"/>
+  <!-- door frame and door -->
+  <rect x="200" y="100" width="280" height="480" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+  <rect x="222" y="122" width="236" height="458" rx="4" fill="#e0e7ff" stroke="#4f46e5" stroke-width="3"/>
+  <rect x="252" y="160" width="176" height="150" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+  <rect x="252" y="340" width="176" height="200" rx="6" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+  <circle cx="436" cy="350" r="8" fill="#334155"/>
+  <text x="340" y="242" text-anchor="middle" font-size="16" fill="#4338ca">Front door</text>
+  <!-- doorbell on the frame, handle side -->
+  <rect x="490" y="296" width="30" height="62" rx="10" fill="#0f172a"/>
+  <circle cx="505" cy="310" r="6" fill="#38bdf8"/>
+  <circle cx="505" cy="340" r="9" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <!-- height dimension -->
+  <path d="M570 336 V572" stroke="#475569" stroke-width="3" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path d="M526 327 H590" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="582" y="436" width="78" height="40" rx="8" fill="#0f172a"/>
+  <text x="621" y="463" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1.2 m</text>
+  <!-- marker 1 on doorbell -->
+  <circle cx="505" cy="264" r="18" fill="#4f46e5"/><text x="505" y="271" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+  <!-- callouts -->
+  <g font-size="19">
+    <circle cx="726" cy="120" r="18" fill="#4f46e5"/><text x="726" y="127" text-anchor="middle" font-weight="700" fill="#ffffff">1</text>
+    <text x="760" y="118" font-weight="700" fill="#0f172a">About 1.2 m off the ground</text>
+    <text x="760" y="146" fill="#334155">Ring's recommended height, on the</text>
+    <text x="760" y="170" fill="#334155">handle side so it faces visitors.</text>
+
+    <circle cx="726" cy="240" r="18" fill="#4f46e5"/><text x="726" y="247" text-anchor="middle" font-weight="700" fill="#ffffff">2</text>
+    <text x="760" y="238" font-weight="700" fill="#0f172a">Frame or wall, never glass</text>
+    <text x="760" y="266" fill="#334155">Timber frames take screws directly.</text>
+    <text x="760" y="290" fill="#334155">Brick needs drilled holes and anchors.</text>
+
+    <circle cx="726" cy="360" r="18" fill="#4f46e5"/><text x="726" y="367" text-anchor="middle" font-weight="700" fill="#ffffff">3</text>
+    <text x="760" y="358" font-weight="700" fill="#0f172a">A clear view of the doorstep</text>
+    <text x="760" y="386" fill="#334155">Not behind a security screen door,</text>
+    <text x="760" y="410" fill="#334155">which blocks the camera and the signal.</text>
+
+    <circle cx="726" cy="480" r="18" fill="#0f766e"/><text x="726" y="487" text-anchor="middle" font-weight="700" fill="#ffffff">4</text>
+    <text x="760" y="478" font-weight="700" fill="#0f172a">Test Wi-Fi here before fixing it</text>
+    <text x="760" y="506" fill="#334155">Hold it in place, open Live View and</text>
+    <text x="760" y="530" fill="#334155">check Signal Strength in Device Health.</text>
+  </g>
+</svg>

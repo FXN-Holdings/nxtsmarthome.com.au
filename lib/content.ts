@@ -603,8 +603,17 @@ export { articleHref } from './urls';
  * max-age=2592000 — without the ?v= hash a regenerated cover stays invisible in
  * browsers and at the CDN edge for up to 30 days.
  */
+const assetManifest = path.join(process.cwd(), 'data/netlify-assets.json');
+const deployedAssets: Record<string, string> | null = fs.existsSync(assetManifest)
+  ? JSON.parse(fs.readFileSync(assetManifest, 'utf8'))
+  : null;
+
 function assetUrl(candidates: string[], fallback: string): string {
   for (const rel of candidates) {
+    if (deployedAssets) {
+      if (deployedAssets[rel]) return `/${rel}?v=${deployedAssets[rel]}`;
+      continue;
+    }
     try {
       const { size, mtimeMs } = fs.statSync(path.join(process.cwd(), 'public', rel));
       const v = (size ^ Math.round(mtimeMs)).toString(36).slice(-6);

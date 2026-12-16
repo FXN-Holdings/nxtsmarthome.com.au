@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">How to fix a battery Ring doorbell to your wall</title>
+  <desc id="d">If you rent or can't drill, use Ring's No-Drill Mount for your model: stick it to a smooth, clean surface that isn't glass, hold it for five minutes and wait an hour before attaching the doorbell. Otherwise, check the surface beside the door. A timber frame takes the screws directly with no drill or anchors. Brick, block or render needs 6 mm pilot holes and the included wall anchors. An angled or recessed spot needs Ring's Wedge Kit or Corner Kit fitted first.</desc>
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+  <g font-size="18">
+    <rect x="60" y="40" width="440" height="110" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+    <text x="280" y="86" text-anchor="middle" font-weight="700" fill="#0f172a">Are you renting, or would you</text>
+    <text x="280" y="113" text-anchor="middle" font-weight="700" fill="#0f172a">rather not drill at all?</text>
+    <path d="M500 95 H640" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+    <text x="570" y="82" text-anchor="middle" font-weight="700" fill="#15803d">Yes</text>
+    <rect x="650" y="25" width="500" height="140" rx="14" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+    <text x="900" y="64" text-anchor="middle" font-weight="700" fill="#3730a3">Use Ring's No-Drill Mount for your model</text>
+    <text x="900" y="94" text-anchor="middle" fill="#3730a3">Smooth, clean surface, not glass</text>
+    <text x="900" y="121" text-anchor="middle" fill="#3730a3">Press for 5 minutes, wait 1 hour,</text>
+    <text x="900" y="148" text-anchor="middle" fill="#3730a3">then screw the doorbell to the plate</text>
+    <path d="M280 150 V240" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+    <text x="300" y="202" font-weight="700" fill="#b91c1c">No</text>
+    <rect x="60" y="250" width="1090" height="80" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+    <text x="605" y="298" text-anchor="middle" font-weight="700" fill="#0f172a">What's beside your front door, at about 1.2 m high?</text>
+    <path d="M240 330 V400" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+    <path d="M605 330 V400" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+    <path d="M970 330 V400" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="60" y="410" width="350" height="190" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+    <text x="235" y="452" text-anchor="middle" font-weight="700" fill="#14532d">Timber door frame</text>
+    <text x="235" y="490" text-anchor="middle" fill="#166534">Screw the bracket on</text>
+    <text x="235" y="516" text-anchor="middle" fill="#166534">with the included screws.</text>
+    <text x="235" y="542" text-anchor="middle" fill="#166534">No drill or anchors needed.</text>
+    <rect x="430" y="410" width="350" height="190" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+    <text x="605" y="452" text-anchor="middle" font-weight="700" fill="#7c2d12">Brick, block or render</text>
+    <text x="605" y="490" text-anchor="middle" fill="#9a3412">Mark the holes, drill 6 mm</text>
+    <text x="605" y="516" text-anchor="middle" fill="#9a3412">pilot holes, then push in</text>
+    <text x="605" y="542" text-anchor="middle" fill="#9a3412">the included wall anchors.</text>
+    <rect x="800" y="410" width="350" height="190" rx="14" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+    <text x="975" y="452" text-anchor="middle" font-weight="700" fill="#1e293b">Angled or recessed spot</text>
+    <text x="975" y="490" text-anchor="middle" fill="#334155">Fit Ring's Wedge Kit or</text>
+    <text x="975" y="516" text-anchor="middle" fill="#334155">Corner Kit first, so the</text>
+    <text x="975" y="542" text-anchor="middle" fill="#334155">camera faces the doorstep.</text>
+  </g>
+</svg>

@@ -11,7 +11,7 @@ audience and voice in [PRODUCT.md](PRODUCT.md); visual design in [DESIGN.md](DES
 | Framework | Next.js 16.3 (App Router, built with `next build --webpack`), React 19.2, TypeScript 5.7 |
 | Styling | Tailwind CSS 4 + `@tailwindcss/typography` |
 | Content | Markdown with front matter (`gray-matter`), rendered by unified / remark-gfm / rehype |
-| Images | `sharp` via the Next image optimiser; files in `public/` (not in Git) |
+| Images | Static files in `public/`, tracked in Git |
 | Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx, on `devserver` (94.23.205.188) |
 | Product data | AtroPIM (`pim.fxnstudio.com`), exported into `data/snapshot/*.json` (see below) |
 | CMS | None. Git is the editorial source; Strapi and Payload are retired (`scripts/retired-strapi/`) |
@@ -24,7 +24,6 @@ The site needs no CMS credentials (verified 31 Oct 2026 with Strapi unreachable)
 nvm use                  # Node 24
 npm ci
 cp /path/to/.env.local . # git-ignored: SMTP, AdSense, DataForSEO, analytics settings (never commit it)
-npm run media:pull       # first time only: images from the R2 copy into public/
 npm run dev              # http://127.0.0.1:3022
 npm run typecheck
 ./deploy.sh              # build, swap, restart, health check, automatic rollback
@@ -37,6 +36,22 @@ npm run typecheck
 - Article images get their width and height from `data/image-sizes.json`. After adding an image to an article, run
   `node scripts/image-sizes.mjs`.
 
+## Netlify
+
+Import `FXN-Holdings/nxtsmarthome.com.au` from GitHub with production branch `main` and the repository root as the base.
+`netlify.toml` selects Node 24, `npm run build` and `.next`. Keep the automatic Next.js adapter enabled.
+The contact and comment routes, price history and middleware need the server runtime.
+
+- Set `NEXT_PUBLIC_ADSENSE_CLIENT` for builds so verification and `/ads.txt` work.
+- Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` for production functions
+  in Netlify. Keep mailbox credentials out of Git and untrusted preview builds. Leave other server secrets on the original host.
+- Commit updated images with the articles. On Netlify, `scripts/netlify-assets.mjs` records cover and hero versions in a small
+  manifest so server functions can resolve filenames without bundling the entire public directory.
+- Netlify builds read the committed `data/snapshot/` files. Push approved price changes to the production branch with
+  automatic builds enabled. Local changes to `data/live/` and calls to the original server's revalidation route cannot update Netlify.
+- Test the Netlify hostname before moving DNS. Check images, search, price history, redirects, `/ads.txt` and email delivery.
+  Configure both the apex domain and `www` in Netlify, with the apex as primary. Keep the current server available during cutover.
+
 ## Layout
 
 | Path | What |
@@ -48,9 +63,9 @@ npm run typecheck
 | `content/products/*.md` | 224 curated product files (verdict, pros, cons) layered over the catalogue |
 | `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from Directus (git) |
 | `data/live/` | The copy of the published files the running site reads (git-ignored; `scripts/publish-live-data.sh`, `lib/live-data.ts`) |
-| `public/` | Images (`media/uploads`, `covers`, `images`, `heroes`), git-ignored |
+| `public/` | Images (`media/uploads`, `covers`, `images`, `heroes`), tracked in Git |
 | `scripts/` | Build helpers (`gen-redirects`, `image-sizes`, `link-products`, `new-article`), audits, cover generation |
-| `deploy.sh` | The only way to publish |
+| `deploy.sh` | Deploy to the self-hosted Node server |
 
 ## Writing articles
 
@@ -158,7 +173,7 @@ longer has a price script or a price file of its own: `public/data/products.json
 `lib/retailer-logos.ts` keeps its hand-picked marks first; retailers without one fall back to
 `data/snapshot/retailer-marks.json` (generated, never hand-edited): an AtroPIM wordmark, else the
 retailer's square site icon, shown beside its name (`retailerIconSrc`) in the price box, the
-"Where to Buy" table and product cards. Files are in `public/images/retailers/pim/` (git-ignored).
+"Where to Buy" table and product cards. Files are in `public/images/retailers/pim/` (tracked in Git).
 Refresh: in the PIM repo, `node sync/bin/export-nxtsmarthome-logos.mjs` (dry run) then `--write`,
 then `./deploy.sh`. Retailers with nothing in AtroPIM keep the name tile.
 
@@ -186,8 +201,8 @@ certificate issued 8 Dec 2026, renews there).
   across with the tree; `node_modules` and the build directories were not (they are rebuilt).
 - Monthly SEO checks: `nxtsmarthome-seo-monitor.timer` (tenth of the month, 05:30 UTC) runs `/usr/local/libexec/nxtsmarthome-seo-monitor`
   and writes to `/var/lib/nxtsmarthome-seo-monitor/<date>`. It moved with the site on 17 Dec 2026 and is enabled on the new server only.
-- Deploy: `./deploy.sh` from branch `main`. A `git push` alone publishes nothing (prices and product data publish daily without one).
-- Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, git-ignored. The R2 bucket `nxtsmarthome-com-au-media` still
+- Deploy: `./deploy.sh` from branch `main`. A `git push` alone does not deploy to the Node server (prices and product data publish daily without one).
+- Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, tracked in Git. The R2 bucket `nxtsmarthome-com-au-media` still
   holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.
 - Gone pages (10 Dec 2026): `middleware.ts` returns **410** for old-site URL patterns with no page (`/prices-drop…`, numbered PrestaShop category paths, `*.html`, `/home/`, `/registration/`), so Search Console drops them. Redirects still run first. Keep the patterns narrow and check them against the sitemap before adding one.

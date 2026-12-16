@@ -236,7 +236,7 @@ const redirects = [
   '',
   '# Images are in Cloudflare R2 (scripts/r2-media.mjs). The build rewrites HTML to point there; these forward the',
   '# paths that stay in the React flight data, and any old link. Keep in step with PREFIXES in r2-media.mjs.',
-  ...MEDIA_PREFIXES.map((prefix) => `/${prefix}/* ${MEDIA_URL}/${prefix}/:splat 301`),
+  ...(process.env.NETLIFY === 'true' ? [] : MEDIA_PREFIXES).map((prefix) => `/${prefix}/* ${MEDIA_URL}/${prefix}/:splat 301`),
   '',
 ].join('\n');
 
