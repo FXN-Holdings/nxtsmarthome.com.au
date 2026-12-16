@@ -147,20 +147,6 @@ function slugify(value: string): string {
     .replace(/(^-|-$)/g, '');
 }
 
-function extractHeadings(markdown: string): Heading[] {
-  const headings: Heading[] = [];
-  // Ignore anything inside fenced code blocks so ``` # comments ``` are not treated as headings.
-  const withoutCode = markdown.replace(/```[\s\S]*?```/g, '');
-  const re = /^(#{2,3})\s+(.+)$/gm;
-  let match: RegExpExecArray | null;
-  while ((match = re.exec(withoutCode)) !== null) {
-    const level = match[1].length;
-    const text = match[2].replace(/[*_`]/g, '').trim();
-    headings.push({ id: slugify(text), text, level });
-  }
-  return headings;
-}
-
 /*
  * In-body links to our own articles, made canonical before rendering (audit
  * S1): stored links use the category KEY (/security/<slug>), which
@@ -265,7 +251,7 @@ const IMAGE_SIZES: Record<string, [number, number]> = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), 'data/image-sizes.json'), 'utf8'),
 );
 
-type HastNode = { type: string; tagName?: string; properties?: Record<string, unknown>; children?: HastNode[] };
+type HastNode = { type: string; value?: string; tagName?: string; properties?: Record<string, unknown>; children?: HastNode[] };
 
 /** Gives Markdown images their width and height so the page does not jump while they load. */
 function rehypeImageSizes() {
@@ -281,7 +267,13 @@ function rehypeImageSizes() {
   return walk;
 }
 
-async function renderMarkdown(markdown: string): Promise<string> {
+function headingText(node: HastNode): string {
+  if (node.type === 'text') return node.value ?? '';
+  return node.children?.map(headingText).join('') ?? '';
+}
+
+async function renderMarkdown(markdown: string) {
+  const headings: Heading[] = [];
   markdown = canonicaliseArticleLinks(markdown);
   const file = await unified()
     .use(remarkParse)
@@ -289,10 +281,20 @@ async function renderMarkdown(markdown: string): Promise<string> {
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeImageSizes)
     .use(rehypeSlug)
+    // Read the IDs assigned to the rendered headings, including duplicate suffixes.
+    .use(() => (tree: HastNode) => {
+      const collect = (node: HastNode) => {
+        if ((node.tagName === 'h2' || node.tagName === 'h3') && typeof node.properties?.id === 'string') {
+          headings.push({ id: node.properties.id, text: headingText(node), level: Number(node.tagName[1]) });
+        }
+        node.children?.forEach(collect);
+      };
+      collect(tree);
+    })
     .use(rehypeAutolinkHeadings, { behavior: 'wrap' })
     .use(rehypeStringify, { allowDangerousHtml: true })
     .process(markdown);
-  return affiliateHtmlLinks(String(file));
+  return { html: affiliateHtmlLinks(String(file)), headings };
 }
 
 /**
@@ -361,13 +363,12 @@ async function fromStrapi(post: StrapiPost): Promise<Article | null> {
       .map((f) => ({ q: f.q ?? f.question ?? '', a: f.a ?? f.answer ?? '' }))
       .filter((f) => f.q && f.a),
     slug: post.slug,
-    html: await renderMarkdown(body),
+    ...(await renderMarkdown(body)),
     raw: body,
     wordCount: words,
     // From the word count at 225wpm. The CMS's readingTimeMinutes was stale
     // (a 3,800-word guide showed "6 min read"), so it is no longer used.
     readingMinutes: Math.max(1, Math.round(words / 225)),
-    headings: extractHeadings(body),
     categoryMeta: getCategoryByKey(categoryKey),
   } as Article;
 }

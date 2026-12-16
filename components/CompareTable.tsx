@@ -1,13 +1,20 @@
 import AffiliateLink from './AffiliateLink';
-import type { ArticleCompare, ProductRef } from '@/lib/content';
+import type { Product } from '@/lib/products';
+import type { ArticleCompare } from '@/lib/content';
 import { responsiveImg } from '@/lib/image';
 
 interface Props {
   compare: ArticleCompare;
   /** The compared products, already loaded; matched to `compare.products` by slug. */
-  products: Array<ProductRef & { slug: string }>;
+  products: Product[];
   /** Article slug, the affiliate subID. */
   subId: string;
+}
+
+function productLabel(product: Product) {
+  return product.brand && !product.name.toLowerCase().startsWith(product.brand.toLowerCase())
+    ? `${product.brand} ${product.name}`
+    : product.name;
 }
 
 /**
@@ -59,7 +66,9 @@ export default function CompareTable({ compare, products, subId }: Props) {
                     />
                   )}
                   <span className="block text-base font-bold leading-6 text-slate-900 dark:text-white">
-                    {p.brand && !p.name.startsWith(p.brand) ? `${p.brand} ${p.name}` : p.name}
+                    {p.detailHref ? (
+                      <a href={p.detailHref} className="underline decoration-1 underline-offset-4">{productLabel(p)}</a>
+                    ) : productLabel(p)}
                   </span>
                   {p.bestFor && <span className="mt-1 block text-[13px] text-slate-600 dark:text-slate-400">Suits: {p.bestFor}</span>}
                 </th>

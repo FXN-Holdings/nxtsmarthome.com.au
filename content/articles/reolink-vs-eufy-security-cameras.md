@@ -251,7 +251,7 @@ Your existing setup may involve hardwired cameras, or you may be considering add
 
 Resolution figures quoted by manufacturers — 2K, 4K and so on — describe the camera's stated capture quality. However, real-world clarity also depends on lighting, compression, and how footage is viewed (live stream versus downloaded clip). Both Reolink and Eufy cameras in this list include some form of AI-assisted detection, distinguishing between people, vehicles, or animals rather than triggering on every leaf that blows past. How well this works in practice can vary by scene complexity, so it's worth checking recent buyer feedback for the specific model rather than relying on detection claims alone.
 
-Indoor use cases differ from outdoor ones. The eufy Security Indoor Cam S350 Dual-Lens, for example, is designed with dual 4K+2K lenses and 360-degree pan and tilt, aimed at pet and baby monitoring rather than perimeter security. You may need an indoor camera for a nursery or living area alongside your outdoor Reolink or Eufy cameras. If so, it's worth considering as a complementary unit rather than expecting an outdoor-rated camera to do double duty indoors.
+Indoor use cases differ from outdoor ones. The [eufy Security Indoor Cam S350 Dual-Lens](/products/eufy-security-indoor-cam-s350-dual-lens/), for example, is designed with dual 4K+2K lenses and 360-degree pan and tilt, aimed at pet and baby monitoring rather than perimeter security. You may need an indoor camera for a nursery or living area alongside your outdoor Reolink or Eufy cameras. If so, it's worth considering as a complementary unit rather than expecting an outdoor-rated camera to do double duty indoors.
 
 ## App Experience and Smart Home Integration
 

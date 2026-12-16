@@ -222,7 +222,7 @@ The Ecovacs Deebot X2 Omni Square uses a square-ish chassis intended to sit low 
 
 ::product:ecovacs-deebot-x2-omni-square-robot-vacuum::
 
-For households with dogs or cats, the Ecovacs Deebot T30 Pro Omni takes a different focus. It has an 11,000 Pa ZeroTangle brush designed specifically to resist long hair wrap-around. That's one of the most common complaints from Australian pet owners running robot vacuums on carpet or rugs. If hair tangling around the brush has been the deciding factor against a robot vacuum in your home before, this is the kind of model worth shortlisting. For a broader look at pet-specific buying factors, the [homes with pets section of our robot vacuum buying guide](https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australia/#homes-with-pets) goes into more detail.
+For households with dogs or cats, the Ecovacs Deebot T30 Pro Omni takes a different focus. It has an 11,000 Pa ZeroTangle brush designed specifically to resist long hair wrap-around. That's one of the most common complaints from Australian pet owners running robot vacuums on carpet or rugs. If hair tangling around the brush has been the deciding factor against a robot vacuum in your home before, this is the kind of model worth shortlisting. For a broader look at pet-specific buying factors, the [pet hair section of our robot vacuum buying guide](/robot-vacuums/robot-vacuum-buying-guide-australia/#how-well-do-robot-vacuums-handle-pet-hair) goes into more detail.
 
 ::product:ecovacs-deebot-t30-pro-omni-robot-vacuum::
 

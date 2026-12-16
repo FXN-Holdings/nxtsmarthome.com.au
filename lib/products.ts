@@ -10,6 +10,7 @@ import type { ProductRef, RetailerLink } from './content';
 
 
 export interface Product extends ProductRef {
+  detailHref?: string;
   slug: string;
   /** Every string an article might use to name this product. Drives auto-detection. */
   match: string[];
@@ -172,6 +173,7 @@ export async function getAllProducts(): Promise<Product[]> {
  */
 function fromCatalogue(p: TopProduct): Product {
   return {
+    detailHref: `/products/${p.slug}/`,
     slug: p.slug,
     name: p.name,
     brand: p.brand,

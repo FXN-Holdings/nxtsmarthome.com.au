@@ -20,6 +20,8 @@ import { retailerReviews, reviewSummary } from '@/lib/review-sources';
 import StarRating from '@/components/StarRating';
 import { responsiveImg } from '@/lib/image';
 import { site } from '@/lib/site';
+import { articleHref } from '@/lib/urls';
+import { getProductGuides } from '@/lib/product-guides';
 
 /**
  * "Aqara Hub M100" from brand "Aqara" + name "Hub M100", without doubling the
@@ -165,6 +167,8 @@ export default async function ProductDetailPage({
   const { slug } = await params;
   const product = (await getTopProductBySlug(slug));
   if (!product) notFound();
+
+  const guides = await getProductGuides(product);
 
   // Related products: same subcategory first, then the wider category. Variants
   // of this same product ("… Pro", "… Ultra") are excluded — they are near
@@ -486,6 +490,21 @@ export default async function ProductDetailPage({
           subId={`detail-table-${product.slug}`}
           pricesCheckedAt={product.pricesCheckedAt}
         />
+
+        {guides.length > 0 && (
+          <section aria-labelledby="product-guides" className="my-10">
+            <h2 id="product-guides" className="mb-3 text-2xl font-semibold">Related guides</h2>
+            <ul className="space-y-2">
+              {guides.map((guide) => (
+                <li key={guide.slug}>
+                  <Link href={articleHref(guide)} className="text-[#0046be] underline underline-offset-2 hover:no-underline dark:text-blue-400">
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Related products — six per row on desktop */}
         <RelatedProducts products={relatedProducts} />

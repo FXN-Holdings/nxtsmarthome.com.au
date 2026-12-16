@@ -240,7 +240,7 @@ Be realistic about what won't transfer cleanly. Automations and scenes almost al
 
 The physical hardware itself rarely needs replacing. Zigbee and Z-Wave bulbs, switches and sensors keep working as long as a coordinator is available for them to join, which is exactly why keeping a dedicated coordinator running during the transition matters so much. Fixed wiring, like hardwired smart switches or new circuits, isn't something to touch yourself. If any part of your migration involves new wiring rather than just re-pairing an existing device, engage a licensed electrician to handle the AS/NZS-compliant work.
 
-For households wanting a lighting-focused entry point rather than a full ecosystem overhaul, the Philips Hue Bridge (V2) remains a solid option. It suits starters adding colour-changing lights and voice control to a home. It also typically supports Matter for onward migration if you decide to switch platforms again later.
+For households wanting a lighting-focused entry point rather than a full ecosystem overhaul, the [Philips Hue Bridge (V2)](/products/philips-hue-bridge-v2/) remains a solid option. It suits starters adding colour-changing lights and voice control to a home. It also typically supports Matter for onward migration if you decide to switch platforms again later.
 
 ## Renters and Strata Considerations
 

@@ -204,7 +204,7 @@ Self-emptying is worth the extra spend if you have pets shedding regularly or a 
 
 ::product:irobot-roomba-combo-i5-robot-vacuum::
 
-For households juggling heavier pet hair alongside general dust, it's worth comparing options built with tangle-resistant brushes, which we cover in the [homes with pets section of our robot vacuum buying guide](https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australia/#homes-with-pets).
+For households juggling heavier pet hair alongside general dust, it's worth comparing options built with tangle-resistant brushes, which we cover in the [pet hair section of our robot vacuum buying guide](/robot-vacuums/robot-vacuum-buying-guide-australia/#how-well-do-robot-vacuums-handle-pet-hair).
 
 ### Skip It If
 

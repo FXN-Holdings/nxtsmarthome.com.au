@@ -8,6 +8,7 @@ interface Props {
   /** Article slug — becomes the affiliate subID so you can attribute the click. */
   subId: string;
   rank?: number;
+  detailHref?: string;
 }
 
 function Stars({ rating }: { rating: number }) {
@@ -29,7 +30,10 @@ function Stars({ rating }: { rating: number }) {
  * The commercial unit of the site: a product summary with pros/cons and buy buttons.
  * Every buy button routes through AffiliateLink.
  */
-export default function ProductBox({ product, subId, rank }: Props) {
+export default function ProductBox({ product, subId, rank, detailHref }: Props) {
+  const name = product.brand && !product.name.toLowerCase().startsWith(product.brand.toLowerCase())
+    ? `${product.brand} ${product.name}`
+    : product.name;
   return (
     <div className="not-prose my-8 overflow-hidden rounded-[8px] border border-slate-200 bg-white shadow-xs dark:border-slate-700 dark:bg-slate-800/60">
       <div className="border-b border-slate-100 bg-slate-50 px-5 py-4 dark:border-slate-700 dark:bg-slate-800">
@@ -57,7 +61,7 @@ export default function ProductBox({ product, subId, rank }: Props) {
               </span>
             )}
             <p className="text-[1.25rem] font-bold leading-7 text-slate-900 dark:text-white">
-              {product.brand ? `${product.brand} ${product.name}` : product.name}
+              {detailHref ? <a href={detailHref} className="underline decoration-1 underline-offset-4">{name}</a> : name}
             </p>
             {product.bestFor && (
               <p className="mt-0.5 text-base leading-[1.7] text-slate-600 dark:text-slate-300">

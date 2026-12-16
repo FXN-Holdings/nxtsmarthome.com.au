@@ -132,6 +132,7 @@ export default function ArticleBody({ html, products, subId, className, midSlot,
           <ProductBox
             key={`p-${part.slug}-${i}`}
             product={product}
+            detailHref={product.detailHref}
             subId={subId}
             rank={inlineCount > 1 ? rank : undefined}
           />

@@ -66,7 +66,8 @@ In the body:
 - `::product:<slug>::` on its own line renders a `ProductBox` (photo, what it suits, buy buttons). Every article needs at
   least two, for products it genuinely discusses (CLAUDE.md rule 8). `node scripts/link-products.mjs <slug>` previews
   placements; `--write` applies them.
-- `::compare::` places the comparison table.
+- `::compare::` places the comparison table. Product names in boxes and tables link to their catalogue pages when available.
+- Product pages show up to three related guides. Product markers, comparison entries and links in published article prose supply model-specific matches. Device-type matches in `lib/product-guides.ts` supply buying or setup guidance.
 - Diagrams and images: `<figure class="not-prose my-8">` with an `<img>` from `/media/uploads/` and a `<figcaption>`.
 
 `lib/editorial-guard.mjs` refuses to render a post containing `[VERIFY]`, TODO, TBD or placeholder text (it 404s), so

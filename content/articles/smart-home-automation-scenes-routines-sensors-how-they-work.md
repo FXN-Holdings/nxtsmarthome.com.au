@@ -213,7 +213,7 @@ Here are hubs and sensors that suit different automation setups:
 
 ::product:aqara-hub-m3-matter-zigbee-coordinator::
 
-**Philips Hue Bridge (V2)** — suits beginners adding colour-changing lights and simple voice control to a few rooms.
+**[Philips Hue Bridge (V2)](/products/philips-hue-bridge-v2/)** — suits beginners adding colour-changing lights and simple voice control to a few rooms.
 
 ## How does a hub connect scenes, routines and sensors?
 
