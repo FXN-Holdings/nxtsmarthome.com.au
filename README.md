@@ -12,7 +12,7 @@ audience and voice in [PRODUCT.md](PRODUCT.md); visual design in [DESIGN.md](DES
 | Styling | Tailwind CSS 4 + `@tailwindcss/typography` |
 | Content | Markdown with front matter (`gray-matter`), rendered by unified / remark-gfm / rehype |
 | Images | `sharp` via the Next image optimiser; files in `public/` (not in Git) |
-| Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx |
+| Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx, on `devserver` (94.23.205.188) |
 | Product data | AtroPIM (`pim.fxnstudio.com`), exported into `data/snapshot/*.json` (see below) |
 | CMS | None. Git is the editorial source; Strapi and Payload are retired (`scripts/retired-strapi/`) |
 
@@ -171,11 +171,21 @@ comes from the front matter, so write only what the article itself says. Raw cat
 merchant data with US units and contradictions. No ratings or winner column (CLAUDE.md rule 5). The editorial guard
 checks the table text for `[VERIFY]` too. Example: `content/articles/echo-show-vs-nest-hub.md`.
 
-## Hosting: Node.js on this server (since 9 Dec 2026)
+## Hosting: Node.js on `devserver`, 94.23.205.188 (since 9 Dec 2026; moved servers 17 Dec 2026)
 
 `nxtsmarthome-com-au.service` (`next start` on 127.0.0.1:3014) behind nginx (`/etc/nginx/sites-available/nxtsmarthome.com.au`).
-DNS is unproxied A records to this server; TLS by Let's Encrypt (webroot `/var/www/certbot-webroot`).
+DNS is unproxied A records for `@` and `www` to **94.23.205.188**; TLS by Let's Encrypt (webroot `/var/www/certbot-webroot`,
+certificate issued 8 Dec 2026, renews there).
 
+- **Moved from 51.161.208.188 to 94.23.205.188 on 17 Dec 2026.** The vhost, certificate and unit had been staged on the new
+  server on 8 Dec and the A records pointed at it, but no copy of the site was ever put there, so the domain answered **502**
+  (33 logged) until the tree was synced, `npm ci` run and `./deploy.sh` completed on the new server. Nothing had to be
+  installed: Node 24.18.1, nginx 1.28.3, git and the `claude-seo` plugin were already present at matching versions.
+  On the old server the service, the vhost and the `nxtsmarthome-seo-monitor` timer are now disabled, and
+  `/opt/sites/nxtsmarthome.com.au` is left on disk there as a cold copy. Images, `.env.local` and `data/` were copied
+  across with the tree; `node_modules` and the build directories were not (they are rebuilt).
+- Monthly SEO checks: `nxtsmarthome-seo-monitor.timer` (tenth of the month, 05:30 UTC) runs `/usr/local/libexec/nxtsmarthome-seo-monitor`
+  and writes to `/var/lib/nxtsmarthome-seo-monitor/<date>`. It moved with the site on 17 Dec 2026 and is enabled on the new server only.
 - Deploy: `./deploy.sh` from branch `main`. A `git push` alone publishes nothing (prices and product data publish daily without one).
 - Images: `public/media`, `public/covers`, `public/images`, `public/heroes`, git-ignored. The R2 bucket `nxtsmarthome-com-au-media` still
   holds a copy as of 9 Dec 2026 (`npm run media:pull`); nothing uploads to it any more.

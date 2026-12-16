@@ -92,7 +92,7 @@ These apply to every output — articles, product files, meta descriptions, UI c
 <!-- ops-notes 2026-12-02 -->
 ## Hosting, backups and docs (updated 9 Dec 2026)
 - What: nxtsmarthome.com.au (Australian smart-home reviews). Production: https://nxtsmarthome.com.au. Folder: `/opt/sites/nxtsmarthome.com.au`.
-- Hosting: Next.js server on this host, `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx. Git repo `FXN-Holdings/cloudflare-nxtsmarthome.com.au`, branch `main`.
+- Hosting: Next.js server on `devserver` (94.23.205.188; moved there 17 Dec 2026), `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx. Git repo `FXN-Holdings/cloudflare-nxtsmarthome.com.au`, branch `main`.
 - Deploy: `./deploy.sh` (a push alone publishes nothing). Dev: `npm run dev` on 127.0.0.1:3022. Details in `README.md`.
 - Content and data: articles in `content/articles/*.md`, catalogue and settings in `data/snapshot/*.json`; images in `public/` (git-ignored).
 - No CMS: nothing reads Strapi or Payload. Edit the files above directly. Old sync scripts: `scripts/retired-strapi/`.
