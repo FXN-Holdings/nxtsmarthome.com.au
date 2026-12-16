@@ -187,9 +187,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             </Aside.Provider>
           </AudioProvider>
         </ThemeProvider>
-        <VigLink />
         <CookieBanner />
         <FlyonuiScript />
+        <VigLink />
       </body>
     </html>
   );
