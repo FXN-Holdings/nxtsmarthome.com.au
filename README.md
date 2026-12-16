@@ -52,20 +52,10 @@ The site logo, favicon, interface icons and default social card stay with the si
 4. Commit the manifest with the content. Use `npm run media:pull` to restore missing local originals.
    Builds read cover and hero versions from the manifest and work without those originals.
 
-## Netlify
+## Production hosting
 
-Import `FXN-Holdings/nxtsmarthome.com.au` from GitHub with production branch `main` and the repository root as the base.
-`netlify.toml` selects Node 24, `npm run build` and `.next`. Keep the automatic Next.js adapter enabled.
-The contact and comment routes, price history and middleware need the server runtime.
-
-- Set `NEXT_PUBLIC_ADSENSE_CLIENT` for builds so verification and `/ads.txt` work.
-- Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` for production functions
-  in Netlify. Keep mailbox credentials out of Git and untrusted preview builds. Leave other server secrets on the original host.
-- Netlify builds need no R2 credentials. Commit the media manifest with the corresponding content changes.
-- Netlify builds read the committed `data/snapshot/` files. Push approved price changes to the production branch with
-  automatic builds enabled. Local changes to `data/live/` and calls to the original server's revalidation route cannot update Netlify.
-- Test the Netlify hostname before moving DNS. Check images, search, price history, redirects, `/ads.txt` and email delivery.
-  Configure both the apex domain and `www` in Netlify, with the apex as primary. Keep the current server available during cutover.
+The local nginx and Next.js service serves both domain names. Netlify is disabled.
+Run `./deploy.sh` for code changes. Price updates use the separate weekly job below.
 
 ## Layout
 
@@ -141,23 +131,13 @@ longer has a price script or a price file of its own: `public/data/products.json
 - **`data/snapshot/*.json` is generated.** `products.json`, `offers.json` and `merchants.json` are written from Directus by
   `sync/bin/export-nxtsmarthome.mjs` in the PIM repo (product reviews too: rows of Directus `reviews`). Hand edits to them are
   overwritten by the next run. Change a product, review, price, offer or retailer in Directus instead.
-- **Daily run:** cronmanager runs `/opt/projects/cronmanager-dashboard/scripts/prices-nxtsmarthome.sh` at 05:00 UTC (13:00 Perth).
-  It calls `/opt/projects/pim.fxnstudio.com/sync/bin/prices-nxtsmarthome-directus.sh` (Directus backup, DataForSEO Google Shopping
-  Sellers check into Directus, `export-nxtsmarthome.mjs --from-directus` to `data/snapshot`), stops if any offer moved more than 50% or vanished, otherwise commits
-  `data/snapshot`, publishes it live and pushes. About $0.25 a run. Cronmanager job #86.
-- **Live data, no deploy (11 Dec 2026):** the running site reads products, offers, stores, price history and coupons from
-  `data/live/` (`lib/live-data.ts`, re-read when a file changes). The daily job copies the committed snapshot there with
-  `scripts/publish-live-data.sh --revalidate`, which also calls `POST /api/revalidate/` (secret `REVALIDATE_SECRET` in
-  `.env.local`): the pages re-render with the new prices on their next visit. Only data that passed the price guard and was
-  committed is published. `./deploy.sh` publishes `data/live` before each build too (and puts the old copy back on a rollback).
-  Still needs a deploy: code, articles, the sitemap's product list, redirects. The product, category and article routes allow
-  re-rendering (`dynamicParams = true`); unknown slugs still 404.
-  `PLAN=1` on either script shows the cost and spends nothing. DataForSEO credentials are in the PIM repo's `.env.dataforseo`
-  (and `.env.local` here, git-ignored); they are never written to files in git.
-- **Price history** (`history` on each offer) is the full series, backfilled into AtroPIM on 3 Dec 2026 (14,588 rows, 19 Jul to 3 Dec 2026)
-  and copied to Directus `price_history` on 11 Dec 2026 (17,699 rows).
-  `components/PriceHistory.tsx` charts the lowest price of the last 30 days through
-  `/api/price-history/`, which reads `data/live/price-history.json` at runtime (written by the same export; it replaced Cloudflare D1).
+- **Weekly refresh** runs Monday at 05:00 UTC through Crontab UI. The runner is
+  `/opt/projects/crontab.fxnstudio.com/scripts/prices-nxtsmarthome.sh`. Use `--plan` for an offline estimate.
+  The publisher requires a clean main matching GitHub. It commits and pushes approved offer, merchant and history changes,
+  then runs `scripts/publish-live-data.sh --revalidate` to update the local site and invalidate cached pages.
+  Set REVALIDATE_SECRET in .env.local and restart the service after changing it. The job verifies the live files
+  and public price-version.txt. See the runner directory's README for recovery without repeating paid requests.
+- **Price history** stays in private source data. The retired public endpoint returns HTTP 410.
 - **Known, intended differences from the Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
   - The channel holds 394 products against the site's 397. `apple-homepod`, `aqara-hub-m3` and `philips-hue-bridge` were
     deliberately not imported because none has a `googleProductId`, so none can be priced. The export leaves a product AtroPIM

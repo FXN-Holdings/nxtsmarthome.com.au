@@ -1,6 +1,6 @@
 // Confirm a production deploy contains the exact offer and history files pushed by the weekly job.
 import { createHash } from 'node:crypto'
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, renameSync, writeFileSync } from 'node:fs'
 
 const version = createHash('sha256')
 for (const name of ['offers', 'price-history']) {
@@ -8,4 +8,7 @@ for (const name of ['offers', 'price-history']) {
   JSON.parse(bytes)
   version.update(bytes)
 }
-writeFileSync('public/price-version.txt', version.digest('hex') + '\n')
+const file = 'public/price-version.txt'
+const tmp = file + '.' + process.pid
+writeFileSync(tmp, version.digest('hex') + '\n')
+renameSync(tmp, file)

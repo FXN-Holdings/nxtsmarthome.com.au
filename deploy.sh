@@ -14,6 +14,9 @@
 # The Cloudflare Pages / R2 setup this replaced (2-9 Dec 2026) is in git history before the local-hosting change.
 set -euo pipefail
 cd "$(dirname "$0")"
+# Share the weekly publisher's lock so builds cannot swap data during a price refresh.
+exec 9>/run/nxt-publish.lock
+flock -n 9 || { echo "Another publish is running" >&2; exit 1; }
 
 PULL=0; INSTALL=0; ALLOW_DIRTY=0
 for a in "$@"; do
@@ -58,7 +61,7 @@ systemctl restart nxtsmarthome-com-au.service
 for _ in $(seq 1 20); do
   sleep 2
   code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 -H 'Host: nxtsmarthome.com.au' http://127.0.0.1:3014/ || true)
-  [ "$code" = "200" ] && { echo "deployed: $(git log --oneline -1)"; exit 0; }
+  [ "$code" = "200" ] && { node scripts/price-version.mjs; echo "deployed: $(git log --oneline -1)"; exit 0; }
 done
 echo "site did not return 200 after restart -- rolling back to the previous build" >&2
 if [ -d .next-prev ]; then
