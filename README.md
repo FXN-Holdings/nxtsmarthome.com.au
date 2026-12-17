@@ -241,7 +241,7 @@ After changing any of this, rebuild and check that every target in `public/_redi
 - **openGraph on every CMS and listing page.** Next replaces the root layout's openGraph object wholesale, so pages without their own inherited the homepage's og:url and og:title. `pageOpenGraph()` in `lib/seo.ts` now sets them, used by `pageMetadata()` (`components/CmsPage.tsx`: About, Contact, legal pages), the category, product-category and author pages.
 - **Titles:** About and Contact `seoTitle` in `data/snapshot/pages.json` are more descriptive.
 - **Alt text:** homepage hero device photos (`components/home/HeroDevices.tsx`) and product photos in `ProductCatalogue.tsx` and `ProductPick.tsx` use the catalogue product name. Decorative icons keep `alt=""`.
-- **Content-Security-Policy-Report-Only** added to `scripts/gen-redirects.mjs`, which writes `public/_headers`. It only reports, and does not block. The allow-list covers Google Tag Manager, AdSense, Ahrefs, and VigLink/Sovrn. Enforcing it needs a review of the reports first.
+- **Content-Security-Policy-Report-Only** added to `scripts/gen-redirects.mjs`, which writes `public/_headers`. It only reports, and does not block. The allow-list covers Google Tag Manager, AdSense, Ahrefs, VigLink/Sovrn and the smart links script (`go.nxtsmarthome.com.au`). Enforcing it needs a review of the reports first.
 
 ## Smart links script (18 Dec 2026)
 
