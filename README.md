@@ -242,3 +242,7 @@ After changing any of this, rebuild and check that every target in `public/_redi
 - **Titles:** About and Contact `seoTitle` in `data/snapshot/pages.json` are more descriptive.
 - **Alt text:** homepage hero device photos (`components/home/HeroDevices.tsx`) and product photos in `ProductCatalogue.tsx` and `ProductPick.tsx` use the catalogue product name. Decorative icons keep `alt=""`.
 - **Content-Security-Policy-Report-Only** added to `scripts/gen-redirects.mjs`, which writes `public/_headers`. It only reports, and does not block. The allow-list covers Google Tag Manager, AdSense, Ahrefs, and VigLink/Sovrn. Enforcing it needs a review of the reports first.
+
+## Smart links script (18 Dec 2026)
+
+Every page loads `https://go.nxtsmarthome.com.au/s.js` in its `<head>` (the FXN Affiliate Hub's smart links, served by a Cloudflare Worker). On a click it sends covered store links to the visitor's own country's store with the Hub's affiliate IDs and reports the click; it sets no cookie. Programmes are chosen on this website's record at https://affiliates.fxnstudio.com/admin, and clicks are under Clicks there. Removing the tag turns it off.
