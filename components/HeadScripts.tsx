@@ -17,6 +17,9 @@ export default function HeadScripts() {
       )}
       {/* Ahrefs Web Analytics: cookieless by Ahrefs' account, so not consent-gated. */}
       <script src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_KEY} async />
+      {/* Affiliate Hub smart links: on a click, sends Amazon and eBay links to the visitor's own country's store with our IDs.
+          Sets no cookie and stores nothing in the browser. Settings: affiliates.fxnstudio.com/admin, this website's record. */}
+      <script async src="https://go.nxtsmarthome.com.au/s.js" />
     </>
   );
 }
