@@ -42,15 +42,11 @@ The public bucket `nxtsmarthome-com-au-media` serves images at `https://media.nx
 Keep site-relative paths in Markdown and the catalogue. The app maps them to the media domain.
 The site logo, favicon, interface icons and default social card stay with the site.
 
-1. On the upload host, install the separate upload tool once with `npm ci --prefix scripts/r2`.
-   Use an authenticated Wrangler session (`scripts/r2/node_modules/.bin/wrangler login` if needed).
-2. Save public images under `public/media/uploads`, `public/covers`, `public/heroes` or the existing
-   image subfolders in `public/images`. Keep private files out of these directories.
-3. Run `npm run media:upload` before publishing. The command uploads new and changed files,
-   checks their object hashes, and updates `data/r2-media.json`. It never deletes remote files.
-   For immediately visible replacements use new filenames. Existing URLs can be cached for a day.
-4. Commit the manifest with the content. Use `npm run media:pull` to restore missing local originals.
-   Builds read cover and hero versions from the manifest and work without those originals.
+Both `./deploy.sh` and the weekly `scripts/publish-live-data.sh --revalidate` run `npm run media:sync` before publishing. Failed uploads stop publication. The command installs the uploader if needed and requires an authenticated Wrangler session with R2 access.
+
+Save public images under `public/media/uploads`, `public/covers`, `public/heroes` or `public/images`. Keep private files out of those folders. Sync verifies checksums, retains originals and writes `data/r2-media.live.json` for the build and search index. Use a new filename to avoid stale caches.
+
+For a portable snapshot, run `npm run media:upload` and commit `data/r2-media.json`. Builds without a live manifest use this snapshot. Use `npm run media:pull` to restore missing originals from the snapshot.
 
 ## Production hosting
 

@@ -1,4 +1,4 @@
-import mediaManifest from '@/data/r2-media.json';
+import committedManifest from '@/data/r2-media.json';
 import fs from 'node:fs';
 import path from 'node:path';
 import { articleType, listPosts, mediaUrl, type StrapiPost } from './strapi';
@@ -599,6 +599,11 @@ export interface SearchDoc {
  * article front matter; that always wins.
  */
 export { articleHref } from './urls';
+
+const liveManifest = path.join(process.cwd(), 'data/r2-media.live.json');
+const mediaManifest = fs.existsSync(liveManifest)
+  ? JSON.parse(fs.readFileSync(liveManifest, 'utf8'))
+  : committedManifest;
 
 // The uploader records cover and hero versions so a Git build needs no local originals.
 function assetUrl(candidates: string[], fallback: string): string {

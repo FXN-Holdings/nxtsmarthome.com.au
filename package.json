@@ -14,6 +14,7 @@
     "new:article": "node scripts/new-article.mjs",
     "typecheck": "tsc --noEmit",
     "start": "next start -H 127.0.0.1 -p 3014",
+    "media:sync": "bash scripts/sync-media.sh",
     "media:upload": "node scripts/r2/upload.mjs",
     "media:pull": "node scripts/r2-media.mjs",
     "media:webp": "node scripts/webp-media.mjs"

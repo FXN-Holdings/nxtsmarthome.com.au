@@ -23,6 +23,12 @@ test('failed revalidation restores prices and keeps the previous public version'
 cat >/dev/null
 printf '{"revalidated":%s}' "$RESULT"
 `, { mode: 0o755 })
+  writeFileSync(root + '/bin/npm', '#!/bin/sh\n[ "$*" = "run media:sync" ] && [ "$FAIL_SYNC" != 1 ]\n', { mode: 0o755 })
+  const failedSync = spawnSync('bash', ['scripts/publish-live-data.sh', '--revalidate'], {
+    cwd: root, env: { ...process.env, PATH: root + '/bin:' + process.env.PATH, FAIL_SYNC: '1', RESULT: 'true' },
+  })
+  assert.notEqual(failedSync.status, 0)
+  assert.equal(readFileSync(root + '/data/live/products.json', 'utf8'), '[1]')
   for (const success of [false, true]) {
     const run = spawnSync('bash', ['scripts/publish-live-data.sh', '--revalidate'], {
       cwd: root, encoding: 'utf8',

@@ -49,7 +49,9 @@ function toPlainText(markdown) {
     .trim();
 }
 
-const { versions } = JSON.parse(fs.readFileSync(path.join(root, 'data/r2-media.json'), 'utf8'));
+const liveManifest = path.join(root, 'data/r2-media.live.json');
+const { versions } = JSON.parse(fs.readFileSync(
+  fs.existsSync(liveManifest) ? liveManifest : path.join(root, 'data/r2-media.json'), 'utf8'));
 function coverUrl(slug) {
   for (const ext of ['webp', 'png']) {
     const key = `covers/${slug}.${ext}`;

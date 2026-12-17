@@ -38,4 +38,5 @@ scratch/
 # Published copy of data/snapshot the running site reads (lib/live-data.ts, scripts/publish-live-data.sh)
 /data/live/
 /data/live-prev/
+/data/r2-media.live.json*
 /public/price-version.txt

@@ -22,6 +22,8 @@ if [ "$REVALIDATE" = 1 ]; then
       curl -fsS --max-time 30 -X POST -H @- http://127.0.0.1:3014/api/revalidate/ |
       node -e 'if (JSON.parse(require("fs").readFileSync(0)).revalidated !== true) process.exit(1)'
   }
+  # The weekly publisher bypasses deploy.sh. Sync before touching live prices.
+  npm run media:sync
   backup=$(mktemp -d data/price-rollback.XXXXXXXX)
   cp -a data/live "$backup/live"
   rollback() {

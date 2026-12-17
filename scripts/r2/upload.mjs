@@ -20,7 +20,7 @@ const local = ['media/uploads', 'images', 'covers', 'heroes']
       ? []
       : readdirSync('public/' + dir, { recursive: true, withFileTypes: true })
           .filter(
-            (f) => f.isFile() && types[extname(f.name).toLowerCase()] && !f.parentPath.includes('.bak/'),
+            (f) => f.isFile() && types[extname(f.name).toLowerCase()] && !f.parentPath.split('/').some((part) => part.endsWith('.bak')),
           )
           .map((f) => f.parentPath.slice(7) + '/' + f.name),
   )
@@ -86,7 +86,7 @@ try {
   const versions = Object.fromEntries(
     files.filter((k) => /^(covers|heroes)\//.test(k)).map((k) => [k, after.get(k).slice(0, 12)]),
   );
-  const file = 'data/r2-media.json';
+  const file = process.argv.includes('--deploy') ? 'data/r2-media.live.json' : 'data/r2-media.json';
   writeFileSync(file + '.tmp', JSON.stringify({ bucket, baseUrl, files, versions }, null, 1) + '\n');
   renameSync(file + '.tmp', file);
   console.log('Uploaded', uploaded, 'verified', sums.size, 'total', files.length);
