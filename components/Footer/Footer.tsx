@@ -62,12 +62,7 @@ const stroke = { fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLin
 const shareUrl = encodeURIComponent(`${site.url}/`)
 const shareText = encodeURIComponent(`${site.name}: smart home guides for Australian homes`)
 
-/*
- * Footer icons. Facebook and X are profiles (site.social); Reddit is a "share
- * this site" link, because the site has no profile there. X falls back to a
- * share link if site.social.twitter is emptied. WhatsApp was removed (user
- * request, 23 Oct 2026).
- */
+// X falls back to a share link if the profile URL is empty.
 const socials: { label: string; href: string; external?: boolean; icon: React.ReactNode }[] = [
   ...(site.social.facebook
     ? [
@@ -90,23 +85,6 @@ const socials: { label: string; href: string; external?: boolean; icon: React.Re
     icon: (
       <svg {...svgProps} fill="currentColor">
         <path d="M18.9 2h3.4l-7.4 8.5L23.6 22h-6.8l-5.3-7-6.1 7H2l7.9-9.1L1.7 2h7l4.8 6.4L18.9 2Zm-1.2 18h1.9L7.7 3.9H5.7L17.7 20Z" />
-      </svg>
-    ),
-  },
-  {
-    label: `Share ${site.name} on Reddit`,
-    href: `https://www.reddit.com/submit?url=${shareUrl}&title=${shareText}`,
-    external: true,
-    icon: (
-      <svg {...svgProps} {...stroke}>
-        <ellipse cx="12" cy="14" rx="8" ry="5.5" />
-        <circle cx="9" cy="13" r="1" fill="currentColor" stroke="none" />
-        <circle cx="15" cy="13" r="1" fill="currentColor" stroke="none" />
-        <path d="M9.5 16.3c1.5 1 3.5 1 5 0" />
-        <path d="M12 8.5 13.2 3l4 1" />
-        <circle cx="18" cy="4.2" r="1.2" />
-        <circle cx="4.2" cy="11.5" r="1.6" />
-        <circle cx="19.8" cy="11.5" r="1.6" />
       </svg>
     ),
   },
@@ -158,15 +136,26 @@ const Footer = async () => {
           <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
             {site.footerDescription}
           </p>
-          {/* Email only, 18px bold (user request, 24 Sep 2026); the Contact
-              page is in the site column below. break-all keeps it inside
-              the column on a phone. */}
           <a
             href={`mailto:${site.organisation.email}`}
             className="text-[18px] font-bold break-all text-neutral-800 hover:text-primary-600 dark:text-neutral-100 dark:hover:text-white"
           >
             {site.organisation.email}
           </a>
+          {site.social.whatsapp && (
+            <a
+              href={site.social.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${linkClass} -my-2 inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold`}
+            >
+              <svg {...svgProps} {...stroke} className="size-5">
+                <path d="M3.9 17A9.5 9.5 0 1 1 7 20.1L2 22z" />
+                <path d="M8 7c-.8.5-1.3 1.4-1 2.6.7 3.2 4.2 6.7 7.4 7.4 1.2.3 2.1-.2 2.6-1l.5-1.5-3-1.5-1.2 1.3a8 8 0 0 1-3.6-3.6L11 9.5l-1.5-3z" fill="currentColor" strokeWidth="1" />
+              </svg>
+              Join our WhatsApp Community
+            </a>
+          )}
           <ul className="flex flex-wrap gap-2" aria-label={`${site.name} on social media and feeds`}>
             {socials.map((item) => (
               <li key={item.label}>

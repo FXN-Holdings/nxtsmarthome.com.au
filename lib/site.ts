@@ -49,6 +49,7 @@ export const site = {
     twitter: 'https://x.com/nxtsmarthome',
     youtube: '',
     facebook: 'https://www.facebook.com/nxtsmarthome/',
+    whatsapp: 'https://chat.whatsapp.com/EwJFaiai7NMDKIWO0XwKrp',
   },
 } as const;
 

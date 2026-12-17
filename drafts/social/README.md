@@ -1,0 +1,1 @@
+The covers use an AI-generated speaker scene (source/speaker.png) with the site's Urbanist font and tagline from public/logo-dark.svg. Both profile images use public/logo-icon-dark.svg on #111827. Run node drafts/social/source/render.cjs from the project root with Playwright and its Chromium browser available to rebuild. Open source/preview.html for simulated crops.
