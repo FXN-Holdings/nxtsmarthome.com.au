@@ -38,7 +38,7 @@ tags:
   - Standards
   - Imports
 readingTimeMinutes: 4
-seoTitle: Do Overseas Smart Home Devices Work in Australia?
+seoTitle: "Using Imported Smart Home Devices in Australia"
 seoDescription: >-
   Imported smart home gear can be a bargain or a brick. Four things decide which
   one you get — and only one of them is fixed by an adaptor.

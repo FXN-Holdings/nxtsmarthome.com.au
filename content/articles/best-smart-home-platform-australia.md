@@ -16,7 +16,7 @@ publishedAt: "2026-10-06T18:42:59.551Z"
 featured: true
 tags: ["Platforms","Apple Home","Google Home","Alexa","Home Assistant","Buying advice"]
 readingTimeMinutes: 5
-seoTitle: "Which Smart Home Platform Should You Choose in Australia?"
+seoTitle: "Comparing Smart Home Platforms in Australia"
 seoDescription: "Compare Apple Home, Google Home, Alexa, SmartThings and Home Assistant by hub needs, camera storage, privacy and Matter support for Australian homes."
 sourceUrl: "https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/"
 source: "ai"

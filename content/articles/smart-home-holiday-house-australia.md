@@ -40,7 +40,7 @@ tags:
   - Australia
   - Privacy
 readingTimeMinutes: 5
-seoTitle: Smart Home Gear for a Holiday House or Short-Stay Rental
+seoTitle: "Smart Devices for Holiday Homes and Short-Stay Rentals"
 seoDescription: >-
   A property you are not living in has different priorities. What is worth
   installing in an Australian holiday house or short-stay rental — and what is

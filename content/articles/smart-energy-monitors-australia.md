@@ -106,7 +106,7 @@ publishDate: '2026-09-27T05:32:09.810Z'
 publishedAt: '2026-10-06T22:52:20.588Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: 'Best Smart Energy Monitors in Australia (2026): Buying Guide'
+seoTitle: "Australian Smart Energy Monitor Buying Guide 2026"
 seoDescription: >-
   A practical 2026 guide to choosing a smart energy monitor for Australian
   homes, covering solar monitoring, smart plugs, DIN-rail relays, and what to

@@ -60,7 +60,7 @@ postType: how-to-guide
 publishedAt: '2026-10-06T22:52:21.332Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: How to Switch Smart Home Platforms Without Starting Over
+seoTitle: "Moving Your Devices to a New Smart Home Platform"
 seoDescription: >-
   Moving smart home apps or hubs? Learn how Australian households can switch
   platforms while keeping Zigbee, Z-Wave and Matter devices working.

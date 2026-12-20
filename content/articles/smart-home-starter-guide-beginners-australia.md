@@ -37,7 +37,7 @@ tags:
   - Buying advice
   - Getting started
 readingTimeMinutes: 5
-seoTitle: 'Smart Home for Beginners: How to Start Without Wasting Money'
+seoTitle: "A Beginner’s Guide to Building a Smart Home on a Budget"
 seoDescription: >-
   A practical first-purchase plan for Australians new to smart home tech — what
   to buy first, what to avoid, and the mistakes that cost people the most.

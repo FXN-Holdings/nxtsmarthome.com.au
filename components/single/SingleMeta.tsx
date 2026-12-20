@@ -48,7 +48,7 @@ const SingleMeta: FC<Props> = ({ className, date, updated, author, readingTime }
         </div>
       </div>
 
-      <Link aria-label={author.name} href={`/authors/${author.handle}/`} className="absolute inset-0" />
+      <Link aria-label={author.name} href={`/authors/${author.handle}/`} className="absolute inset-0"><span className="sr-only">{author.name}</span></Link>
     </div>
   )
 }

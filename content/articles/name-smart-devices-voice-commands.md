@@ -61,7 +61,7 @@ publishDate: '2026-09-24T03:55:53.036Z'
 publishedAt: '2026-10-06T22:52:20.809Z'
 featured: false
 readingTimeMinutes: 7
-seoTitle: How to Name Smart Devices So Voice Commands Actually Work
+seoTitle: "Naming Smart Home Devices for Better Voice Commands"
 seoDescription: >-
   Learn how to name smart home devices in Australia so Alexa, Google Assistant
   and Siri understand you every time, with room and function naming tips.

@@ -60,7 +60,7 @@ dateModified: '2026-12-10T00:00:00.000Z'
 publishedAt: '2026-10-16T21:40:57.974Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: Best Smart Home Gift Ideas in Australia (2026 Gift Guide)
+seoTitle: "Smart Home Gifts for Australians in 2026"
 seoDescription: >-
   A practical 2026 guide to smart home gifts for Australian homes, covering
   budget picks, renter-safe options, hubs, robot vacuums and doorbells, plus

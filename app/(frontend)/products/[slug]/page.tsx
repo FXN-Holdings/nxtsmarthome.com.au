@@ -45,6 +45,27 @@ export async function generateStaticParams() {
   return products.map((product) => ({ slug: product.slug }));
 }
 
+// Short names leave room for the price context while keeping model and variant identifiers.
+const priceTitles: Record<string, string> = {
+  "arlec-9w-92mm-grid-connect-smart-rgb-cct-led-downlight": "Arlec Grid Connect 9W RGB+CCT Downlight 92mm Price AU",
+  "arlec-grid-connect-smart-strip-light-with-razer-chroma-rgb": "Arlec Grid Connect Razer Chroma RGB Strip Light Price AU",
+  "avantree-harmony-2-multi-room-wireless-speaker-system": "Avantree Harmony 2 Multi-Room Speaker System Price AU",
+  "breville-smart-air-viral-protect-night-glow-purifier": "Breville Viral Protect Night Glow Air Purifier Price AU",
+  "connect-smarthome-2k-outdoor-camera-with-solar-panel": "Connect SmartHome 2K Solar Outdoor Camera Price AU",
+  "kogan-smarterhome-zigbee-temperature-and-humidity-sensor": "Kogan Zigbee Temperature and Humidity Sensor Price AU",
+  "philips-pureprotect-mini-900-series-smart-air-purifier": "Philips PureProtect Mini 900 Air Purifier Price AU",
+  "powerboard-10in1-surge-protection-smart-usb-c-power-board": "10-in-1 Smart USB-C Surge Protection Power Board Price AU",
+  "samsung-music-studio-7-wifi-bluetooth-wireless-speaker": "Samsung Music Studio 7 Wireless Speaker Price AU",
+  "samsung-smartthings-station-with-15w-wireless-charger": "Samsung SmartThings Station 15W Charger Price AU",
+  "sensibo-air-pro-smart-ac-controller-with-air-quality": "Sensibo Air PRO AC Controller Price in Australia",
+  "swann-xtreem4k-eco-wireless-security-camera-with-solar-panel": "Swann Xtreem4K Eco Solar Security Camera Price AU",
+  "tp-link-deco-x55-3-pack-ax3000-dual-band-wi-fi-6-mesh-wi-fi": "TP-Link Deco X55 AX3000 Wi-Fi 6 Mesh 3-Pack Price AU",
+  "tp-link-tapo-2k-3mp-solar-powered-security-camera-kit": "TP-Link Tapo 2K 3MP Solar Camera Kit Price AU",
+  "tp-link-tapo-2k-solar-powered-pan-tilt-security-camera-kit": "TP-Link Tapo 2K Solar Pan/Tilt Camera Kit Price AU",
+  "tp-link-tapo-c500-outdoor-pan-tilt-security-wifi-camera": "TP-Link Tapo C500 Outdoor Pan/Tilt Camera Price AU",
+  "tuya-smart-wifi-ir-air-conditioner-controller-thermostat": "Tuya Smart WiFi IR Air Conditioner Controller Price AU"
+};
+
 const TITLE_SUFFIX = ' Price in Australia';
 const TITLE_MAX = 60;
 const DANGLING = /\s+(?:with|and|for|the|a|of|in|&)$/i;
@@ -127,7 +148,7 @@ export async function generateMetadata({
     : listingDescription(fullName, product.retailers ?? [], product.categoryName)) ?? fullName;
 
   const socialTitle = `${fullName}${TITLE_SUFFIX}`;
-  const title = pageTitle(productTitle(fullName));
+  const title = pageTitle(priceTitles[slug] ?? productTitle(fullName));
   const url = `/products/${product.slug}/`;
   // Per-product social card: every product page used to share the site-wide
   // og:title and og-default.png (audit SXO-3). Defining openGraph here replaces

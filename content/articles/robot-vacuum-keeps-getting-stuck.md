@@ -62,7 +62,7 @@ publishDate: '2026-09-24T04:02:41.859Z'
 publishedAt: '2026-10-06T22:52:21.594Z'
 featured: false
 readingTimeMinutes: 8
-seoTitle: Why Does My Robot Vacuum Keep Getting Stuck? 9 Fixes
+seoTitle: "9 Ways to Keep a Robot Vacuum From Getting Stuck"
 seoDescription: >-
   Robot vacuum stalling under furniture or tangling on rugs? Nine practical
   fixes for Australian homes, plus which models handle low clearance and pet

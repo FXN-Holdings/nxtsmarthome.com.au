@@ -52,7 +52,7 @@ gallery:
 postType: informative
 publishedAt: '2026-10-16T21:33:03.488Z'
 readingTimeMinutes: 9
-seoTitle: 'Bedroom Automation: Sleep, Wake and Light Scheduling'
+seoTitle: "Bedroom Lighting Routines for Sleep and Waking Up"
 seoDescription: >-
   Automate bedroom lighting for sleep and wake routines. Learn how smart lights,
   hubs and sensors create bedtime dimming and sunrise wake-ups.

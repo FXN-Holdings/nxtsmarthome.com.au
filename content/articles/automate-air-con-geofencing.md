@@ -59,7 +59,7 @@ postType: how-to-guide
 publishedAt: '2026-10-06T22:52:21.702Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: How to Automate Your Air Con With Geofencing
+seoTitle: "Setting Up Geofencing for Your Air Conditioner"
 seoDescription: >-
   Learn how geofencing automates your air conditioner based on your phone's
   location, which Australian smart AC controllers support it, and key setup

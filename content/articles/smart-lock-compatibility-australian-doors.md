@@ -34,7 +34,7 @@ publishDate: '2026-09-24T02:18:38.834Z'
 publishedAt: '2026-10-05T20:22:25.793Z'
 featured: false
 readingTimeMinutes: 8
-seoTitle: 'Smart Lock Compatibility: Will It Fit Your Australian Door?'
+seoTitle: "Will a Smart Lock Fit Your Australian Door?"
 seoDescription: >-
   Check door type, deadbolt style, and strata or rental rules before buying a
   smart lock. A practical Australian guide to fit, retrofit options, and setup.

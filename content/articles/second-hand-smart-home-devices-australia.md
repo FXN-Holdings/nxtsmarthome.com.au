@@ -16,7 +16,7 @@ publishedAt: "2026-10-06T22:52:21.383Z"
 featured: false
 tags: ["Buying advice","Second-hand","Consumer rights","Australia","Warranty"]
 readingTimeMinutes: 5
-seoTitle: "Buying Second-Hand Smart Home Devices in Australia"
+seoTitle: "Second-Hand Smart Home Gear — What to Check Before Buying"
 seoDescription: "Buying used smart home gear in Australia? Check the seller's account removal, look for the RCM and plan for an electrician before you pay."
 sourceUrl: "https://nxtsmarthome.com.au/buying-guides/second-hand-smart-home-devices-australia/"
 source: "ai"

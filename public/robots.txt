@@ -7,12 +7,10 @@ User-Agent: GPTBot
 User-Agent: ClaudeBot
 User-Agent: Google-Extended
 User-Agent: Applebot-Extended
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Allow: /api/media/file/
 Disallow: /admin/
 Disallow: /api/
-Disallow: /search/
 Disallow: /preview/
 Disallow: /design-preview/
 Disallow: /cdn-cgi/

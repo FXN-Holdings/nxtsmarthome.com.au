@@ -53,7 +53,7 @@ gallery:
 postType: informative
 publishedAt: '2026-10-23T07:44:21.538Z'
 readingTimeMinutes: 9
-seoTitle: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'
+seoTitle: "How Accurate Are Smart Plug Energy Readings?"
 seoDescription: >-
   Smart plug energy monitoring accuracy explained: sensor types, factors that
   affect readings, and what to expect from consumer plugs in Australia.

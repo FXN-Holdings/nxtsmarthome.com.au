@@ -61,7 +61,7 @@ publishDate: '2026-09-24T03:41:23.171Z'
 publishedAt: '2026-10-06T22:52:20.652Z'
 featured: false
 readingTimeMinutes: 8
-seoTitle: 'Standby Power: Which Appliances Cost the Most to Leave On?'
+seoTitle: "Which Appliances Use the Most Standby Power?"
 seoDescription: >-
   Find out which appliances waste the most standby power in Australian homes,
   how to measure it with smart plugs, and practical ways to cut the cost.

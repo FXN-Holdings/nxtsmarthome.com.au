@@ -1,3 +1,4 @@
+import type { Root, RootContent } from 'mdast';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
@@ -5,6 +6,26 @@ import remarkRehype from 'remark-rehype';
 import rehypeStringify from 'rehype-stringify';
 import type { Product } from '@/lib/products';
 import { affiliateHtmlLinks } from '@/lib/affiliate';
+
+/** Give bare source URLs a readable label before HTML escaping and affiliate tagging. */
+function labelSources() {
+  function walk(node: Root | RootContent) {
+    if (node.type === 'link' && node.children.length === 1 && node.children[0].type === 'text') {
+      const text = node.children[0];
+      if (text.value !== node.url || !/^https?:\/\//i.test(node.url)) return;
+      const url = URL.parse(node.url);
+      if (!url) return;
+      const site = url.hostname.replace(/^www\./, '');
+      const slug = url.pathname.split('/').filter(Boolean).pop() ?? '';
+      const topic = slug.replace(/\.(?:html?|aspx?)$/i, '').replace(/[-_]+/g, ' ').trim();
+      const label = topic && topic.length <= 90 && !topic.includes('%') ? topic : 'source page';
+      text.value = `${site} — ${label}`;
+    } else if ('children' in node) {
+      node.children.forEach(walk);
+    }
+  }
+  return (tree: Root) => walk(tree);
+}
 
 /**
  * The curated editorial for a product (Payload Editorial fields, originally
@@ -21,7 +42,7 @@ import { affiliateHtmlLinks } from '@/lib/affiliate';
  * no rating anywhere in it.
  */
 async function markdownToHtml(md: string): Promise<string> {
-  const file = await unified().use(remarkParse).use(remarkGfm).use(remarkRehype).use(rehypeStringify).process(md);
+  const file = await unified().use(remarkParse).use(remarkGfm).use(labelSources).use(remarkRehype).use(rehypeStringify).process(md);
   // Source links leave the site: open them in a new tab, no referrer.
   return affiliateHtmlLinks(
     String(file).replace(/<a href="(https?:\/\/[^"]+)">/g, '<a href="$1" target="_blank" rel="noopener noreferrer nofollow">'),

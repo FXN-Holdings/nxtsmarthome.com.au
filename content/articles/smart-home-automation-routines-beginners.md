@@ -60,7 +60,7 @@ publishDate: '2026-09-24T03:54:28.124Z'
 publishedAt: '2026-10-05T20:22:44.477Z'
 featured: false
 readingTimeMinutes: 7
-seoTitle: 'Smart Home Automation for Beginners: Your First 5 Routines'
+seoTitle: "5 Smart Home Automation Routines for Beginners"
 seoDescription: >-
   New to smart home automation? Learn five practical beginner routines -
   lighting, away mode, plugs, wind-down and security - for Australian homes.

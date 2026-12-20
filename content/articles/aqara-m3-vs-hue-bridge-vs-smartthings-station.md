@@ -96,7 +96,7 @@ publishDate: '2026-09-29T05:32:06.107Z'
 publishedAt: '2026-10-06T22:52:21.275Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: Aqara Hub M3 vs Philips Hue Bridge vs SmartThings Station
+seoTitle: "Comparing Aqara M3, Hue Bridge and SmartThings Station"
 seoDescription: >-
   Comparing the Aqara Hub M3, Philips Hue Bridge and SmartThings Station for
   Australian homes, covering Zigbee, Matter, setup and which suits renters best.

@@ -60,7 +60,7 @@ postType: how-to-guide
 publishedAt: '2026-10-06T18:42:58.926Z'
 featured: false
 readingTimeMinutes: 9
-seoTitle: How to Set Up a Separate Wi-Fi Network for Smart Devices
+seoTitle: "A Separate Wi-Fi Network for Smart Home Devices"
 seoDescription: >-
   Learn how Australian households can create a separate Wi-Fi network for smart
   bulbs, plugs and speakers to improve security and performance, step by step.
