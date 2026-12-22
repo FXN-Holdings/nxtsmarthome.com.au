@@ -1,165 +1,110 @@
 ---
 id: 96
-legacyId: jyg42wno5hvj8lcz14y580s2
-title: 'Tuya and Smart Life Devices: Can You Control Them Locally?'
-slug: tuya-smart-life-local-control
-excerpt: >-
-  Learn how to control Tuya and Smart Life smart plugs, lights, and switches
-  locally in Australia using Home Assistant, local keys, Matter, or Zigbee
-  coordinators.
-keyTakeaways: >-
-  Yes, but not out of the box. Standard Tuya and Smart Life Wi-Fi devices rely
-  on Tuya's overseas cloud, so local control means Home Assistant community
-  integrations like tuya-local (which need each device's local key) or flashing
-  open-source firmware such as OpenBeken. Tuya Zigbee devices are the simpler
-  route, running locally through a Matter bridge or a USB Zigbee coordinator.
-coverImage:
-  id: 159
-  legacyId: '8614'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.955Z'
-  createdAt: '2026-10-16T16:37:23.390Z'
-  url: >-
-    /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_cover_8e25d53958.jpg
-  filename: tuya_and_smart_life_devices_can_you_control_them_l_cover_8e25d53958.jpg
-  mimeType: image/jpeg
-  filesize: 19896
-  width: 1024
-  height: 576
-gallery:
-  - id: 160
-    legacyId: '8615'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.960Z'
-    createdAt: '2026-10-16T16:37:23.395Z'
-    url: >-
-      /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_gallery_1_ecc0823bcd.jpg
-    filename: >-
-      tuya_and_smart_life_devices_can_you_control_them_l_gallery_1_ecc0823bcd.jpg
-    mimeType: image/jpeg
-    filesize: 70871
-    width: 1024
-    height: 768
-  - id: 161
-    legacyId: '8616'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.965Z'
-    createdAt: '2026-10-16T16:37:23.400Z'
-    url: >-
-      /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_gallery_2_8feedf5509.jpg
-    filename: >-
-      tuya_and_smart_life_devices_can_you_control_them_l_gallery_2_8feedf5509.jpg
-    mimeType: image/jpeg
-    filesize: 55821
-    width: 1024
-    height: 768
-postType: informative
-publishedAt: '2026-10-07T21:35:52.002Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: 'Tuya & Smart Life: Can You Control Them Locally?'
-seoDescription: >-
-  Discover how to control Tuya and Smart Life devices locally in Australia using
-  Home Assistant, local keys, Matter bridges, and Zigbee coordinators.
-seoKeywords: >-
-  Tuya local control, Smart Life local control, tuya-local Home Assistant,
-  Mirabella Genio local control, Tuya Zigbee Australia, smart home local LAN
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17b1a
+    answer: Standard Mirabella Genio smart plugs require internet connectivity out of the box to communicate with the Mirabella Genio or Smart Life cloud. However, if you integrate them into Home Assistant using `tuya-local` with their local cryptographic key, or flash them with OpenBeken firmware, they will accept local commands across your private Wi-Fi network even during an NBN outage.
     question: Can I control Mirabella Genio plugs without an internet connection?
-    answer: >-
-      Standard Mirabella Genio smart plugs require internet connectivity out of
-      the box to communicate with the Mirabella Genio or Smart Life cloud.
-      However, if you integrate them into Home Assistant using `tuya-local` with
-      their local cryptographic key, or flash them with OpenBeken firmware, they
-      will accept local commands across your private Wi-Fi network even during
-      an NBN outage.
   - id: 6ad252dca25e2c0240e17b1b
+    answer: A local key is a 16-character cryptographic token unique to each Tuya device. The device uses this token to encrypt communication packets across your local network. You can retrieve these keys by registering a developer account on the Tuya IoT Platform, linking your Smart Life mobile application account, and viewing device properties through Tuya Cloud API Explorer tools.
     question: What is a Tuya local key and where do I find it?
-    answer: >-
-      A local key is a 16-character cryptographic token unique to each Tuya
-      device. The device uses this token to encrypt communication packets across
-      your local network. You can retrieve these keys by registering a developer
-      account on the Tuya IoT Platform, linking your Smart Life mobile
-      application account, and viewing device properties through Tuya Cloud API
-      Explorer tools.
   - id: 6ad252dca25e2c0240e17b1c
+    answer: Tuya Wi-Fi hardware contains 2.4 GHz radio modules and cannot communicate on 5 GHz frequencies. Modern Australian home gateways, like the Telstra Smart Modem, combine both 2.4 GHz and 5 GHz bands under one network name using band steering. During initial pairing, your smartphone may sit on the 5 GHz band, preventing connection. Splitting the network bands resolves this pairing conflict.
     question: Why do my Tuya Wi-Fi devices refuse to pair with my Telstra router?
-    answer: >-
-      Tuya Wi-Fi hardware contains 2.4 GHz radio modules and cannot communicate
-      on 5 GHz frequencies. Modern Australian home gateways, like the Telstra
-      Smart Modem, combine both 2.4 GHz and 5 GHz bands under one network name
-      using band steering. During initial pairing, your smartphone may sit on
-      the 5 GHz band, preventing connection. Splitting the network bands
-      resolves this pairing conflict.
   - id: 6ad252dca25e2c0240e17b1d
+    answer: Flashing open-source firmware like OpenBeken using over-the-air tools carries minor risks of bricking the device if an incompatible firmware binary is applied. It also voids the manufacturer's 12-month warranty. However, for users comfortable with software tools, it permanently removes cloud dependencies without opening plastic housings or modifying high-voltage physical components.
     question: Is flashing OpenBeken firmware on Tuya devices safe?
-    answer: >-
-      Flashing open-source firmware like OpenBeken using over-the-air tools
-      carries minor risks of bricking the device if an incompatible firmware
-      binary is applied. It also voids the manufacturer's 12-month warranty.
-      However, for users comfortable with software tools, it permanently removes
-      cloud dependencies without opening plastic housings or modifying
-      high-voltage physical components.
   - id: 6ad252dca25e2c0240e17b1e
-    question: >-
-      Can I legally install a Tuya in-wall smart light switch myself in
-      Australia?
-    answer: >-
-      No. In Australia, any modification to fixed 240V mains wiring must be done
-      by a licensed electrician under AS/NZS 3000 regulations. Performing DIY
-      electrical work on light switches or wall sockets is illegal and carries
-      significant fines. Renters and homeowners wanting DIY options should use
-      certified plug-in adapters or smart light bulbs instead.
+    answer: No. In Australia, any modification to fixed 240V mains wiring must be done by a licensed electrician under AS/NZS 3000 regulations. Performing DIY electrical work on light switches or wall sockets is illegal and carries significant fines. Renters and homeowners wanting DIY options should use certified plug-in adapters or smart light bulbs instead.
+    question: Can I legally install a Tuya in-wall smart light switch myself in Australia?
+slug: tuya-smart-life-local-control
+title: 'Tuya and Smart Life Devices: Can You Control Them Locally?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Learn how to control Tuya and Smart Life smart plugs, lights, and switches locally in Australia using Home Assistant, local keys, Matter, or Zigbee coordinators.
+gallery:
+  - id: 160
+    alt: ''
+    url: /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_gallery_1_ecc0823bcd.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: tuya_and_smart_life_devices_can_you_control_them_l_gallery_1_ecc0823bcd.jpg
+    filesize: 70871
+    legacyId: '8615'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.395Z'
+    updatedAt: '2026-10-18T01:47:51.960Z'
+  - id: 161
+    alt: ''
+    url: /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_gallery_2_8feedf5509.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: tuya_and_smart_life_devices_can_you_control_them_l_gallery_2_8feedf5509.jpg
+    filesize: 55821
+    legacyId: '8616'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.400Z'
+    updatedAt: '2026-10-18T01:47:51.965Z'
+featured: false
+legacyId: jyg42wno5hvj8lcz14y580s2
+postType: informative
+seoTitle: 'Tuya & Smart Life: Can You Control Them Locally?'
+createdAt: '2026-10-07T21:35:51.984Z'
+updatedAt: '2026-10-16T16:41:01.265Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-16T16:41:01.265Z'
-createdAt: '2026-10-07T21:35:51.984Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 159
+  alt: ''
+  url: /media/uploads/tuya_and_smart_life_devices_can_you_control_them_l_cover_8e25d53958.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: tuya_and_smart_life_devices_can_you_control_them_l_cover_8e25d53958.jpg
+  filesize: 19896
+  legacyId: '8614'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.390Z'
+  updatedAt: '2026-10-18T01:47:51.955Z'
+publishedAt: '2026-10-07T21:35:52.002Z'
+seoKeywords: Tuya local control, Smart Life local control, tuya-local Home Assistant, Mirabella Genio local control, Tuya Zigbee Australia, smart home local LAN
+keyTakeaways: Yes, but not out of the box. Standard Tuya and Smart Life Wi-Fi devices rely on Tuya's overseas cloud, so local control means Home Assistant community integrations like tuya-local (which need each device's local key) or flashing open-source firmware such as OpenBeken. Tuya Zigbee devices are the simpler route, running locally through a Matter bridge or a USB Zigbee coordinator.
+seoDescription: Discover how to control Tuya and Smart Life devices locally in Australia using Home Assistant, local keys, Matter bridges, and Zigbee coordinators.
+readingTimeMinutes: 8
 ---
 Yes, you can control Tuya and Smart Life devices locally, but standard Wi-Fi models require extra tools to bypass cloud servers. Community integrations like tuya-local communicate over your home network using local device keys. Meanwhile, Zigbee models achieve direct local control when paired with independent local hubs or USB coordinators rather than cloud bridges.
 

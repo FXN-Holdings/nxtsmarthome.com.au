@@ -1,141 +1,92 @@
 ---
 id: 52
-legacyId: f4wrhgmubn7sgg1likyrilq8
-title: 'Smart Lock Compatibility: Will It Fit Your Australian Door?'
-slug: smart-lock-compatibility-australian-doors
-excerpt: >-
-  Not every smart lock suits every Australian door. Here's how to check your
-  door type, deadbolt, and strata rules before you buy, plus which locks handle
-  common fit issues well.
-keyTakeaways: >-
-  Probably, if it's a timber or solid-core door with a standard single-cylinder
-  deadbolt, which is what most smart locks sold here are built to retrofit onto.
-  Aluminium, uPVC and multi-point locking doors need careful checking, and
-  sliding doors are usually incompatible. Measure door thickness, backset and
-  handing against the product's specs, and renters or strata residents should
-  check their lease or by-laws first.
-coverImage:
-  id: 7
-  legacyId: '7381'
-  alt: 'Smart Lock Compatibility: Will It Fit Your Australian Door?'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.530Z'
-  createdAt: '2026-10-16T16:37:22.631Z'
-  url: >-
-    /media/uploads/smart_lock_compatibility_australian_doors_cover_5bff976051.jpg
-  filename: smart_lock_compatibility_australian_doors_cover_5bff976051.jpg
-  mimeType: image/jpeg
-  filesize: 35509
-  width: 1024
-  height: 576
-gallery: []
-postType: informative
-publishDate: '2026-09-24T02:18:38.834Z'
-publishedAt: '2026-10-05T20:22:25.793Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: "Will a Smart Lock Fit Your Australian Door?"
-seoDescription: >-
-  Check door type, deadbolt style, and strata or rental rules before buying a
-  smart lock. A practical Australian guide to fit, retrofit options, and setup.
-seoKeywords: >-
-  smart lock compatibility Australia, smart lock for Australian doors, retrofit
-  smart lock, smart deadbolt fit, smart lock renters strata
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a1d
+    answer: Not always. Standard timber or solid-core doors with a single-cylinder deadbolt are the easiest fit for most retrofit smart locks. Aluminium, uPVC, and sliding doors, or doors with multi-point locking systems, often need extra checking against the manufacturer's compatibility notes, and some may not be suitable at all.
     question: Will a smart lock fit any Australian front door?
-    answer: >-
-      Not always. Standard timber or solid-core doors with a single-cylinder
-      deadbolt are the easiest fit for most retrofit smart locks. Aluminium,
-      uPVC, and sliding doors, or doors with multi-point locking systems, often
-      need extra checking against the manufacturer's compatibility notes, and
-      some may not be suitable at all.
   - id: 6ad252dba25e2c0240e17a1e
+    answer: It depends on the lease and landlord approval, since altering fixed door hardware can be a tenancy issue. Retrofit locks that keep the original deadbolt and keys working, rather than fully replacing the lock, are generally easier to discuss with a landlord and to remove at the end of a tenancy.
     question: Can renters install a smart lock in Australia?
-    answer: >-
-      It depends on the lease and landlord approval, since altering fixed door
-      hardware can be a tenancy issue. Retrofit locks that keep the original
-      deadbolt and keys working, rather than fully replacing the lock, are
-      generally easier to discuss with a landlord and to remove at the end of a
-      tenancy.
   - id: 6ad252dba25e2c0240e17a1f
+    answer: Most battery-powered smart locks don't involve fixed household wiring and are designed for DIY fitting. However, if your installation involves any mains-powered wiring or structural door changes, it's best to speak with a licensed electrician or locksmith rather than assume it's a simple swap.
     question: Do I need an electrician to install a smart lock?
-    answer: >-
-      Most battery-powered smart locks don't involve fixed household wiring and
-      are designed for DIY fitting. However, if your installation involves any
-      mains-powered wiring or structural door changes, it's best to speak with a
-      licensed electrician or locksmith rather than assume it's a simple swap.
   - id: 6ad252dba25e2c0240e17a20
+    answer: Most smart locks include a backup access method, such as a physical key override, a keypad code, or external battery terminals, so you're not locked out entirely. Check the specific product's backup method before buying, and keep spare batteries or keys on hand as a precaution.
     question: What happens if the smart lock's battery dies?
-    answer: >-
-      Most smart locks include a backup access method, such as a physical key
-      override, a keypad code, or external battery terminals, so you're not
-      locked out entirely. Check the specific product's backup method before
-      buying, and keep spare batteries or keys on hand as a precaution.
   - id: 6ad252dba25e2c0240e17a21
+    answer: Some retrofit smart locks, like the August Wi-Fi Smart Lock, are designed to sit over your existing deadbolt lock and keep your current keys working alongside the new smart features. Full lock replacements, by contrast, usually come with entirely new keys or no physical key at all, depending on the model.
     question: Can I keep my existing keys with a smart lock?
-    answer: >-
-      Some retrofit smart locks, like the August Wi-Fi Smart Lock, are designed
-      to sit over your existing deadbolt lock and keep your current keys working
-      alongside the new smart features. Full lock replacements, by contrast,
-      usually come with entirely new keys or no physical key at all, depending
-      on the model.
   - id: 6ad252dba25e2c0240e17a22
+    answer: Battery-powered smart locks aren't reliant on mains power, so a household blackout generally doesn't affect them directly. However, if the lock relies on Wi-Fi for remote access, an internet or router outage may limit app-based unlocking until connectivity is restored, so it's worth understanding the offline access options for any lock you're considering.
     question: Do smart locks work during a power outage?
-    answer: >-
-      Battery-powered smart locks aren't reliant on mains power, so a household
-      blackout generally doesn't affect them directly. However, if the lock
-      relies on Wi-Fi for remote access, an internet or router outage may limit
-      app-based unlocking until connectivity is restored, so it's worth
-      understanding the offline access options for any lock you're considering.
+slug: smart-lock-compatibility-australian-doors
+title: 'Smart Lock Compatibility: Will It Fit Your Australian Door?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Not every smart lock suits every Australian door. Here's how to check your door type, deadbolt, and strata rules before you buy, plus which locks handle common fit issues well.
+gallery: []
+featured: false
+legacyId: f4wrhgmubn7sgg1likyrilq8
+postType: informative
+seoTitle: Will a Smart Lock Fit Your Australian Door?
+createdAt: '2026-09-24T02:13:32.024Z'
+updatedAt: '2026-10-18T00:54:58.734Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
   - name: Smart Door Locks
     slug: smart-door-locks
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:58.734Z'
-createdAt: '2026-09-24T02:13:32.024Z'
-_status: published
+coverImage:
+  id: 7
+  alt: 'Smart Lock Compatibility: Will It Fit Your Australian Door?'
+  url: /media/uploads/smart_lock_compatibility_australian_doors_cover_5bff976051.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_lock_compatibility_australian_doors_cover_5bff976051.jpg
+  filesize: 35509
+  legacyId: '7381'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.631Z'
+  updatedAt: '2026-10-18T01:47:52.530Z'
+publishDate: '2026-09-24T02:18:38.834Z'
+publishedAt: '2026-10-05T20:22:25.793Z'
+seoKeywords: smart lock compatibility Australia, smart lock for Australian doors, retrofit smart lock, smart deadbolt fit, smart lock renters strata
+keyTakeaways: Probably, if it's a timber or solid-core door with a standard single-cylinder deadbolt, which is what most smart locks sold here are built to retrofit onto. Aluminium, uPVC and multi-point locking doors need careful checking, and sliding doors are usually incompatible. Measure door thickness, backset and handing against the product's specs, and renters or strata residents should check their lease or by-laws first.
+seoDescription: Check door type, deadbolt style, and strata or rental rules before buying a smart lock. A practical Australian guide to fit, retrofit options, and setup.
+readingTimeMinutes: 8
 ---
 Most smart locks sold in Australia are designed to retrofit onto a standard single-cylinder deadbolt in a timber or solid-core door. Aluminium, uPVC, sliding doors, and narrow-stile frames often need extra checking, and rental or strata properties may add rules about altering the lock or exterior door hardware.
 

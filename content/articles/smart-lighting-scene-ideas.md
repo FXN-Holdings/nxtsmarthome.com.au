@@ -1,170 +1,115 @@
 ---
 id: 64
-legacyId: chhyla6fkmdjjfll92wxry4y
-title: Smart Lighting Scene Ideas for Every Room in the House
-slug: smart-lighting-scene-ideas
-excerpt: >-
-  From movie nights to morning routines, here's how to build practical smart
-  lighting scenes for the living room, kitchen, bedroom and office using
-  colour-changing bulbs, lightstrips and wireless switches suited to Australian
-  homes.
-keyTakeaways: >-
-  Set up a few scenes you'll actually use rather than dozens of presets: warm
-  light dimmed to around 30 to 40% for relaxing, dim bias lighting behind the TV
-  for movies, bright cool white for kitchen tasks and work, and a gradual
-  wind-down and morning wake in the bedroom. A wireless dimmer switch lets
-  everyone trigger them without the app.
-coverImage:
-  id: 147
-  legacyId: '7432'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.378Z'
-  createdAt: '2026-10-16T16:37:23.334Z'
-  url: >-
-    /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_cover_41c984c32b.jpg
-  filename: smart_lighting_scene_ideas_for_every_room_in_the_h_cover_41c984c32b.jpg
-  mimeType: image/jpeg
-  filesize: 58427
-  width: 1024
-  height: 576
-gallery:
-  - id: 148
-    legacyId: '7431'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.383Z'
-    createdAt: '2026-10-16T16:37:23.338Z'
-    url: >-
-      /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_1_39723b01a1.jpg
-    filename: >-
-      smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_1_39723b01a1.jpg
-    mimeType: image/jpeg
-    filesize: 41815
-    width: 1024
-    height: 768
-  - id: 149
-    legacyId: '7430'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.388Z'
-    createdAt: '2026-10-16T16:37:23.342Z'
-    url: >-
-      /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_2_0bbcd9e2ac.jpg
-    filename: >-
-      smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_2_0bbcd9e2ac.jpg
-    mimeType: image/jpeg
-    filesize: 44043
-    width: 1024
-    height: 768
-postType: informative
-publishDate: '2026-09-24T04:06:13.679Z'
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-06T23:12:45.604Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: Smart Lighting Scene Ideas for Every Room | NXT Smart Home
-seoDescription: >-
-  Practical smart lighting scene ideas for Australian living rooms, kitchens,
-  bedrooms and offices, using colour bulbs, lightstrips and wireless switches.
-seoKeywords: >-
-  smart lighting scenes, smart lighting ideas Australia, Philips Hue scenes,
-  smart bulb colour scenes, kitchen smart lighting, bedroom smart lighting
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a65
+    answer: Most households find two to three scenes per room is plenty — for example, a bright daytime scene, a warm evening scene and an optional media or entertaining scene. Setting up too many rarely-used presets tends to add clutter to the app rather than genuine convenience, so it's worth starting small and adding more only if you find yourself wanting them.
     question: How many smart lighting scenes should I actually set up per room?
-    answer: >-
-      Most households find two to three scenes per room is plenty — for example,
-      a bright daytime scene, a warm evening scene and an optional media or
-      entertaining scene. Setting up too many rarely-used presets tends to add
-      clutter to the app rather than genuine convenience, so it's worth starting
-      small and adding more only if you find yourself wanting them.
   - id: 6ad252dba25e2c0240e17a66
+    answer: Not always. Many Wi-Fi-connected bulbs can save basic scenes within their own app without a separate hub. A hub-based system generally makes multi-bulb scenes, scheduling and voice integration smoother, particularly once you're coordinating several bulbs or fittings across one room, but it is an added cost and an extra device on your network.
     question: Do I need a hub like the Hue Bridge to create scenes?
-    answer: >-
-      Not always. Many Wi-Fi-connected bulbs can save basic scenes within their
-      own app without a separate hub. A hub-based system generally makes
-      multi-bulb scenes, scheduling and voice integration smoother, particularly
-      once you're coordinating several bulbs or fittings across one room, but it
-      is an added cost and an extra device on your network.
   - id: 6ad252dba25e2c0240e17a67
+    answer: Yes, in most cases, provided you stick to plug-in bulbs, battery-powered switches and adhesive lightstrips rather than altering fixed wiring or light fittings. Always check your lease terms and consider discussing bigger changes with your property manager first, since tenancy conditions vary by state and by agreement.
     question: Can I use smart lighting scenes if I'm renting in Australia?
-    answer: >-
-      Yes, in most cases, provided you stick to plug-in bulbs, battery-powered
-      switches and adhesive lightstrips rather than altering fixed wiring or
-      light fittings. Always check your lease terms and consider discussing
-      bigger changes with your property manager first, since tenancy conditions
-      vary by state and by agreement.
   - id: 6ad252dba25e2c0240e17a68
+    answer: A bulb scene controls the colour and brightness of individual light fittings, which is useful for general room lighting. A lightstrip scene is more about accent or bias lighting — behind a TV, under cabinets or along a shelf — and tends to be used alongside bulb scenes rather than instead of them.
     question: What's the difference between a smart bulb scene and a lightstrip scene?
-    answer: >-
-      A bulb scene controls the colour and brightness of individual light
-      fittings, which is useful for general room lighting. A lightstrip scene is
-      more about accent or bias lighting — behind a TV, under cabinets or along
-      a shelf — and tends to be used alongside bulb scenes rather than instead
-      of them.
   - id: 6ad252dba25e2c0240e17a69
+    answer: LED-based smart bulbs and strips are generally efficient, and dimming them further reduces power draw compared to running them at full brightness. Some bulbs, including budget Wi-Fi options, include energy usage tracking in their app, which can help you keep an eye on actual running costs rather than guessing.
     question: Will smart lighting scenes increase my electricity bill?
-    answer: >-
-      LED-based smart bulbs and strips are generally efficient, and dimming them
-      further reduces power draw compared to running them at full brightness.
-      Some bulbs, including budget Wi-Fi options, include energy usage tracking
-      in their app, which can help you keep an eye on actual running costs
-      rather than guessing.
   - id: 6ad252dba25e2c0240e17a6a
+    answer: Yes, most smart lighting apps let you schedule scenes by time of day, and some can adjust colour temperature gradually to mimic daylight changes. This is commonly used for wind-down and wake-up routines in bedrooms, though it's worth testing the schedule for a few days to make sure the timing suits your actual routine before relying on it fully.
     question: Can I set lighting scenes to change automatically throughout the day?
-    answer: >-
-      Yes, most smart lighting apps let you schedule scenes by time of day, and
-      some can adjust colour temperature gradually to mimic daylight changes.
-      This is commonly used for wind-down and wake-up routines in bedrooms,
-      though it's worth testing the schedule for a few days to make sure the
-      timing suits your actual routine before relying on it fully.
+slug: smart-lighting-scene-ideas
+title: Smart Lighting Scene Ideas for Every Room in the House
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: From movie nights to morning routines, here's how to build practical smart lighting scenes for the living room, kitchen, bedroom and office using colour-changing bulbs, lightstrips and wireless switches suited to Australian homes.
+gallery:
+  - id: 148
+    alt: ''
+    url: /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_1_39723b01a1.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_1_39723b01a1.jpg
+    filesize: 41815
+    legacyId: '7431'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.338Z'
+    updatedAt: '2026-10-18T01:47:52.383Z'
+  - id: 149
+    alt: ''
+    url: /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_2_0bbcd9e2ac.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_lighting_scene_ideas_for_every_room_in_the_h_gallery_2_0bbcd9e2ac.jpg
+    filesize: 44043
+    legacyId: '7430'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.342Z'
+    updatedAt: '2026-10-18T01:47:52.388Z'
+featured: false
+legacyId: chhyla6fkmdjjfll92wxry4y
+postType: informative
+seoTitle: Smart Lighting Scene Ideas for Every Room | NXT Smart Home
+createdAt: '2026-09-24T04:06:13.661Z'
+updatedAt: '2026-10-18T01:20:49.478Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.478Z'
-createdAt: '2026-09-24T04:06:13.661Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 147
+  alt: ''
+  url: /media/uploads/smart_lighting_scene_ideas_for_every_room_in_the_h_cover_41c984c32b.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_lighting_scene_ideas_for_every_room_in_the_h_cover_41c984c32b.jpg
+  filesize: 58427
+  legacyId: '7432'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.334Z'
+  updatedAt: '2026-10-18T01:47:52.378Z'
+publishDate: '2026-09-24T04:06:13.679Z'
+publishedAt: '2026-10-06T23:12:45.604Z'
+seoKeywords: smart lighting scenes, smart lighting ideas Australia, Philips Hue scenes, smart bulb colour scenes, kitchen smart lighting, bedroom smart lighting
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: 'Set up a few scenes you''ll actually use rather than dozens of presets: warm light dimmed to around 30 to 40% for relaxing, dim bias lighting behind the TV for movies, bright cool white for kitchen tasks and work, and a gradual wind-down and morning wake in the bedroom. A wireless dimmer switch lets everyone trigger them without the app.'
+seoDescription: Practical smart lighting scene ideas for Australian living rooms, kitchens, bedrooms and offices, using colour bulbs, lightstrips and wireless switches.
+readingTimeMinutes: 7
 ---
 A smart lighting scene is simply a saved combination of brightness, colour and which lights are on, triggered by one tap, voice command or automation. Good scenes for Australian homes typically cover: bright white for daytime tasks, warm dim light for evenings, a movie or media setting, and a security-friendly outdoor look, rather than dozens of rarely used presets.
 

@@ -1,39 +1,25 @@
 ---
 id: 34
-legacyId: m8yqpuuiveah2ei555dqbvzb
-title: Keep Your Security Cameras Recording When the Power or NBN Goes Down
+faq:
+  - id: 6ad252dba25e2c0240e179bf
+    answer: It depends on your gear and the UPS. Measure what your modem and router actually draw with a plug-in energy meter or the UPS's load display, then look that load up on the manufacturer's runtime chart for your model rather than trusting the VA number printed on the box, since VA is a headline figure, not a guarantee of hours. Published runtimes are approximate and fall as the battery ages, so time a real test by unplugging the UPS.
+    question: How long will a small UPS keep my modem and router running during a blackout?
+  - id: 6ad252dba25e2c0240e179c0
+    answer: 'Plug-in Wi-Fi and PoE cameras lose power with the mains unless their outlet, PoE switch or recorder is on backup. Battery cameras keep power, but the Wi-Fi they talk to does not: once the router, mesh node and NBN connection box lose mains power, there''s nothing to upload to and no way to view footage. That''s why network gear should go on backup power before the cameras themselves.'
+    question: Why do my cameras stop working in a blackout, even the ones with batteries?
+  - id: 6ad252dba25e2c0240e179c1
+    answer: 'At the time of writing, 650-1000VA line-interactive units from CyberPower were listed from $129 (650VA, at JB Hi-Fi and Officeworks) to $259 (1000VA, at JB Hi-Fi); prices change, so check before you buy. Budget for battery replacement too: Schneider Electric (APC) puts typical sealed lead-acid UPS battery life at three to five years, less in hot conditions, so check your model''s documentation.'
+    question: How much does a UPS for home network and camera gear cost in Australia?
+  - id: 6ad252dba25e2c0240e179c2
+    answer: 'Yes, and it gives far more headroom for multi-hour outages. Check two things first: whether the unit supports pass-through charging so it can stay permanently plugged in, and whether it has a UPS-style automatic switchover fast enough that your gear doesn''t reboot. Switchover times differ between models and some don''t offer the feature, so check the spec sheet and the manual for the exact model.'
+    question: Can I use a portable power station instead of a UPS to keep cameras online?
+  - id: 6ad252dba25e2c0240e179c3
+    answer: Not unless you have a second path to the internet. A router with automatic 4G/5G failover using a cheap prepaid data SIM is the most reliable option, with a phone hotspot as a manual fallback. Confirm your indoor mobile coverage too, since a storm that takes out the fixed line can also affect the local tower.
+    question: Will I still get alerts on my phone if the NBN drops out but the power is on?
+  - id: 6ad252dba25e2c0240e179c4
+    answer: 'Yes, if your router is on backup power. Put a Wi-Fi smart plug on an ordinary outlet that isn''t backed up and set a notification for when it goes offline: the plug dropping out while the network stays up signals a blackout, and it reports back online when power returns. Home Assistant can do this, and some vendor apps offer offline alerts.'
+    question: Can I get an alert on my phone when the power goes out at home?
 slug: keep-security-cameras-running-blackout-nbn-outage
-excerpt: >-
-  A blackout or an NBN dropout can blind your cameras exactly when you want them
-  watching. Here's how Australian homes can keep footage recording and alerts
-  flowing, using UPS units, portable power stations, battery cameras, local
-  storage and 4G failover.
-keyTakeaways: >-
-  Put your NBN box, modem and router on a UPS or power station first — cameras
-  are useless if the network is dead — then enable local recording and add 4G/5G
-  failover so alerts still reach your phone. Measure your network gear's actual
-  load and check it against the UPS maker's runtime chart, rather than relying
-  on the VA rating, to see how long it will last.
-coverImage:
-  id: 121
-  legacyId: '3989'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.613Z'
-  createdAt: '2026-10-16T16:37:23.214Z'
-  url: >-
-    /media/uploads/how_to_keep_security_cameras_running_through_a_bla_cover_422535e295.jpg
-  filename: how_to_keep_security_cameras_running_through_a_bla_cover_422535e295.jpg
-  mimeType: image/jpeg
-  filesize: 89275
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:42:42.098Z'
-dateModified: '2026-09-24T08:46:14.180Z'
-publishedAt: '2026-10-06T22:52:21.124Z'
-featured: false
 tags:
   - security cameras
   - backup power
@@ -42,123 +28,72 @@ tags:
   - home security
   - power outage
   - Australia
-readingTimeMinutes: 7
-seoTitle: Keep Security Cameras Running in a Blackout or NBN Outage
-seoDescription: >-
-  How Australian homes can keep security cameras recording through a blackout or
-  NBN outage: UPS and power station sizing, local storage and 4G failover.
-seoKeywords: >-
-  security camera backup power, UPS for NBN modem, blackout security cameras
-  Australia, NBN outage cameras, 4G failover router, portable power station
-  router, local camera recording
+title: Keep Your Security Cameras Recording When the Power or NBN Goes Down
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179bf
-    question: >-
-      How long will a small UPS keep my modem and router running during a
-      blackout?
-    answer: >-
-      It depends on your gear and the UPS. Measure what your modem and router
-      actually draw with a plug-in energy meter or the UPS's load display, then
-      look that load up on the manufacturer's runtime chart for your model
-      rather than trusting the VA number printed on the box, since VA is a
-      headline figure, not a guarantee of hours. Published runtimes are
-      approximate and fall as the battery ages, so time a real test by
-      unplugging the UPS.
-  - id: 6ad252dba25e2c0240e179c0
-    question: >-
-      Why do my cameras stop working in a blackout, even the ones with
-      batteries?
-    answer: >-
-      Plug-in Wi-Fi and PoE cameras lose power with the mains unless their
-      outlet, PoE switch or recorder is on backup. Battery cameras keep power,
-      but the Wi-Fi they talk to does not: once the router, mesh node and NBN
-      connection box lose mains power, there's nothing to upload to and no way
-      to view footage. That's why network gear should go on backup power before
-      the cameras themselves.
-  - id: 6ad252dba25e2c0240e179c1
-    question: How much does a UPS for home network and camera gear cost in Australia?
-    answer: >-
-      At the time of writing, 650-1000VA line-interactive units from CyberPower
-      were listed from $129 (650VA, at JB Hi-Fi and Officeworks) to $259
-      (1000VA, at JB Hi-Fi); prices change, so check before you buy. Budget for
-      battery replacement too: Schneider Electric (APC) puts typical sealed
-      lead-acid UPS battery life at three to five years, less in hot conditions,
-      so check your model's documentation.
-  - id: 6ad252dba25e2c0240e179c2
-    question: >-
-      Can I use a portable power station instead of a UPS to keep cameras
-      online?
-    answer: >-
-      Yes, and it gives far more headroom for multi-hour outages. Check two
-      things first: whether the unit supports pass-through charging so it can
-      stay permanently plugged in, and whether it has a UPS-style automatic
-      switchover fast enough that your gear doesn't reboot. Switchover times
-      differ between models and some don't offer the feature, so check the spec
-      sheet and the manual for the exact model.
-  - id: 6ad252dba25e2c0240e179c3
-    question: >-
-      Will I still get alerts on my phone if the NBN drops out but the power is
-      on?
-    answer: >-
-      Not unless you have a second path to the internet. A router with automatic
-      4G/5G failover using a cheap prepaid data SIM is the most reliable option,
-      with a phone hotspot as a manual fallback. Confirm your indoor mobile
-      coverage too, since a storm that takes out the fixed line can also affect
-      the local tower.
-  - id: 6ad252dba25e2c0240e179c4
-    question: Can I get an alert on my phone when the power goes out at home?
-    answer: >-
-      Yes, if your router is on backup power. Put a Wi-Fi smart plug on an
-      ordinary outlet that isn't backed up and set a notification for when it
-      goes offline: the plug dropping out while the network stays up signals a
-      blackout, and it reports back online when power returns. Home Assistant
-      can do this, and some vendor apps offer offline alerts.
+_status: published
+excerpt: A blackout or an NBN dropout can blind your cameras exactly when you want them watching. Here's how Australian homes can keep footage recording and alerts flowing, using UPS units, portable power stations, battery cameras, local storage and 4G failover.
+gallery: []
+featured: false
+legacyId: m8yqpuuiveah2ei555dqbvzb
+postType: informative
+seoTitle: Keep Security Cameras Running in a Blackout or NBN Outage
+createdAt: '2026-08-23T00:04:25.305Z'
+updatedAt: '2026-10-18T01:35:14.557Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.557Z'
-createdAt: '2026-08-23T00:04:25.305Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 121
+  alt: ''
+  url: /media/uploads/how_to_keep_security_cameras_running_through_a_bla_cover_422535e295.jpg
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: how_to_keep_security_cameras_running_through_a_bla_cover_422535e295.jpg
+  filesize: 89275
+  legacyId: '3989'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.214Z'
+  updatedAt: '2026-10-18T01:47:52.613Z'
+publishDate: '2026-08-23T00:42:42.098Z'
+publishedAt: '2026-10-06T22:52:21.124Z'
+seoKeywords: security camera backup power, UPS for NBN modem, blackout security cameras Australia, NBN outage cameras, 4G failover router, portable power station router, local camera recording
+dateModified: '2026-09-24T08:46:14.180Z'
+keyTakeaways: Put your NBN box, modem and router on a UPS or power station first — cameras are useless if the network is dead — then enable local recording and add 4G/5G failover so alerts still reach your phone. Measure your network gear's actual load and check it against the UPS maker's runtime chart, rather than relying on the VA rating, to see how long it will last.
+seoDescription: 'How Australian homes can keep security cameras recording through a blackout or NBN outage: UPS and power station sizing, local storage and 4G failover.'
+readingTimeMinutes: 7
 ---
 When the power drops or the NBN falls over, most home camera systems quietly stop doing their job. The cameras lose power, the router loses power, and even if the cameras have their own batteries, the cloud upload has nowhere to go. Storms are exactly when you'd want the footage.
 

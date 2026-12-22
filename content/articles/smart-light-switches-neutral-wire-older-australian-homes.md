@@ -1,42 +1,25 @@
 ---
 id: 29
-legacyId: nlfz72mk22svtyyw6igmfbsq
-title: >-
-  Smart Light Switches Without a Neutral Wire: Options for Older Australian
-  Homes
+faq:
+  - id: 6ad252dba25e2c0240e179a5
+    answer: No. Replacing a light switch is electrical work for a licensed electrician. Energy Safe Victoria says electrical work isn't a DIY job even for small jobs such as changing light switches, and the NSW Government warns DIY electrical work is illegal and can void your insurance. Rules are set by each state and territory, so check your local electrical safety regulator. Ask your sparkie to pull one plate and photograph it next time they're on site; it settles the neutral question at no extra cost.
+    question: Can I just swap a light switch for a smart one myself if I'm careful?
+  - id: 6ad252dba25e2c0240e179a6
+    answer: 'No-neutral switches keep their electronics alive by trickling a small current through the light fitting itself. That was invisible with a 60 W incandescent, but with a 5 W LED it can cause a faint glow, a flash every few seconds, or a lamp that won''t turn fully off. The usual remedy is a bypass capacitor wired in parallel at the fitting, which is again licensed electrician work and needs physical room inside the canopy or ceiling rose. How much bypass a product needs varies: Shelly, for example, says the bypass for its 1L Gen3 is required for all LED lights and includes one with the device, so check the manual for your exact model.'
+    question: Why does my LED globe glow faintly or flash after installing a no-neutral switch?
+  - id: 6ad252dba25e2c0240e179a7
+    answer: It often is where the fitting has room. A compact relay module (Shelly, Sonoff and similar Zigbee or Wi-Fi micro-modules) installs at the light fitting, where active, neutral and switched active all meet, so it does not need to trickle current through the lamp the way a no-neutral switch does. The existing rocker becomes an input to the module, so the plate never changes and nothing has to squeeze behind a shallow bracket. Concrete slabs, raked ceilings or cramped canopies make it harder, so ask your electrician to quote both ways. Installation is still fixed-wiring work requiring a licensed electrician, and you should confirm the specific module is approved for sale and installation in Australia.
+    question: Is a ceiling relay module better than a no-neutral switch?
+  - id: 6ad252dba25e2c0240e179a8
+    answer: Smart globes in existing fittings, with the wall switch left permanently on and a battery-powered wireless button stuck beside the plate so guests don't cut power, plus smart plugs for lamps. Check whether your fittings take bayonet (B22) or screw (E27) globes, as the two are not interchangeable. Some remotes pair directly with globes; Philips Hue says its dimmer switch can pair with up to 10 bulbs without a Bridge. Both approaches are reversible, cost a fraction of rewiring and don't touch fixed wiring. Check your lease and your state or territory tenancy authority before changing anything — in Victoria, for example, renters can fit LED globes that don't need new fittings without consent, but most other changes need the rental provider's written approval.
+    question: I'm renting — what are my options?
+  - id: 6ad252dba25e2c0240e179a9
+    answer: Prices vary widely by brand, gang count and whether a bypass is included, so compare current listings at local retailers rather than relying on a rule of thumb, and get at least two electrician quotes; grouping several switch positions into one visit avoids paying a callout fee for each. Before buying, check the LED load ratings, whether a bypass is included or sold separately, that the product is rated for Australian mains (230 V nominal), and that it carries an RCM mark — grey imports may not, so ask the supplier for its compliance documentation and check the public EESS equipment register.
+    question: How much should I budget for a no-neutral smart switch in Australia?
+  - id: 6ad252dba25e2c0240e179aa
+    answer: 'Wi-Fi is simplest for one or two switch positions, but each device adds another client to your router. Past about six devices a mesh protocol such as Zigbee tends to behave better, and mains-powered switches act as Zigbee repeaters. Zigbee needs a coordinator: a Matter-capable hub suits Apple Home, Google Home or Alexa users, while a USB dongle with Zigbee2MQTT or Home Assistant''s ZHA suits Home Assistant setups. Keep a USB coordinator away from the Wi-Fi router and USB 3 ports; the Zigbee2MQTT project recommends a USB extension cable of around 50 cm to reduce interference.'
+    question: Should I choose Zigbee or Wi-Fi for smart light switches?
 slug: smart-light-switches-neutral-wire-older-australian-homes
-excerpt: >-
-  Many older Australian homes run a switch loop with no neutral at the wall
-  plate - and a neutral is exactly what most smart switches need. Here are the
-  five realistic ways around it, what drives the cost, where flicker comes from,
-  and where you need a licensed electrician.
-keyTakeaways: >-
-  Many older Australian homes use a switch loop, so there is no neutral at the
-  wall plate and standard smart switches will not work. Your realistic options
-  are to have a licensed electrician run a neutral, use a no-neutral switch with
-  a bypass capacitor, fit a relay module at the ceiling where the neutral
-  already is (often the tidier fix, with no LED glow from trickle current), or
-  skip wiring entirely with smart globes and plugs.
-coverImage:
-  id: 97
-  legacyId: '3970'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.643Z'
-  createdAt: '2026-10-16T16:37:23.099Z'
-  url: >-
-    /media/uploads/smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
-  filename: smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
-  mimeType: image/webp
-  filesize: 76622
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:41:36.161Z'
-dateModified: '2026-09-24T09:37:12.001Z'
-publishedAt: '2026-10-06T22:52:20.318Z'
-featured: false
 tags:
   - smart lighting
   - light switches
@@ -45,137 +28,72 @@ tags:
   - Zigbee
   - renters
   - electrician
-readingTimeMinutes: 7
-seoTitle: Smart Light Switches Without a Neutral Wire (Australia)
-seoDescription: >-
-  No neutral at your light switch? Five ways Australian homeowners and renters
-  can get smart lighting in older homes, and what needs an electrician.
-seoKeywords: >-
-  smart light switch no neutral, neutral wire Australia, smart switch older
-  homes, switch loop wiring, Zigbee light switch Australia, smart lighting
-  renters
+title: 'Smart Light Switches Without a Neutral Wire: Options for Older Australian Homes'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179a5
-    question: Can I just swap a light switch for a smart one myself if I'm careful?
-    answer: >-
-      No. Replacing a light switch is electrical work for a licensed
-      electrician. Energy Safe Victoria says electrical work isn't a DIY job
-      even for small jobs such as changing light switches, and the NSW
-      Government warns DIY electrical work is illegal and can void your
-      insurance. Rules are set by each state and territory, so check your local
-      electrical safety regulator. Ask your sparkie to pull one plate and
-      photograph it next time they're on site; it settles the neutral question
-      at no extra cost.
-  - id: 6ad252dba25e2c0240e179a6
-    question: >-
-      Why does my LED globe glow faintly or flash after installing a no-neutral
-      switch?
-    answer: >-
-      No-neutral switches keep their electronics alive by trickling a small
-      current through the light fitting itself. That was invisible with a 60 W
-      incandescent, but with a 5 W LED it can cause a faint glow, a flash every
-      few seconds, or a lamp that won't turn fully off. The usual remedy is a
-      bypass capacitor wired in parallel at the fitting, which is again licensed
-      electrician work and needs physical room inside the canopy or ceiling
-      rose. How much bypass a product needs varies: Shelly, for example, says
-      the bypass for its 1L Gen3 is required for all LED lights and includes one
-      with the device, so check the manual for your exact model.
-  - id: 6ad252dba25e2c0240e179a7
-    question: Is a ceiling relay module better than a no-neutral switch?
-    answer: >-
-      It often is where the fitting has room. A compact relay module (Shelly,
-      Sonoff and similar Zigbee or Wi-Fi micro-modules) installs at the light
-      fitting, where active, neutral and switched active all meet, so it does
-      not need to trickle current through the lamp the way a no-neutral switch
-      does. The existing rocker becomes an input to the module, so the plate
-      never changes and nothing has to squeeze behind a shallow bracket.
-      Concrete slabs, raked ceilings or cramped canopies make it harder, so ask
-      your electrician to quote both ways. Installation is still fixed-wiring
-      work requiring a licensed electrician, and you should confirm the specific
-      module is approved for sale and installation in Australia.
-  - id: 6ad252dba25e2c0240e179a8
-    question: I'm renting — what are my options?
-    answer: >-
-      Smart globes in existing fittings, with the wall switch left permanently
-      on and a battery-powered wireless button stuck beside the plate so guests
-      don't cut power, plus smart plugs for lamps. Check whether your fittings
-      take bayonet (B22) or screw (E27) globes, as the two are not
-      interchangeable. Some remotes pair directly with globes; Philips Hue says
-      its dimmer switch can pair with up to 10 bulbs without a Bridge. Both
-      approaches are reversible, cost a fraction of rewiring and don't touch
-      fixed wiring. Check your lease and your state or territory tenancy
-      authority before changing anything — in Victoria, for example, renters can
-      fit LED globes that don't need new fittings without consent, but most
-      other changes need the rental provider's written approval.
-  - id: 6ad252dba25e2c0240e179a9
-    question: How much should I budget for a no-neutral smart switch in Australia?
-    answer: >-
-      Prices vary widely by brand, gang count and whether a bypass is included,
-      so compare current listings at local retailers rather than relying on a
-      rule of thumb, and get at least two electrician quotes; grouping several
-      switch positions into one visit avoids paying a callout fee for each.
-      Before buying, check the LED load ratings, whether a bypass is included or
-      sold separately, that the product is rated for Australian mains (230 V
-      nominal), and that it carries an RCM mark — grey imports may not, so ask
-      the supplier for its compliance documentation and check the public EESS
-      equipment register.
-  - id: 6ad252dba25e2c0240e179aa
-    question: Should I choose Zigbee or Wi-Fi for smart light switches?
-    answer: >-
-      Wi-Fi is simplest for one or two switch positions, but each device adds
-      another client to your router. Past about six devices a mesh protocol such
-      as Zigbee tends to behave better, and mains-powered switches act as Zigbee
-      repeaters. Zigbee needs a coordinator: a Matter-capable hub suits Apple
-      Home, Google Home or Alexa users, while a USB dongle with Zigbee2MQTT or
-      Home Assistant's ZHA suits Home Assistant setups. Keep a USB coordinator
-      away from the Wi-Fi router and USB 3 ports; the Zigbee2MQTT project
-      recommends a USB extension cable of around 50 cm to reduce interference.
+_status: published
+excerpt: Many older Australian homes run a switch loop with no neutral at the wall plate - and a neutral is exactly what most smart switches need. Here are the five realistic ways around it, what drives the cost, where flicker comes from, and where you need a licensed electrician.
+gallery: []
+featured: false
+legacyId: nlfz72mk22svtyyw6igmfbsq
+postType: informative
+seoTitle: Smart Light Switches Without a Neutral Wire (Australia)
+createdAt: '2026-08-22T23:42:04.319Z'
+updatedAt: '2026-10-18T01:35:14.470Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.470Z'
-createdAt: '2026-08-22T23:42:04.319Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 97
+  alt: ''
+  url: /media/uploads/smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: smart_light_switches_and_the_neutral_wire_problem_cover_d4e8068670.webp
+  filesize: 76622
+  legacyId: '3970'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.099Z'
+  updatedAt: '2026-10-18T01:47:52.643Z'
+publishDate: '2026-08-23T00:41:36.161Z'
+publishedAt: '2026-10-06T22:52:20.318Z'
+seoKeywords: smart light switch no neutral, neutral wire Australia, smart switch older homes, switch loop wiring, Zigbee light switch Australia, smart lighting renters
+dateModified: '2026-09-24T09:37:12.001Z'
+keyTakeaways: Many older Australian homes use a switch loop, so there is no neutral at the wall plate and standard smart switches will not work. Your realistic options are to have a licensed electrician run a neutral, use a no-neutral switch with a bypass capacitor, fit a relay module at the ceiling where the neutral already is (often the tidier fix, with no LED glow from trickle current), or skip wiring entirely with smart globes and plugs.
+seoDescription: No neutral at your light switch? Five ways Australian homeowners and renters can get smart lighting in older homes, and what needs an electrician.
+readingTimeMinutes: 7
 ---
 If you have ever opened a smart switch box, seen "neutral wire required" on the back of the packet, and quietly put it back in the drawer, you are in very good company. It is probably the single most common reason an Australian smart lighting project stalls before it starts.
 

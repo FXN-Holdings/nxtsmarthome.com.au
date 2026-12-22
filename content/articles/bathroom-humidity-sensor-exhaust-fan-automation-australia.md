@@ -1,40 +1,22 @@
 ---
 id: 41
-legacyId: nfsrvywhgwif36x2fb5nrpru
-title: Humidity Sensors and Exhaust Fan Automation for Australian Bathrooms
+faq:
+  - id: 6ad252dba25e2c0240e179e3
+    answer: Mount it around 1.5m off the floor, at least a metre from the shower screen, and not directly under the exhaust grille — sitting in the fan's airstream makes it read dry air and cut the fan early. Don't put it on the outside of the door either. Poor placement is the usual reason a bathroom automation feels random.
+    question: Where should I put a humidity sensor in a bathroom so the fan automation isn't erratic?
+  - id: 6ad252dba25e2c0240e179e4
+    answer: No — swapping a fan switch for a smart switch or fitting an in-wall relay is fixed wiring work for a licensed electrician. Licensing is regulated state by state, so check with your state's electrical safety regulator; Energy Safe Victoria, for example, says even changing a light switch isn't a DIY job. Bathrooms also carry wiring-rule restrictions on where switches and accessories can go, which your electrician works to. Get a quote for a relay module that keeps the manual switch working.
+    question: Can I install a smart switch behind my bathroom fan myself?
+  - id: 6ad252dba25e2c0240e179e5
+    answer: 'Ambient humidity swings by season, so a Sydney bathroom might sit at 68% on a February morning with nobody showering, then 45% in a dry winter westerly — the fan runs all summer and never triggers in winter. A rate-of-change trigger works better: run the fan when the bathroom reading rises roughly 8–12 percentage points above a baseline, and stop within about 3 points of it.'
+    question: Why does a fixed "run the fan above 65% humidity" rule not work?
+  - id: 6ad252dba25e2c0240e179e6
+    answer: Around 15 to 20 minutes of run-on is where the actual drying happens, and it's the step most people skip. Pair that with a maximum runtime of 30 to 40 minutes so a stuck sensor reading doesn't leave the fan running all day, and a minimum run time so a quick hand wash doesn't short-cycle it.
+    question: How long should the exhaust fan keep running after the shower stops?
+  - id: 6ad252dba25e2c0240e179e7
+    answer: Use a battery humidity sensor to trigger phone notifications — one telling you to switch the fan on, another 20 minutes later saying you can switch it off. Better still, put a plug-in dehumidifier on a 240V smart plug controlled by the humidity reading, but check the plug's rated load against the appliance first — TP-Link lists the AU Tapo P100 at 10A / 2300W maximum and recommends keeping continuous loads to 80% or less of that, and other models differ. Leaving the shower screen open, squeegeeing the walls and propping the door ajar all help and cost nothing.
+    question: I'm renting and can't rewire anything. What can I do about bathroom mould?
 slug: bathroom-humidity-sensor-exhaust-fan-automation-australia
-excerpt: >-
-  Winter mould in Australian bathrooms is a moisture problem, not a cleaning
-  problem. Here's how to use a humidity sensor and a smart exhaust fan
-  automation to pull damp air out before it condenses on your grout, ceiling and
-  window reveals.
-keyTakeaways: >-
-  Put a humidity sensor about 1.5m high in the bathroom, away from shower spray
-  and the fan grille, and trigger the exhaust fan on a sharp rise in humidity
-  rather than a fixed percentage — then keep it running 15 to 20 minutes after
-  the shower ends. Automating a hardwired fan means a licensed electrician fits
-  a smart relay or switch; renters can pair the sensor with a plug-in
-  dehumidifier on a smart plug instead.
-coverImage:
-  id: 31
-  legacyId: '3986'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.578Z'
-  createdAt: '2026-10-16T16:37:22.766Z'
-  url: >-
-    /media/uploads/humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
-  filename: humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
-  mimeType: image/webp
-  filesize: 92116
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:44:07.645Z'
-dateModified: '2026-09-24T07:57:52.484Z'
-publishedAt: '2026-10-06T18:42:58.819Z'
-featured: false
 tags:
   - humidity sensors
   - exhaust fans
@@ -43,110 +25,72 @@ tags:
   - home assistant
   - winter
   - automation
-readingTimeMinutes: 7
-seoTitle: Bathroom Humidity Sensors & Exhaust Fan Automation AU
-seoDescription: >-
-  Use a humidity sensor and automated exhaust fan to stop winter mould in
-  Australian bathrooms, covering sensor placement, thresholds and electrical
-  rules.
-seoKeywords: >-
-  bathroom humidity sensor, exhaust fan automation, winter mould Australia,
-  smart home humidity, Home Assistant bathroom fan, condensation mould, smart
-  exhaust fan
+title: Humidity Sensors and Exhaust Fan Automation for Australian Bathrooms
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179e3
-    question: >-
-      Where should I put a humidity sensor in a bathroom so the fan automation
-      isn't erratic?
-    answer: >-
-      Mount it around 1.5m off the floor, at least a metre from the shower
-      screen, and not directly under the exhaust grille — sitting in the fan's
-      airstream makes it read dry air and cut the fan early. Don't put it on the
-      outside of the door either. Poor placement is the usual reason a bathroom
-      automation feels random.
-  - id: 6ad252dba25e2c0240e179e4
-    question: Can I install a smart switch behind my bathroom fan myself?
-    answer: >-
-      No — swapping a fan switch for a smart switch or fitting an in-wall relay
-      is fixed wiring work for a licensed electrician. Licensing is regulated
-      state by state, so check with your state's electrical safety regulator;
-      Energy Safe Victoria, for example, says even changing a light switch isn't
-      a DIY job. Bathrooms also carry wiring-rule restrictions on where switches
-      and accessories can go, which your electrician works to. Get a quote for a
-      relay module that keeps the manual switch working.
-  - id: 6ad252dba25e2c0240e179e5
-    question: Why does a fixed "run the fan above 65% humidity" rule not work?
-    answer: >-
-      Ambient humidity swings by season, so a Sydney bathroom might sit at 68%
-      on a February morning with nobody showering, then 45% in a dry winter
-      westerly — the fan runs all summer and never triggers in winter. A
-      rate-of-change trigger works better: run the fan when the bathroom reading
-      rises roughly 8–12 percentage points above a baseline, and stop within
-      about 3 points of it.
-  - id: 6ad252dba25e2c0240e179e6
-    question: How long should the exhaust fan keep running after the shower stops?
-    answer: >-
-      Around 15 to 20 minutes of run-on is where the actual drying happens, and
-      it's the step most people skip. Pair that with a maximum runtime of 30 to
-      40 minutes so a stuck sensor reading doesn't leave the fan running all
-      day, and a minimum run time so a quick hand wash doesn't short-cycle it.
-  - id: 6ad252dba25e2c0240e179e7
-    question: I'm renting and can't rewire anything. What can I do about bathroom mould?
-    answer: >-
-      Use a battery humidity sensor to trigger phone notifications — one telling
-      you to switch the fan on, another 20 minutes later saying you can switch
-      it off. Better still, put a plug-in dehumidifier on a 240V smart plug
-      controlled by the humidity reading, but check the plug's rated load
-      against the appliance first — TP-Link lists the AU Tapo P100 at 10A /
-      2300W maximum and recommends keeping continuous loads to 80% or less of
-      that, and other models differ. Leaving the shower screen open, squeegeeing
-      the walls and propping the door ajar all help and cost nothing.
+_status: published
+excerpt: Winter mould in Australian bathrooms is a moisture problem, not a cleaning problem. Here's how to use a humidity sensor and a smart exhaust fan automation to pull damp air out before it condenses on your grout, ceiling and window reveals.
+gallery: []
+featured: false
+legacyId: nfsrvywhgwif36x2fb5nrpru
+postType: informative
+seoTitle: Bathroom Humidity Sensors & Exhaust Fan Automation AU
+createdAt: '2026-08-23T00:18:17.395Z'
+updatedAt: '2026-10-18T01:35:14.708Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.708Z'
-createdAt: '2026-08-23T00:18:17.395Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 31
+  alt: ''
+  url: /media/uploads/humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: humidity_sensors_and_exhaust_fan_automation_for_au_cover_dd68aa4707.webp
+  filesize: 92116
+  legacyId: '3986'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.766Z'
+  updatedAt: '2026-10-18T01:47:52.578Z'
+publishDate: '2026-08-23T00:44:07.645Z'
+publishedAt: '2026-10-06T18:42:58.819Z'
+seoKeywords: bathroom humidity sensor, exhaust fan automation, winter mould Australia, smart home humidity, Home Assistant bathroom fan, condensation mould, smart exhaust fan
+dateModified: '2026-09-24T07:57:52.484Z'
+keyTakeaways: Put a humidity sensor about 1.5m high in the bathroom, away from shower spray and the fan grille, and trigger the exhaust fan on a sharp rise in humidity rather than a fixed percentage — then keep it running 15 to 20 minutes after the shower ends. Automating a hardwired fan means a licensed electrician fits a smart relay or switch; renters can pair the sensor with a plug-in dehumidifier on a smart plug instead.
+seoDescription: Use a humidity sensor and automated exhaust fan to stop winter mould in Australian bathrooms, covering sensor placement, thresholds and electrical rules.
+readingTimeMinutes: 7
 ---
 Every winter, the same thing happens in a lot of Australian bathrooms. Hot shower, cold tiles, one small window that nobody opens because it's 8 degrees outside, and by August there's black spotting along the grout and a grey bloom creeping across the ceiling. Wiping it off treats the symptom. Getting the moisture out of the room in the first 20 minutes treats the cause.
 

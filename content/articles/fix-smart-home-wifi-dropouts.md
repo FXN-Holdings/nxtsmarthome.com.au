@@ -1,32 +1,86 @@
 ---
 id: 2
-legacyId: "cdz132nnpsm4gm473fv8qh4a"
-title: "How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi"
-slug: "fix-smart-home-wifi-dropouts"
-excerpt: "Most smart device dropouts come down to five causes: weak signal, changed Wi-Fi details, an overloaded router, old firmware or the wrong band. Here's how to match the symptom to the fix."
-keyTakeaways: "TP-Link says most smart devices drop off Wi-Fi for one of five reasons: weak signal, changed Wi-Fi details, an overloaded router, out-of-date firmware or the wrong band. Many devices only work on 2.4 GHz, and a router that steers them towards 5 GHz can cause repeated dropouts."
-coverImage: {"id":966,"alt":"How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.710Z","createdAt":"2026-10-18T02:08:23.710Z","url":"/media/uploads/fix-smart-home-wifi-dropouts-cover-2026-10-18.webp","filename":"fix-smart-home-wifi-dropouts-cover-2026-10-18.webp","mimeType":"image/webp","filesize":13060,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/fix-smart-home-wifi-dropouts.webp"
-coverImageAlt: "How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi"
+faq:
+  - answer: It depends on the hub. Aqara says the M3 runs automations locally, so they [keep working when the internet is down](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3). Its cloud push notifications [still need an internet connection](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3), so you may not get phone alerts during an outage.
+    question: Will my automations still run if the internet drops out?
+  - answer: Some do. eufy says the Video Doorbell E340 is [powered by its battery](https://www.eufy.com/products/t8214111), and the battery must stay installed even in wired mode. A flat or missing battery can take it offline whatever your Wi-Fi is doing.
+    question: Does a wired video doorbell still need its battery?
+  - answer: Limits vary by model. Aqara says the Hub M3 can connect [up to 127 Thread/Zigbee devices](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3).
+    question: How many devices can one Zigbee or Thread hub handle?
+slug: fix-smart-home-wifi-dropouts
+tags:
+  - Troubleshooting
+  - Wi-Fi
+  - Networking
+  - Setup
+title: How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: 'Most smart device dropouts come down to five causes: weak signal, changed Wi-Fi details, an overloaded router, old firmware or the wrong band. Here''s how to match the symptom to the fix.'
 gallery: []
-postType: "how-to-guide"
-publishDate: "2026-04-02T00:00:00.000Z"
-dateModified: "2026-12-10T13:50:33.711Z"
-publishedAt: "2026-10-06T18:42:59.399Z"
 featured: false
-tags: ["Troubleshooting","Wi-Fi","Networking","Setup"]
+legacyId: cdz132nnpsm4gm473fv8qh4a
+postType: how-to-guide
+seoTitle: Fix Smart Home Devices Dropping Off Wi-Fi
+createdAt: '2026-08-13T00:43:43.268Z'
+sourceUrl: https://nxtsmarthome.com.au/setup-guides/fix-smart-home-wifi-dropouts/
+updatedAt: '2026-12-10T13:50:33.711Z'
+categories:
+  - id: 9
+    name: Setup Guides
+    slug: setup-guides
+    order: 0
+    _status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 966
+  alt: How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi
+  url: /media/uploads/fix-smart-home-wifi-dropouts-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: fix-smart-home-wifi-dropouts-cover-2026-10-18.webp
+  filesize: 13060
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.710Z'
+  updatedAt: '2026-10-18T02:08:23.710Z'
+publishDate: '2026-04-02T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.399Z'
+seoKeywords: ''
+dateModified: '2026-12-10T13:50:33.711Z'
+keyTakeaways: 'TP-Link says most smart devices drop off Wi-Fi for one of five reasons: weak signal, changed Wi-Fi details, an overloaded router, out-of-date firmware or the wrong band. Many devices only work on 2.4 GHz, and a router that steers them towards 5 GHz can cause repeated dropouts.'
+coverImageAlt: How to Fix Smart Home Devices That Keep Dropping Off Wi-Fi
+coverImageUrl: https://nxtsmarthome.com.au/covers/fix-smart-home-wifi-dropouts.webp
+seoDescription: Smart plugs, cameras or doorbells keep disconnecting? Match the symptom to the cause, from 2.4 GHz and band steering to firmware, router load and mesh.
 readingTimeMinutes: 6
-seoTitle: "Fix Smart Home Devices Dropping Off Wi-Fi"
-seoDescription: "Smart plugs, cameras or doorbells keep disconnecting? Match the symptom to the cause, from 2.4 GHz and band steering to firmware, router load and mesh."
-sourceUrl: "https://nxtsmarthome.com.au/setup-guides/fix-smart-home-wifi-dropouts/"
-source: "ai"
-faq: [{"question":"Will my automations still run if the internet drops out?","answer":"It depends on the hub. Aqara says the M3 runs automations locally, so they [keep working when the internet is down](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3). Its cloud push notifications [still need an internet connection](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3), so you may not get phone alerts during an outage."},{"question":"Does a wired video doorbell still need its battery?","answer":"Some do. eufy says the Video Doorbell E340 is [powered by its battery](https://www.eufy.com/products/t8214111), and the battery must stay installed even in wired mode. A flat or missing battery can take it offline whatever your Wi-Fi is doing."},{"question":"How many devices can one Zigbee or Thread hub handle?","answer":"Limits vary by model. Aqara says the Hub M3 can connect [up to 127 Thread/Zigbee devices](https://eu.aqara.com/en-eu/products/aqara-smart-hub-m3)."}]
-categories: [{"id":9,"legacyId":"k7tw9kzpxlnx8qy1mi6fz8fk","name":"Setup Guides","slug":"setup-guides","order":0,"updatedAt":"2026-10-16T16:37:46.263Z","createdAt":"2026-08-13T00:43:42.102Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T13:50:33.711Z"
-createdAt: "2026-08-13T00:43:43.268Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 TP-Link says most smart devices drop off Wi-Fi for one of [five reasons](https://www.tp-link.com/us/blog/2747/smart-devices-keep-disconnecting-from-wi-fi-here-are-the-causes-and-fixes/): weak signal, changed Wi-Fi details, an overloaded router, out-of-date firmware or the wrong band. Many devices only work on 2.4 GHz, and a router that steers them towards 5 GHz can cause repeated dropouts.

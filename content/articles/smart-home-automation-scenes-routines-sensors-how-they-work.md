@@ -1,161 +1,109 @@
 ---
 id: 99
-title: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work'
-slug: smart-home-automation-scenes-routines-sensors-how-they-work
-excerpt: >-
-  Scenes, routines and sensors form the backbone of smart home automation. This
-  guide explains what each does, how they differ, and how they work together to
-  automate lights, climate and security without constant manual control.
-keyTakeaways: >-
-  A scene is a saved set of device states you trigger yourself, such as a "Movie
-  Night" that dims lights and closes blinds in one tap. A routine runs a scene
-  automatically when a trigger fires, like a time, your location or a sensor
-  event, with optional conditions. Sensors detect motion, doors opening,
-  temperature or humidity and report to the hub, which runs the routine.
-coverImage:
-  id: 198
-  alt: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.924Z'
-  createdAt: '2026-10-16T19:34:26.157Z'
-  url: >-
-    /media/uploads/smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
-  filename: smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
-  mimeType: image/webp
-  filesize: 42210
-  width: 1024
-  height: 576
-gallery:
-  - id: 197
-    alt: >-
-      Smart Home Automation: How Scenes, Routines and Sensors Actually Work —
-      section image 1
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.929Z'
-    createdAt: '2026-10-16T19:34:25.850Z'
-    url: >-
-      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
-    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
-    mimeType: image/webp
-    filesize: 15962
-    width: 1024
-    height: 768
-  - id: 199
-    alt: >-
-      Smart Home Automation: How Scenes, Routines and Sensors Actually Work —
-      section image 2
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.934Z'
-    createdAt: '2026-10-16T19:34:26.349Z'
-    url: >-
-      /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
-    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
-    mimeType: image/webp
-    filesize: 12580
-    width: 1024
-    height: 768
-postType: informative
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-16T19:20:36.672Z'
-readingTimeMinutes: 8
-seoTitle: 'Scenes, Routines & Sensors: How Smart Home Automation Works'
-seoDescription: >-
-  Scenes, routines and sensors form the backbone of smart home automation. Learn
-  what each does, how they differ, and how they work together.
-seoKeywords: >-
-  smart home automation, scenes, routines, sensors, smart home hub, Zigbee,
-  Z-Wave, motion sensor, temperature sensor, contact sensor, home automation
-  Australia
-source: ai
 faq:
   - id: 6ad277f109d18f1efdd5571e
+    answer: A scene is a manual action that sets multiple devices to saved states when you activate it. A routine automatically triggers a scene based on time, sensor input or location. Scenes require you to press a button or speak a command; routines run on their own when conditions are met.
     question: What's the difference between a scene and a routine?
-    answer: >-
-      A scene is a manual action that sets multiple devices to saved states when
-      you activate it. A routine automatically triggers a scene based on time,
-      sensor input or location. Scenes require you to press a button or speak a
-      command; routines run on their own when conditions are met.
   - id: 6ad277f109d18f1efdd5571f
+    answer: It depends on the platform. Hubs that process automation locally—like Homey Pro, some SmartThings routines, and Zigbee-based systems—continue running routines without internet. Cloud-dependent platforms pause automation until connectivity returns. Check your platform's documentation to confirm local processing capability.
     question: Do routines work when my internet is down?
-    answer: >-
-      It depends on the platform. Hubs that process automation locally—like
-      Homey Pro, some SmartThings routines, and Zigbee-based systems—continue
-      running routines without internet. Cloud-dependent platforms pause
-      automation until connectivity returns. Check your platform's documentation
-      to confirm local processing capability.
   - id: 6ad277f109d18f1efdd55720
+    answer: Yes, if they all connect to the same hub or platform. A multi-protocol hub—supporting Zigbee, Z-Wave, Wi-Fi and Thread—lets you mix sensor brands in a single routine. The hub translates each protocol and executes the automation logic centrally.
     question: Can I use sensors from different brands in one routine?
-    answer: >-
-      Yes, if they all connect to the same hub or platform. A multi-protocol
-      hub—supporting Zigbee, Z-Wave, Wi-Fi and Thread—lets you mix sensor brands
-      in a single routine. The hub translates each protocol and executes the
-      automation logic centrally.
   - id: 6ad277f109d18f1efdd55721
+    answer: One or two sensors are enough to build useful routines. A motion sensor in the hallway can automate entry lighting. A temperature sensor in the bedroom can adjust climate control overnight. Start small, test the behaviour, then add sensors as you identify new automation opportunities.
     question: How many sensors do I need to start automating?
-    answer: >-
-      One or two sensors are enough to build useful routines. A motion sensor in
-      the hallway can automate entry lighting. A temperature sensor in the
-      bedroom can adjust climate control overnight. Start small, test the
-      behaviour, then add sensors as you identify new automation opportunities.
   - id: 6ad277f109d18f1efdd55722
+    answer: Most platforms support delays between steps. You might turn on a light, wait five minutes, then turn it off. Or open blinds, wait 30 seconds, then adjust the thermostat. Delays let you sequence actions and avoid overwhelming devices with simultaneous commands.
     question: Can I delay actions within a routine?
-    answer: >-
-      Most platforms support delays between steps. You might turn on a light,
-      wait five minutes, then turn it off. Or open blinds, wait 30 seconds, then
-      adjust the thermostat. Delays let you sequence actions and avoid
-      overwhelming devices with simultaneous commands.
   - id: 6ad277f109d18f1efdd55723
+    answer: The routine continues running, but actions triggered by the failed sensor won't fire. Most platforms notify you when a sensor reports low battery. Replace batteries promptly to maintain reliable automation. Some hubs log sensor offline events so you can review missed triggers.
     question: What happens if a sensor battery dies mid-routine?
-    answer: >-
-      The routine continues running, but actions triggered by the failed sensor
-      won't fire. Most platforms notify you when a sensor reports low battery.
-      Replace batteries promptly to maintain reliable automation. Some hubs log
-      sensor offline events so you can review missed triggers.
+slug: smart-home-automation-scenes-routines-sensors-how-they-work
+title: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Scenes, routines and sensors form the backbone of smart home automation. This guide explains what each does, how they differ, and how they work together to automate lights, climate and security without constant manual control.
+gallery:
+  - id: 197
+    alt: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work — section image 1'
+    url: /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-3.webp
+    filesize: 15962
+    mimeType: image/webp
+    createdAt: '2026-10-16T19:34:25.850Z'
+    updatedAt: '2026-10-18T01:47:51.929Z'
+  - id: 199
+    alt: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work — section image 2'
+    url: /media/uploads/smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart-home-automation-how-scenes-routines-and-sens-gallery-4.webp
+    filesize: 12580
+    mimeType: image/webp
+    createdAt: '2026-10-16T19:34:26.349Z'
+    updatedAt: '2026-10-18T01:47:51.934Z'
+postType: informative
+seoTitle: 'Scenes, Routines & Sensors: How Smart Home Automation Works'
+createdAt: '2026-10-16T19:16:01.752Z'
+updatedAt: '2026-10-18T01:20:49.319Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.319Z'
-createdAt: '2026-10-16T19:16:01.752Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 198
+  alt: 'Smart Home Automation: How Scenes, Routines and Sensors Actually Work'
+  url: /media/uploads/smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-automation-how-scenes-routines-and-sens-cover-1.webp
+  filesize: 42210
+  mimeType: image/webp
+  createdAt: '2026-10-16T19:34:26.157Z'
+  updatedAt: '2026-10-18T01:47:51.924Z'
+publishedAt: '2026-10-16T19:20:36.672Z'
+seoKeywords: smart home automation, scenes, routines, sensors, smart home hub, Zigbee, Z-Wave, motion sensor, temperature sensor, contact sensor, home automation Australia
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: A scene is a saved set of device states you trigger yourself, such as a "Movie Night" that dims lights and closes blinds in one tap. A routine runs a scene automatically when a trigger fires, like a time, your location or a sensor event, with optional conditions. Sensors detect motion, doors opening, temperature or humidity and report to the hub, which runs the routine.
+seoDescription: Scenes, routines and sensors form the backbone of smart home automation. Learn what each does, how they differ, and how they work together.
+readingTimeMinutes: 8
 ---
 Scenes bundle multiple device actions into a single command you trigger manually. Routines run those actions automatically based on time, location or sensor input. Sensors detect changes in the environment—motion, temperature, door opening—and feed that data to routines, which then execute the scene you've configured.
 

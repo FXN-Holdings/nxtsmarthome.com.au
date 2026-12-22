@@ -1,27 +1,104 @@
 ---
 id: 69
-legacyId: "biiknn0yd3ahloa5bmrllvtd"
-title: "Smart TV Parental Controls: Setup Guide for Samsung, Google TV and More"
-slug: "smart-tv-parental-controls-setup"
-excerpt: "Lock apps, channels and Australian ratings on a Samsung TV, set up a Google TV kids profile with screen time and bedtime, and learn where TV parental controls fall short."
-keyTakeaways: "On a Samsung smart TV, you can put a PIN on apps such as Netflix and YouTube, on specific channels, and on Australian ratings like M, MA 15+ and R 18+. On Google TV, a kids profile limits which apps a child can use and sets screen time and bedtime. No TV setting catches everything, so pair it with app settings and household rules."
-coverImage: {"id":108,"legacyId":"7447","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.315Z","createdAt":"2026-10-16T16:37:23.149Z","url":"/media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_cover_685b8d5d2f.jpg","filename":"smart_tv_parental_controls_setup_guide_for_every_m_cover_685b8d5d2f.jpg","mimeType":"image/jpeg","filesize":62193,"width":1024,"height":576}
-gallery: [{"id":109,"legacyId":"7445","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.320Z","createdAt":"2026-10-16T16:37:23.154Z","url":"/media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_gallery_1_686a8ceee7.jpg","filename":"smart_tv_parental_controls_setup_guide_for_every_m_gallery_1_686a8ceee7.jpg","mimeType":"image/jpeg","filesize":47389,"width":1024,"height":768},{"id":110,"legacyId":"7446","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.325Z","createdAt":"2026-10-16T16:37:23.159Z","url":"/media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_gallery_2_ae09e11a8d.jpg","filename":"smart_tv_parental_controls_setup_guide_for_every_m_gallery_2_ae09e11a8d.jpg","mimeType":"image/jpeg","filesize":74259,"width":1024,"height":768}]
-postType: "how-to-guide"
-publishedAt: "2026-10-06T22:52:20.758Z"
+faq:
+  - answer: No. With a kids profile, your child [doesn't need a Google Account or password](https://support.google.com/families/answer/10491112?hl=en).
+    question: Does my child need a Google Account to use a Google TV kids profile?
+  - answer: Google says kids profiles [may not be available in some regions or on some devices](https://support.google.com/googletv/answer/10070481?hl=en). If the option is missing, check your TV's software is up to date. If it still isn't there, rely on app-level controls and router rules.
+    question: Why can't I find the kids profile option on my Google TV?
+  - answer: No. Samsung says its parental controls are [free to use but need compatible devices](https://www.samsung.com/au/apps/galaxy-for-families/).
+    question: Do Samsung parental controls cost anything?
+  - answer: Samsung's support page says they're [available on Samsung TVs from 2008 onwards](https://www.samsung.com/au/support/tv-audio-video/using-parental-controls-on-your-samsung-tv/). The menu path on a TV from before 2016 may differ from the ones above.
+    question: Does my older Samsung TV have parental controls?
+slug: smart-tv-parental-controls-setup
+title: 'Smart TV Parental Controls: Setup Guide for Samsung, Google TV and More'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Lock apps, channels and Australian ratings on a Samsung TV, set up a Google TV kids profile with screen time and bedtime, and learn where TV parental controls fall short.
+gallery:
+  - id: 109
+    alt: ''
+    url: /media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_gallery_1_686a8ceee7.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_tv_parental_controls_setup_guide_for_every_m_gallery_1_686a8ceee7.jpg
+    filesize: 47389
+    legacyId: '7445'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.154Z'
+    updatedAt: '2026-10-18T01:47:52.320Z'
+  - id: 110
+    alt: ''
+    url: /media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_gallery_2_ae09e11a8d.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_tv_parental_controls_setup_guide_for_every_m_gallery_2_ae09e11a8d.jpg
+    filesize: 74259
+    legacyId: '7446'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.159Z'
+    updatedAt: '2026-10-18T01:47:52.325Z'
 featured: false
+legacyId: biiknn0yd3ahloa5bmrllvtd
+postType: how-to-guide
+seoTitle: 'Smart TV Parental Controls: Samsung & Google TV Setup'
+createdAt: '2026-09-24T05:12:22.200Z'
+updatedAt: '2026-12-10T08:58:34.442Z'
+categories:
+  - id: 4
+    name: Entertainment
+    slug: entertainment
+    order: 0
+    _status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 108
+  alt: ''
+  url: /media/uploads/smart_tv_parental_controls_setup_guide_for_every_m_cover_685b8d5d2f.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_tv_parental_controls_setup_guide_for_every_m_cover_685b8d5d2f.jpg
+  filesize: 62193
+  legacyId: '7447'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.149Z'
+  updatedAt: '2026-10-18T01:47:52.315Z'
+publishedAt: '2026-10-06T22:52:20.758Z'
+seoKeywords: ''
+dateModified: '2026-12-10T08:58:34.442Z'
+keyTakeaways: On a Samsung smart TV, you can put a PIN on apps such as Netflix and YouTube, on specific channels, and on Australian ratings like M, MA 15+ and R 18+. On Google TV, a kids profile limits which apps a child can use and sets screen time and bedtime. No TV setting catches everything, so pair it with app settings and household rules.
+seoDescription: How to lock apps, channels and M, MA15+ and R18+ ratings on Samsung TVs, set up Google TV kids profiles, and add router controls in Australian homes.
 readingTimeMinutes: 6
-seoTitle: "Smart TV Parental Controls: Samsung & Google TV Setup"
-seoDescription: "How to lock apps, channels and M, MA15+ and R18+ ratings on Samsung TVs, set up Google TV kids profiles, and add router controls in Australian homes."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"Does my child need a Google Account to use a Google TV kids profile?","answer":"No. With a kids profile, your child [doesn't need a Google Account or password](https://support.google.com/families/answer/10491112?hl=en)."},{"question":"Why can't I find the kids profile option on my Google TV?","answer":"Google says kids profiles [may not be available in some regions or on some devices](https://support.google.com/googletv/answer/10070481?hl=en). If the option is missing, check your TV's software is up to date. If it still isn't there, rely on app-level controls and router rules."},{"question":"Do Samsung parental controls cost anything?","answer":"No. Samsung says its parental controls are [free to use but need compatible devices](https://www.samsung.com/au/apps/galaxy-for-families/)."},{"question":"Does my older Samsung TV have parental controls?","answer":"Samsung's support page says they're [available on Samsung TVs from 2008 onwards](https://www.samsung.com/au/support/tv-audio-video/using-parental-controls-on-your-samsung-tv/). The menu path on a TV from before 2016 may differ from the ones above."}]
-categories: [{"id":4,"legacyId":"c5hknftxl6l8oaumjew123m5","name":"Entertainment","slug":"entertainment","order":0,"updatedAt":"2026-10-16T16:37:46.220Z","createdAt":"2026-08-13T00:43:41.808Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T08:58:34.442Z"
-createdAt: "2026-09-24T05:12:22.200Z"
-_status: "published"
-dateModified: "2026-12-10T08:58:34.442Z"
 ---
 
 On a Samsung smart TV, you can [put a PIN on apps such as Netflix and YouTube, on specific channels, and on Australian ratings like M, MA 15+ and R 18+](https://www.samsung.com/au/apps/galaxy-for-families/). On Google TV, a [kids profile limits which apps a child can use and sets screen time and bedtime](https://support.google.com/googletv/answer/10070481?hl=en). No TV setting catches everything, so pair it with app settings and household rules.

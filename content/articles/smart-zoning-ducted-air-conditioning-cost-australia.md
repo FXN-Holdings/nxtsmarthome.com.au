@@ -1,41 +1,22 @@
 ---
 id: 39
-legacyId: beuk4htvavjrohgqjvfn8enk
-title: What Smart Zoning Actually Costs on Ducted Air Conditioning in Australia
+faq:
+  - id: 6ad252dba25e2c0240e179d9
+    answer: Generally no. Many Australian ducted systems are run from a hard-wired wall controller rather than an infrared handheld remote. IR controllers such as Sensibo need a working infrared remote to learn from, so they cannot talk to a wired-only controller and definitely cannot drive motorised dampers. IR controllers are great value on split systems and the few ducted units still run by a handheld remote, but they are not a substitute for zoning — check what controller you have before buying.
+    question: Can I just use a Sensibo or Tuya IR controller instead of paying for ducted zoning?
+  - id: 6ad252dba25e2c0240e179da
+    answer: Most ducted systems need a permanently open constant zone, usually a hallway, or a bypass so the unit is not choked when only one small room is calling for air. It is a design requirement rather than an upsell, and it slightly reduces how much of the house you can actually shut off. Ask your installer which zone it is and whether it can be changed later.
+    question: Why does my quote say one zone has to stay open all the time?
+  - id: 6ad252dba25e2c0240e179db
+    answer: Put cheap Wi-Fi, Zigbee or Tuya temperature sensors in three or four rooms for a fortnight and look at the spread. If the master sits three or four degrees above the living room every afternoon while the system runs flat out, per-room sensed zoning should help. If every room tracks within a degree and the whole house is just slow to cool, it is a capacity, duct sizing or insulation problem and dampers will not fix it.
+    question: How do I know if zoning will fix my hot bedroom, or if it's something else?
+  - id: 6ad252dba25e2c0240e179dc
+    answer: Often not. Google says Nest thermostats are designed for 24V systems and that proprietary systems, with non-standard terminal labels such as 1, 2, 3 or A, B, C, are not compatible. If your ducted reverse-cycle system runs from a manufacturer's proprietary wall controller, it may fall into that category. Confirm compatibility against your specific indoor unit and controller model before ordering anything.
+    question: Will a Google Nest thermostat work with my Australian ducted reverse-cycle system?
+  - id: 6ad252dba25e2c0240e179dd
+    answer: That is a much smaller job than installing zoning from scratch, often just a manufacturer Wi-Fi module; pricing varies by brand, so ask for a supplied-and-fitted figure. Do not let an installer quote it as the same line item as full zoning. Also ask whether app control is included at no extra cost, whether there is any ongoing fee, and whether there is a documented local API or Home Assistant integration.
+    question: My ducted system already has motorised zones — how much to add app control?
 slug: smart-zoning-ducted-air-conditioning-cost-australia
-excerpt: >-
-  Zoning a ducted reverse-cycle system is the single biggest add-on cost most
-  Australian homeowners face at quote time. Here is how the price bands break
-  down for new installs and retrofits, where the cheap workarounds actually
-  work, and what to check before you spend.
-keyTakeaways: >-
-  On a new ducted install, smart zoning typically adds a few thousand dollars
-  depending on zone count and whether each zone gets its own temperature sensor;
-  retrofitting zoning into an existing system usually costs more because of roof
-  access and ductwork. Published cost guides disagree, so get at least two
-  itemised quotes from licensed installers. If your system is already zoned,
-  adding app control is usually a much smaller job, often just a manufacturer
-  Wi-Fi module.
-coverImage:
-  id: 136
-  legacyId: '3984'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.587Z'
-  createdAt: '2026-10-16T16:37:23.284Z'
-  url: >-
-    /media/uploads/what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
-  filename: what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
-  mimeType: image/webp
-  filesize: 62980
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:43:43.401Z'
-dateModified: '2026-10-06T19:26:46.729Z'
-publishedAt: '2026-10-06T22:52:21.543Z'
-featured: false
 tags:
   - ducted air conditioning
   - zoning
@@ -43,114 +24,72 @@ tags:
   - cost guide
   - Australia
   - smart thermostat
-readingTimeMinutes: 7
-seoTitle: Smart Zoning Costs on Ducted Aircon in Australia
-seoDescription: >-
-  See what smart zoning adds to ducted air conditioning in Australia, covering
-  new install vs retrofit price bands, workarounds, and what to check first.
-seoKeywords: >-
-  ducted air conditioning zoning cost, smart zoning Australia, ducted aircon
-  zones price, retrofit zoning ducted, MyAir cost, zone dampers Australia
+title: What Smart Zoning Actually Costs on Ducted Air Conditioning in Australia
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179d9
-    question: >-
-      Can I just use a Sensibo or Tuya IR controller instead of paying for
-      ducted zoning?
-    answer: >-
-      Generally no. Many Australian ducted systems are run from a hard-wired
-      wall controller rather than an infrared handheld remote. IR controllers
-      such as Sensibo need a working infrared remote to learn from, so they
-      cannot talk to a wired-only controller and definitely cannot drive
-      motorised dampers. IR controllers are great value on split systems and the
-      few ducted units still run by a handheld remote, but they are not a
-      substitute for zoning — check what controller you have before buying.
-  - id: 6ad252dba25e2c0240e179da
-    question: Why does my quote say one zone has to stay open all the time?
-    answer: >-
-      Most ducted systems need a permanently open constant zone, usually a
-      hallway, or a bypass so the unit is not choked when only one small room is
-      calling for air. It is a design requirement rather than an upsell, and it
-      slightly reduces how much of the house you can actually shut off. Ask your
-      installer which zone it is and whether it can be changed later.
-  - id: 6ad252dba25e2c0240e179db
-    question: >-
-      How do I know if zoning will fix my hot bedroom, or if it's something
-      else?
-    answer: >-
-      Put cheap Wi-Fi, Zigbee or Tuya temperature sensors in three or four rooms
-      for a fortnight and look at the spread. If the master sits three or four
-      degrees above the living room every afternoon while the system runs flat
-      out, per-room sensed zoning should help. If every room tracks within a
-      degree and the whole house is just slow to cool, it is a capacity, duct
-      sizing or insulation problem and dampers will not fix it.
-  - id: 6ad252dba25e2c0240e179dc
-    question: >-
-      Will a Google Nest thermostat work with my Australian ducted reverse-cycle
-      system?
-    answer: >-
-      Often not. Google says Nest thermostats are designed for 24V systems and
-      that proprietary systems, with non-standard terminal labels such as 1, 2,
-      3 or A, B, C, are not compatible. If your ducted reverse-cycle system runs
-      from a manufacturer's proprietary wall controller, it may fall into that
-      category. Confirm compatibility against your specific indoor unit and
-      controller model before ordering anything.
-  - id: 6ad252dba25e2c0240e179dd
-    question: >-
-      My ducted system already has motorised zones — how much to add app
-      control?
-    answer: >-
-      That is a much smaller job than installing zoning from scratch, often just
-      a manufacturer Wi-Fi module; pricing varies by brand, so ask for a
-      supplied-and-fitted figure. Do not let an installer quote it as the same
-      line item as full zoning. Also ask whether app control is included at no
-      extra cost, whether there is any ongoing fee, and whether there is a
-      documented local API or Home Assistant integration.
+_status: published
+excerpt: Zoning a ducted reverse-cycle system is the single biggest add-on cost most Australian homeowners face at quote time. Here is how the price bands break down for new installs and retrofits, where the cheap workarounds actually work, and what to check before you spend.
+gallery: []
+featured: false
+legacyId: beuk4htvavjrohgqjvfn8enk
+postType: informative
+seoTitle: Smart Zoning Costs on Ducted Aircon in Australia
+createdAt: '2026-08-23T00:15:23.829Z'
+updatedAt: '2026-10-18T01:35:14.671Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.671Z'
-createdAt: '2026-08-23T00:15:23.829Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 136
+  alt: ''
+  url: /media/uploads/what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: what_smart_zoning_actually_costs_on_ducted_air_con_cover_e54f2165e5.webp
+  filesize: 62980
+  legacyId: '3984'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.284Z'
+  updatedAt: '2026-10-18T01:47:52.587Z'
+publishDate: '2026-08-23T00:43:43.401Z'
+publishedAt: '2026-10-06T22:52:21.543Z'
+seoKeywords: ducted air conditioning zoning cost, smart zoning Australia, ducted aircon zones price, retrofit zoning ducted, MyAir cost, zone dampers Australia
+dateModified: '2026-10-06T19:26:46.729Z'
+keyTakeaways: On a new ducted install, smart zoning typically adds a few thousand dollars depending on zone count and whether each zone gets its own temperature sensor; retrofitting zoning into an existing system usually costs more because of roof access and ductwork. Published cost guides disagree, so get at least two itemised quotes from licensed installers. If your system is already zoned, adding app control is usually a much smaller job, often just a manufacturer Wi-Fi module.
+seoDescription: See what smart zoning adds to ducted air conditioning in Australia, covering new install vs retrofit price bands, workarounds, and what to check first.
+readingTimeMinutes: 7
 ---
 Ducted reverse-cycle air conditioning is still the default in a lot of Australian new builds and renovations, and "smart zoning" is the upsell that appears on almost every quote. Sometimes it is genuinely the best money in the whole job. Sometimes it is $3,000 of tablet on a wall doing what four manual dampers would have done.
 

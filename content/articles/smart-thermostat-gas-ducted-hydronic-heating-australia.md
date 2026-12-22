@@ -1,42 +1,22 @@
 ---
 id: 42
-legacyId: h5qv1esj8s3rjuepdg5bks2t
-title: >-
-  Smart Thermostat Options for Gas Ducted and Hydronic Heating in Older
-  Australian Homes
+faq:
+  - id: 6ad252dba25e2c0240e179e8
+    answer: Almost certainly not. Australian ducted brands like Brivis, Bonaire, Braemar and Rinnai typically use a proprietary low-voltage data bus between the wall controller and the furnace board, while Nest thermostats are made in separate versions for North American and European heating systems ([Google Nest Help](https://support.google.com/googlenest/answer/9256506?hl=en-IE)). Treat Nest as a hydronic or heat pump option rather than a ducted gas one unless your installer confirms otherwise, and check that an Australian retailer sells the model with local warranty and support before buying - Google's current fourth-generation Learning Thermostat launched in the US and Canada only ([Tech Advisor](https://www.techadvisor.com/article/2420822/google-nest-thermostat-4th-gen-price-release-features.html)).
+    question: Will a Google Nest thermostat work with my Brivis ducted gas heater?
+  - id: 6ad252dba25e2c0240e179e9
+    answer: If the thermostat switches 240V - which is common in Australian hydronic setups - it is electrical work for a licensed electrician, done to the AS/NZS 3000 wiring rules (currently the 2018 edition with amendments). Regulators such as [Energy Safe Victoria](https://www.energysafe.vic.gov.au/electrical-ddiy-dont-do-it-yourself) and [NSW](https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/electrical) require a licence for electrical wiring work, but rules differ by state, so check with your state's electrical safety regulator. Anything touching the boiler's control board, interlocks or burner is gasfitter or manufacturer service agent territory. Battery sensors and app setup are fine for anyone.
+    question: Can I swap my hydronic room thermostat myself, or do I need an electrician?
+  - id: 6ad252dba25e2c0240e179ea
+    answer: A basic thermostat only tells the boiler "heat" or "no heat", whereas an OpenTherm thermostat paired with an OpenTherm-capable boiler can tell it how much heat to produce. That allows lower flow temperatures and keeps a condensing boiler condensing for longer ([Resideo](https://www.resideo.com/gb/en/news-events/all-articles/5-things-you-didnt-know-about-opentherm/)); how much gas it saves varies with the boiler, the house and the zoning. It only pays off if your boiler actually supports OpenTherm.
+    question: What's OpenTherm and is it worth paying extra for?
+  - id: 6ad252dba25e2c0240e179eb
+    answer: Usually not. The problem is often where the existing thermostat sits - hallway, external wall, near a return air grille - measuring a temperature nobody experiences. Put a few inexpensive temperature and humidity sensors (prices vary; TP-Link's Tapo T310 was $34 at [JB Hi-Fi](https://www.jbhifi.com.au/products/tp-link-tapo-smart-temperature-humidity-monitor) at the time of writing, plus a Tapo hub) in the bedrooms and coldest corner for a fortnight; if rooms run 3-4°C behind, that's a zoning, draught or duct issue, not something a $300 thermostat solves.
+    question: Some of my rooms are freezing while the hallway is fine - will a smart thermostat fix that?
+  - id: 6ad252dba25e2c0240e179ec
+    answer: Get written landlord permission before anything comes off a wall, and keep the original controller so you can reinstate it at the end of the lease. Rules on renter modifications differ by state (Victoria's are on [Consumer Affairs Victoria](https://www.consumer.vic.gov.au/housing/renting/repairs-alterations-safety-and-pets/renters-making-changes-to-the-property)), so check with your state's tenancy authority. Battery-powered room sensors are the low-risk option since nothing is unscrewed or rewired. Smart radiator valve heads screw onto existing valve bodies, but old bodies can seize and need a plumber.
+    question: I'm renting - can I install a smart thermostat in a place with hydronic radiators?
 slug: smart-thermostat-gas-ducted-hydronic-heating-australia
-excerpt: >-
-  Most Australian gas ducted heaters and hydronic boilers won't accept an
-  off-the-shelf smart thermostat. Here are the upgrade paths that actually work
-  in older homes - manufacturer Wi-Fi modules, relay retrofits, OpenTherm room
-  stats and smart TRVs - plus where a licensed trade is legally required.
-keyTakeaways: >-
-  Most Australian gas ducted heaters use a proprietary controller bus, so an
-  off-the-shelf smart thermostat won't work - your best options are the
-  manufacturer's own Wi-Fi module or a technician-confirmed dry-contact
-  retrofit. Hydronic systems are far more flexible: a smart room thermostat
-  (ideally OpenTherm) plus smart radiator valve heads works well, but any
-  mains-voltage wiring must be done by a licensed electrician.
-coverImage:
-  id: 114
-  legacyId: '3987'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.574Z'
-  createdAt: '2026-10-16T16:37:23.178Z'
-  url: >-
-    /media/uploads/smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
-  filename: smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
-  mimeType: image/webp
-  filesize: 87494
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:44:20.543Z'
-dateModified: '2026-09-24T07:06:04.701Z'
-publishedAt: '2026-10-06T22:52:20.859Z'
-featured: false
 tags:
   - smart thermostat
   - gas ducted heating
@@ -45,131 +25,72 @@ tags:
   - older homes
   - home assistant
   - energy saving
-readingTimeMinutes: 7
-seoTitle: Smart Thermostats for Gas Ducted & Hydronic Heating AU
-seoDescription: >-
-  Why most smart thermostats won't work with Australian gas ducted heating - and
-  the retrofit, OpenTherm and sensor options that do in older homes.
-seoKeywords: >-
-  smart thermostat australia, gas ducted heating smart control, hydronic heating
-  thermostat, brivis wifi module, opentherm thermostat australia, smart trv
-  radiator, older home heating automation
+title: Smart Thermostat Options for Gas Ducted and Hydronic Heating in Older Australian Homes
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179e8
-    question: Will a Google Nest thermostat work with my Brivis ducted gas heater?
-    answer: >-
-      Almost certainly not. Australian ducted brands like Brivis, Bonaire,
-      Braemar and Rinnai typically use a proprietary low-voltage data bus
-      between the wall controller and the furnace board, while Nest thermostats
-      are made in separate versions for North American and European heating
-      systems ([Google Nest
-      Help](https://support.google.com/googlenest/answer/9256506?hl=en-IE)).
-      Treat Nest as a hydronic or heat pump option rather than a ducted gas one
-      unless your installer confirms otherwise, and check that an Australian
-      retailer sells the model with local warranty and support before buying -
-      Google's current fourth-generation Learning Thermostat launched in the US
-      and Canada only ([Tech
-      Advisor](https://www.techadvisor.com/article/2420822/google-nest-thermostat-4th-gen-price-release-features.html)).
-  - id: 6ad252dba25e2c0240e179e9
-    question: >-
-      Can I swap my hydronic room thermostat myself, or do I need an
-      electrician?
-    answer: >-
-      If the thermostat switches 240V - which is common in Australian hydronic
-      setups - it is electrical work for a licensed electrician, done to the
-      AS/NZS 3000 wiring rules (currently the 2018 edition with amendments).
-      Regulators such as [Energy Safe
-      Victoria](https://www.energysafe.vic.gov.au/electrical-ddiy-dont-do-it-yourself)
-      and
-      [NSW](https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/electrical)
-      require a licence for electrical wiring work, but rules differ by state,
-      so check with your state's electrical safety regulator. Anything touching
-      the boiler's control board, interlocks or burner is gasfitter or
-      manufacturer service agent territory. Battery sensors and app setup are
-      fine for anyone.
-  - id: 6ad252dba25e2c0240e179ea
-    question: What's OpenTherm and is it worth paying extra for?
-    answer: >-
-      A basic thermostat only tells the boiler "heat" or "no heat", whereas an
-      OpenTherm thermostat paired with an OpenTherm-capable boiler can tell it
-      how much heat to produce. That allows lower flow temperatures and keeps a
-      condensing boiler condensing for longer
-      ([Resideo](https://www.resideo.com/gb/en/news-events/all-articles/5-things-you-didnt-know-about-opentherm/));
-      how much gas it saves varies with the boiler, the house and the zoning. It
-      only pays off if your boiler actually supports OpenTherm.
-  - id: 6ad252dba25e2c0240e179eb
-    question: >-
-      Some of my rooms are freezing while the hallway is fine - will a smart
-      thermostat fix that?
-    answer: >-
-      Usually not. The problem is often where the existing thermostat sits -
-      hallway, external wall, near a return air grille - measuring a temperature
-      nobody experiences. Put a few inexpensive temperature and humidity sensors
-      (prices vary; TP-Link's Tapo T310 was $34 at [JB
-      Hi-Fi](https://www.jbhifi.com.au/products/tp-link-tapo-smart-temperature-humidity-monitor)
-      at the time of writing, plus a Tapo hub) in the bedrooms and coldest
-      corner for a fortnight; if rooms run 3-4°C behind, that's a zoning,
-      draught or duct issue, not something a $300 thermostat solves.
-  - id: 6ad252dba25e2c0240e179ec
-    question: >-
-      I'm renting - can I install a smart thermostat in a place with hydronic
-      radiators?
-    answer: >-
-      Get written landlord permission before anything comes off a wall, and keep
-      the original controller so you can reinstate it at the end of the lease.
-      Rules on renter modifications differ by state (Victoria's are on [Consumer
-      Affairs
-      Victoria](https://www.consumer.vic.gov.au/housing/renting/repairs-alterations-safety-and-pets/renters-making-changes-to-the-property)),
-      so check with your state's tenancy authority. Battery-powered room sensors
-      are the low-risk option since nothing is unscrewed or rewired. Smart
-      radiator valve heads screw onto existing valve bodies, but old bodies can
-      seize and need a plumber.
+_status: published
+excerpt: Most Australian gas ducted heaters and hydronic boilers won't accept an off-the-shelf smart thermostat. Here are the upgrade paths that actually work in older homes - manufacturer Wi-Fi modules, relay retrofits, OpenTherm room stats and smart TRVs - plus where a licensed trade is legally required.
+gallery: []
+featured: false
+legacyId: h5qv1esj8s3rjuepdg5bks2t
+postType: informative
+seoTitle: Smart Thermostats for Gas Ducted & Hydronic Heating AU
+createdAt: '2026-08-23T00:20:03.712Z'
+updatedAt: '2026-10-18T01:35:14.724Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.724Z'
-createdAt: '2026-08-23T00:20:03.712Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 114
+  alt: ''
+  url: /media/uploads/smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: smart_thermostat_options_for_gas_ducted_and_hydron_cover_4169c54118.webp
+  filesize: 87494
+  legacyId: '3987'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.178Z'
+  updatedAt: '2026-10-18T01:47:52.574Z'
+publishDate: '2026-08-23T00:44:20.543Z'
+publishedAt: '2026-10-06T22:52:20.859Z'
+seoKeywords: smart thermostat australia, gas ducted heating smart control, hydronic heating thermostat, brivis wifi module, opentherm thermostat australia, smart trv radiator, older home heating automation
+dateModified: '2026-09-24T07:06:04.701Z'
+keyTakeaways: 'Most Australian gas ducted heaters use a proprietary controller bus, so an off-the-shelf smart thermostat won''t work - your best options are the manufacturer''s own Wi-Fi module or a technician-confirmed dry-contact retrofit. Hydronic systems are far more flexible: a smart room thermostat (ideally OpenTherm) plus smart radiator valve heads works well, but any mains-voltage wiring must be done by a licensed electrician.'
+seoDescription: Why most smart thermostats won't work with Australian gas ducted heating - and the retrofit, OpenTherm and sensor options that do in older homes.
+readingTimeMinutes: 7
 ---
 Older Australian homes are full of heating that predates the smart home by decades. That might be a Brivis or Braemar gas ducted furnace in the roof space. Or it might be a gas boiler pushing hot water through cast iron and panel radiators. Both work fine. Both are usually controlled by a wall unit with the intelligence of a light switch. And both are the reason so many people buy a smart thermostat, get it home, and discover it simply will not connect.
 

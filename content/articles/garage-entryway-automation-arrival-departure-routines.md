@@ -1,158 +1,110 @@
 ---
 id: 103
-title: 'Garage and Entryway Automation: Arrival and Departure Routines'
+faq:
+  - id: 6ad2989ddd6e83e068658dfc
+    answer: Yes. Use contact sensors on doors, motion sensors in the entryway or manual buttons instead of location triggers. The routine fires when a sensor detects activity or when you press a button as you arrive. This avoids continuous location tracking while still automating actions.
+    question: Can I use arrival routines without sharing my phone location?
+  - id: 6ad2989ddd6e83e068658dfd
+    answer: Typically 30 seconds to 2 minutes from crossing the geofence boundary. Delays depend on GPS update frequency, phone battery mode, internet speed and whether the hub processes routines locally or in the cloud. Sensor-based triggers are faster, usually under 5 seconds.
+    question: How long does a location-based arrival routine take to run?
+  - id: 6ad2989ddd6e83e068658dfe
+    answer: Only if you configure it to. Most platforms let you add a lock action with a status check—if the lock reports "unlocked", the routine engages it. You can also set the routine to notify you instead, letting you lock manually via the app.
+    question: Will a departure routine lock my doors if I forget?
+  - id: 6ad2989ddd6e83e068658dff
+    answer: The platform tracks each person's presence separately. The first arrival triggers the routine—lights on, climate adjusted. When the second person arrives, the platform skips actions that are already active (lights on) and runs only new person-specific actions, if configured.
+    question: What happens if two people arrive at different times?
+  - id: 6ad2989ddd6e83e068658e00
+    answer: Yes. Add a day-of-week condition to each routine. A weekday arrival might turn on work-from-home office lights; a weekend arrival might skip the office and focus on living areas instead. Most automation platforms support time and date conditions.
+    question: Can I run different routines for weekday and weekend arrivals?
+  - id: 6ad2989ddd6e83e068658e01
+    answer: One central hub is usually enough. It coordinates devices throughout the house, regardless of where the hub sits. Place the hub centrally for best wireless range, not necessarily in the entryway. Sensors in the garage and entryway connect to the same hub via Zigbee, Z-Wave or Thread mesh networks.
+    question: Do I need a hub for every room, or just the entryway?
 slug: garage-entryway-automation-arrival-departure-routines
-excerpt: >-
-  Arrival and departure routines trigger smart home actions when you come or
-  go—lights, garage doors, locks and climate control—using location, sensors or
-  time schedules through a central hub or platform.
-keyTakeaways: >-
-  Pick a trigger, such as your phone crossing a geofence, a garage door contact
-  sensor or an entry motion sensor, and have a hub run the actions: lights on,
-  climate adjusted, doors locked or the garage closed. Pairing location with a
-  door sensor cuts false triggers, and a local hub with sensor-based triggers
-  keeps routines running if the internet drops.
-coverImage:
-  id: 211
-  alt: garage and entryway automation arrival and departu cover
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.829Z'
-  createdAt: '2026-10-16T21:35:25.501Z'
-  url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-cover.webp
-  filename: garage-and-entryway-automation-arrival-and-departu-cover.webp
-  mimeType: image/webp
-  filesize: 36020
-  width: 1024
-  height: 576
+title: 'Garage and Entryway Automation: Arrival and Departure Routines'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Arrival and departure routines trigger smart home actions when you come or go—lights, garage doors, locks and climate control—using location, sensors or time schedules through a central hub or platform.
 gallery:
   - id: 209
     alt: garage and entryway automation arrival and departu gallery 1
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.857Z'
-    createdAt: '2026-10-16T21:35:23.652Z'
-    url: >-
-      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
-    filename: garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
-    mimeType: image/webp
-    filesize: 90916
+    url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: garage-and-entryway-automation-arrival-and-departu-gallery-1.webp
+    filesize: 90916
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:35:23.652Z'
+    updatedAt: '2026-10-18T01:47:51.857Z'
   - id: 210
     alt: garage and entryway automation arrival and departu gallery 2
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.866Z'
-    createdAt: '2026-10-16T21:35:25.350Z'
-    url: >-
-      /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
-    filename: garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
-    mimeType: image/webp
-    filesize: 19296
+    url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: garage-and-entryway-automation-arrival-and-departu-gallery-2.webp
+    filesize: 19296
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:35:25.350Z'
+    updatedAt: '2026-10-18T01:47:51.866Z'
 postType: informative
-publishedAt: '2026-10-16T21:40:34.603Z'
-readingTimeMinutes: 10
 seoTitle: 'Garage & Entryway Automation: Arrival & Departure Routines'
-seoDescription: >-
-  Arrival and departure routines automate lights, locks, garage doors and
-  climate when you come or go, using location, sensors or schedules through a
-  hub.
-seoKeywords: >-
-  arrival routines, departure routines, garage automation, entryway automation,
-  smart home routines, location triggers, geofence automation, smart garage
-  door, smart lock routines, presence detection
-source: ai
-faq:
-  - id: 6ad2989ddd6e83e068658dfc
-    question: Can I use arrival routines without sharing my phone location?
-    answer: >-
-      Yes. Use contact sensors on doors, motion sensors in the entryway or
-      manual buttons instead of location triggers. The routine fires when a
-      sensor detects activity or when you press a button as you arrive. This
-      avoids continuous location tracking while still automating actions.
-  - id: 6ad2989ddd6e83e068658dfd
-    question: How long does a location-based arrival routine take to run?
-    answer: >-
-      Typically 30 seconds to 2 minutes from crossing the geofence boundary.
-      Delays depend on GPS update frequency, phone battery mode, internet speed
-      and whether the hub processes routines locally or in the cloud.
-      Sensor-based triggers are faster, usually under 5 seconds.
-  - id: 6ad2989ddd6e83e068658dfe
-    question: Will a departure routine lock my doors if I forget?
-    answer: >-
-      Only if you configure it to. Most platforms let you add a lock action with
-      a status check—if the lock reports "unlocked", the routine engages it. You
-      can also set the routine to notify you instead, letting you lock manually
-      via the app.
-  - id: 6ad2989ddd6e83e068658dff
-    question: What happens if two people arrive at different times?
-    answer: >-
-      The platform tracks each person's presence separately. The first arrival
-      triggers the routine—lights on, climate adjusted. When the second person
-      arrives, the platform skips actions that are already active (lights on)
-      and runs only new person-specific actions, if configured.
-  - id: 6ad2989ddd6e83e068658e00
-    question: Can I run different routines for weekday and weekend arrivals?
-    answer: >-
-      Yes. Add a day-of-week condition to each routine. A weekday arrival might
-      turn on work-from-home office lights; a weekend arrival might skip the
-      office and focus on living areas instead. Most automation platforms
-      support time and date conditions.
-  - id: 6ad2989ddd6e83e068658e01
-    question: 'Do I need a hub for every room, or just the entryway?'
-    answer: >-
-      One central hub is usually enough. It coordinates devices throughout the
-      house, regardless of where the hub sits. Place the hub centrally for best
-      wireless range, not necessarily in the entryway. Sensors in the garage and
-      entryway connect to the same hub via Zigbee, Z-Wave or Thread mesh
-      networks.
+createdAt: '2026-10-16T21:35:25.517Z'
+updatedAt: '2026-10-18T01:20:49.442Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
   - name: Smart Door Locks
     slug: smart-door-locks
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.442Z'
-createdAt: '2026-10-16T21:35:25.517Z'
-_status: published
+coverImage:
+  id: 211
+  alt: garage and entryway automation arrival and departu cover
+  url: /media/uploads/garage-and-entryway-automation-arrival-and-departu-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: garage-and-entryway-automation-arrival-and-departu-cover.webp
+  filesize: 36020
+  mimeType: image/webp
+  createdAt: '2026-10-16T21:35:25.501Z'
+  updatedAt: '2026-10-18T01:47:51.829Z'
+publishedAt: '2026-10-16T21:40:34.603Z'
+seoKeywords: arrival routines, departure routines, garage automation, entryway automation, smart home routines, location triggers, geofence automation, smart garage door, smart lock routines, presence detection
+keyTakeaways: 'Pick a trigger, such as your phone crossing a geofence, a garage door contact sensor or an entry motion sensor, and have a hub run the actions: lights on, climate adjusted, doors locked or the garage closed. Pairing location with a door sensor cuts false triggers, and a local hub with sensor-based triggers keeps routines running if the internet drops.'
+seoDescription: Arrival and departure routines automate lights, locks, garage doors and climate when you come or go, using location, sensors or schedules through a hub.
+readingTimeMinutes: 10
 ---
 Arrival and departure routines trigger smart home actions automatically when you come home or leave—turning on lights, opening the garage door, adjusting climate control or locking doors. They rely on location services, motion sensors, contact sensors or time schedules, coordinated through a central automation hub or platform.
 

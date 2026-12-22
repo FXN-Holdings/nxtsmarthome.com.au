@@ -1,126 +1,91 @@
 ---
 id: 21
-legacyId: cyxt2osdysldo6k3346d9fci
-title: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
+faq:
+  - id: 6ad252daa25e2c0240e17981
+    answer: Not always, but most cloud-based brands severely limit functionality without one — often reducing you to live view with no recording history. Doorbells with local storage, or that work with a local recorder, avoid this. Calculate the five-year subscription cost before comparing hardware prices.
+    question: Do I need a subscription for a video doorbell?
+  - id: 6ad252daa25e2c0240e17982
+    answer: The low-voltage doorbell wiring itself is generally not restricted, but installing or replacing the transformer that supplies it is fixed electrical work requiring a licensed electrician. If your existing doorbell transformer is adequate and you are only swapping the button, that is usually straightforward. If anything needs new wiring or a new transformer, book a sparky.
+    question: Can I install a wired video doorbell myself in Australia?
+  - id: 6ad252daa25e2c0240e17983
+    answer: Manufacturer claims of six months assume light traffic. On a busy street with a front-facing camera, expect considerably less — sometimes four to six weeks. Motion zone tuning makes an enormous difference. If your door faces a footpath, strongly consider wired.
+    question: How long do battery video doorbells actually last?
+  - id: 6ad252daa25e2c0240e17984
+    answer: Recording a public footpath from your own property is generally acceptable, but audio recording and pointing cameras into a neighbour's private space are treated seriously under state surveillance device laws. Angle the camera at your own entrance, and be aware that audio is legally more sensitive than video.
+    question: Is it legal to record my neighbours or the footpath?
 slug: video-doorbell-buying-guide-australia
-excerpt: >-
-  Wired or battery, cloud or local storage, subscription or not — how to choose
-  a video doorbell in Australia without signing up to a decade of monthly fees.
-keyTakeaways: >-
-  Decide on storage first, not features. Cloud subscriptions cost more over five
-  years than the doorbell does. Then check the chime situation, because
-  Australian doorbell wiring is inconsistent and it determines whether you can
-  go wired at all.
-coverImage:
-  id: 967
-  alt: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.743Z'
-  createdAt: '2026-10-18T02:08:23.743Z'
-  url: /media/uploads/video-doorbell-buying-guide-australia-cover-2026-10-18.webp
-  filename: video-doorbell-buying-guide-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 16046
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/video-doorbell-buying-guide-australia.webp'
-coverImageAlt: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
-gallery: []
-postType: buying-guide
-publishDate: '2026-04-16T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-06T18:42:58.306Z'
-featured: true
 tags:
   - Video doorbells
   - Security
   - Subscriptions
   - Buying advice
-readingTimeMinutes: 6
-seoTitle: Video Doorbell Buying Guide for Australian Homes
-seoDescription: >-
-  Wired or battery, cloud or local storage, subscription or not — how to choose
-  a video doorbell in Australia without signing up to a decade of monthly fees.
-sourceUrl: 'https://nxtsmarthome.com.au/security/video-doorbell-buying-guide-australia/'
+title: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17981
-    question: Do I need a subscription for a video doorbell?
-    answer: >-
-      Not always, but most cloud-based brands severely limit functionality
-      without one — often reducing you to live view with no recording history.
-      Doorbells with local storage, or that work with a local recorder, avoid
-      this. Calculate the five-year subscription cost before comparing hardware
-      prices.
-  - id: 6ad252daa25e2c0240e17982
-    question: Can I install a wired video doorbell myself in Australia?
-    answer: >-
-      The low-voltage doorbell wiring itself is generally not restricted, but
-      installing or replacing the transformer that supplies it is fixed
-      electrical work requiring a licensed electrician. If your existing
-      doorbell transformer is adequate and you are only swapping the button,
-      that is usually straightforward. If anything needs new wiring or a new
-      transformer, book a sparky.
-  - id: 6ad252daa25e2c0240e17983
-    question: How long do battery video doorbells actually last?
-    answer: >-
-      Manufacturer claims of six months assume light traffic. On a busy street
-      with a front-facing camera, expect considerably less — sometimes four to
-      six weeks. Motion zone tuning makes an enormous difference. If your door
-      faces a footpath, strongly consider wired.
-  - id: 6ad252daa25e2c0240e17984
-    question: Is it legal to record my neighbours or the footpath?
-    answer: >-
-      Recording a public footpath from your own property is generally
-      acceptable, but audio recording and pointing cameras into a neighbour's
-      private space are treated seriously under state surveillance device laws.
-      Angle the camera at your own entrance, and be aware that audio is legally
-      more sensitive than video.
+_status: published
+excerpt: Wired or battery, cloud or local storage, subscription or not — how to choose a video doorbell in Australia without signing up to a decade of monthly fees.
+gallery: []
+featured: true
+legacyId: cyxt2osdysldo6k3346d9fci
+postType: buying-guide
+seoTitle: Video Doorbell Buying Guide for Australian Homes
+createdAt: '2026-08-13T00:43:46.593Z'
+sourceUrl: https://nxtsmarthome.com.au/security/video-doorbell-buying-guide-australia/
+updatedAt: '2026-10-18T02:08:23.752Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.752Z'
-createdAt: '2026-08-13T00:43:46.593Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 967
+  alt: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
+  url: /media/uploads/video-doorbell-buying-guide-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: video-doorbell-buying-guide-australia-cover-2026-10-18.webp
+  filesize: 16046
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.743Z'
+  updatedAt: '2026-10-18T02:08:23.743Z'
+publishDate: '2026-04-16T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:58.306Z'
+dateModified: '2026-08-01T00:00:00.000Z'
+keyTakeaways: Decide on storage first, not features. Cloud subscriptions cost more over five years than the doorbell does. Then check the chime situation, because Australian doorbell wiring is inconsistent and it determines whether you can go wired at all.
+coverImageAlt: 'Video Doorbell Buying Guide: What Matters in an Australian Home'
+coverImageUrl: https://nxtsmarthome.com.au/covers/video-doorbell-buying-guide-australia.webp
+seoDescription: Wired or battery, cloud or local storage, subscription or not — how to choose a video doorbell in Australia without signing up to a decade of monthly fees.
+readingTimeMinutes: 6
 ---
 A video doorbell is the most-used device in most smart homes, and the one where the buying decision is most often made backwards. People compare resolution and field of view, then discover eighteen months later that they are locked into a subscription costing more than the hardware did.
 

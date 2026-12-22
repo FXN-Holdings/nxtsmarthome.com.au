@@ -1,39 +1,22 @@
 ---
 id: 47
-legacyId: z8z2vraibdt0lnrffjj7751s
-title: Where to Put a Robot Vacuum Dock in a Rental or Apartment Without New Wiring
+faq:
+  - id: 6ad252dba25e2c0240e17a01
+    answer: Best not to — a rug or thick carpet under the dock is the most common cause of docking failures, because the wheels sink and the charging contacts miss. Aim for a flat, hard, level surface such as tiles, timber, vinyl or laminate. If your only powered spot is carpeted, try moving 300 mm along the wall to the nearest hard floor.
+    question: Can I put the robot vacuum dock on a rug or carpet?
+  - id: 6ad252dba25e2c0240e17a02
+    answer: Not yourself. Electrical safety regulators such as [NSW's](https://www.nsw.gov.au/legal-and-justice/consumer-rights-and-protection/safety/electrical-safety/avoiding-electrical-accidents) and [Queensland's](https://www.electricalsafety.qld.gov.au/sites/default/files/2022-07/electricity-in-the-home.pdf) are clear that installing a power point is work for a licensed electrician, and in a rental you'd generally need the owner's permission as well — in NSW, for example, [the lease or the landlord's written permission](https://www.nsw.gov.au/housing-and-construction/rules/making-changes-to-a-rental-property). Rules differ by state, so check your state's tenancy authority and your lease first. The workaround is to place the dock near an existing outlet; an extension lead should only ever be a temporary measure.
+    question: Am I allowed to add a new power point for the dock in a rental?
+  - id: 6ad252dba25e2c0240e17a03
+    answer: 'Only as a temporary measure: Queensland''s [Electrical Safety Office](https://www.electricalsafety.qld.gov.au/sites/default/files/2022-07/electricity-in-the-home.pdf) advises using extension leads temporarily and adding power points instead. If you use one in the meantime, look for a factory-made lead carrying the [Regulatory Compliance Mark (RCM)](https://www.eess.gov.au/rcm/regulatory-compliance-mark-rcm-general/), choose a rating well above the dock''s draw, and run it along a wall rather than under a rug where it can overheat and block the robot. Don''t daisy-chain powerboards or plug a board into a lead into another board; that''s a real fire risk, not a technicality.'
+    question: Is it safe to run the dock off an extension lead or powerboard?
+  - id: 6ad252dba25e2c0240e17a04
+    answer: Probably not. Cutting power interrupts charging, mop-pad drying and self-empty cycles, so check your model's manual before putting the dock on a switched plug. A smart plug is better used elsewhere — for energy monitoring on another appliance, or switching on a lamp so a camera-navigating robot has light.
+    question: Should I put the dock on a smart plug to save standby power?
+  - id: 6ad252dba25e2c0240e17a05
+    answer: Most of these problems are geometry rather than a faulty unit. Check you have roughly 0.5 m clear either side and 1.5 m clear in front, a solid wall behind, and hard floor underneath — those are the figures in Roborock's [Auto-Empty Dock Pure manual](https://www.manualslib.com/guide/3613083/roborock-auto-empty-dock-pure-manual.html), but clearances vary by brand, so check your model's manual. Then send it home three times from three different rooms; if it still hunts, shift the dock 300 mm along the wall and repeat.
+    question: My robot keeps missing the dock or parking crooked — what should I try first?
 slug: robot-vacuum-dock-placement-rental-apartment-no-new-wiring
-excerpt: >-
-  Renting or in an apartment and stuck for somewhere to park the dock? Here's
-  how to choose a spot that works with the power points you already have —
-  clearances, self-empty and mop-wash docks, extension lead safety, and the
-  places that quietly cause trouble.
-keyTakeaways: >-
-  Put the dock against a flat wall on hard floor within reach of an existing
-  power point, with roughly half a metre clear each side and 1.5 m in front — a
-  hallway, laundry nook or the end of a kitchen bench usually works best. Treat
-  an extension lead as a temporary stop-gap only, never daisy-chain powerboards,
-  and leave the dock permanently switched on.
-coverImage:
-  id: 9
-  legacyId: '3991'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.555Z'
-  createdAt: '2026-10-16T16:37:22.644Z'
-  url: >-
-    /media/uploads/where_to_put_a_robot_vacuum_dock_in_a_rental_or_ap_cover_941953ff34.jpg
-  filename: where_to_put_a_robot_vacuum_dock_in_a_rental_or_ap_cover_941953ff34.jpg
-  mimeType: image/jpeg
-  filesize: 88352
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:45:16.876Z'
-dateModified: '2026-09-24T07:23:14.701Z'
-publishedAt: '2026-10-05T20:22:43.685Z'
-featured: false
 tags:
   - robot vacuums
   - renting
@@ -41,118 +24,72 @@ tags:
   - setup
   - power points
   - Australia
-readingTimeMinutes: 6
-seoTitle: 'Robot Vacuum Dock Placement in a Rental: No New Wiring'
-seoDescription: >-
-  How to choose a robot vacuum dock spot in an Australian rental or apartment
-  using existing power points — clearances, mop docks, extension lead safety.
-seoKeywords: >-
-  robot vacuum dock placement, robot vacuum rental apartment, where to put robot
-  vacuum dock, robot vacuum dock clearance, self-empty dock apartment, robot
-  vacuum extension lead Australia
+title: Where to Put a Robot Vacuum Dock in a Rental or Apartment Without New Wiring
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17a01
-    question: Can I put the robot vacuum dock on a rug or carpet?
-    answer: >-
-      Best not to — a rug or thick carpet under the dock is the most common
-      cause of docking failures, because the wheels sink and the charging
-      contacts miss. Aim for a flat, hard, level surface such as tiles, timber,
-      vinyl or laminate. If your only powered spot is carpeted, try moving 300
-      mm along the wall to the nearest hard floor.
-  - id: 6ad252dba25e2c0240e17a02
-    question: Am I allowed to add a new power point for the dock in a rental?
-    answer: >-
-      Not yourself. Electrical safety regulators such as
-      [NSW's](https://www.nsw.gov.au/legal-and-justice/consumer-rights-and-protection/safety/electrical-safety/avoiding-electrical-accidents)
-      and
-      [Queensland's](https://www.electricalsafety.qld.gov.au/sites/default/files/2022-07/electricity-in-the-home.pdf)
-      are clear that installing a power point is work for a licensed
-      electrician, and in a rental you'd generally need the owner's permission
-      as well — in NSW, for example, [the lease or the landlord's written
-      permission](https://www.nsw.gov.au/housing-and-construction/rules/making-changes-to-a-rental-property).
-      Rules differ by state, so check your state's tenancy authority and your
-      lease first. The workaround is to place the dock near an existing outlet;
-      an extension lead should only ever be a temporary measure.
-  - id: 6ad252dba25e2c0240e17a03
-    question: Is it safe to run the dock off an extension lead or powerboard?
-    answer: >-
-      Only as a temporary measure: Queensland's [Electrical Safety
-      Office](https://www.electricalsafety.qld.gov.au/sites/default/files/2022-07/electricity-in-the-home.pdf)
-      advises using extension leads temporarily and adding power points instead.
-      If you use one in the meantime, look for a factory-made lead carrying the
-      [Regulatory Compliance Mark
-      (RCM)](https://www.eess.gov.au/rcm/regulatory-compliance-mark-rcm-general/),
-      choose a rating well above the dock's draw, and run it along a wall rather
-      than under a rug where it can overheat and block the robot. Don't
-      daisy-chain powerboards or plug a board into a lead into another board;
-      that's a real fire risk, not a technicality.
-  - id: 6ad252dba25e2c0240e17a04
-    question: Should I put the dock on a smart plug to save standby power?
-    answer: >-
-      Probably not. Cutting power interrupts charging, mop-pad drying and
-      self-empty cycles, so check your model's manual before putting the dock on
-      a switched plug. A smart plug is better used elsewhere — for energy
-      monitoring on another appliance, or switching on a lamp so a
-      camera-navigating robot has light.
-  - id: 6ad252dba25e2c0240e17a05
-    question: >-
-      My robot keeps missing the dock or parking crooked — what should I try
-      first?
-    answer: >-
-      Most of these problems are geometry rather than a faulty unit. Check you
-      have roughly 0.5 m clear either side and 1.5 m clear in front, a solid
-      wall behind, and hard floor underneath — those are the figures in
-      Roborock's [Auto-Empty Dock Pure
-      manual](https://www.manualslib.com/guide/3613083/roborock-auto-empty-dock-pure-manual.html),
-      but clearances vary by brand, so check your model's manual. Then send it
-      home three times from three different rooms; if it still hunts, shift the
-      dock 300 mm along the wall and repeat.
+_status: published
+excerpt: Renting or in an apartment and stuck for somewhere to park the dock? Here's how to choose a spot that works with the power points you already have — clearances, self-empty and mop-wash docks, extension lead safety, and the places that quietly cause trouble.
+gallery: []
+featured: false
+legacyId: z8z2vraibdt0lnrffjj7751s
+postType: informative
+seoTitle: 'Robot Vacuum Dock Placement in a Rental: No New Wiring'
+createdAt: '2026-08-23T00:22:23.449Z'
+updatedAt: '2026-10-18T01:35:14.787Z'
 categories:
   - id: 7
-    legacyId: y70h3kes2ecvck8ez2an3qwp
     name: Robot Vacuums
     slug: robot-vacuums
     order: 0
-    updatedAt: '2026-10-16T16:37:46.247Z'
-    createdAt: '2026-08-13T00:43:41.976Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.787Z'
-createdAt: '2026-08-23T00:22:23.449Z'
-_status: published
+    legacyId: y70h3kes2ecvck8ez2an3qwp
+    createdAt: '2026-08-13T00:43:41.976Z'
+    updatedAt: '2026-10-16T16:37:46.247Z'
+coverImage:
+  id: 9
+  alt: ''
+  url: /media/uploads/where_to_put_a_robot_vacuum_dock_in_a_rental_or_ap_cover_941953ff34.jpg
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: where_to_put_a_robot_vacuum_dock_in_a_rental_or_ap_cover_941953ff34.jpg
+  filesize: 88352
+  legacyId: '3991'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.644Z'
+  updatedAt: '2026-10-18T01:47:52.555Z'
+publishDate: '2026-08-23T00:45:16.876Z'
+publishedAt: '2026-10-05T20:22:43.685Z'
+seoKeywords: robot vacuum dock placement, robot vacuum rental apartment, where to put robot vacuum dock, robot vacuum dock clearance, self-empty dock apartment, robot vacuum extension lead Australia
+dateModified: '2026-09-24T07:23:14.701Z'
+keyTakeaways: Put the dock against a flat wall on hard floor within reach of an existing power point, with roughly half a metre clear each side and 1.5 m in front — a hallway, laundry nook or the end of a kitchen bench usually works best. Treat an extension lead as a temporary stop-gap only, never daisy-chain powerboards, and leave the dock permanently switched on.
+seoDescription: How to choose a robot vacuum dock spot in an Australian rental or apartment using existing power points — clearances, mop docks, extension lead safety.
+readingTimeMinutes: 6
 ---
 Robot vacuum makers photograph their docks in enormous open-plan homes with a conveniently placed power point on a bare white wall. Australian rentals and apartments are rarely that generous. You get one power point behind the couch, another shared with the fridge, and a landlord who is not thrilled about new outlets.
 

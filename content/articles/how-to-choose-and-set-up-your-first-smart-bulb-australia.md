@@ -1,152 +1,110 @@
 ---
 id: 93
-legacyId: x7qwjsxjevessziu30wiswxl
-title: How to Choose and Set Up Your First Smart Bulb in Australia
-slug: how-to-choose-and-set-up-your-first-smart-bulb-australia
-excerpt: >-
-  Learn how to choose the right socket, voltage, and protocol for an Australian
-  home, followed by a step-by-step setup guide for your first smart bulb.
-keyTakeaways: >-
-  Check your existing globe first: Australian fittings are usually B22 bayonet
-  or E27 screw, and you want a bulb rated for 220–240V that carries the RCM
-  mark. Wi-Fi bulbs need no hub but only pair on 2.4GHz, so separate your
-  router's bands if setup fails. Pair it in the maker's app, name it by room and
-  leave the wall switch on.
-coverImage:
-  id: 150
-  legacyId: '8582'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.999Z'
-  createdAt: '2026-10-16T16:37:23.347Z'
-  url: >-
-    /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_cover_8f0f4e81e7.jpg
-  filename: how_to_choose_and_set_up_your_first_smart_bulb_in_cover_8f0f4e81e7.jpg
-  mimeType: image/jpeg
-  filesize: 50585
-  width: 1024
-  height: 576
-gallery:
-  - id: 151
-    legacyId: '8581'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.005Z'
-    createdAt: '2026-10-16T16:37:23.352Z'
-    url: >-
-      /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_1_10a6ecbd95.jpg
-    filename: how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_1_10a6ecbd95.jpg
-    mimeType: image/jpeg
-    filesize: 59157
-    width: 1024
-    height: 768
-  - id: 152
-    legacyId: '8583'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.010Z'
-    createdAt: '2026-10-16T16:37:23.357Z'
-    url: >-
-      /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_2_be53d18e0a.jpg
-    filename: how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_2_be53d18e0a.jpg
-    mimeType: image/jpeg
-    filesize: 61499
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-07T10:24:14.861Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: How to Choose and Set Up a Smart Bulb in Australia
-seoDescription: >-
-  Step-by-step guide to choosing and setting up your first smart bulb in
-  Australia. Covers B22 vs E27 sockets, Wi-Fi pairing, and rental rules.
-seoKeywords: >-
-  smart bulb setup australia, how to set up a smart bulb, B22 smart bulb, choose
-  smart bulb
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17b0c
+    answer: Most Australian homes use B22 bayonet or E27 Edison screw fittings. Bayonet sockets require a push-and-twist motion with two locking pins, while Edison sockets thread into place like a standard screw. Inspect your existing bulb before buying a replacement, or check the markings on your fixture.
     question: What fitting does my light socket use in Australia?
-    answer: >-
-      Most Australian homes use B22 bayonet or E27 Edison screw fittings.
-      Bayonet sockets require a push-and-twist motion with two locking pins,
-      while Edison sockets thread into place like a standard screw. Inspect your
-      existing bulb before buying a replacement, or check the markings on your
-      fixture.
   - id: 6ad252dca25e2c0240e17b0d
+    answer: Yes. Under rental regulations in Victoria and New South Wales, tenants are responsible for routine light bulb maintenance and can swap globes without landlord consent. Store the original globes safely so you can reinstall them before vacating your tenancy.
     question: Can I install smart bulbs in an Australian rental property?
-    answer: >-
-      Yes. Under rental regulations in Victoria and New South Wales, tenants are
-      responsible for routine light bulb maintenance and can swap globes without
-      landlord consent. Store the original globes safely so you can reinstall
-      them before vacating your tenancy.
   - id: 6ad252dca25e2c0240e17b0e
+    answer: Smart bulbs almost exclusively operate on 2.4GHz Wi-Fi frequencies. If your router uses a combined single network name for both 2.4GHz and 5GHz bands, your smartphone may attempt to pair over 5GHz. Temporarily split the bands in your router admin panel during setup.
     question: Why won't my smart bulb connect to my Wi-Fi router?
-    answer: >-
-      Smart bulbs almost exclusively operate on 2.4GHz Wi-Fi frequencies. If
-      your router uses a combined single network name for both 2.4GHz and 5GHz
-      bands, your smartphone may attempt to pair over 5GHz. Temporarily split
-      the bands in your router admin panel during setup.
   - id: 6ad252dca25e2c0240e17b0f
+    answer: No. Replacing a standard bayonet or screw-in globe in an existing fitting is routine maintenance that you can perform yourself. However, replacing fixed wall switches, batten holders, or ceiling wiring is illegal without a licensed electrician under Australian electrical safety laws.
     question: Do I need a licensed electrician to install a smart bulb?
-    answer: >-
-      No. Replacing a standard bayonet or screw-in globe in an existing fitting
-      is routine maintenance that you can perform yourself. However, replacing
-      fixed wall switches, batten holders, or ceiling wiring is illegal without
-      a licensed electrician under Australian electrical safety laws.
   - id: 6ad252dca25e2c0240e17b10
+    answer: No. Smart bulbs require continuous mains electricity to power their internal wireless receivers. Turning off the physical wall switch cuts all electrical power, making the bulb appear offline in your app and preventing automated schedules from running.
     question: Do smart bulbs work if the wall switch is turned off?
-    answer: >-
-      No. Smart bulbs require continuous mains electricity to power their
-      internal wireless receivers. Turning off the physical wall switch cuts all
-      electrical power, making the bulb appear offline in your app and
-      preventing automated schedules from running.
+slug: how-to-choose-and-set-up-your-first-smart-bulb-australia
+title: How to Choose and Set Up Your First Smart Bulb in Australia
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Learn how to choose the right socket, voltage, and protocol for an Australian home, followed by a step-by-step setup guide for your first smart bulb.
+gallery:
+  - id: 151
+    alt: ''
+    url: /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_1_10a6ecbd95.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_1_10a6ecbd95.jpg
+    filesize: 59157
+    legacyId: '8581'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.352Z'
+    updatedAt: '2026-10-18T01:47:52.005Z'
+  - id: 152
+    alt: ''
+    url: /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_2_be53d18e0a.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_choose_and_set_up_your_first_smart_bulb_in_gallery_2_be53d18e0a.jpg
+    filesize: 61499
+    legacyId: '8583'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.357Z'
+    updatedAt: '2026-10-18T01:47:52.010Z'
+featured: false
+legacyId: x7qwjsxjevessziu30wiswxl
+postType: how-to-guide
+seoTitle: How to Choose and Set Up a Smart Bulb in Australia
+createdAt: '2026-10-07T10:01:56.825Z'
+updatedAt: '2026-10-17T23:44:37.186Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-17T23:44:37.186Z'
-createdAt: '2026-10-07T10:01:56.825Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 150
+  alt: ''
+  url: /media/uploads/how_to_choose_and_set_up_your_first_smart_bulb_in_cover_8f0f4e81e7.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_choose_and_set_up_your_first_smart_bulb_in_cover_8f0f4e81e7.jpg
+  filesize: 50585
+  legacyId: '8582'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.347Z'
+  updatedAt: '2026-10-18T01:47:51.999Z'
+publishedAt: '2026-10-07T10:24:14.861Z'
+seoKeywords: smart bulb setup australia, how to set up a smart bulb, B22 smart bulb, choose smart bulb
+keyTakeaways: 'Check your existing globe first: Australian fittings are usually B22 bayonet or E27 screw, and you want a bulb rated for 220–240V that carries the RCM mark. Wi-Fi bulbs need no hub but only pair on 2.4GHz, so separate your router''s bands if setup fails. Pair it in the maker''s app, name it by room and leave the wall switch on.'
+seoDescription: Step-by-step guide to choosing and setting up your first smart bulb in Australia. Covers B22 vs E27 sockets, Wi-Fi pairing, and rental rules.
+readingTimeMinutes: 7
 ---
 To choose and set up your first smart bulb in Australia, identify your fixture fitting (typically B22 bayonet or E27 screw) and confirm 220–240V compatibility. Buy an RCM-approved bulb, turn off the light switch, insert the globe, power it on, and pair it to a 2.4GHz Wi-Fi network using the manufacturer's mobile app.
 

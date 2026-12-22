@@ -1,130 +1,92 @@
 ---
 id: 5
-legacyId: e6s2i3bwbcdpdvpcv3jpsbwq
-title: Do Overseas Smart Home Devices Work in Australia?
+faq:
+  - id: 6ad252daa25e2c0240e1793b
+    answer: A travel adaptor changes the pin shape and nothing else. It does not convert voltage, and it does not give the device Australian electrical approval. For a mains-powered device built for the US market, an adaptor alone is the wrong answer. Buy the model sold into the Australian market instead.
+    question: Can I just use a travel adaptor on an imported smart plug?
+  - id: 6ad252daa25e2c0240e1793c
+    answer: Z-Wave uses a different radio frequency in different regions, and Australia and New Zealand sit on their own allocation. A device built for the US or European market cannot talk to an Australian Z-Wave hub, because the radios are not listening on the same frequency. This is a hardware difference, so no firmware update, app setting or adaptor fixes it.
+    question: Why will my imported Z-Wave devices not pair?
+  - id: 6ad252daa25e2c0240e1793d
+    answer: Usually yes. Those run in the 2.4 GHz band, which is consistent internationally, so the radio side is not the problem. What can still bite is a device locked to an overseas app region, or a mains-powered unit with the wrong plug.
+    question: Do imported Zigbee, Thread or Matter devices work here?
+  - id: 6ad252daa25e2c0240e1793e
+    answer: The ACCC says overseas businesses that sell directly to consumers in Australia must follow the Australian Consumer Law, but that in practice it can be difficult to get a repair, replacement or refund from an overseas business. It also says you may not be covered if the business does not directly offer its products in Australia, for example where goods go to an overseas address and are forwarded on. The seller's own warranty sits alongside those rights rather than replacing them. Check the ACCC's guidance on buying online before relying on it for an expensive purchase.
+    question: What about warranty on something bought overseas?
 slug: overseas-smart-home-devices-australia
-excerpt: >-
-  Imported smart home gear can be a bargain or a brick. Four things decide which
-  one you get — and only one of them is fixed by an adaptor.
-keyTakeaways: >-
-  Mains-powered devices fail on the plug and on electrical approval, not just on
-  voltage. Z-Wave fails on radio frequency and cannot be fixed at all. Wi-Fi,
-  Zigbee, Thread and Matter devices usually work fine. Check which of the four
-  applies before you buy.
-coverImage:
-  id: 974
-  alt: Do Overseas Smart Home Devices Work in Australia?
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.982Z'
-  createdAt: '2026-10-18T02:08:23.982Z'
-  url: /media/uploads/overseas-smart-home-devices-australia-cover-2026-10-18.webp
-  filename: overseas-smart-home-devices-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 17648
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/overseas-smart-home-devices-australia.webp'
-coverImageAlt: Do Overseas Smart Home Devices Work in Australia?
-gallery: []
-postType: informative
-publishDate: '2026-08-04T00:00:00.000Z'
-dateModified: '2026-09-24T08:24:25.783Z'
-publishedAt: '2026-10-06T22:52:20.440Z'
-featured: false
 tags:
   - Buying advice
   - Australia
   - Z-Wave
   - Standards
   - Imports
-readingTimeMinutes: 4
-seoTitle: "Using Imported Smart Home Devices in Australia"
-seoDescription: >-
-  Imported smart home gear can be a bargain or a brick. Four things decide which
-  one you get — and only one of them is fixed by an adaptor.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/buying-guides/overseas-smart-home-devices-australia/
+title: Do Overseas Smart Home Devices Work in Australia?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1793b
-    question: Can I just use a travel adaptor on an imported smart plug?
-    answer: >-
-      A travel adaptor changes the pin shape and nothing else. It does not
-      convert voltage, and it does not give the device Australian electrical
-      approval. For a mains-powered device built for the US market, an adaptor
-      alone is the wrong answer. Buy the model sold into the Australian market
-      instead.
-  - id: 6ad252daa25e2c0240e1793c
-    question: Why will my imported Z-Wave devices not pair?
-    answer: >-
-      Z-Wave uses a different radio frequency in different regions, and
-      Australia and New Zealand sit on their own allocation. A device built for
-      the US or European market cannot talk to an Australian Z-Wave hub, because
-      the radios are not listening on the same frequency. This is a hardware
-      difference, so no firmware update, app setting or adaptor fixes it.
-  - id: 6ad252daa25e2c0240e1793d
-    question: 'Do imported Zigbee, Thread or Matter devices work here?'
-    answer: >-
-      Usually yes. Those run in the 2.4 GHz band, which is consistent
-      internationally, so the radio side is not the problem. What can still bite
-      is a device locked to an overseas app region, or a mains-powered unit with
-      the wrong plug.
-  - id: 6ad252daa25e2c0240e1793e
-    question: What about warranty on something bought overseas?
-    answer: >-
-      The ACCC says overseas businesses that sell directly to consumers in
-      Australia must follow the Australian Consumer Law, but that in practice it
-      can be difficult to get a repair, replacement or refund from an overseas
-      business. It also says you may not be covered if the business does not
-      directly offer its products in Australia, for example where goods go to an
-      overseas address and are forwarded on. The seller's own warranty sits
-      alongside those rights rather than replacing them. Check the ACCC's
-      guidance on buying online before relying on it for an expensive purchase.
+_status: published
+excerpt: Imported smart home gear can be a bargain or a brick. Four things decide which one you get — and only one of them is fixed by an adaptor.
+gallery: []
+featured: false
+legacyId: e6s2i3bwbcdpdvpcv3jpsbwq
+postType: informative
+seoTitle: Using Imported Smart Home Devices in Australia
+createdAt: '2026-08-13T00:43:44.000Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/overseas-smart-home-devices-australia/
+updatedAt: '2026-10-18T02:08:23.990Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.990Z'
-createdAt: '2026-08-13T00:43:44.000Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 974
+  alt: Do Overseas Smart Home Devices Work in Australia?
+  url: /media/uploads/overseas-smart-home-devices-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: overseas-smart-home-devices-australia-cover-2026-10-18.webp
+  filesize: 17648
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.982Z'
+  updatedAt: '2026-10-18T02:08:23.982Z'
+publishDate: '2026-08-04T00:00:00.000Z'
+publishedAt: '2026-10-06T22:52:20.440Z'
+dateModified: '2026-09-24T08:24:25.783Z'
+keyTakeaways: Mains-powered devices fail on the plug and on electrical approval, not just on voltage. Z-Wave fails on radio frequency and cannot be fixed at all. Wi-Fi, Zigbee, Thread and Matter devices usually work fine. Check which of the four applies before you buy.
+coverImageAlt: Do Overseas Smart Home Devices Work in Australia?
+coverImageUrl: https://nxtsmarthome.com.au/covers/overseas-smart-home-devices-australia.webp
+seoDescription: Imported smart home gear can be a bargain or a brick. Four things decide which one you get — and only one of them is fixed by an adaptor.
+readingTimeMinutes: 4
 ---
 An imported smart home device is often noticeably cheaper, and the listing rarely mentions which market it was built for. Sometimes it arrives and works perfectly. Sometimes it arrives and cannot be made to work by any means.
 

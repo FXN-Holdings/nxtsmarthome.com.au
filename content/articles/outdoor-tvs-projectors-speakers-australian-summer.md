@@ -1,38 +1,22 @@
 ---
 id: 38
-legacyId: buwkem4k7a9sg370lwi9j5hu
-title: 'Outdoor TVs, Projectors and Speakers That Survive an Australian Summer'
+faq:
+  - id: 6ad252dba25e2c0240e179d4
+    answer: Indoor TVs aren't rated for outdoor use, and running one outside will usually void the warranty even under a roof. The common failure is condensation forming inside the panel from overnight temperature swings, so check your manufacturer's warranty terms before taking an indoor TV outside — outdoor use may not be covered. If the area is covered and you only watch occasionally, a portable screen you bring back inside is a safer bet.
+    question: Can I just mount my old lounge room TV under the pergola for the cricket?
+  - id: 6ad252dba25e2c0240e179d5
+    answer: IP55 is a reasonable baseline for a covered area where wind-driven rain doesn't reach, while IP65 or above suits genuinely exposed positions. The first digit covers dust and the second covers water. Also check the stated operating temperature range rather than the IP number alone — Samsung, for example, lists its outdoor The Terrace as operating up to 50°C, which matters on a north or west-facing Australian patio.
+    question: What IP rating do I actually need for a screen on a covered alfresco versus an exposed deck?
+  - id: 6ad252dba25e2c0240e179d6
+    answer: Indoor TVs vary widely in brightness, and a level that's fine in a dim lounge can look hopeless on a bright patio. Purpose-built outdoor TVs quote much higher figures — Samsung lists its partial-shade The Terrace at 2,000 nits typical — but brightness varies by model and sun rating, so compare the quoted figure for the exact model. Outdoor TVs cost far more than indoor sets because they add anti-glare coatings and active cooling — The Terrace launched in Australia in 2020 at RRPs from $5,999 to $10,999 by size — and prices vary by retailer, so check current pricing.
+    question: How many nits do I need so the picture isn't washed out in the afternoon?
+  - id: 6ad252dba25e2c0240e179d7
+    answer: It's the cheapest route to a big picture, but with daylight saving in the southern states it isn't properly dark until close to 8:30pm in summer, so a 6pm movie night will disappoint. Treat advertised "LED lumens" with suspicion — after legal action by Epson, AAXA agreed to cut one projector's claim from 1,100 to 500 lumens — and cross-check ISO 21118 or ANSI figures where published. Plan for moths too — put the projector behind seating and use a yellow-tinted light nearby to draw insects away.
+    question: Is a projector a decent substitute for an outdoor TV if we mostly watch in the evening?
+  - id: 6ad252dba25e2c0240e179d8
+    answer: Extension leads are a temporary measure, not an installation — if you're running one every weekend, that's the signal to have a proper outlet fitted. New outdoor socket outlets, hard-wired amplifiers and any cabling inside a wall or ceiling cavity must be installed by a licensed electrician, and Energy Safe Victoria, for example, says unqualified electrical work is illegal even for small jobs; rules differ by state, so check with your state's electrical safety regulator. Ask your electrician about weatherproof enclosures and safety switch (RCD) protection for any outdoor outlet; they'll confirm what the Wiring Rules (AS/NZS 3000) and your state require.
+    question: Can I run an extension lead out to the deck each weekend instead of paying for a new outlet?
 slug: outdoor-tvs-projectors-speakers-australian-summer
-excerpt: >-
-  Australian summer is brutal on outdoor entertainment gear: 40°C afternoons,
-  UV, driving rain and salt air. Here's how to choose an outdoor TV, projector
-  or speaker that lasts more than one season, what the IP ratings actually mean,
-  and where a licensed electrician is non-negotiable.
-keyTakeaways: >-
-  Match the gear to the spot: only a purpose-built, high-nit outdoor TV (IP55+)
-  belongs in full sun, while a covered alfresco can get away with a portable
-  screen or a mains smart speaker brought in before rain. Any new outdoor power
-  outlet or hard-wired install must be done by a licensed electrician.
-coverImage:
-  id: 1
-  legacyId: '3983'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.593Z'
-  createdAt: '2026-10-16T16:37:22.584Z'
-  url: >-
-    /media/uploads/outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
-  filename: outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
-  mimeType: image/webp
-  filesize: 164784
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:43:30.634Z'
-dateModified: '2026-09-24T07:06:04.701Z'
-publishedAt: '2026-09-24T07:06:04.791Z'
-featured: false
 tags:
   - outdoor entertainment
   - outdoor TV
@@ -41,121 +25,72 @@ tags:
   - alfresco
   - summer
   - buying advice
-readingTimeMinutes: 8
-seoTitle: 'Outdoor TVs, Projectors & Speakers for Aussie Summer'
-seoDescription: >-
-  How to choose outdoor TVs, projectors and speakers that survive an Australian
-  summer: IP ratings, nits, heat, salt air, and when you need an electrician.
-seoKeywords: >-
-  outdoor TV Australia, outdoor projector, weatherproof outdoor speakers,
-  alfresco entertainment, IP rating outdoor TV, outdoor TV nits, backyard movie
-  night Australia
+title: Outdoor TVs, Projectors and Speakers That Survive an Australian Summer
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179d4
-    question: Can I just mount my old lounge room TV under the pergola for the cricket?
-    answer: >-
-      Indoor TVs aren't rated for outdoor use, and running one outside will
-      usually void the warranty even under a roof. The common failure is
-      condensation forming inside the panel from overnight temperature swings,
-      so check your manufacturer's warranty terms before taking an indoor TV
-      outside — outdoor use may not be covered. If the area is covered and you
-      only watch occasionally, a portable screen you bring back inside is a
-      safer bet.
-  - id: 6ad252dba25e2c0240e179d5
-    question: >-
-      What IP rating do I actually need for a screen on a covered alfresco
-      versus an exposed deck?
-    answer: >-
-      IP55 is a reasonable baseline for a covered area where wind-driven rain
-      doesn't reach, while IP65 or above suits genuinely exposed positions. The
-      first digit covers dust and the second covers water. Also check the stated
-      operating temperature range rather than the IP number alone — Samsung, for
-      example, lists its outdoor The Terrace as operating up to 50°C, which
-      matters on a north or west-facing Australian patio.
-  - id: 6ad252dba25e2c0240e179d6
-    question: How many nits do I need so the picture isn't washed out in the afternoon?
-    answer: >-
-      Indoor TVs vary widely in brightness, and a level that's fine in a dim
-      lounge can look hopeless on a bright patio. Purpose-built outdoor TVs
-      quote much higher figures — Samsung lists its partial-shade The Terrace at
-      2,000 nits typical — but brightness varies by model and sun rating, so
-      compare the quoted figure for the exact model. Outdoor TVs cost far more
-      than indoor sets because they add anti-glare coatings and active cooling —
-      The Terrace launched in Australia in 2020 at RRPs from $5,999 to $10,999
-      by size — and prices vary by retailer, so check current pricing.
-  - id: 6ad252dba25e2c0240e179d7
-    question: >-
-      Is a projector a decent substitute for an outdoor TV if we mostly watch in
-      the evening?
-    answer: >-
-      It's the cheapest route to a big picture, but with daylight saving in the
-      southern states it isn't properly dark until close to 8:30pm in summer, so
-      a 6pm movie night will disappoint. Treat advertised "LED lumens" with
-      suspicion — after legal action by Epson, AAXA agreed to cut one
-      projector's claim from 1,100 to 500 lumens — and cross-check ISO 21118 or
-      ANSI figures where published. Plan for moths too — put the projector
-      behind seating and use a yellow-tinted light nearby to draw insects away.
-  - id: 6ad252dba25e2c0240e179d8
-    question: >-
-      Can I run an extension lead out to the deck each weekend instead of paying
-      for a new outlet?
-    answer: >-
-      Extension leads are a temporary measure, not an installation — if you're
-      running one every weekend, that's the signal to have a proper outlet
-      fitted. New outdoor socket outlets, hard-wired amplifiers and any cabling
-      inside a wall or ceiling cavity must be installed by a licensed
-      electrician, and Energy Safe Victoria, for example, says unqualified
-      electrical work is illegal even for small jobs; rules differ by state, so
-      check with your state's electrical safety regulator. Ask your electrician
-      about weatherproof enclosures and safety switch (RCD) protection for any
-      outdoor outlet; they'll confirm what the Wiring Rules (AS/NZS 3000) and
-      your state require.
+_status: published
+excerpt: 'Australian summer is brutal on outdoor entertainment gear: 40°C afternoons, UV, driving rain and salt air. Here''s how to choose an outdoor TV, projector or speaker that lasts more than one season, what the IP ratings actually mean, and where a licensed electrician is non-negotiable.'
+gallery: []
+featured: false
+legacyId: buwkem4k7a9sg370lwi9j5hu
+postType: informative
+seoTitle: Outdoor TVs, Projectors & Speakers for Aussie Summer
+createdAt: '2026-08-23T00:08:37.136Z'
+updatedAt: '2026-10-18T01:35:14.648Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
   id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.648Z'
-createdAt: '2026-08-23T00:08:37.136Z'
-_status: published
+  alt: ''
+  url: /media/uploads/outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: outdoor_tvs_projectors_and_speakers_that_survive_a_cover_121eec1659.webp
+  filesize: 164784
+  legacyId: '3983'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.584Z'
+  updatedAt: '2026-10-18T01:47:52.593Z'
+publishDate: '2026-08-23T00:43:30.634Z'
+publishedAt: '2026-09-24T07:06:04.791Z'
+seoKeywords: outdoor TV Australia, outdoor projector, weatherproof outdoor speakers, alfresco entertainment, IP rating outdoor TV, outdoor TV nits, backyard movie night Australia
+dateModified: '2026-09-24T07:06:04.701Z'
+keyTakeaways: 'Match the gear to the spot: only a purpose-built, high-nit outdoor TV (IP55+) belongs in full sun, while a covered alfresco can get away with a portable screen or a mains smart speaker brought in before rain. Any new outdoor power outlet or hard-wired install must be done by a licensed electrician.'
+seoDescription: 'How to choose outdoor TVs, projectors and speakers that survive an Australian summer: IP ratings, nits, heat, salt air, and when you need an electrician.'
+readingTimeMinutes: 8
 ---
 Outdoor entertainment gear has a rough life in Australia. A north-facing patio in Perth or Brisbane can bake past 50°C on the surface in January. UV chews through plastics and cable sheathing, and a summer storm arrives sideways. If you're near the coast, salt air quietly corrodes everything it touches. Plenty of people drag an indoor TV outside for the cricket, get away with it for a season, then wonder why the panel has a hazy patch and the speaker grille has gone green.
 

@@ -1,161 +1,110 @@
 ---
 id: 95
-legacyId: v34d6phqn7f3mx1fi1cqf3iu
-title: 'How to Set Up Your First Smart Plug in Australia, Step by Step'
-slug: how-to-choose-set-up-smart-plug-australia
-excerpt: >-
-  Learn how to choose an Australian-compliant 10A smart plug and connect it to
-  your home network step by step, covering electrical safety, Wi-Fi, and rental
-  advice.
-keyTakeaways: >-
-  Choose a 10A smart plug carrying the RCM mark that works with the platform you
-  already use. Plug it into a wall socket, make sure your phone is on the 2.4
-  GHz Wi-Fi band, pair it in the vendor app (or scan the Matter code), then give
-  it a clear name like "Lounge Floor Lamp" and test it before setting schedules.
-coverImage:
-  id: 153
-  legacyId: '8593'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.970Z'
-  createdAt: '2026-10-16T16:37:23.362Z'
-  url: >-
-    /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_cover_d5cc9b3345.jpg
-  filename: how_to_choose_and_set_up_your_first_smart_plug_in_cover_d5cc9b3345.jpg
-  mimeType: image/jpeg
-  filesize: 36060
-  width: 1024
-  height: 576
-gallery:
-  - id: 154
-    legacyId: '8594'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.974Z'
-    createdAt: '2026-10-16T16:37:23.366Z'
-    url: >-
-      /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_gallery_1_4a28b7255d.jpg
-    filename: how_to_choose_and_set_up_your_first_smart_plug_in_gallery_1_4a28b7255d.jpg
-    mimeType: image/jpeg
-    filesize: 49656
-    width: 1024
-    height: 768
-  - id: 155
-    legacyId: '8595'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.979Z'
-    createdAt: '2026-10-16T16:37:23.371Z'
-    url: >-
-      /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_gallery_2_38a0a0da77.jpg
-    filename: how_to_choose_and_set_up_your_first_smart_plug_in_gallery_2_38a0a0da77.jpg
-    mimeType: image/jpeg
-    filesize: 55541
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-07T10:24:14.960Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: How to Set Up a Smart Plug in Australia
-seoDescription: >-
-  Step-by-step guide to choosing and setting up your first smart plug in
-  Australia. Learn about 10A ratings, RCM compliance, 2.4 GHz Wi-Fi, and rental
-  rules.
-seoKeywords: >-
-  smart plug setup australia, how to set up a smart plug, 10A smart plug, choose
-  smart plug
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17b15
+    answer: No. Smart plugs are portable plug-in adaptors that connect directly into standard existing wall sockets. They require no wiring changes, so you do not need an electrician. Any fixed electrical work, such as replacing existing wall GPOs with hardwired smart sockets or installing in-wall relays behind switches, must be done by a licensed electrician.
     question: Do I need an electrician to install a smart plug in Australia?
-    answer: >-
-      No. Smart plugs are portable plug-in adaptors that connect directly into
-      standard existing wall sockets. They require no wiring changes, so you do
-      not need an electrician. Any fixed electrical work, such as replacing
-      existing wall GPOs with hardwired smart sockets or installing in-wall
-      relays behind switches, must be done by a licensed electrician.
   - id: 6ad252dca25e2c0240e17b16
+    answer: Only if it carries the Regulatory Compliance Mark (RCM) and complies with Australian Standard AS/NZS 3112. Overseas plugs often lack insulated active and neutral pins, use incompatible voltage tolerances, and carry no Australian safety registration. Energy Safe Victoria warns that uncertified imported electrical adaptors present severe fire and electric shock risks.
     question: Can I use an imported smart plug bought online in Australia?
-    answer: >-
-      Only if it carries the Regulatory Compliance Mark (RCM) and complies with
-      Australian Standard AS/NZS 3112. Overseas plugs often lack insulated
-      active and neutral pins, use incompatible voltage tolerances, and carry no
-      Australian safety registration. Energy Safe Victoria warns that
-      uncertified imported electrical adaptors present severe fire and electric
-      shock risks.
   - id: 6ad252dca25e2c0240e17b17
+    answer: If your internet goes down, you can still toggle the plug manually using its physical onboard button. Local automations and schedules may continue running depending on the model. Matter-enabled devices and local hubs continue processing automations across your local area network without internet, whereas basic cloud-reliant plugs cannot receive app commands until connectivity returns.
     question: Will a smart plug work if my Wi-Fi drops out?
-    answer: >-
-      If your internet goes down, you can still toggle the plug manually using
-      its physical onboard button. Local automations and schedules may continue
-      running depending on the model. Matter-enabled devices and local hubs
-      continue processing automations across your local area network without
-      internet, whereas basic cloud-reliant plugs cannot receive app commands
-      until connectivity returns.
   - id: 6ad252dca25e2c0240e17b18
+    answer: Standard Australian domestic smart plugs carry a 10 Amp rating, which accommodates a continuous resistive load of roughly 2,300 to 2,400 Watts at 230V/240V mains. While small personal fan heaters may fall below this limit, heavy space heaters, kettles, and portable air conditioners can pull close to 10A continuously or draw high inductive start-up surges. Exceeding the rated wattage can trip internal overload safeties or damage the plug.
     question: Can smart plugs handle high-power heaters or air conditioners?
-    answer: >-
-      Standard Australian domestic smart plugs carry a 10 Amp rating, which
-      accommodates a continuous resistive load of roughly 2,300 to 2,400 Watts
-      at 230V/240V mains. While small personal fan heaters may fall below this
-      limit, heavy space heaters, kettles, and portable air conditioners can
-      pull close to 10A continuously or draw high inductive start-up surges.
-      Exceeding the rated wattage can trip internal overload safeties or damage
-      the plug.
   - id: 6ad252dca25e2c0240e17b19
+    answer: Yes, especially models featuring active energy monitoring like the TP-Link Tapo P110M. These smart plugs measure real-time power draw and historical kilowatt-hour usage, helping you detect standby vampire draw from entertainment setups and schedule appliances to run exclusively during off-peak electricity tariff windows or daytime solar generation periods.
     question: Can smart plugs help lower my electricity bill?
-    answer: >-
-      Yes, especially models featuring active energy monitoring like the TP-Link
-      Tapo P110M. These smart plugs measure real-time power draw and historical
-      kilowatt-hour usage, helping you detect standby vampire draw from
-      entertainment setups and schedule appliances to run exclusively during
-      off-peak electricity tariff windows or daytime solar generation periods.
+slug: how-to-choose-set-up-smart-plug-australia
+title: How to Set Up Your First Smart Plug in Australia, Step by Step
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Learn how to choose an Australian-compliant 10A smart plug and connect it to your home network step by step, covering electrical safety, Wi-Fi, and rental advice.
+gallery:
+  - id: 154
+    alt: ''
+    url: /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_gallery_1_4a28b7255d.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_choose_and_set_up_your_first_smart_plug_in_gallery_1_4a28b7255d.jpg
+    filesize: 49656
+    legacyId: '8594'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.366Z'
+    updatedAt: '2026-10-18T01:47:51.974Z'
+  - id: 155
+    alt: ''
+    url: /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_gallery_2_38a0a0da77.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_choose_and_set_up_your_first_smart_plug_in_gallery_2_38a0a0da77.jpg
+    filesize: 55541
+    legacyId: '8595'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.371Z'
+    updatedAt: '2026-10-18T01:47:51.979Z'
+featured: false
+legacyId: v34d6phqn7f3mx1fi1cqf3iu
+postType: how-to-guide
+seoTitle: How to Set Up a Smart Plug in Australia
+createdAt: '2026-10-07T10:12:20.082Z'
+updatedAt: '2026-10-18T01:20:49.204Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.204Z'
-createdAt: '2026-10-07T10:12:20.082Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 153
+  alt: ''
+  url: /media/uploads/how_to_choose_and_set_up_your_first_smart_plug_in_cover_d5cc9b3345.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_choose_and_set_up_your_first_smart_plug_in_cover_d5cc9b3345.jpg
+  filesize: 36060
+  legacyId: '8593'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.362Z'
+  updatedAt: '2026-10-18T01:47:51.970Z'
+publishedAt: '2026-10-07T10:24:14.960Z'
+seoKeywords: smart plug setup australia, how to set up a smart plug, 10A smart plug, choose smart plug
+keyTakeaways: Choose a 10A smart plug carrying the RCM mark that works with the platform you already use. Plug it into a wall socket, make sure your phone is on the 2.4 GHz Wi-Fi band, pair it in the vendor app (or scan the Matter code), then give it a clear name like "Lounge Floor Lamp" and test it before setting schedules.
+seoDescription: Step-by-step guide to choosing and setting up your first smart plug in Australia. Learn about 10A ratings, RCM compliance, 2.4 GHz Wi-Fi, and rental rules.
+readingTimeMinutes: 8
 ---
 To choose and set up your first smart plug in Australia, select an RCM-certified 10A plug that matches your smart home platform. Insert it into a standard wall socket, connect your phone to 2.4 GHz Wi-Fi, complete pairing in the vendor app, and link your voice assistant.
 

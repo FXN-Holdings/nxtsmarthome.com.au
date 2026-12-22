@@ -1,41 +1,22 @@
 ---
 id: 48
-legacyId: p7i43197xntp9ocpz4a2d3pi
-title: >-
-  How to Build a Home Assistant Energy Dashboard That Tracks Solar Export and
-  Time-of-Use Tariffs
+faq:
+  - id: 6ad252dba25e2c0240e17a06
+    answer: 'The Energy dashboard needs cumulative kilowatt-hour sensors with `state_class: total_increasing`, not instantaneous power readings. Convert a watts sensor using a Riemann sum integral helper (Settings → Devices & Services → Helpers → Integration) set to the trapezoidal method with kWh output. Treat the result as an approximation — expect a percent or two of drift versus your retailer''s meter.'
+    question: My inverter integration only gives me watts. Why won't the Energy dashboard accept it?
+  - id: 6ad252dba25e2c0240e17a07
+    answer: It's not a DIY job. Fitting CT clamps around the main conductors means working inside your switchboard, which is a job for a licensed electrician, regardless of what overseas DIY videos show. Licensing and certification rules differ by state and territory, so check with your local electrical safety regulator. Budget for a sparky call-out on top of the hardware cost.
+    question: Can I fit CT clamps around my main tails myself if I'm careful?
+  - id: 6ad252dba25e2c0240e17a08
+    answer: Many inverters can't produce clean bidirectional grid data unless a consumption CT has been fitted at the switchboard. Without it, Home Assistant can't distinguish exporting 3 kW from self-consuming 3 kW. A dedicated bidirectional CT-clamp meter on the main tails solves this independently of your inverter brand.
+    question: My inverter reports generation and house consumption but the export figure looks wrong. What's missing?
+  - id: 6ad252dba25e2c0240e17a09
+    answer: No — the P100 is a switching-only plug, so it won't contribute a kWh figure. It's still useful for shifting a load such as a pool pump or dishwasher into your solar window or off-peak period via automation. If you want measurement too, look for an energy-monitoring model in the same family, such as the Tapo P110 or P110M, which Home Assistant's TP-Link integration can feed into the Energy dashboard. Check current stock and pricing with your retailer.
+    question: Will a TP-Link Tapo P100 show up in the Energy dashboard's individual devices section?
+  - id: 6ad252dba25e2c0240e17a0a
+    answer: A few percent variance is expected from Riemann sum approximation, CT accuracy tolerance and clock drift. A gap of around twenty percent usually points to something structural — a missed tariff boundary, daylight saving not handled, or an inverter reporting AC output where you assumed DC. Also remember the dashboard costs energy only, so your daily supply charge sits outside it entirely.
+    question: Home Assistant's cost total doesn't match my electricity bill. Should I be worried?
 slug: home-assistant-energy-dashboard-solar-export-time-of-use-tariffs
-excerpt: >-
-  Home Assistant's Energy dashboard is free, but it only becomes useful once it
-  separates solar export from grid import and prices each kilowatt-hour at the
-  right peak, shoulder or off-peak rate. Here's how to wire up the data, the
-  tariffs and the sanity checks.
-keyTakeaways: >-
-  Feed Home Assistant separate cumulative kWh sensors for grid import, grid
-  export and solar production, then attach a template sensor that returns your
-  current peak, shoulder or off-peak rate as the price entity for each source.
-  Add a utility_meter with tariffs to see how many kilowatt-hours you actually
-  burn in the expensive window.
-coverImage:
-  id: 11
-  legacyId: '3988'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.551Z'
-  createdAt: '2026-10-16T16:37:22.656Z'
-  url: >-
-    /media/uploads/how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
-  filename: how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
-  mimeType: image/webp
-  filesize: 74032
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:45:30.696Z'
-dateModified: '2026-09-24T07:42:54.336Z'
-publishedAt: '2026-10-05T20:22:43.836Z'
-featured: false
 tags:
   - Home Assistant
   - Solar
@@ -43,115 +24,72 @@ tags:
   - Time-of-Use Tariffs
   - Smart Meters
   - DIY Setup
-readingTimeMinutes: 9
-seoTitle: 'Home Assistant Energy Dashboard: Solar Export & TOU Setup'
-seoDescription: >-
-  Set up a Home Assistant energy dashboard that separates solar export from grid
-  import and prices peak, shoulder and off-peak tariffs correctly.
-seoKeywords: >-
-  home assistant energy dashboard, solar export monitoring, time of use tariff
-  home assistant, utility meter tariffs, bidirectional energy meter australia,
-  feed-in tariff tracking, riemann sum integration, zigbee energy monitoring
+title: How to Build a Home Assistant Energy Dashboard That Tracks Solar Export and Time-of-Use Tariffs
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17a06
-    question: >-
-      My inverter integration only gives me watts. Why won't the Energy
-      dashboard accept it?
-    answer: >-
-      The Energy dashboard needs cumulative kilowatt-hour sensors with
-      `state_class: total_increasing`, not instantaneous power readings. Convert
-      a watts sensor using a Riemann sum integral helper (Settings → Devices &
-      Services → Helpers → Integration) set to the trapezoidal method with kWh
-      output. Treat the result as an approximation — expect a percent or two of
-      drift versus your retailer's meter.
-  - id: 6ad252dba25e2c0240e17a07
-    question: Can I fit CT clamps around my main tails myself if I'm careful?
-    answer: >-
-      It's not a DIY job. Fitting CT clamps around the main conductors means
-      working inside your switchboard, which is a job for a licensed
-      electrician, regardless of what overseas DIY videos show. Licensing and
-      certification rules differ by state and territory, so check with your
-      local electrical safety regulator. Budget for a sparky call-out on top of
-      the hardware cost.
-  - id: 6ad252dba25e2c0240e17a08
-    question: >-
-      My inverter reports generation and house consumption but the export figure
-      looks wrong. What's missing?
-    answer: >-
-      Many inverters can't produce clean bidirectional grid data unless a
-      consumption CT has been fitted at the switchboard. Without it, Home
-      Assistant can't distinguish exporting 3 kW from self-consuming 3 kW. A
-      dedicated bidirectional CT-clamp meter on the main tails solves this
-      independently of your inverter brand.
-  - id: 6ad252dba25e2c0240e17a09
-    question: >-
-      Will a TP-Link Tapo P100 show up in the Energy dashboard's individual
-      devices section?
-    answer: >-
-      No — the P100 is a switching-only plug, so it won't contribute a kWh
-      figure. It's still useful for shifting a load such as a pool pump or
-      dishwasher into your solar window or off-peak period via automation. If
-      you want measurement too, look for an energy-monitoring model in the same
-      family, such as the Tapo P110 or P110M, which Home Assistant's TP-Link
-      integration can feed into the Energy dashboard. Check current stock and
-      pricing with your retailer.
-  - id: 6ad252dba25e2c0240e17a0a
-    question: >-
-      Home Assistant's cost total doesn't match my electricity bill. Should I be
-      worried?
-    answer: >-
-      A few percent variance is expected from Riemann sum approximation, CT
-      accuracy tolerance and clock drift. A gap of around twenty percent usually
-      points to something structural — a missed tariff boundary, daylight saving
-      not handled, or an inverter reporting AC output where you assumed DC. Also
-      remember the dashboard costs energy only, so your daily supply charge sits
-      outside it entirely.
+_status: published
+excerpt: Home Assistant's Energy dashboard is free, but it only becomes useful once it separates solar export from grid import and prices each kilowatt-hour at the right peak, shoulder or off-peak rate. Here's how to wire up the data, the tariffs and the sanity checks.
+gallery: []
+featured: false
+legacyId: p7i43197xntp9ocpz4a2d3pi
+postType: informative
+seoTitle: 'Home Assistant Energy Dashboard: Solar Export & TOU Setup'
+createdAt: '2026-08-23T00:22:53.071Z'
+updatedAt: '2026-10-18T01:35:14.804Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.804Z'
-createdAt: '2026-08-23T00:22:53.071Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 11
+  alt: ''
+  url: /media/uploads/how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: how_to_build_a_home_assistant_energy_dashboard_tha_cover_8b1967a459.webp
+  filesize: 74032
+  legacyId: '3988'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.656Z'
+  updatedAt: '2026-10-18T01:47:52.551Z'
+publishDate: '2026-08-23T00:45:30.696Z'
+publishedAt: '2026-10-05T20:22:43.836Z'
+seoKeywords: home assistant energy dashboard, solar export monitoring, time of use tariff home assistant, utility meter tariffs, bidirectional energy meter australia, feed-in tariff tracking, riemann sum integration, zigbee energy monitoring
+dateModified: '2026-09-24T07:42:54.336Z'
+keyTakeaways: Feed Home Assistant separate cumulative kWh sensors for grid import, grid export and solar production, then attach a template sensor that returns your current peak, shoulder or off-peak rate as the price entity for each source. Add a utility_meter with tariffs to see how many kilowatt-hours you actually burn in the expensive window.
+seoDescription: Set up a Home Assistant energy dashboard that separates solar export from grid import and prices peak, shoulder and off-peak tariffs correctly.
+readingTimeMinutes: 9
 ---
 Australia has the highest rooftop solar uptake in the world, and most of us are now on some flavour of time-of-use billing. Yet the app that came with your inverter probably shows you a pretty generation curve and nothing about what your electricity actually *cost* yesterday.
 

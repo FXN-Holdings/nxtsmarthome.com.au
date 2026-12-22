@@ -1,32 +1,95 @@
 ---
 id: 23
-legacyId: "y98w8jba1385is568tebas5l"
-title: "What You Should Never Plug Into a Smart Plug"
-slug: "what-not-to-plug-into-a-smart-plug-australia"
-excerpt: "Find out which appliances are unsuitable for a smart plug, including motor loads, devices needing uninterrupted power and wired equipment."
-keyTakeaways: "TP-Link says its Tapo/Kasa smart plug is primarily designed for resistive loads, not high-power motor-driven appliances or devices requiring uninterrupted power. Before connecting anything, compare the appliance and exact plug ratings, and check the manual for switching restrictions. TP-Link’s guidance does not set limits for every smart plug. Read TP-Link’s load guidance."
-coverImage: {"id":969,"alt":"What You Should Never Plug Into a Smart Plug","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.829Z","createdAt":"2026-10-18T02:08:23.829Z","url":"/media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp","filename":"what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":27928,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/what-not-to-plug-into-a-smart-plug-australia.webp"
-coverImageAlt: "What You Should Never Plug Into a Smart Plug"
+faq:
+  - answer: |-
+      The Tapo P110M can automatically switch off a connected device when its power exceeds a set threshold. [See the Tapo P110M threshold feature](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).
+
+      That feature does not replace checking the plug’s rated limits, the appliance manual or any motor-load rating.
+    question: Does a power threshold shut-off make an overloaded setup safe?
+  - answer: |-
+      The Tapo P110M supports schedules that automatically turn connected plugs on and off. [See the Tapo P110M schedule information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).
+
+      Suitability still depends on the exact appliance rating and the plug’s stated limits. Check for startup current and motor-load limits before scheduled use.
+    question: Can a schedule make an appliance suitable for a smart plug?
+  - answer: |-
+      Check the appliance’s manual and rating, then compare them with the exact smart plug’s stated limits. Look for a separate motor or inductive-load rating if the appliance has a motor or compressor.
+
+      Our [smart plug setup guide](/setup-guides/how-to-choose-set-up-smart-plug-australia) covers the next steps for choosing and setting one up.
+    question: What should I check before buying a smart plug?
+slug: what-not-to-plug-into-a-smart-plug-australia
+tags:
+  - Energy
+  - Smart plugs
+  - Safety
+  - Buying advice
+title: What You Should Never Plug Into a Smart Plug
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Find out which appliances are unsuitable for a smart plug, including motor loads, devices needing uninterrupted power and wired equipment.
 gallery: []
-postType: "informative"
-publishDate: "2026-08-05T00:00:00.000Z"
-dateModified: "2026-12-10T03:55:32.619Z"
-publishedAt: "2026-10-06T18:43:00.280Z"
 featured: false
-tags: ["Energy","Smart plugs","Safety","Buying advice"]
+legacyId: y98w8jba1385is568tebas5l
+postType: informative
+seoTitle: What Not to Plug Into a Smart Plug
+createdAt: '2026-08-13T00:43:46.776Z'
+sourceUrl: https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia/
+updatedAt: '2026-12-10T03:55:32.619Z'
+categories:
+  - id: 3
+    name: Energy
+    slug: energy
+    order: 0
+    _status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 969
+  alt: What You Should Never Plug Into a Smart Plug
+  url: /media/uploads/what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: what-not-to-plug-into-a-smart-plug-australia-cover-2026-10-18.webp
+  filesize: 27928
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.829Z'
+  updatedAt: '2026-10-18T02:08:23.829Z'
+publishDate: '2026-08-05T00:00:00.000Z'
+publishedAt: '2026-10-06T18:43:00.280Z'
+seoKeywords: ''
+dateModified: '2026-12-10T03:55:32.619Z'
+keyTakeaways: TP-Link says its Tapo/Kasa smart plug is primarily designed for resistive loads, not high-power motor-driven appliances or devices requiring uninterrupted power. Before connecting anything, compare the appliance and exact plug ratings, and check the manual for switching restrictions. TP-Link’s guidance does not set limits for every smart plug. Read TP-Link’s load guidance.
+coverImageAlt: What You Should Never Plug Into a Smart Plug
+coverImageUrl: https://nxtsmarthome.com.au/covers/what-not-to-plug-into-a-smart-plug-australia.webp
+seoDescription: Learn which appliances smart plugs are unsuitable for, how load ratings work and when Australian homeowners should check wiring or appliance instructions.
 readingTimeMinutes: 6
-seoTitle: "What Not to Plug Into a Smart Plug"
-seoDescription: "Learn which appliances smart plugs are unsuitable for, how load ratings work and when Australian homeowners should check wiring or appliance instructions."
-sourceUrl: "https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia/"
-source: "ai"
-faq: [{"question":"Does a power threshold shut-off make an overloaded setup safe?","answer":"The Tapo P110M can automatically switch off a connected device when its power exceeds a set threshold. [See the Tapo P110M threshold feature](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).\n\nThat feature does not replace checking the plug’s rated limits, the appliance manual or any motor-load rating."},{"question":"Can a schedule make an appliance suitable for a smart plug?","answer":"The Tapo P110M supports schedules that automatically turn connected plugs on and off. [See the Tapo P110M schedule information](https://www.tp-link.com/us/home-networking/smart-plug/tapo-p110m/).\n\nSuitability still depends on the exact appliance rating and the plug’s stated limits. Check for startup current and motor-load limits before scheduled use."},{"question":"What should I check before buying a smart plug?","answer":"Check the appliance’s manual and rating, then compare them with the exact smart plug’s stated limits. Look for a separate motor or inductive-load rating if the appliance has a motor or compressor.\n\nOur [smart plug setup guide](/setup-guides/how-to-choose-set-up-smart-plug-australia) covers the next steps for choosing and setting one up."}]
-categories: [{"id":3,"legacyId":"x4x6ijm6yyzgidc7zrbnx1m2","name":"Energy","slug":"energy","order":0,"updatedAt":"2026-10-16T16:37:46.212Z","createdAt":"2026-08-13T00:43:41.748Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T03:55:32.619Z"
-createdAt: "2026-08-13T00:43:46.776Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 TP-Link says its Tapo/Kasa smart plug is primarily designed for resistive loads, not high-power motor-driven appliances or devices requiring uninterrupted power. Before connecting anything, compare the appliance and exact plug ratings, and check the manual for switching restrictions. TP-Link’s guidance does not set limits for every smart plug. [Read TP-Link’s load guidance](https://www.tp-link.com/au/support/faq/4324/).

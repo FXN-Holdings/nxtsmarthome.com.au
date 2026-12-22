@@ -1,25 +1,55 @@
 ---
 id: 51
-legacyId: yxhm4gzzbsjx8wvzv47tcgbx
-title: 'Wired vs Battery Security Cameras: Which Is Best in Australia?'
+faq:
+  - id: 6ad252dba25e2c0240e17a17
+    answer: Battery performance can be affected by extreme heat, and manufacturers often note optimal operating temperature ranges in their documentation. It's worth choosing a mounting spot with some shade where practical and checking the specific product's stated operating range before installing in a very exposed, north-facing position.
+    question: Do battery security cameras work well in Australian summer heat?
+  - id: 6ad252dba25e2c0240e17a18
+    answer: Connecting a camera to a standard power point is usually straightforward, but anything involving fixed wiring, a new cable run, or connection near your switchboard should be done by a licensed electrician in line with AS/NZS wiring rules. This protects both your safety and any warranty or insurance conditions.
+    question: Can I install a wired security camera myself?
+  - id: 6ad252dba25e2c0240e17a19
+    answer: Many households use battery cameras successfully as part of a broader security setup, but recharging frequency depends on how much motion the camera detects and where it's mounted. If you need guaranteed continuous recording with zero gaps, a wired camera or a hybrid setup may suit better.
+    question: Are battery cameras reliable enough for full-time home security?
+  - id: 6ad252dba25e2c0240e17a1a
+    answer: Requirements vary by state, council and strata scheme, and rules can also depend on whether the camera faces a neighbour's property or shared areas. It's best to check your strata by-laws or local council guidance, and read up on privacy considerations before finalising placement.
+    question: Do I need council or strata approval to install a security camera?
+  - id: 6ad252dba25e2c0240e17a1b
+    answer: Solar-powered cameras include a small panel that trickle-charges the internal battery, reducing how often you need to manually recharge it. Standard battery cameras rely solely on the internal battery, which you recharge by hand once it runs low. Solar performance still depends on sun exposure at your specific mounting location.
+    question: What's the difference between solar-powered and standard battery cameras?
+  - id: 6ad252dba25e2c0240e17a1c
+    answer: Battery cameras often have lower upfront installation costs since no electrician is required, while wired cameras can cost more initially due to professional installation but avoid ongoing battery management. Overall cost depends on the specific products chosen, so compare listed features and installation needs before deciding.
+    question: Which is cheaper overall, wired or battery cameras?
 slug: wired-vs-battery-security-cameras-australia
-excerpt: >-
-  Choosing between wired and battery security cameras depends on your home, your
-  budget and how much maintenance you're willing to do. Here's how Australian
-  renters and homeowners can decide.
-keyTakeaways: >-
-  Wired cameras suit homeowners wanting continuous, maintenance-free coverage of
-  a driveway or entry, but fixed wiring needs a licensed electrician. Battery
-  cameras suit renters, strata and spots without cabling, at the cost of regular
-  recharging, and solar models sit in between where the spot gets good sun.
-  Check your lease or by-laws before mounting anything.
+title: 'Wired vs Battery Security Cameras: Which Is Best in Australia?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
 compare:
-  title: Wired, battery and solar camera options at a glance
-  products:
-    - ring-floodlight-cam-plus-wired
-    - ring-stick-up-cam-battery
-    - eufy-eufycam-2c-pro-2k-wireless-security-system
-    - eufy-security-solocam-s340-solar-pan-tilt
   rows:
     - label: Power
       values:
@@ -51,127 +81,47 @@ compare:
         - Easy to reposition; check your lease first
         - No wiring; check your lease first
         - No wiring; check your lease first
-coverImage:
-  id: 27
-  legacyId: '7378'
-  alt: 'Wired vs Battery Security Cameras: Which Is Best in Australia?'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.534Z'
-  createdAt: '2026-10-16T16:37:22.744Z'
-  url: >-
-    /media/uploads/wired_vs_battery_security_cameras_australia_cover_0fa1e363c1.jpg
-  filename: wired_vs_battery_security_cameras_australia_cover_0fa1e363c1.jpg
-  mimeType: image/jpeg
-  filesize: 32459
-  width: 1024
-  height: 576
+  title: Wired, battery and solar camera options at a glance
+  products:
+    - ring-floodlight-cam-plus-wired
+    - ring-stick-up-cam-battery
+    - eufy-eufycam-2c-pro-2k-wireless-security-system
+    - eufy-security-solocam-s340-solar-pan-tilt
+excerpt: Choosing between wired and battery security cameras depends on your home, your budget and how much maintenance you're willing to do. Here's how Australian renters and homeowners can decide.
 gallery: []
-postType: product-comparison
-publishedAt: '2026-10-06T18:42:58.453Z'
 featured: false
-readingTimeMinutes: 7
+legacyId: yxhm4gzzbsjx8wvzv47tcgbx
+postType: product-comparison
 seoTitle: Wired vs Battery Security Cameras for Australian Homes
-seoDescription: >-
-  Comparing wired and battery security cameras for Australian homes, renters and
-  strata properties, with practical buying and setup guidance.
-seoKeywords: >-
-  wired vs battery security cameras, security cameras Australia, battery
-  security camera, wired security camera, home security cameras Australia,
-  strata security camera, renters security camera
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17a17
-    question: Do battery security cameras work well in Australian summer heat?
-    answer: >-
-      Battery performance can be affected by extreme heat, and manufacturers
-      often note optimal operating temperature ranges in their documentation.
-      It's worth choosing a mounting spot with some shade where practical and
-      checking the specific product's stated operating range before installing
-      in a very exposed, north-facing position.
-  - id: 6ad252dba25e2c0240e17a18
-    question: Can I install a wired security camera myself?
-    answer: >-
-      Connecting a camera to a standard power point is usually straightforward,
-      but anything involving fixed wiring, a new cable run, or connection near
-      your switchboard should be done by a licensed electrician in line with
-      AS/NZS wiring rules. This protects both your safety and any warranty or
-      insurance conditions.
-  - id: 6ad252dba25e2c0240e17a19
-    question: Are battery cameras reliable enough for full-time home security?
-    answer: >-
-      Many households use battery cameras successfully as part of a broader
-      security setup, but recharging frequency depends on how much motion the
-      camera detects and where it's mounted. If you need guaranteed continuous
-      recording with zero gaps, a wired camera or a hybrid setup may suit
-      better.
-  - id: 6ad252dba25e2c0240e17a1a
-    question: Do I need council or strata approval to install a security camera?
-    answer: >-
-      Requirements vary by state, council and strata scheme, and rules can also
-      depend on whether the camera faces a neighbour's property or shared areas.
-      It's best to check your strata by-laws or local council guidance, and read
-      up on privacy considerations before finalising placement.
-  - id: 6ad252dba25e2c0240e17a1b
-    question: What's the difference between solar-powered and standard battery cameras?
-    answer: >-
-      Solar-powered cameras include a small panel that trickle-charges the
-      internal battery, reducing how often you need to manually recharge it.
-      Standard battery cameras rely solely on the internal battery, which you
-      recharge by hand once it runs low. Solar performance still depends on sun
-      exposure at your specific mounting location.
-  - id: 6ad252dba25e2c0240e17a1c
-    question: 'Which is cheaper overall, wired or battery cameras?'
-    answer: >-
-      Battery cameras often have lower upfront installation costs since no
-      electrician is required, while wired cameras can cost more initially due
-      to professional installation but avoid ongoing battery management. Overall
-      cost depends on the specific products chosen, so compare listed features
-      and installation needs before deciding.
+createdAt: '2026-09-24T01:55:37.442Z'
+updatedAt: '2026-10-18T01:35:14.819Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.819Z'
-createdAt: '2026-09-24T01:55:37.442Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 27
+  alt: 'Wired vs Battery Security Cameras: Which Is Best in Australia?'
+  url: /media/uploads/wired_vs_battery_security_cameras_australia_cover_0fa1e363c1.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: wired_vs_battery_security_cameras_australia_cover_0fa1e363c1.jpg
+  filesize: 32459
+  legacyId: '7378'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.744Z'
+  updatedAt: '2026-10-18T01:47:52.534Z'
+publishedAt: '2026-10-06T18:42:58.453Z'
+seoKeywords: wired vs battery security cameras, security cameras Australia, battery security camera, wired security camera, home security cameras Australia, strata security camera, renters security camera
+keyTakeaways: Wired cameras suit homeowners wanting continuous, maintenance-free coverage of a driveway or entry, but fixed wiring needs a licensed electrician. Battery cameras suit renters, strata and spots without cabling, at the cost of regular recharging, and solar models sit in between where the spot gets good sun. Check your lease or by-laws before mounting anything.
+seoDescription: Comparing wired and battery security cameras for Australian homes, renters and strata properties, with practical buying and setup guidance.
+readingTimeMinutes: 7
 ---
 Wired cameras suit homeowners wanting permanent, maintenance-free coverage of entries and driveways, while battery cameras suit renters, strata properties and spots without existing cabling. Wired models need mains power (a licensed electrician for fixed wiring), while battery cameras trade convenience for regular recharging or battery swaps every few months.
 

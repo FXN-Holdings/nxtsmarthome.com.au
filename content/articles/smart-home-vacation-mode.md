@@ -1,148 +1,107 @@
 ---
 id: 97
-legacyId: abf54blq39ukap9d7uutv6b3
-title: How to Set Up Vacation Mode on Your Smart Home
-slug: smart-home-vacation-mode
-excerpt: >-
-  Learn how to configure smart home vacation mode using presence simulation,
-  automated lighting, plugs, and locks while staying compliant with Australian
-  rules.
-keyTakeaways: >-
-  Set up a presence simulation routine that turns lights and plug-in lamps on
-  and off at varied times across several rooms, and use geofencing to arm indoor
-  cameras and switch climate control to eco when everyone leaves. Use smart
-  plugs and smart globes rather than touching fixed wiring, and run a test
-  evening at home a few days before you go.
-coverImage:
-  id: 187
-  legacyId: '8617'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.940Z'
-  createdAt: '2026-10-16T16:37:23.604Z'
-  url: >-
-    /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
-  filename: how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
-  mimeType: image/webp
-  filesize: 88864
-  width: 1024
-  height: 576
-gallery:
-  - id: 188
-    legacyId: '8618'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.945Z'
-    createdAt: '2026-10-16T16:37:23.608Z'
-    url: >-
-      /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_gallery_1_7fb3b204ea.jpg
-    filename: how_to_set_up_vacation_mode_on_your_smart_home_gallery_1_7fb3b204ea.jpg
-    mimeType: image/jpeg
-    filesize: 30344
-    width: 1024
-    height: 768
-  - id: 189
-    legacyId: '8619'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.950Z'
-    createdAt: '2026-10-16T16:37:23.613Z'
-    url: >-
-      /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_gallery_2_929172485c.jpg
-    filename: how_to_set_up_vacation_mode_on_your_smart_home_gallery_2_929172485c.jpg
-    mimeType: image/jpeg
-    filesize: 67946
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-16T21:33:39.061Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: How to Set Up Smart Home Vacation Mode
-seoDescription: >-
-  Configure smart home vacation mode in Australia. Automate presence simulation,
-  lighting, and security within local electrical and tenancy rules.
-seoKeywords: >-
-  smart home vacation mode, away mode automation, presence simulation, smart
-  home security australia
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17b1f
+    answer: No. In Australia, any fixed electrical wiring work, including replacing standard wall switches with hardwired smart switches or power points, must legally be performed by a licensed electrician. For a DIY vacation setup, use screw-in smart globes and standard plug-in smart plugs, which require no electrical modification.
     question: Can I install smart light switches myself for vacation mode?
-    answer: >-
-      No. In Australia, any fixed electrical wiring work, including replacing
-      standard wall switches with hardwired smart switches or power points, must
-      legally be performed by a licensed electrician. For a DIY vacation setup,
-      use screw-in smart globes and standard plug-in smart plugs, which require
-      no electrical modification.
   - id: 6ad252dca25e2c0240e17b20
+    answer: A simple timer switches an appliance on and off at the exact same time every day. An away routine introduces randomised timing offsets and coordinates multiple rooms, simulating realistic occupant movements rather than an artificial, rigid cycle.
     question: What is the difference between an away routine and a simple timer?
-    answer: >-
-      A simple timer switches an appliance on and off at the exact same time
-      every day. An away routine introduces randomised timing offsets and
-      coordinates multiple rooms, simulating realistic occupant movements rather
-      than an artificial, rigid cycle.
   - id: 6ad252dca25e2c0240e17b21
+    answer: Under NSW tenancy rules, installing a wireless, removable security camera that causes no permanent property damage is generally classified as a minor alteration, and a landlord cannot unreasonably withhold consent. Always check your relevant state tenancy authority for local guidelines before mounting exterior hardware.
     question: Can my landlord stop me from putting up a smart security camera?
-    answer: >-
-      Under NSW tenancy rules, installing a wireless, removable security camera
-      that causes no permanent property damage is generally classified as a
-      minor alteration, and a landlord cannot unreasonably withhold consent.
-      Always check your relevant state tenancy authority for local guidelines
-      before mounting exterior hardware.
   - id: 6ad252dca25e2c0240e17b22
+    answer: Most smart plugs require an active connection to receive initial commands or cloud schedules. However, local schedules or hardware-based away modes, such as those on certain Tapo plugs, continue executing stored on/off cycles during temporary broadband dropouts as long as the device remains powered.
     question: Do smart plugs need an active internet connection to run away modes?
-    answer: >-
-      Most smart plugs require an active connection to receive initial commands
-      or cloud schedules. However, local schedules or hardware-based away modes,
-      such as those on certain Tapo plugs, continue executing stored on/off
-      cycles during temporary broadband dropouts as long as the device remains
-      powered.
+slug: smart-home-vacation-mode
+title: How to Set Up Vacation Mode on Your Smart Home
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Learn how to configure smart home vacation mode using presence simulation, automated lighting, plugs, and locks while staying compliant with Australian rules.
+gallery:
+  - id: 188
+    alt: ''
+    url: /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_gallery_1_7fb3b204ea.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_vacation_mode_on_your_smart_home_gallery_1_7fb3b204ea.jpg
+    filesize: 30344
+    legacyId: '8618'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.608Z'
+    updatedAt: '2026-10-18T01:47:51.945Z'
+  - id: 189
+    alt: ''
+    url: /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_gallery_2_929172485c.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_vacation_mode_on_your_smart_home_gallery_2_929172485c.jpg
+    filesize: 67946
+    legacyId: '8619'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.613Z'
+    updatedAt: '2026-10-18T01:47:51.950Z'
+featured: false
+legacyId: abf54blq39ukap9d7uutv6b3
+postType: how-to-guide
+seoTitle: How to Set Up Smart Home Vacation Mode
+createdAt: '2026-10-08T21:32:28.572Z'
+updatedAt: '2026-10-18T01:35:14.893Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.893Z'
-createdAt: '2026-10-08T21:32:28.572Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 187
+  alt: ''
+  url: /media/uploads/how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_set_up_vacation_mode_on_your_smart_home_cover_af575211ac.webp
+  filesize: 88864
+  legacyId: '8617'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.604Z'
+  updatedAt: '2026-10-18T01:47:51.940Z'
+publishedAt: '2026-10-16T21:33:39.061Z'
+seoKeywords: smart home vacation mode, away mode automation, presence simulation, smart home security australia
+keyTakeaways: Set up a presence simulation routine that turns lights and plug-in lamps on and off at varied times across several rooms, and use geofencing to arm indoor cameras and switch climate control to eco when everyone leaves. Use smart plugs and smart globes rather than touching fixed wiring, and run a test evening at home a few days before you go.
+seoDescription: Configure smart home vacation mode in Australia. Automate presence simulation, lighting, and security within local electrical and tenancy rules.
+readingTimeMinutes: 7
 ---
 To set up vacation mode on your smart home, configure presence simulation routines that turn lights and appliances on and off at randomised intervals. Pair these with geofencing to arm indoor security cameras and adjust climate controls. Use plug-in smart plugs and smart globes to mimic daily activity without modifying your fixed wiring.
 

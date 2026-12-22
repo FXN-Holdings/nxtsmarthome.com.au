@@ -1,125 +1,92 @@
 ---
 id: 25
-legacyId: lzkz2v05tc77t2i7idgneim9
-title: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
+faq:
+  - id: 6ad252daa25e2c0240e17993
+    answer: Yes, and nearly everyone does. A typical home runs Wi-Fi plugs and cameras, Zigbee or Thread sensors, and ties them together through a hub or platform that speaks all of them. The protocol is an implementation detail once everything is bridged.
+    question: Can I mix protocols in one home?
+  - id: 6ad252daa25e2c0240e17994
+    answer: Both use the 2.4 GHz band. Zigbee channels overlap with Wi-Fi channels, so a busy Wi-Fi network can degrade Zigbee reliability. The fix is to move your Wi-Fi to a channel that does not overlap with your Zigbee channel — commonly Wi-Fi channel 1 or 11 paired with Zigbee channels 15, 20 or 25.
+    question: Why do Zigbee and Wi-Fi interfere with each other?
+  - id: 6ad252daa25e2c0240e17995
+    answer: Gradually, for new products. They use the same underlying radio, but Thread is IP-based and is the low-power transport for Matter, so new battery-powered devices increasingly ship as Thread. Zigbee is not going anywhere soon — there is an enormous installed base and it still works fine.
+    question: Is Thread replacing Zigbee?
+  - id: 6ad252daa25e2c0240e17996
+    answer: Not in terms of bandwidth — smart plugs use almost none. The problem is client count. Cheap consumer routers can struggle past a few dozen connected devices, and IoT devices reconnecting constantly can destabilise them. A capable router or mesh system solves it.
+    question: Does more Wi-Fi devices slow my network down?
 slug: zigbee-vs-zwave-vs-thread-vs-wifi
-excerpt: >-
-  The four wireless protocols behind every smart home device, what each is
-  actually good at, and the Australian frequency trap that makes imported Z-Wave
-  gear useless.
-keyTakeaways: >-
-  Use Wi-Fi for mains-powered devices, Thread or Zigbee for battery-powered
-  sensors, and only buy Z-Wave if you specifically need it — and if you do, buy
-  the Australia/New Zealand frequency variant.
-coverImage:
-  id: 971
-  alt: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.888Z'
-  createdAt: '2026-10-18T02:08:23.888Z'
-  url: /media/uploads/zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
-  filename: zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 13192
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/zigbee-vs-zwave-vs-thread-vs-wifi.webp'
-coverImageAlt: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
-gallery: []
-postType: informative
-publishDate: '2026-02-18T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-06T18:42:58.394Z'
-featured: true
 tags:
   - Zigbee
   - Z-Wave
   - Thread
   - Wi-Fi
   - Networking
-readingTimeMinutes: 5
-seoTitle: Zigbee vs Z-Wave vs Thread vs Wi-Fi for Smart Homes
-seoDescription: >-
-  Compare the four smart home protocols, what each is good at, and the
-  Australian frequency trap that makes imported Z-Wave devices useless.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
+title: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17993
-    question: Can I mix protocols in one home?
-    answer: >-
-      Yes, and nearly everyone does. A typical home runs Wi-Fi plugs and
-      cameras, Zigbee or Thread sensors, and ties them together through a hub or
-      platform that speaks all of them. The protocol is an implementation detail
-      once everything is bridged.
-  - id: 6ad252daa25e2c0240e17994
-    question: Why do Zigbee and Wi-Fi interfere with each other?
-    answer: >-
-      Both use the 2.4 GHz band. Zigbee channels overlap with Wi-Fi channels, so
-      a busy Wi-Fi network can degrade Zigbee reliability. The fix is to move
-      your Wi-Fi to a channel that does not overlap with your Zigbee channel —
-      commonly Wi-Fi channel 1 or 11 paired with Zigbee channels 15, 20 or 25.
-  - id: 6ad252daa25e2c0240e17995
-    question: Is Thread replacing Zigbee?
-    answer: >-
-      Gradually, for new products. They use the same underlying radio, but
-      Thread is IP-based and is the low-power transport for Matter, so new
-      battery-powered devices increasingly ship as Thread. Zigbee is not going
-      anywhere soon — there is an enormous installed base and it still works
-      fine.
-  - id: 6ad252daa25e2c0240e17996
-    question: Does more Wi-Fi devices slow my network down?
-    answer: >-
-      Not in terms of bandwidth — smart plugs use almost none. The problem is
-      client count. Cheap consumer routers can struggle past a few dozen
-      connected devices, and IoT devices reconnecting constantly can destabilise
-      them. A capable router or mesh system solves it.
+_status: published
+excerpt: The four wireless protocols behind every smart home device, what each is actually good at, and the Australian frequency trap that makes imported Z-Wave gear useless.
+gallery: []
+featured: true
+legacyId: lzkz2v05tc77t2i7idgneim9
+postType: informative
+seoTitle: Zigbee vs Z-Wave vs Thread vs Wi-Fi for Smart Homes
+createdAt: '2026-08-13T00:43:46.985Z'
+sourceUrl: https://nxtsmarthome.com.au/hubs-and-platforms/zigbee-vs-zwave-vs-thread-vs-wifi/
+updatedAt: '2026-10-18T02:08:23.897Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.897Z'
-createdAt: '2026-08-13T00:43:46.985Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 971
+  alt: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
+  url: /media/uploads/zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: zigbee-vs-zwave-vs-thread-vs-wifi-cover-2026-10-18.webp
+  filesize: 13192
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.888Z'
+  updatedAt: '2026-10-18T02:08:23.888Z'
+publishDate: '2026-02-18T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:58.394Z'
+dateModified: '2026-08-01T00:00:00.000Z'
+keyTakeaways: Use Wi-Fi for mains-powered devices, Thread or Zigbee for battery-powered sensors, and only buy Z-Wave if you specifically need it — and if you do, buy the Australia/New Zealand frequency variant.
+coverImageAlt: 'Zigbee vs Z-Wave vs Thread vs Wi-Fi: Which Smart Home Protocol Wins?'
+coverImageUrl: https://nxtsmarthome.com.au/covers/zigbee-vs-zwave-vs-thread-vs-wifi.webp
+seoDescription: Compare the four smart home protocols, what each is good at, and the Australian frequency trap that makes imported Z-Wave devices useless.
+readingTimeMinutes: 5
 ---
 Every smart home device talks over one of four wireless protocols. Understanding the differences saves you from the two most common mistakes: buying battery devices that die in three months, and buying hardware that physically cannot work in Australia.
 

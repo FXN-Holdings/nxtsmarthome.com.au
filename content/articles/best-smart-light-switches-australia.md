@@ -1,24 +1,55 @@
 ---
 id: 77
-legacyId: k8priw8loxos51t9w1jqdxgl
-title: Best Smart Light Switches in Australia (Neutral vs No-Neutral)
+faq:
+  - id: 6ad252dba25e2c0240e17ab3
+    answer: You generally can't tell from the switch plate alone, and opening it yourself while the circuit is live isn't safe. The reliable approach is to have a licensed electrician isolate the circuit at the switchboard and inspect the wiring, or simply ask them to check as part of quoting the smart switch installation.
+    question: How do I know if my switch box has a neutral wire without opening it myself?
+  - id: 6ad252dba25e2c0240e17ab4
+    answer: Fixed wiring work in Australian homes should be carried out by a licensed electrician, and this generally applies regardless of how simple the switch looks to install. Rules around who can legally perform this work sit under state-based licensing and the AS/NZS wiring framework, so it's best to check with a licensed electrician rather than assume.
+    question: Can I install a no-neutral smart switch myself if I'm comfortable with basic wiring?
+  - id: 6ad252dba25e2c0240e17ab5
+    answer: It can, in some cases, because no-neutral switches draw a small bleed current through the bulb to stay powered. Whether this causes visible flickering depends on the specific bulb, so it's worth checking the switch manufacturer's compatibility notes and being prepared to try a different LED bulb if you notice an issue after installation.
+    question: Will a no-neutral smart switch make my LED bulbs flicker?
+  - id: 6ad252dba25e2c0240e17ab6
+    answer: Often yes, because smart bulbs and battery-powered wireless dimmers typically don't require any changes to fixed wiring, which suits lease conditions that restrict alterations. The trade-off is that the physical wall switch needs to stay on for the smart bulb to respond to voice or app commands.
+    question: Are smart bulbs a better option than smart switches for renters?
+  - id: 6ad252dba25e2c0240e17ab7
+    answer: Some do and some don't, depending on the switch and the type of dimmer already installed. This is worth confirming with a licensed electrician before purchase, since fitting a smart switch onto an incompatible dimmer circuit can cause the switch to behave unpredictably or not work at all.
+    question: Do smart switches work with existing dimmer circuits?
+  - id: 6ad252dba25e2c0240e17ab8
+    answer: It depends on the product and the wireless protocol it uses; some connect directly to Wi-Fi and work through a phone app alone, while others use Zigbee and need a compatible hub or bridge. Check each product's stated connectivity requirements before buying, particularly if you're trying to fit it into an existing smart home ecosystem.
+    question: Do I need a hub to use these smart switches?
 slug: best-smart-light-switches-australia
-excerpt: >-
-  Confused about neutral and no-neutral smart switches for your Australian home?
-  Here's how to tell which type you need, which products suit each scenario, and
-  when to call an electrician.
-keyTakeaways: >-
-  Have a licensed electrician check whether your switch box has a neutral wire
-  before you buy. If it does, a neutral-wire switch is the more straightforward
-  choice and tends to work more consistently with LED bulbs; if not, look for a
-  no-neutral switch made for Australian wall plates with the RCM mark. Renters
-  are often better served by smart bulbs or battery-powered wireless dimmers.
+title: Best Smart Light Switches in Australia (Neutral vs No-Neutral)
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
 compare:
-  title: Smart switch, bulb or dimmer at a glance
-  products:
-    - kogan-smarterhome-smart-touch-single-light-switch
-    - tp-link-tapo-l530e-smart-wi-fi-light-bulb-e27
-    - philips-hue-smart-dimmer-switch-v2
   rows:
     - label: Type
       values:
@@ -50,159 +81,72 @@ compare:
         - No colour or dimming from the wall
         - Wall switch must stay on
         - Needs existing Hue bulbs
-coverImage:
-  id: 81
-  legacyId: '7504'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.206Z'
-  createdAt: '2026-10-16T16:37:23.016Z'
-  url: >-
-    /media/uploads/best_smart_light_switches_in_australia_neutral_vs_cover_4e38cd0311.jpg
-  filename: best_smart_light_switches_in_australia_neutral_vs_cover_4e38cd0311.jpg
-  mimeType: image/jpeg
-  filesize: 35143
-  width: 1024
-  height: 576
+  title: Smart switch, bulb or dimmer at a glance
+  products:
+    - kogan-smarterhome-smart-touch-single-light-switch
+    - tp-link-tapo-l530e-smart-wi-fi-light-bulb-e27
+    - philips-hue-smart-dimmer-switch-v2
+excerpt: Confused about neutral and no-neutral smart switches for your Australian home? Here's how to tell which type you need, which products suit each scenario, and when to call an electrician.
 gallery:
   - id: 82
-    legacyId: '7505'
     alt: ''
+    url: /media/uploads/best_smart_light_switches_in_australia_neutral_vs_gallery_1_aea486304e.jpg
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.211Z'
-    createdAt: '2026-10-16T16:37:23.021Z'
-    url: >-
-      /media/uploads/best_smart_light_switches_in_australia_neutral_vs_gallery_1_aea486304e.jpg
     filename: best_smart_light_switches_in_australia_neutral_vs_gallery_1_aea486304e.jpg
-    mimeType: image/jpeg
     filesize: 89029
-    width: 1024
-    height: 768
-  - id: 83
-    legacyId: '7506'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.216Z'
-    createdAt: '2026-10-16T16:37:23.026Z'
-    url: >-
-      /media/uploads/best_smart_light_switches_in_australia_neutral_vs_gallery_2_8ae9bc2180.jpg
-    filename: best_smart_light_switches_in_australia_neutral_vs_gallery_2_8ae9bc2180.jpg
+    legacyId: '7505'
     mimeType: image/jpeg
-    filesize: 67259
+    createdAt: '2026-10-16T16:37:23.021Z'
+    updatedAt: '2026-10-18T01:47:52.211Z'
+  - id: 83
+    alt: ''
+    url: /media/uploads/best_smart_light_switches_in_australia_neutral_vs_gallery_2_8ae9bc2180.jpg
     width: 1024
     height: 768
-postType: buying-guide
-publishDate: '2026-09-27T21:32:07.341Z'
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-06T18:43:00.535Z'
+    caption: AI-generated illustration
+    filename: best_smart_light_switches_in_australia_neutral_vs_gallery_2_8ae9bc2180.jpg
+    filesize: 67259
+    legacyId: '7506'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.026Z'
+    updatedAt: '2026-10-18T01:47:52.216Z'
 featured: false
-readingTimeMinutes: 9
+legacyId: k8priw8loxos51t9w1jqdxgl
+postType: buying-guide
 seoTitle: 'Smart Light Switches in Australia: Neutral vs No-Neutral'
-seoDescription: >-
-  Neutral or no-neutral smart light switch? A practical Australian guide
-  covering compatibility, renters, strata, safety, and product options for older
-seoKeywords: >-
-  smart light switches australia, neutral vs no neutral smart switch, no neutral
-  smart switch australia, smart switch older homes australia, smart light switch
-  renters australia
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17ab3
-    question: >-
-      How do I know if my switch box has a neutral wire without opening it
-      myself?
-    answer: >-
-      You generally can't tell from the switch plate alone, and opening it
-      yourself while the circuit is live isn't safe. The reliable approach is to
-      have a licensed electrician isolate the circuit at the switchboard and
-      inspect the wiring, or simply ask them to check as part of quoting the
-      smart switch installation.
-  - id: 6ad252dba25e2c0240e17ab4
-    question: >-
-      Can I install a no-neutral smart switch myself if I'm comfortable with
-      basic wiring?
-    answer: >-
-      Fixed wiring work in Australian homes should be carried out by a licensed
-      electrician, and this generally applies regardless of how simple the
-      switch looks to install. Rules around who can legally perform this work
-      sit under state-based licensing and the AS/NZS wiring framework, so it's
-      best to check with a licensed electrician rather than assume.
-  - id: 6ad252dba25e2c0240e17ab5
-    question: Will a no-neutral smart switch make my LED bulbs flicker?
-    answer: >-
-      It can, in some cases, because no-neutral switches draw a small bleed
-      current through the bulb to stay powered. Whether this causes visible
-      flickering depends on the specific bulb, so it's worth checking the switch
-      manufacturer's compatibility notes and being prepared to try a different
-      LED bulb if you notice an issue after installation.
-  - id: 6ad252dba25e2c0240e17ab6
-    question: Are smart bulbs a better option than smart switches for renters?
-    answer: >-
-      Often yes, because smart bulbs and battery-powered wireless dimmers
-      typically don't require any changes to fixed wiring, which suits lease
-      conditions that restrict alterations. The trade-off is that the physical
-      wall switch needs to stay on for the smart bulb to respond to voice or app
-      commands.
-  - id: 6ad252dba25e2c0240e17ab7
-    question: Do smart switches work with existing dimmer circuits?
-    answer: >-
-      Some do and some don't, depending on the switch and the type of dimmer
-      already installed. This is worth confirming with a licensed electrician
-      before purchase, since fitting a smart switch onto an incompatible dimmer
-      circuit can cause the switch to behave unpredictably or not work at all.
-  - id: 6ad252dba25e2c0240e17ab8
-    question: Do I need a hub to use these smart switches?
-    answer: >-
-      It depends on the product and the wireless protocol it uses; some connect
-      directly to Wi-Fi and work through a phone app alone, while others use
-      Zigbee and need a compatible hub or bridge. Check each product's stated
-      connectivity requirements before buying, particularly if you're trying to
-      fit it into an existing smart home ecosystem.
+createdAt: '2026-09-27T21:32:07.326Z'
+updatedAt: '2026-10-18T01:07:58.680Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:07:58.680Z'
-createdAt: '2026-09-27T21:32:07.326Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 81
+  alt: ''
+  url: /media/uploads/best_smart_light_switches_in_australia_neutral_vs_cover_4e38cd0311.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: best_smart_light_switches_in_australia_neutral_vs_cover_4e38cd0311.jpg
+  filesize: 35143
+  legacyId: '7504'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.016Z'
+  updatedAt: '2026-10-18T01:47:52.206Z'
+publishDate: '2026-09-27T21:32:07.341Z'
+publishedAt: '2026-10-06T18:43:00.535Z'
+seoKeywords: smart light switches australia, neutral vs no neutral smart switch, no neutral smart switch australia, smart switch older homes australia, smart light switch renters australia
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: Have a licensed electrician check whether your switch box has a neutral wire before you buy. If it does, a neutral-wire switch is the more straightforward choice and tends to work more consistently with LED bulbs; if not, look for a no-neutral switch made for Australian wall plates with the RCM mark. Renters are often better served by smart bulbs or battery-powered wireless dimmers.
+seoDescription: Neutral or no-neutral smart light switch? A practical Australian guide covering compatibility, renters, strata, safety, and product options for older
+readingTimeMinutes: 9
 ---
 Neutral-wire smart switches are generally the more straightforward choice when your wiring supports them, since they draw standby power the way the switch was designed to. No-neutral switches suit older homes without a spare wire in the switch box, but compatibility varies by brand and bulb type, so always have a licensed electrician confirm your wiring before buying either type.
 

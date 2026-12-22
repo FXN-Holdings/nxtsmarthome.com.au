@@ -1,33 +1,115 @@
 ---
 id: 7
-legacyId: "x2tyvtzv3ayodmqrussnwh29"
-title: "Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)"
-slug: "robot-vacuum-buying-guide-australia"
-excerpt: "A robot vacuum suits daily top-up cleans on hard floors, but it won't replace your main vacuum. Here's what independent test results say about carpet, pet hair, obstacles, docks and mopping."
-keyTakeaways: "A robot vacuum is worth buying for daily top-up cleans on hard floors. It won't replace your main vacuum. After lab testing, CHOICE wouldn't recommend any robot vacuum as a complete replacement for a stick, barrel or upright vacuum, especially in carpeted homes. A higher price is a poor guide to results, so compare test scores before paying for extras."
-compare: {"title":"Dreame L10s Ultra vs Ecovacs Deebot X2 Omni at a glance","products":["dreame-l10s-ultra-robot-vacuum-and-mop","ecovacs-deebot-x2-omni-square-robot-vacuum"],"rows":[{"label":"Navigation and avoidance","values":["RGB camera and 3D structured light","AIVI 3D obstacle avoidance with a pet mode"]},{"label":"Onboard bin","values":["350mL, as listed by Dreame","420mL, as listed by Ecovacs"]},{"label":"Dock","values":["Empties the bin, washes and hot-air dries the mops","Empties the bin into a bag, hot-water mop wash, hot-air drying"]},{"label":"For pet homes","values":["Brush design Dreame says makes long hair easy to detangle","Pet mode avoids pets, food bowls and waste"]},{"label":"Corners","values":["","Square body and edge sensor for edge-to-edge cleaning"]},{"label":"Before you buy","values":["Not in Dreame Australia's current line-up; check seller warranty","Sold out at Ecovacs Australia when checked; compare retailers"]}]}
-coverImage: {"id":976,"alt":"Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:24.053Z","createdAt":"2026-10-18T02:08:24.053Z","url":"/media/uploads/robot-vacuum-buying-guide-australia-cover-2026-10-18.webp","filename":"robot-vacuum-buying-guide-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":35992,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/robot-vacuum-buying-guide-australia.webp"
-coverImageAlt: "Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)"
+faq:
+  - answer: It varies by model. In CHOICE's test of 36 products, [a number came with only a one-year warranty, while the longest was three years](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/should-you-buy-a-robot-vacuum-pros-and-cons). Because these are moving machines with brushes, wheels and batteries, a longer warranty is worth weighing when two models score similarly.
+    question: How long is the warranty on a robot vacuum?
+  - answer: Neither brand wins on everything. Roborock's robots did slightly better on carpet, though no model from either brand scored over 50% there. Cheaper models from both brands sometimes beat pricier ones at mopping. That comparison covered [13 Ecovacs models tested over time](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/roborock-vs-ecovacs-robot-vacs-which-brand-cleans-best), not every model on sale. So check the score for the exact model you're considering.
+    question: Is Roborock or Ecovacs better?
+  - answer: CHOICE's experts [spread clay and chocolate on a test bed of ceramic tiles](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/three-worst-robot-vacuum-cleaners) and run the wash or mop mode. If your floors are mostly timber or vinyl, treat the score as a guide to stain removal rather than an exact match for your home.
+    question: How are robot mops tested independently?
+slug: robot-vacuum-buying-guide-australia
+tags:
+  - Robot vacuums
+  - Pets
+  - Buying advice
+title: 'Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+compare:
+  rows:
+    - label: Navigation and avoidance
+      values:
+        - RGB camera and 3D structured light
+        - AIVI 3D obstacle avoidance with a pet mode
+    - label: Onboard bin
+      values:
+        - 350mL, as listed by Dreame
+        - 420mL, as listed by Ecovacs
+    - label: Dock
+      values:
+        - Empties the bin, washes and hot-air dries the mops
+        - Empties the bin into a bag, hot-water mop wash, hot-air drying
+    - label: For pet homes
+      values:
+        - Brush design Dreame says makes long hair easy to detangle
+        - Pet mode avoids pets, food bowls and waste
+    - label: Corners
+      values:
+        - ''
+        - Square body and edge sensor for edge-to-edge cleaning
+    - label: Before you buy
+      values:
+        - Not in Dreame Australia's current line-up; check seller warranty
+        - Sold out at Ecovacs Australia when checked; compare retailers
+  title: Dreame L10s Ultra vs Ecovacs Deebot X2 Omni at a glance
+  products:
+    - dreame-l10s-ultra-robot-vacuum-and-mop
+    - ecovacs-deebot-x2-omni-square-robot-vacuum
+excerpt: A robot vacuum suits daily top-up cleans on hard floors, but it won't replace your main vacuum. Here's what independent test results say about carpet, pet hair, obstacles, docks and mopping.
 gallery: []
-postType: "buying-guide"
-publishDate: "2026-06-11T00:00:00.000Z"
-dateModified: "2026-12-10T07:02:39.860Z"
-publishedAt: "2026-10-05T20:22:44.313Z"
 featured: false
-tags: ["Robot vacuums","Pets","Buying advice"]
+legacyId: x2tyvtzv3ayodmqrussnwh29
+postType: buying-guide
+seoTitle: 'Robot Vacuum Buying Guide Australia: What Matters'
+createdAt: '2026-08-13T00:43:44.367Z'
+sourceUrl: https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australia/
+updatedAt: '2026-12-10T07:02:39.860Z'
+categories:
+  - id: 7
+    name: Robot Vacuums
+    slug: robot-vacuums
+    order: 0
+    _status: published
+    legacyId: y70h3kes2ecvck8ez2an3qwp
+    createdAt: '2026-08-13T00:43:41.976Z'
+    updatedAt: '2026-10-16T16:37:46.247Z'
+coverImage:
+  id: 976
+  alt: 'Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)'
+  url: /media/uploads/robot-vacuum-buying-guide-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: robot-vacuum-buying-guide-australia-cover-2026-10-18.webp
+  filesize: 35992
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:24.053Z'
+  updatedAt: '2026-10-18T02:08:24.053Z'
+publishDate: '2026-06-11T00:00:00.000Z'
+publishedAt: '2026-10-05T20:22:44.313Z'
+seoKeywords: ''
+dateModified: '2026-12-10T07:02:39.860Z'
+keyTakeaways: A robot vacuum is worth buying for daily top-up cleans on hard floors. It won't replace your main vacuum. After lab testing, CHOICE wouldn't recommend any robot vacuum as a complete replacement for a stick, barrel or upright vacuum, especially in carpeted homes. A higher price is a poor guide to results, so compare test scores before paying for extras.
+coverImageAlt: 'Robot Vacuum Buying Guide: What Actually Matters (and What Does Not)'
+coverImageUrl: https://nxtsmarthome.com.au/covers/robot-vacuum-buying-guide-australia.webp
+seoDescription: 'What matters when buying a robot vacuum in Australia: carpet limits, pet hair, obstacle avoidance, self-emptying docks and mopping.'
 readingTimeMinutes: 7
-seoTitle: "Robot Vacuum Buying Guide Australia: What Matters"
-seoDescription: "What matters when buying a robot vacuum in Australia: carpet limits, pet hair, obstacle avoidance, self-emptying docks and mopping."
-sourceUrl: "https://nxtsmarthome.com.au/robot-vacuums/robot-vacuum-buying-guide-australia/"
-source: "ai"
-faq: [{"question":"How long is the warranty on a robot vacuum?","answer":"It varies by model. In CHOICE's test of 36 products, [a number came with only a one-year warranty, while the longest was three years](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/should-you-buy-a-robot-vacuum-pros-and-cons). Because these are moving machines with brushes, wheels and batteries, a longer warranty is worth weighing when two models score similarly."},{"question":"Is Roborock or Ecovacs better?","answer":"Neither brand wins on everything. Roborock's robots did slightly better on carpet, though no model from either brand scored over 50% there. Cheaper models from both brands sometimes beat pricier ones at mopping. That comparison covered [13 Ecovacs models tested over time](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/roborock-vs-ecovacs-robot-vacs-which-brand-cleans-best), not every model on sale. So check the score for the exact model you're considering."},{"question":"How are robot mops tested independently?","answer":"CHOICE's experts [spread clay and chocolate on a test bed of ceramic tiles](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/articles/three-worst-robot-vacuum-cleaners) and run the wash or mop mode. If your floors are mostly timber or vinyl, treat the score as a guide to stain removal rather than an exact match for your home."}]
-categories: [{"id":7,"legacyId":"y70h3kes2ecvck8ez2an3qwp","name":"Robot Vacuums","slug":"robot-vacuums","order":0,"updatedAt":"2026-10-16T16:37:46.247Z","createdAt":"2026-08-13T00:43:41.976Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T07:02:39.860Z"
-createdAt: "2026-08-13T00:43:44.367Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 A robot vacuum is worth buying for daily top-up cleans on hard floors. It won't replace your main vacuum. After lab testing, [CHOICE wouldn't recommend any robot vacuum as a complete replacement](https://www.choice.com.au/home-and-living/laundry-and-cleaning/vacuum-cleaners/buying-guides/robot-vacuum-cleaners) for a stick, barrel or upright vacuum, especially in carpeted homes. A higher price is a poor guide to results, so compare test scores before paying for extras.

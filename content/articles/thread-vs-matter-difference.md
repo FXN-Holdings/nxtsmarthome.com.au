@@ -1,137 +1,96 @@
 ---
 id: 20
-legacyId: d8t7brpplp6yu74nb59m1nmi
-title: 'Thread vs Matter: What Is the Difference, Simply Explained'
+faq:
+  - id: 6ad252daa25e2c0240e1797c
+    answer: The comparison does not apply. Thread is a low-power radio mesh, in the same family as Zigbee. Matter is an application standard defining how devices describe themselves and accept commands. A device can use both at the same time, and many do.
+    question: Is Thread better than Matter?
+  - id: 6ad252daa25e2c0240e1797d
+    answer: No. Matter runs over Wi-Fi and Ethernet as well as Thread. Mains-powered devices such as plugs and many bulbs typically use Wi-Fi. Battery-powered sensors, buttons and locks usually use Thread, because it draws far less power.
+    question: Do I need Thread to use Matter?
+  - id: 6ad252daa25e2c0240e1797e
+    answer: If it is a battery-powered Thread device, the most common cause is that you have no Thread border router. Without one the device has no route onto your network, no matter how many times you scan the code. Also check that IPv6 is enabled on your router and, for Wi-Fi devices, that your phone can reach a 2.4 GHz network during setup.
+    question: Why will my new Matter sensor not set up?
+  - id: 6ad252daa25e2c0240e1797f
+    answer: Possibly. Apple lists HomePod mini, HomePod (2nd generation) and the Wi-Fi + Ethernet Apple TV 4K. Google lists Nest Hub (2nd gen), Nest Hub Max and Nest Wifi Pro. Amazon lists Echo (4th Gen) and several Echo Show and eero models. The Wi-Fi-only Apple TV 4K does not include Thread.
+    question: Do I already own a Thread border router?
+  - id: 6ad252daa25e2c0240e17980
+    answer: For new battery devices it is the clear direction of travel, because Matter is built on it. Zigbee is not disappearing, and an existing Zigbee network with a working hub is not something you need to tear out. Many hubs bridge Zigbee devices into Matter.
+    question: Will Thread replace Zigbee?
 slug: thread-vs-matter-difference
-excerpt: >-
-  Thread and Matter get mentioned together constantly, which makes people assume
-  they compete. They do not. One is a radio, the other is a language — and the
-  border router is what joins them.
-keyTakeaways: >-
-  Thread is a low-power radio network that carries the message; Matter is the
-  language the message is written in, and it also runs over Wi-Fi and Ethernet.
-  Battery sensors and locks usually use Matter over Thread, which needs a Thread
-  border router such as a HomePod mini, a Nest Hub (2nd gen) or an Echo (4th
-  Gen). If a Matter device will not set up, check for a border router, 2.4 GHz
-  Wi-Fi and IPv6 before blaming the device.
-coverImage:
-  id: 17
-  legacyId: '3944'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.679Z'
-  createdAt: '2026-10-16T16:37:22.689Z'
-  url: >-
-    /media/uploads/Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
-  filename: Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
-  mimeType: image/webp
-  filesize: 72516
-  width: 1536
-  height: 768
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/thread-vs-matter-difference.webp'
-coverImageAlt: 'Thread vs Matter: What Is the Difference, Simply Explained'
-gallery: []
-postType: informative
-publishDate: '2026-08-03T00:00:00.000Z'
-dateModified: '2026-09-24T12:04:50.562Z'
-publishedAt: '2026-10-05T20:22:44.750Z'
-featured: false
 tags:
   - Matter
   - Thread
   - Standards
   - Interoperability
   - Hubs
-readingTimeMinutes: 4
-seoTitle: 'Thread vs Matter: The Difference, Simply Explained'
-seoDescription: >-
-  Thread is the radio, Matter is the language. How they work together, which
-  border routers you may already own, and fixes for common Matter setup
-  problems.
-sourceUrl: 'https://nxtsmarthome.com.au/hubs-and-platforms/thread-vs-matter-difference/'
+title: 'Thread vs Matter: What Is the Difference, Simply Explained'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1797c
-    question: Is Thread better than Matter?
-    answer: >-
-      The comparison does not apply. Thread is a low-power radio mesh, in the
-      same family as Zigbee. Matter is an application standard defining how
-      devices describe themselves and accept commands. A device can use both at
-      the same time, and many do.
-  - id: 6ad252daa25e2c0240e1797d
-    question: Do I need Thread to use Matter?
-    answer: >-
-      No. Matter runs over Wi-Fi and Ethernet as well as Thread. Mains-powered
-      devices such as plugs and many bulbs typically use Wi-Fi. Battery-powered
-      sensors, buttons and locks usually use Thread, because it draws far less
-      power.
-  - id: 6ad252daa25e2c0240e1797e
-    question: Why will my new Matter sensor not set up?
-    answer: >-
-      If it is a battery-powered Thread device, the most common cause is that
-      you have no Thread border router. Without one the device has no route onto
-      your network, no matter how many times you scan the code. Also check that
-      IPv6 is enabled on your router and, for Wi-Fi devices, that your phone can
-      reach a 2.4 GHz network during setup.
-  - id: 6ad252daa25e2c0240e1797f
-    question: Do I already own a Thread border router?
-    answer: >-
-      Possibly. Apple lists HomePod mini, HomePod (2nd generation) and the Wi-Fi
-      + Ethernet Apple TV 4K. Google lists Nest Hub (2nd gen), Nest Hub Max and
-      Nest Wifi Pro. Amazon lists Echo (4th Gen) and several Echo Show and eero
-      models. The Wi-Fi-only Apple TV 4K does not include Thread.
-  - id: 6ad252daa25e2c0240e17980
-    question: Will Thread replace Zigbee?
-    answer: >-
-      For new battery devices it is the clear direction of travel, because
-      Matter is built on it. Zigbee is not disappearing, and an existing Zigbee
-      network with a working hub is not something you need to tear out. Many
-      hubs bridge Zigbee devices into Matter.
+_status: published
+excerpt: Thread and Matter get mentioned together constantly, which makes people assume they compete. They do not. One is a radio, the other is a language — and the border router is what joins them.
+gallery: []
+featured: false
+legacyId: d8t7brpplp6yu74nb59m1nmi
+postType: informative
+seoTitle: 'Thread vs Matter: The Difference, Simply Explained'
+createdAt: '2026-08-13T00:43:46.511Z'
+sourceUrl: https://nxtsmarthome.com.au/hubs-and-platforms/thread-vs-matter-difference/
+updatedAt: '2026-10-16T16:40:59.761Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-16T16:40:59.761Z'
-createdAt: '2026-08-13T00:43:46.511Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 17
+  alt: ''
+  url: /media/uploads/Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: Thread_vs_Matter_What_Is_the_Difference_Simply_Explained_5ac6b0a74b.webp
+  filesize: 72516
+  legacyId: '3944'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.689Z'
+  updatedAt: '2026-10-18T01:47:52.679Z'
+publishDate: '2026-08-03T00:00:00.000Z'
+publishedAt: '2026-10-05T20:22:44.750Z'
+dateModified: '2026-09-24T12:04:50.562Z'
+keyTakeaways: Thread is a low-power radio network that carries the message; Matter is the language the message is written in, and it also runs over Wi-Fi and Ethernet. Battery sensors and locks usually use Matter over Thread, which needs a Thread border router such as a HomePod mini, a Nest Hub (2nd gen) or an Echo (4th Gen). If a Matter device will not set up, check for a border router, 2.4 GHz Wi-Fi and IPv6 before blaming the device.
+coverImageAlt: 'Thread vs Matter: What Is the Difference, Simply Explained'
+coverImageUrl: https://nxtsmarthome.com.au/covers/thread-vs-matter-difference.webp
+seoDescription: Thread is the radio, Matter is the language. How they work together, which border routers you may already own, and fixes for common Matter setup problems.
+readingTimeMinutes: 4
 ---
 Thread and Matter appear in the same sentence so often that most people assume they are rival standards and one of them will eventually win.
 

@@ -1,170 +1,114 @@
 ---
 id: 85
-legacyId: z8ziz86qj7qvm80ezmwn4c1q
-title: 'Samsung SmartThings in Australia: Setup, Devices and Limits'
-slug: samsung-smartthings-australia
-excerpt: >-
-  A practical look at running Samsung SmartThings in Australian homes, covering
-  setup, compatible devices, what it does well, and where its real-world limits
-  sit for renters, strata residents and multi-brand households.
-keyTakeaways: >-
-  SmartThings is Samsung's free app-based platform for mixing brands across Wi-
-  Fi, Zigbee, Z-Wave and Matter, set up through the SmartThings app with a hub
-  plugged into your router. It suits mixed-brand Australian homes, but some
-  features depend on Samsung's cloud and the local hardware range is smaller
-  than in the US, so check Australian stock and warranty before buying.
-coverImage:
-  id: 22
-  legacyId: '7557'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.097Z'
-  createdAt: '2026-10-16T16:37:22.716Z'
-  url: >-
-    /media/uploads/samsung_smartthings_in_australia_setup_devices_and_cover_ca87ea0972.jpg
-  filename: samsung_smartthings_in_australia_setup_devices_and_cover_ca87ea0972.jpg
-  mimeType: image/jpeg
-  filesize: 31300
-  width: 1024
-  height: 576
-gallery:
-  - id: 23
-    legacyId: '7558'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.101Z'
-    createdAt: '2026-10-16T16:37:22.721Z'
-    url: >-
-      /media/uploads/samsung_smartthings_in_australia_setup_devices_and_gallery_1_348b9c3c55.jpg
-    filename: >-
-      samsung_smartthings_in_australia_setup_devices_and_gallery_1_348b9c3c55.jpg
-    mimeType: image/jpeg
-    filesize: 64308
-    width: 1024
-    height: 768
-  - id: 24
-    legacyId: '7559'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.106Z'
-    createdAt: '2026-10-16T16:37:22.728Z'
-    url: >-
-      /media/uploads/samsung_smartthings_in_australia_setup_devices_and_gallery_2_5e13d25295.jpg
-    filename: >-
-      samsung_smartthings_in_australia_setup_devices_and_gallery_2_5e13d25295.jpg
-    mimeType: image/jpeg
-    filesize: 75413
-    width: 1024
-    height: 768
-postType: informative
-publishDate: '2026-10-01T21:35:06.917Z'
-publishedAt: '2026-10-05T20:22:45.373Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: 'Samsung SmartThings Australia: Setup, Devices & Limits Guide'
-seoDescription: >-
-  A practical Australian guide to Samsung SmartThings: how setup works, which
-  devices connect, known limits, and whether it suits renters and strata homes.
-seoKeywords: >-
-  Samsung SmartThings Australia, SmartThings setup, SmartThings hub Australia,
-  smart home hub Australia, SmartThings Zigbee Z-Wave, SmartThings Station
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17add
+    answer: Yes. The SmartThings app is available for both Android and iOS, so you don't need a Samsung handset to use it. Samsung devices and appliances often integrate more deeply, such as showing up automatically in the app, but the core platform, hub setup and automations work the same way regardless of which phone brand you're using.
     question: Does Samsung SmartThings work without a Samsung phone?
-    answer: >-
-      Yes. The SmartThings app is available for both Android and iOS, so you
-      don't need a Samsung handset to use it. Samsung devices and appliances
-      often integrate more deeply, such as showing up automatically in the app,
-      but the core platform, hub setup and automations work the same way
-      regardless of which phone brand you're using.
   - id: 6ad252dba25e2c0240e17ade
+    answer: Partially. Many Wi-Fi devices connect directly through the app without any extra hardware. However, Zigbee and Z-Wave devices, which cover a large share of sensors, locks and battery-powered accessories, generally need a hub with the matching radio, such as the Aeotec Smart Home Hub or SmartThings Station, to function reliably.
     question: Can I use SmartThings without buying a separate hub?
-    answer: >-
-      Partially. Many Wi-Fi devices connect directly through the app without any
-      extra hardware. However, Zigbee and Z-Wave devices, which cover a large
-      share of sensors, locks and battery-powered accessories, generally need a
-      hub with the matching radio, such as the Aeotec Smart Home Hub or
-      SmartThings Station, to function reliably.
   - id: 6ad252dba25e2c0240e17adf
+    answer: SmartThings supports Matter-compatible devices, and newer SmartThings hubs act as Matter controllers and, in some cases, Thread border routers. Compatibility can still vary by specific device and firmware version, so it's worth checking a product's own documentation for confirmed Matter support rather than assuming every listed feature works identically across all SmartThings hardware.
     question: Is SmartThings compatible with Matter devices?
-    answer: >-
-      SmartThings supports Matter-compatible devices, and newer SmartThings hubs
-      act as Matter controllers and, in some cases, Thread border routers.
-      Compatibility can still vary by specific device and firmware version, so
-      it's worth checking a product's own documentation for confirmed Matter
-      support rather than assuming every listed feature works identically across
-      all SmartThings hardware.
   - id: 6ad252dba25e2c0240e17ae0
+    answer: Some local automations between devices on the same hub may continue running, but features relying on Samsung's cloud, such as remote access away from home or voice assistant integration, will typically be interrupted. The exact behaviour depends on your hub model and how your routines are configured, so it's worth testing a few automations deliberately to see how your own setup responds.
     question: What happens to SmartThings automations if my internet goes down?
-    answer: >-
-      Some local automations between devices on the same hub may continue
-      running, but features relying on Samsung's cloud, such as remote access
-      away from home or voice assistant integration, will typically be
-      interrupted. The exact behaviour depends on your hub model and how your
-      routines are configured, so it's worth testing a few automations
-      deliberately to see how your own setup responds.
   - id: 6ad252dba25e2c0240e17ae1
+    answer: It can be, since most SmartThings hubs and accessories are plug-in rather than hardwired, and many sensors use adhesive mounts rather than screws. Always check your lease conditions and, where relevant, strata by-laws before installing anything affecting shared property or fixed wiring, and use a licensed electrician for anything beyond plug-in devices.
     question: Is SmartThings a good fit for renters in Australia?
-    answer: >-
-      It can be, since most SmartThings hubs and accessories are plug-in rather
-      than hardwired, and many sensors use adhesive mounts rather than screws.
-      Always check your lease conditions and, where relevant, strata by-laws
-      before installing anything affecting shared property or fixed wiring, and
-      use a licensed electrician for anything beyond plug-in devices.
   - id: 6ad252dba25e2c0240e17ae2
+    answer: Device capacity depends on the specific hub model and the mix of protocols in use, since Zigbee and Z-Wave networks have their own practical limits around range and mesh density. Rather than relying on a single published number, it's more useful to plan your device layout by room and check manufacturer documentation for your chosen hub before buying in bulk.
     question: How many devices can a SmartThings hub realistically support?
-    answer: >-
-      Device capacity depends on the specific hub model and the mix of protocols
-      in use, since Zigbee and Z-Wave networks have their own practical limits
-      around range and mesh density. Rather than relying on a single published
-      number, it's more useful to plan your device layout by room and check
-      manufacturer documentation for your chosen hub before buying in bulk.
+slug: samsung-smartthings-australia
+title: 'Samsung SmartThings in Australia: Setup, Devices and Limits'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical look at running Samsung SmartThings in Australian homes, covering setup, compatible devices, what it does well, and where its real-world limits sit for renters, strata residents and multi-brand households.
+gallery:
+  - id: 23
+    alt: ''
+    url: /media/uploads/samsung_smartthings_in_australia_setup_devices_and_gallery_1_348b9c3c55.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: samsung_smartthings_in_australia_setup_devices_and_gallery_1_348b9c3c55.jpg
+    filesize: 64308
+    legacyId: '7558'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.721Z'
+    updatedAt: '2026-10-18T01:47:52.101Z'
+  - id: 24
+    alt: ''
+    url: /media/uploads/samsung_smartthings_in_australia_setup_devices_and_gallery_2_5e13d25295.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: samsung_smartthings_in_australia_setup_devices_and_gallery_2_5e13d25295.jpg
+    filesize: 75413
+    legacyId: '7559'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.728Z'
+    updatedAt: '2026-10-18T01:47:52.106Z'
+featured: false
+legacyId: z8ziz86qj7qvm80ezmwn4c1q
+postType: informative
+seoTitle: 'Samsung SmartThings Australia: Setup, Devices & Limits Guide'
+createdAt: '2026-10-01T21:35:06.886Z'
+updatedAt: '2026-10-18T00:54:59.331Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.331Z'
-createdAt: '2026-10-01T21:35:06.886Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 22
+  alt: ''
+  url: /media/uploads/samsung_smartthings_in_australia_setup_devices_and_cover_ca87ea0972.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: samsung_smartthings_in_australia_setup_devices_and_cover_ca87ea0972.jpg
+  filesize: 31300
+  legacyId: '7557'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.716Z'
+  updatedAt: '2026-10-18T01:47:52.097Z'
+publishDate: '2026-10-01T21:35:06.917Z'
+publishedAt: '2026-10-05T20:22:45.373Z'
+seoKeywords: Samsung SmartThings Australia, SmartThings setup, SmartThings hub Australia, smart home hub Australia, SmartThings Zigbee Z-Wave, SmartThings Station
+keyTakeaways: SmartThings is Samsung's free app-based platform for mixing brands across Wi- Fi, Zigbee, Z-Wave and Matter, set up through the SmartThings app with a hub plugged into your router. It suits mixed-brand Australian homes, but some features depend on Samsung's cloud and the local hardware range is smaller than in the US, so check Australian stock and warranty before buying.
+seoDescription: 'A practical Australian guide to Samsung SmartThings: how setup works, which devices connect, known limits, and whether it suits renters and strata homes.'
+readingTimeMinutes: 9
 ---
 Samsung SmartThings is a free app-based smart home platform that connects Wi-Fi, Zigbee, Z-Wave and Matter devices through a hub, with setup done entirely through the SmartThings app. It works well in Australian homes for mixed-brand automation, but relies on Samsung's cloud for some features and has a smaller local retail footprint than Google or Amazon ecosystems.
 

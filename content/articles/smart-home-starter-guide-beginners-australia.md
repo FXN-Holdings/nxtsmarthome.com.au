@@ -1,120 +1,90 @@
 ---
 id: 16
-legacyId: qfwkcvmjvg4qlbjfnd2grehi
-title: 'Smart Home for Beginners: How to Start Without Wasting Money'
+faq:
+  - id: 6ad252daa25e2c0240e1796b
+    answer: Enough for a speaker or hub, two or three devices, and nothing else. That is usually a couple of hundred dollars. The goal of the first purchase is to learn what you actually want, not to finish the project.
+    question: How much should I spend to start?
+  - id: 6ad252daa25e2c0240e1796c
+    answer: A smart plug on something you regularly forget, or smart lighting in the room you use most. Both are cheap, need no wiring, and give you daily feedback on whether you enjoy this. Cameras and locks are better second purchases.
+    question: What is the single best first device?
+  - id: 6ad252daa25e2c0240e1796d
+    answer: It helps, but Matter has made it far less binding than it used to be. Buy Matter-compatible devices for your first purchases and you can change your mind about the platform later without rebuying hardware.
+    question: Do I have to pick a platform before I buy anything?
+  - id: 6ad252daa25e2c0240e1796e
+    answer: Absolutely. Smart bulbs, plugs, battery sensors, battery cameras and speakers all install without modifying anything and come with you when you move. The only thing genuinely off the table is hardwired switches.
+    question: Is it worth it if I rent?
 slug: smart-home-starter-guide-beginners-australia
-excerpt: >-
-  A practical first-purchase plan for Australians new to smart home tech — what
-  to buy first, what to avoid, and the mistakes that cost people the most.
-keyTakeaways: >-
-  Solve one real annoyance first with three or four devices, live with it for a
-  month, then expand. Buying a large starter bundle before you know how you
-  actually use your home is the most common and most expensive beginner mistake.
-coverImage:
-  id: 963
-  alt: 'Smart Home for Beginners: How to Start Without Wasting Money'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.613Z'
-  createdAt: '2026-10-18T02:08:23.613Z'
-  url: >-
-    /media/uploads/smart-home-starter-guide-beginners-australia-cover-2026-10-18.webp
-  filename: smart-home-starter-guide-beginners-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 15580
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/smart-home-starter-guide-beginners-australia.webp
-coverImageAlt: 'Smart Home for Beginners: How to Start Without Wasting Money'
-gallery: []
-postType: buying-guide
-publishDate: '2026-06-25T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-05T20:22:42.495Z'
-featured: true
 tags:
   - Beginners
   - Buying advice
   - Getting started
-readingTimeMinutes: 5
-seoTitle: "A Beginner’s Guide to Building a Smart Home on a Budget"
-seoDescription: >-
-  A practical first-purchase plan for Australians new to smart home tech — what
-  to buy first, what to avoid, and the mistakes that cost people the most.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/buying-guides/smart-home-starter-guide-beginners-australia/
+title: 'Smart Home for Beginners: How to Start Without Wasting Money'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1796b
-    question: How much should I spend to start?
-    answer: >-
-      Enough for a speaker or hub, two or three devices, and nothing else. That
-      is usually a couple of hundred dollars. The goal of the first purchase is
-      to learn what you actually want, not to finish the project.
-  - id: 6ad252daa25e2c0240e1796c
-    question: What is the single best first device?
-    answer: >-
-      A smart plug on something you regularly forget, or smart lighting in the
-      room you use most. Both are cheap, need no wiring, and give you daily
-      feedback on whether you enjoy this. Cameras and locks are better second
-      purchases.
-  - id: 6ad252daa25e2c0240e1796d
-    question: Do I have to pick a platform before I buy anything?
-    answer: >-
-      It helps, but Matter has made it far less binding than it used to be. Buy
-      Matter-compatible devices for your first purchases and you can change your
-      mind about the platform later without rebuying hardware.
-  - id: 6ad252daa25e2c0240e1796e
-    question: Is it worth it if I rent?
-    answer: >-
-      Absolutely. Smart bulbs, plugs, battery sensors, battery cameras and
-      speakers all install without modifying anything and come with you when you
-      move. The only thing genuinely off the table is hardwired switches.
+_status: published
+excerpt: A practical first-purchase plan for Australians new to smart home tech — what to buy first, what to avoid, and the mistakes that cost people the most.
+gallery: []
+featured: true
+legacyId: qfwkcvmjvg4qlbjfnd2grehi
+postType: buying-guide
+seoTitle: A Beginner’s Guide to Building a Smart Home on a Budget
+createdAt: '2026-08-13T00:43:45.753Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/smart-home-starter-guide-beginners-australia/
+updatedAt: '2026-10-18T02:08:23.622Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.622Z'
-createdAt: '2026-08-13T00:43:45.753Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 963
+  alt: 'Smart Home for Beginners: How to Start Without Wasting Money'
+  url: /media/uploads/smart-home-starter-guide-beginners-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-starter-guide-beginners-australia-cover-2026-10-18.webp
+  filesize: 15580
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.613Z'
+  updatedAt: '2026-10-18T02:08:23.613Z'
+publishDate: '2026-06-25T00:00:00.000Z'
+publishedAt: '2026-10-05T20:22:42.495Z'
+dateModified: '2026-08-01T00:00:00.000Z'
+keyTakeaways: Solve one real annoyance first with three or four devices, live with it for a month, then expand. Buying a large starter bundle before you know how you actually use your home is the most common and most expensive beginner mistake.
+coverImageAlt: 'Smart Home for Beginners: How to Start Without Wasting Money'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-starter-guide-beginners-australia.webp
+seoDescription: A practical first-purchase plan for Australians new to smart home tech — what to buy first, what to avoid, and the mistakes that cost people the most.
+readingTimeMinutes: 5
 ---
 The most common way to waste money on a smart home is to buy a lot of it at once.
 

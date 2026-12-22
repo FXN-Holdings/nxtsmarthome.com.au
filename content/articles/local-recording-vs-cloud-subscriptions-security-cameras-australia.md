@@ -1,38 +1,25 @@
 ---
 id: 32
-legacyId: h9z8y7mj0v347hn1oynie3sb
-title: Local Recording vs Cloud Subscriptions for Home Security Cameras in Australia
+faq:
+  - id: 6ad252dba25e2c0240e179b5
+    answer: Over five years, usually not on price alone — a $12/month plan works out to roughly $700, while a 128GB high-endurance card is a one-off purchase (around $100 at full retail at the time of writing, and prices vary by retailer). What the subscription buys is off-site retention, longer history and server-side detection, so the comparison is about what you get, not just dollars. Check current AUD pricing directly with the brand, as plans change regularly.
+    question: Is a cloud camera subscription actually cheaper than buying a microSD card?
+  - id: 6ad252dba25e2c0240e179b6
+    answer: They can, if they upload to the cloud. A single 2K camera streaming events may use 2–4Mbps, so four triggering at once on a 5Mbps upload will drop frames, delay notifications and make video calls stutter. Check your plan's upload speed with your internet provider. Local recording avoids this because footage only crosses the network when you open the app.
+    question: Will four security cameras slow down my NBN connection?
+  - id: 6ad252dba25e2c0240e179b7
+    answer: If the video lives on a microSD card inside that camera, it goes with the thief. A base station or NVR hidden inside the house solves this, as does a cloud plan holding an off-site copy. That single scenario is the strongest argument for keeping at least your front-door camera backed up somewhere else.
+    question: What happens to my footage if someone steals the camera off the wall?
+  - id: 6ad252dba25e2c0240e179b8
+    answer: A plug-in camera using a standard Type I outlet is fine to install yourself. Anything hard-wired to 240V mains must be installed by a licensed electrician under AS/NZS wiring rules. Renters should also check their state's tenancy rules before drilling or hard-wiring — in Victoria, for example, removable cameras that aren't hard-wired can go in without permission, but a hard-wired system needs the rental provider's consent, and other states differ.
+    question: Can I install a security camera myself or do I need an electrician?
+  - id: 6ad252dba25e2c0240e179b9
+    answer: Australian rules are not one national rulebook — the OAIC says the Privacy Act doesn't cover security cameras operated by individuals in a private capacity, but state and territory surveillance devices laws, council requirements and body corporate rules may apply. Audio recording falls under listening-device rules that differ between states, so check your state's legislation or a legal-aid service, and seek legal advice for anything contentious. Practically, point cameras at your own property, avoid neighbours' windows and shared corridors, and talk to neighbours first.
+    question: Am I allowed to record audio and point a camera near my neighbour's place?
+  - id: d070738548602c3ad381f6fe
+    answer: It depends on how quickly you check. If you review clips soon after an alert, a short rolling window of a day or two can be enough. If an incident might only be noticed days later, such as a damaged car or a missing parcel, or you want continuous recording for an insurance claim, longer retention on local storage or an NVR hard drive is usually more practical than a basic cloud tier. Check how many days each plan or card size actually holds at your camera's resolution and recording mode.
+    question: How much footage history do I actually need?
 slug: local-recording-vs-cloud-subscriptions-security-cameras-australia
-excerpt: >-
-  Cloud plans buy convenience and off-site backup; microSD cards and NVRs buy
-  ownership and no ongoing fees. Here is how the two approaches compare for
-  Australian homes, including NBN upload limits, subscription costs in AUD, and
-  the privacy questions worth asking before you commit.
-keyTakeaways: >-
-  Local recording on a microSD card or NVR costs nothing ongoing and works fine
-  on slow NBN uploads, but a stolen camera takes the footage with it. Pay for
-  cloud storage only on the one or two cameras where an off-site copy genuinely
-  matters - a hybrid of both is what most Australian homes should run.
-coverImage:
-  id: 120
-  legacyId: '3978'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.622Z'
-  createdAt: '2026-10-16T16:37:23.209Z'
-  url: >-
-    /media/uploads/local_recording_vs_cloud_subscriptions_for_home_se_cover_9becbbaace.jpg
-  filename: local_recording_vs_cloud_subscriptions_for_home_se_cover_9becbbaace.jpg
-  mimeType: image/jpeg
-  filesize: 98319
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:42:16.749Z'
-dateModified: '2026-12-10T00:00:00.000Z'
-publishedAt: '2026-10-06T22:52:21.075Z'
-featured: false
 tags:
   - security cameras
   - cloud storage
@@ -41,122 +28,72 @@ tags:
   - NVR
   - Australia
   - subscriptions
-readingTimeMinutes: 7
-seoTitle: 'Local vs Cloud Camera Storage: An Australian Guide'
-seoDescription: >-
-  Compare microSD and NVR recording against paid cloud plans for home security
-  cameras in Australia - costs in AUD, NBN upload limits and privacy issues.
-seoKeywords: >-
-  local recording vs cloud security cameras, security camera cloud subscription
-  Australia, microSD security camera storage, NVR home security Australia, Arlo
-  Secure subscription cost, home security camera privacy Australia
+title: Local Recording vs Cloud Subscriptions for Home Security Cameras in Australia
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179b5
-    question: >-
-      Is a cloud camera subscription actually cheaper than buying a microSD
-      card?
-    answer: >-
-      Over five years, usually not on price alone — a $12/month plan works out
-      to roughly $700, while a 128GB high-endurance card is a one-off purchase
-      (around $100 at full retail at the time of writing, and prices vary by
-      retailer). What the subscription buys is off-site retention, longer
-      history and server-side detection, so the comparison is about what you
-      get, not just dollars. Check current AUD pricing directly with the brand,
-      as plans change regularly.
-  - id: 6ad252dba25e2c0240e179b6
-    question: Will four security cameras slow down my NBN connection?
-    answer: >-
-      They can, if they upload to the cloud. A single 2K camera streaming events
-      may use 2–4Mbps, so four triggering at once on a 5Mbps upload will drop
-      frames, delay notifications and make video calls stutter. Check your
-      plan's upload speed with your internet provider. Local recording avoids
-      this because footage only crosses the network when you open the app.
-  - id: 6ad252dba25e2c0240e179b7
-    question: What happens to my footage if someone steals the camera off the wall?
-    answer: >-
-      If the video lives on a microSD card inside that camera, it goes with the
-      thief. A base station or NVR hidden inside the house solves this, as does
-      a cloud plan holding an off-site copy. That single scenario is the
-      strongest argument for keeping at least your front-door camera backed up
-      somewhere else.
-  - id: 6ad252dba25e2c0240e179b8
-    question: Can I install a security camera myself or do I need an electrician?
-    answer: >-
-      A plug-in camera using a standard Type I outlet is fine to install
-      yourself. Anything hard-wired to 240V mains must be installed by a
-      licensed electrician under AS/NZS wiring rules. Renters should also check
-      their state's tenancy rules before drilling or hard-wiring — in Victoria,
-      for example, removable cameras that aren't hard-wired can go in without
-      permission, but a hard-wired system needs the rental provider's consent,
-      and other states differ.
-  - id: 6ad252dba25e2c0240e179b9
-    question: Am I allowed to record audio and point a camera near my neighbour's place?
-    answer: >-
-      Australian rules are not one national rulebook — the OAIC says the Privacy
-      Act doesn't cover security cameras operated by individuals in a private
-      capacity, but state and territory surveillance devices laws, council
-      requirements and body corporate rules may apply. Audio recording falls
-      under listening-device rules that differ between states, so check your
-      state's legislation or a legal-aid service, and seek legal advice for
-      anything contentious. Practically, point cameras at your own property,
-      avoid neighbours' windows and shared corridors, and talk to neighbours
-      first.
-  - id: d070738548602c3ad381f6fe
-    question: How much footage history do I actually need?
-    answer: >-
-      It depends on how quickly you check. If you review clips soon after an
-      alert, a short rolling window of a day or two can be enough. If an
-      incident might only be noticed days later, such as a damaged car or a
-      missing parcel, or you want continuous recording for an insurance claim,
-      longer retention on local storage or an NVR hard drive is usually more
-      practical than a basic cloud tier. Check how many days each plan or card
-      size actually holds at your camera's resolution and recording mode.
+_status: published
+excerpt: Cloud plans buy convenience and off-site backup; microSD cards and NVRs buy ownership and no ongoing fees. Here is how the two approaches compare for Australian homes, including NBN upload limits, subscription costs in AUD, and the privacy questions worth asking before you commit.
+gallery: []
+featured: false
+legacyId: h9z8y7mj0v347hn1oynie3sb
+postType: informative
+seoTitle: 'Local vs Cloud Camera Storage: An Australian Guide'
+createdAt: '2026-08-23T00:03:01.966Z'
+updatedAt: '2026-10-18T01:35:14.509Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.509Z'
-createdAt: '2026-08-23T00:03:01.966Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 120
+  alt: ''
+  url: /media/uploads/local_recording_vs_cloud_subscriptions_for_home_se_cover_9becbbaace.jpg
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: local_recording_vs_cloud_subscriptions_for_home_se_cover_9becbbaace.jpg
+  filesize: 98319
+  legacyId: '3978'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.209Z'
+  updatedAt: '2026-10-18T01:47:52.622Z'
+publishDate: '2026-08-23T00:42:16.749Z'
+publishedAt: '2026-10-06T22:52:21.075Z'
+seoKeywords: local recording vs cloud security cameras, security camera cloud subscription Australia, microSD security camera storage, NVR home security Australia, Arlo Secure subscription cost, home security camera privacy Australia
+dateModified: '2026-12-10T00:00:00.000Z'
+keyTakeaways: Local recording on a microSD card or NVR costs nothing ongoing and works fine on slow NBN uploads, but a stolen camera takes the footage with it. Pay for cloud storage only on the one or two cameras where an off-site copy genuinely matters - a hybrid of both is what most Australian homes should run.
+seoDescription: Compare microSD and NVR recording against paid cloud plans for home security cameras in Australia - costs in AUD, NBN upload limits and privacy issues.
+readingTimeMinutes: 7
 ---
 Every security camera sold in Australia eventually asks you the same question: where does the footage live? On a microSD card in the camera, on a hard drive in the cupboard, or on a server somewhere paid for monthly.
 

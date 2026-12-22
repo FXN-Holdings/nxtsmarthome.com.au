@@ -1,127 +1,92 @@
 ---
 id: 15
-legacyId: p1f8d3taiifnpaml7mow69ws
-title: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
+faq:
+  - id: 6ad252daa25e2c0240e17967
+    answer: It depends on the state and the circumstances, but cameras that surveil a neighbour's private areas — backyards, windows, pool areas — can breach surveillance device legislation and may also support a nuisance or harassment complaint. The usual first step is a conversation, then local council or community mediation, then legal advice.
+    question: Can my neighbour legally point a camera at my backyard?
+  - id: 6ad252daa25e2c0240e17968
+    answer: There is no universal signage requirement for a private residence, but signage helps demonstrate you are not recording covertly, which is the factor that turns a lawful camera into an unlawful one under several state surveillance device Acts. Signage is cheap and worth having.
+    question: Do I have to tell visitors my doorbell is recording?
+  - id: 6ad252daa25e2c0240e17969
+    answer: Yes, significantly. Every Australian jurisdiction has legislation restricting the recording of private conversations by a party who is not participating in them, and the thresholds are generally stricter than for optical surveillance. Many people disable audio recording on outward-facing cameras for this reason.
+    question: Is recording audio really different from video?
+  - id: 6ad252daa25e2c0240e1796a
+    answer: Generally not. The Privacy Act 1988 applies to organisations and agencies, and individuals recording for personal or household purposes usually fall outside it. State and territory surveillance device laws are the ones that apply to you, along with general nuisance and trespass principles.
+    question: Does the Privacy Act apply to my home security camera?
 slug: smart-home-privacy-cameras-australia-law
-excerpt: >-
-  Where your security camera stops being your business and starts being a legal
-  problem — surveillance device laws, neighbours, strata rules, and recording
-  audio.
-keyTakeaways: >-
-  Filming your own property is generally fine. Recording audio of private
-  conversations, pointing cameras into a neighbour's private space, and
-  installing cameras on strata common property are the three areas that cause
-  real trouble.
-coverImage:
-  id: 962
-  alt: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.580Z'
-  createdAt: '2026-10-18T02:08:23.580Z'
-  url: /media/uploads/smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
-  filename: smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 16956
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/smart-home-privacy-cameras-australia-law.webp
-coverImageAlt: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
-gallery: []
-postType: informative
-publishDate: '2026-04-30T00:00:00.000Z'
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-06T18:42:59.248Z'
-featured: false
 tags:
   - Privacy
   - Security cameras
   - Australia
   - Regulations
   - Strata
-readingTimeMinutes: 6
-seoTitle: Smart Home Cameras and Australian Privacy Law
-seoDescription: >-
-  Understand Australian surveillance laws, neighbour privacy concerns, strata
-  rules, and audio recording limits for home security cameras.
-sourceUrl: 'https://nxtsmarthome.com.au/security/smart-home-privacy-cameras-australia-law/'
+title: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17967
-    question: Can my neighbour legally point a camera at my backyard?
-    answer: >-
-      It depends on the state and the circumstances, but cameras that surveil a
-      neighbour's private areas — backyards, windows, pool areas — can breach
-      surveillance device legislation and may also support a nuisance or
-      harassment complaint. The usual first step is a conversation, then local
-      council or community mediation, then legal advice.
-  - id: 6ad252daa25e2c0240e17968
-    question: Do I have to tell visitors my doorbell is recording?
-    answer: >-
-      There is no universal signage requirement for a private residence, but
-      signage helps demonstrate you are not recording covertly, which is the
-      factor that turns a lawful camera into an unlawful one under several state
-      surveillance device Acts. Signage is cheap and worth having.
-  - id: 6ad252daa25e2c0240e17969
-    question: Is recording audio really different from video?
-    answer: >-
-      Yes, significantly. Every Australian jurisdiction has legislation
-      restricting the recording of private conversations by a party who is not
-      participating in them, and the thresholds are generally stricter than for
-      optical surveillance. Many people disable audio recording on
-      outward-facing cameras for this reason.
-  - id: 6ad252daa25e2c0240e1796a
-    question: Does the Privacy Act apply to my home security camera?
-    answer: >-
-      Generally not. The Privacy Act 1988 applies to organisations and agencies,
-      and individuals recording for personal or household purposes usually fall
-      outside it. State and territory surveillance device laws are the ones that
-      apply to you, along with general nuisance and trespass principles.
+_status: published
+excerpt: Where your security camera stops being your business and starts being a legal problem — surveillance device laws, neighbours, strata rules, and recording audio.
+gallery: []
+featured: false
+legacyId: p1f8d3taiifnpaml7mow69ws
+postType: informative
+seoTitle: Smart Home Cameras and Australian Privacy Law
+createdAt: '2026-08-13T00:43:45.613Z'
+sourceUrl: https://nxtsmarthome.com.au/security/smart-home-privacy-cameras-australia-law/
+updatedAt: '2026-10-18T02:08:23.590Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.590Z'
-createdAt: '2026-08-13T00:43:45.613Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 962
+  alt: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
+  url: /media/uploads/smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-privacy-cameras-australia-law-cover-2026-10-18.webp
+  filesize: 16956
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.580Z'
+  updatedAt: '2026-10-18T02:08:23.580Z'
+publishDate: '2026-04-30T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.248Z'
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: Filming your own property is generally fine. Recording audio of private conversations, pointing cameras into a neighbour's private space, and installing cameras on strata common property are the three areas that cause real trouble.
+coverImageAlt: 'Smart Home Cameras and Australian Privacy Law: What You Need to Know'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-privacy-cameras-australia-law.webp
+seoDescription: Understand Australian surveillance laws, neighbour privacy concerns, strata rules, and audio recording limits for home security cameras.
+readingTimeMinutes: 6
 ---
 Security cameras are the most legally sensitive devices in a smart home. They are also the ones people install with the least thought about where the lines sit.
 

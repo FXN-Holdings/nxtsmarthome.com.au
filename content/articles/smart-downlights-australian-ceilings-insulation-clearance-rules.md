@@ -1,40 +1,22 @@
 ---
 id: 33
-legacyId: vo86z9ud3bdozr1iexu55ofh
-title: 'Smart Downlights in Australian Ceilings: Insulation Clearance Rules, Explained'
+faq:
+  - id: 6ad252dba25e2c0240e179ba
+    answer: Only if the housing itself is rated for that insulation arrangement — the classification marking (for example non-IC, Do-Not-Cover, CA90, IC or IC-4) belongs to the luminaire, not the lamp inside it. Swapping in a smart globe does not change what the fitting is rated for. If insulation has been topped up since the fittings went in, get a licensed electrician to check the fittings' markings and clearances. The federal Your Home guide says older halogen and incandescent downlights cannot be covered with insulation and recommends replacing them with IC-4 rated LEDs.
+    question: Can I put a smart GU10 globe into my existing downlight if the roof space is fully insulated?
+  - id: 6ad252dba25e2c0240e179bb
+    answer: 'If the downlights can''t take a replaceable globe, a smart dimmer module behind the switch or a smart wall switch is usually far cheaper than replacing every fitting. Both give you one control point per circuit rather than per light. Both are hardwired work: official guidance from Energy Safe Victoria and the NSW Government says light switch work is not DIY and must be done by a licensed electrician, so check your own state''s rules.'
+    question: What's the cheapest way to add dimming and schedules to fixed integrated LED downlights?
+  - id: 6ad252dba25e2c0240e179bc
+    answer: The driver, radio and microcontroller all sit in a plasterboard hole in a roof space that can exceed 50°C in a Perth or Brisbane summer, and electrolytic capacitors in the driver are the usual failure point. Capacitor makers' rule of thumb is that their expected life roughly halves for every 10°C rise in ambient temperature — a general approximation, not a figure for any particular downlight. Brands that publish an L70 figure and an ambient rating such as Ta 40°C or Ta 45°C at least tell you what the fitting is specified for. Keeping the smarts in a wall cavity instead of the ceiling avoids the problem entirely.
+    question: Why do budget smart downlights seem to fail after a couple of years?
+  - id: 6ad252dba25e2c0240e179bd
+    answer: Stick to replaceable smart globes if your downlights take them, plus floor and table lamps on smart plugs. Hardwired changes, including dimmer modules and switch replacements, are out. Rules on alterations to fixtures differ between states and territories, so check with your state's residential tenancies authority and talk to your landlord before changing anything.
+    question: I'm renting — what can I actually do without the landlord getting involved?
+  - id: 6ad252dba25e2c0240e179be
+    answer: Past about six lights, a low-power mesh is the better architecture — mains-powered lights act as repeaters, and cheap Wi-Fi chipsets handle roaming and reconnection poorly. Decide on your protocol before buying fittings, because mixing Wi-Fi in one room with Zigbee in another leaves you with two apps and inconsistent scenes.
+    question: How many Wi-Fi smart lights is too many before I should switch to Zigbee or Thread?
 slug: smart-downlights-australian-ceilings-insulation-clearance-rules
-excerpt: >-
-  Retrofit globe, smart dimmer module, smart switch or full replacement
-  downlight? Here is how each option works in a typical Australian ceiling, what
-  the AS/NZS abutment and coverage markings (IC, IC-4, CA90, Do-Not-Cover,
-  non-IC) actually mean, and where you need a licensed electrician.
-keyTakeaways: >-
-  Before buying smart downlights, check the classification marking on the
-  fitting: non-IC fittings are not for homes, Do-Not-Cover fittings need the
-  clearances in their instructions, CA90 may be abutted but not covered, and IC
-  and IC-4 may be both abutted and covered. Globe swaps are DIY, but any
-  hardwired dimmer module, smart switch or full downlight replacement must be
-  done by a licensed electrician.
-coverImage:
-  id: 65
-  legacyId: '3979'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.618Z'
-  createdAt: '2026-10-16T16:37:22.938Z'
-  url: >-
-    /media/uploads/smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
-  filename: smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
-  mimeType: image/webp
-  filesize: 95980
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:42:31.055Z'
-dateModified: '2026-09-24T07:42:54.336Z'
-publishedAt: '2026-10-06T18:42:59.927Z'
-featured: false
 tags:
   - smart lighting
   - downlights
@@ -43,120 +25,72 @@ tags:
   - home assistant
   - renters
   - electrical safety
-readingTimeMinutes: 7
-seoTitle: 'Smart Downlights AU: Insulation Clearance Rules'
-seoDescription: >-
-  Understand smart downlights in Australian ceilings, what IC and IC-4
-  insulation clearance ratings mean, and when you need a licensed electrician.
-seoKeywords: >-
-  smart downlights australia, IC-4 rated downlights, AS/NZS insulation
-  clearance, smart dimmer module australia, zigbee downlights, GU10 smart
-  globes, downlight installation rules
+title: 'Smart Downlights in Australian Ceilings: Insulation Clearance Rules, Explained'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179ba
-    question: >-
-      Can I put a smart GU10 globe into my existing downlight if the roof space
-      is fully insulated?
-    answer: >-
-      Only if the housing itself is rated for that insulation arrangement — the
-      classification marking (for example non-IC, Do-Not-Cover, CA90, IC or
-      IC-4) belongs to the luminaire, not the lamp inside it. Swapping in a
-      smart globe does not change what the fitting is rated for. If insulation
-      has been topped up since the fittings went in, get a licensed electrician
-      to check the fittings' markings and clearances. The federal Your Home
-      guide says older halogen and incandescent downlights cannot be covered
-      with insulation and recommends replacing them with IC-4 rated LEDs.
-  - id: 6ad252dba25e2c0240e179bb
-    question: >-
-      What's the cheapest way to add dimming and schedules to fixed integrated
-      LED downlights?
-    answer: >-
-      If the downlights can't take a replaceable globe, a smart dimmer module
-      behind the switch or a smart wall switch is usually far cheaper than
-      replacing every fitting. Both give you one control point per circuit
-      rather than per light. Both are hardwired work: official guidance from
-      Energy Safe Victoria and the NSW Government says light switch work is not
-      DIY and must be done by a licensed electrician, so check your own state's
-      rules.
-  - id: 6ad252dba25e2c0240e179bc
-    question: Why do budget smart downlights seem to fail after a couple of years?
-    answer: >-
-      The driver, radio and microcontroller all sit in a plasterboard hole in a
-      roof space that can exceed 50°C in a Perth or Brisbane summer, and
-      electrolytic capacitors in the driver are the usual failure point.
-      Capacitor makers' rule of thumb is that their expected life roughly halves
-      for every 10°C rise in ambient temperature — a general approximation, not
-      a figure for any particular downlight. Brands that publish an L70 figure
-      and an ambient rating such as Ta 40°C or Ta 45°C at least tell you what
-      the fitting is specified for. Keeping the smarts in a wall cavity instead
-      of the ceiling avoids the problem entirely.
-  - id: 6ad252dba25e2c0240e179bd
-    question: >-
-      I'm renting — what can I actually do without the landlord getting
-      involved?
-    answer: >-
-      Stick to replaceable smart globes if your downlights take them, plus floor
-      and table lamps on smart plugs. Hardwired changes, including dimmer
-      modules and switch replacements, are out. Rules on alterations to fixtures
-      differ between states and territories, so check with your state's
-      residential tenancies authority and talk to your landlord before changing
-      anything.
-  - id: 6ad252dba25e2c0240e179be
-    question: >-
-      How many Wi-Fi smart lights is too many before I should switch to Zigbee
-      or Thread?
-    answer: >-
-      Past about six lights, a low-power mesh is the better architecture —
-      mains-powered lights act as repeaters, and cheap Wi-Fi chipsets handle
-      roaming and reconnection poorly. Decide on your protocol before buying
-      fittings, because mixing Wi-Fi in one room with Zigbee in another leaves
-      you with two apps and inconsistent scenes.
+_status: published
+excerpt: Retrofit globe, smart dimmer module, smart switch or full replacement downlight? Here is how each option works in a typical Australian ceiling, what the AS/NZS abutment and coverage markings (IC, IC-4, CA90, Do-Not-Cover, non-IC) actually mean, and where you need a licensed electrician.
+gallery: []
+featured: false
+legacyId: vo86z9ud3bdozr1iexu55ofh
+postType: informative
+seoTitle: 'Smart Downlights AU: Insulation Clearance Rules'
+createdAt: '2026-08-23T00:04:19.659Z'
+updatedAt: '2026-10-18T01:35:14.533Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.533Z'
-createdAt: '2026-08-23T00:04:19.659Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 65
+  alt: ''
+  url: /media/uploads/smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: smart_downlights_in_australian_ceilings_insulation_cover_e28c077eff.webp
+  filesize: 95980
+  legacyId: '3979'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.938Z'
+  updatedAt: '2026-10-18T01:47:52.618Z'
+publishDate: '2026-08-23T00:42:31.055Z'
+publishedAt: '2026-10-06T18:42:59.927Z'
+seoKeywords: smart downlights australia, IC-4 rated downlights, AS/NZS insulation clearance, smart dimmer module australia, zigbee downlights, GU10 smart globes, downlight installation rules
+dateModified: '2026-09-24T07:42:54.336Z'
+keyTakeaways: 'Before buying smart downlights, check the classification marking on the fitting: non-IC fittings are not for homes, Do-Not-Cover fittings need the clearances in their instructions, CA90 may be abutted but not covered, and IC and IC-4 may be both abutted and covered. Globe swaps are DIY, but any hardwired dimmer module, smart switch or full downlight replacement must be done by a licensed electrician.'
+seoDescription: Understand smart downlights in Australian ceilings, what IC and IC-4 insulation clearance ratings mean, and when you need a licensed electrician.
+readingTimeMinutes: 7
 ---
 Smart downlights look like a simple upgrade. In practice, the ceiling is the complicated part. Most Australian homes built or renovated in the last twenty years have fixed, integrated LED downlights wired into a lighting circuit, sitting in a roof space that is increasingly full of bulk insulation. Get the combination wrong and you either void the fitting's warranty, cook the driver, or create a genuine fire risk.
 

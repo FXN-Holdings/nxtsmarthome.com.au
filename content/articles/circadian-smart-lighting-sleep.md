@@ -1,161 +1,113 @@
 ---
 id: 63
-legacyId: gsj8i55632x46x1qcdpdo3o5
-title: Do Circadian Smart Lights Improve Sleep? Tunable White Explained
-slug: circadian-smart-lighting-sleep
-excerpt: >-
-  Tunable white smart bulbs let you shift from cool daylight tones to warm
-  evening light on a schedule. Here's what circadian lighting can realistically
-  do for your sleep routine, and how to set it up in an Australian home.
-keyTakeaways: >-
-  They can help as a routine aid, but there's no guaranteed improvement in
-  sleep. Tunable white bulbs let you shift from cool, bright light during the
-  day to warmer, dimmer light in the hour or two before bed, and app schedules
-  make that automatic. Light is only one factor in sleep, so treat them as a
-  comfort tool rather than a medical device.
-coverImage:
-  id: 133
-  legacyId: '7428'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.392Z'
-  createdAt: '2026-10-16T16:37:23.271Z'
-  url: >-
-    /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_cover_c2e8a66b56.jpg
-  filename: do_circadian_smart_lights_improve_sleep_tunable_wh_cover_c2e8a66b56.jpg
-  mimeType: image/jpeg
-  filesize: 45175
-  width: 1024
-  height: 576
-gallery:
-  - id: 134
-    legacyId: '7429'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.397Z'
-    createdAt: '2026-10-16T16:37:23.275Z'
-    url: >-
-      /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_1_82e7361152.jpg
-    filename: >-
-      do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_1_82e7361152.jpg
-    mimeType: image/jpeg
-    filesize: 48636
-    width: 1024
-    height: 768
-  - id: 135
-    legacyId: '7427'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.401Z'
-    createdAt: '2026-10-16T16:37:23.280Z'
-    url: >-
-      /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.webp
-    filename: >-
-      do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.jpg
-    mimeType: image/jpeg
-    filesize: 113266
-    width: 1024
-    height: 768
-postType: informative
-publishedAt: '2026-10-06T22:52:21.492Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: 'Circadian Smart Lights and Sleep: Tunable White Explained'
-seoDescription: >-
-  Learn what circadian smart lighting can realistically do for your sleep
-  routine, how tunable white bulbs work, and how to set them up in Australia.
-seoKeywords: >-
-  circadian lighting, tunable white smart bulbs, smart lighting for sleep,
-  colour temperature lighting Australia, Philips Hue tunable white
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a5f
+    answer: They may support a more relaxing evening routine by reducing bright, blue-toned light before bed, but there's no guaranteed sleep outcome. Sleep quality depends on many factors beyond lighting, so it's best to treat tunable bulbs as one part of a wind-down routine rather than a standalone fix.
     question: Do tunable white bulbs really help you sleep better?
-    answer: >-
-      They may support a more relaxing evening routine by reducing bright,
-      blue-toned light before bed, but there's no guaranteed sleep outcome.
-      Sleep quality depends on many factors beyond lighting, so it's best to
-      treat tunable bulbs as one part of a wind-down routine rather than a
-      standalone fix.
   - id: 6ad252dba25e2c0240e17a60
+    answer: Warmer, amber-toned white light is generally considered more relaxing for evening use than cool, blue-toned white light. The exact Kelvin range will depend on the specific bulb, so check the product's app or packaging for its supported range.
     question: What colour temperature is best for bedrooms at night?
-    answer: >-
-      Warmer, amber-toned white light is generally considered more relaxing for
-      evening use than cool, blue-toned white light. The exact Kelvin range will
-      depend on the specific bulb, so check the product's app or packaging for
-      its supported range.
   - id: 6ad252dba25e2c0240e17a61
+    answer: Yes, in most cases. Smart bulbs that screw or bayonet into existing fittings don't require rewiring and can usually be removed when you move out. Check your lease and speak with your property manager if you're unsure about any restrictions.
     question: Can I use circadian lighting in a rental property?
-    answer: >-
-      Yes, in most cases. Smart bulbs that screw or bayonet into existing
-      fittings don't require rewiring and can usually be removed when you move
-      out. Check your lease and speak with your property manager if you're
-      unsure about any restrictions.
   - id: 6ad252dba25e2c0240e17a62
+    answer: Not necessarily. Hub-based systems like Hue offer richer automation and scheduling, while standalone Wi-Fi bulbs, such as the TP-Link Tapo L530E, connect directly to your home network without extra hardware. The right choice depends on how much automation you want.
     question: Do I need a hub like the Philips Hue Bridge for tunable white lighting?
-    answer: >-
-      Not necessarily. Hub-based systems like Hue offer richer automation and
-      scheduling, while standalone Wi-Fi bulbs, such as the TP-Link Tapo L530E,
-      connect directly to your home network without extra hardware. The right
-      choice depends on how much automation you want.
   - id: 6ad252dba25e2c0240e17a63
+    answer: This is still debated, and we can't state it as settled fact. Some people simply find warm, dim light more comfortable in the evening, regardless of any specific claims about blue light. If you have particular health concerns, it's worth discussing with a healthcare professional.
     question: Is blue light from smart bulbs actually harmful?
-    answer: >-
-      This is still debated, and we can't state it as settled fact. Some people
-      simply find warm, dim light more comfortable in the evening, regardless of
-      any specific claims about blue light. If you have particular health
-      concerns, it's worth discussing with a healthcare professional.
   - id: 6ad252dba25e2c0240e17a64
+    answer: Smart switches generally control power and sometimes dimming, but they don't usually control colour temperature the way smart bulbs do. If colour tuning matters to you, a smart bulb is typically the more direct solution.
     question: Will smart switches work with tunable white bulbs?
-    answer: >-
-      Smart switches generally control power and sometimes dimming, but they
-      don't usually control colour temperature the way smart bulbs do. If colour
-      tuning matters to you, a smart bulb is typically the more direct solution.
+slug: circadian-smart-lighting-sleep
+title: Do Circadian Smart Lights Improve Sleep? Tunable White Explained
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Tunable white smart bulbs let you shift from cool daylight tones to warm evening light on a schedule. Here's what circadian lighting can realistically do for your sleep routine, and how to set it up in an Australian home.
+gallery:
+  - id: 134
+    alt: ''
+    url: /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_1_82e7361152.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_1_82e7361152.jpg
+    filesize: 48636
+    legacyId: '7429'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.275Z'
+    updatedAt: '2026-10-18T01:47:52.397Z'
+  - id: 135
+    alt: ''
+    url: /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: do_circadian_smart_lights_improve_sleep_tunable_wh_gallery_2_120e75d90f.jpg
+    filesize: 113266
+    legacyId: '7427'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.280Z'
+    updatedAt: '2026-10-18T01:47:52.401Z'
+featured: false
+legacyId: gsj8i55632x46x1qcdpdo3o5
+postType: informative
+seoTitle: 'Circadian Smart Lights and Sleep: Tunable White Explained'
+createdAt: '2026-09-24T04:04:19.297Z'
+updatedAt: '2026-10-18T01:20:49.496Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.496Z'
-createdAt: '2026-09-24T04:04:19.297Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 133
+  alt: ''
+  url: /media/uploads/do_circadian_smart_lights_improve_sleep_tunable_wh_cover_c2e8a66b56.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: do_circadian_smart_lights_improve_sleep_tunable_wh_cover_c2e8a66b56.jpg
+  filesize: 45175
+  legacyId: '7428'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.271Z'
+  updatedAt: '2026-10-18T01:47:52.392Z'
+publishedAt: '2026-10-06T22:52:21.492Z'
+seoKeywords: circadian lighting, tunable white smart bulbs, smart lighting for sleep, colour temperature lighting Australia, Philips Hue tunable white
+keyTakeaways: They can help as a routine aid, but there's no guaranteed improvement in sleep. Tunable white bulbs let you shift from cool, bright light during the day to warmer, dimmer light in the hour or two before bed, and app schedules make that automatic. Light is only one factor in sleep, so treat them as a comfort tool rather than a medical device.
+seoDescription: Learn what circadian smart lighting can realistically do for your sleep routine, how tunable white bulbs work, and how to set them up in Australia.
+readingTimeMinutes: 7
 ---
 Circadian smart lights may support better sleep by shifting from cool, blue-rich white light during the day to warmer, dimmer tones in the evening, loosely mimicking natural daylight patterns. There's no guaranteed medical outcome, but tunable white bulbs let you reduce bright blue-toned light before bed and build a more consistent day-night lighting routine. These principles also translate well to younger family members; see our practical guide to setting up [smart lighting in kids' bedrooms](/lighting/smart-lighting-kids-rooms/) for calmer bedtimes and gentle wake-up routines.
 

@@ -1,27 +1,101 @@
 ---
 id: 111
-title: "Which Smart Devices Draw Power Doing Nothing?"
-slug: "which-smart-devices-draw-power-doing-nothing"
-excerpt: "Smart speakers, plugs and hubs keep drawing power while they wait for a command. Here are the published idle figures, how to work out a yearly cost, and when to switch off at the wall."
-keyTakeaways: "Yes. Smart bulbs, plugs, speakers and hubs use a little power while they wait for a command, and the Australian Government says a home automation system adds to your standby load. Speakers have the clearest published figures. Google lists 2.4 W for its Nest speakers on standby. Smart devices still generally save more energy than they use."
-coverImage: {"id":1000,"alt":"Which Smart Devices Draw Power Doing Nothing","caption":"AI-generated illustration","updatedAt":"2026-10-23T07:52:42.495Z","createdAt":"2026-10-23T07:52:42.495Z","url":"/media/uploads/which-smart-devices-draw-power-doing-nothing-cover.webp","filename":"which-smart-devices-draw-power-doing-nothing-cover.webp","mimeType":"image/webp","filesize":27034,"width":1024,"height":576}
-gallery: [{"id":999,"alt":"Why smart devices never fully switch off — illustration","caption":"AI-generated illustration","updatedAt":"2026-10-23T07:52:41.819Z","createdAt":"2026-10-23T07:52:41.819Z","url":"/media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-1.webp","filename":"which-smart-devices-draw-power-doing-nothing-gallery-1.webp","mimeType":"image/webp","filesize":26152,"width":1024,"height":768},{"id":998,"alt":"Smart bulbs and lighting controllers — illustration","caption":"AI-generated illustration","updatedAt":"2026-10-23T07:52:41.729Z","createdAt":"2026-10-23T07:52:41.728Z","url":"/media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-2.webp","filename":"which-smart-devices-draw-power-doing-nothing-gallery-2.webp","mimeType":"image/webp","filesize":21728,"width":1024,"height":768}]
-postType: "informative"
-publishDate: "2026-10-24T07:44:44.146Z"
-showFrom: "2026-10-24T07:44:44.146Z"
-publishedAt: "2026-10-23T07:52:42.499Z"
+faq:
+  - answer: It can. The government says a [mobile phone charger can draw energy](https://www.energy.gov.au/households/manage-your-energy-bills/reduce-your-energy-bills-home) when your phone isn't connected. Switch it off at the wall or unplug it when you're done.
+    question: Does a phone charger use power with nothing plugged in?
+  - answer: CHOICE recommends switching appliances off at the wall [when you go on holiday](https://www.choice.com.au/home-improvement/energy-saving/standby-energy-savers/articles/should-i-turn-my-appliances-off-at-powerpoint?nb=1). Leave the fridge and any medical equipment running, along with anything else that needs to stay on.
+    question: Should I switch everything off before a holiday?
+  - answer: A CHOICE expert said the average home had [15–17 internet-connected devices in 2018](https://www.choice.com.au/home-improvement/energy-saving/standby-energy-savers/articles/should-i-turn-my-appliances-off-at-powerpoint?nb=1). They expected that number to more than double by 2022. These are older figures from an article last updated in June 2021.
+    question: How many connected devices does a typical Australian home have?
+  - answer: The published figures here can't settle that. The E Source numbers cover first-generation Google Home and Echo models. Apple's HomePod figure is from 2018. Measure your own speaker with a monitoring plug for a current answer.
+    question: Do newer smart speakers use less power than the first ones?
+slug: which-smart-devices-draw-power-doing-nothing
+title: Which Smart Devices Draw Power Doing Nothing?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart speakers, plugs and hubs keep drawing power while they wait for a command. Here are the published idle figures, how to work out a yearly cost, and when to switch off at the wall.
+gallery:
+  - id: 999
+    alt: Why smart devices never fully switch off — illustration
+    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-1.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: which-smart-devices-draw-power-doing-nothing-gallery-1.webp
+    filesize: 26152
+    mimeType: image/webp
+    createdAt: '2026-10-23T07:52:41.819Z'
+    updatedAt: '2026-10-23T07:52:41.819Z'
+  - id: 998
+    alt: Smart bulbs and lighting controllers — illustration
+    url: /media/uploads/which-smart-devices-draw-power-doing-nothing-gallery-2.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: which-smart-devices-draw-power-doing-nothing-gallery-2.webp
+    filesize: 21728
+    mimeType: image/webp
+    createdAt: '2026-10-23T07:52:41.728Z'
+    updatedAt: '2026-10-23T07:52:41.729Z'
+postType: informative
+seoTitle: Which Smart Devices Use Standby Power? Australian Guide
+showFrom: '2026-10-24T07:44:44.146Z'
+createdAt: '2026-10-23T07:52:42.503Z'
+updatedAt: '2026-12-10T09:02:36.956Z'
+categories:
+  - id: 3
+    name: Energy
+    slug: energy
+    order: 0
+    _status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 1000
+  alt: Which Smart Devices Draw Power Doing Nothing
+  url: /media/uploads/which-smart-devices-draw-power-doing-nothing-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: which-smart-devices-draw-power-doing-nothing-cover.webp
+  filesize: 27034
+  mimeType: image/webp
+  createdAt: '2026-10-23T07:52:42.495Z'
+  updatedAt: '2026-10-23T07:52:42.495Z'
+publishDate: '2026-10-24T07:44:44.146Z'
+publishedAt: '2026-10-23T07:52:42.499Z'
+seoKeywords: ''
+dateModified: '2026-12-10T09:02:36.956Z'
+keyTakeaways: Yes. Smart bulbs, plugs, speakers and hubs use a little power while they wait for a command, and the Australian Government says a home automation system adds to your standby load. Speakers have the clearest published figures. Google lists 2.4 W for its Nest speakers on standby. Smart devices still generally save more energy than they use.
+seoDescription: Smart speakers, plugs and hubs draw standby power. See published idle figures, how to work out the yearly cost and when to switch off at the wall.
 readingTimeMinutes: 7
-seoTitle: "Which Smart Devices Use Standby Power? Australian Guide"
-seoDescription: "Smart speakers, plugs and hubs draw standby power. See published idle figures, how to work out the yearly cost and when to switch off at the wall."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"Does a phone charger use power with nothing plugged in?","answer":"It can. The government says a [mobile phone charger can draw energy](https://www.energy.gov.au/households/manage-your-energy-bills/reduce-your-energy-bills-home) when your phone isn't connected. Switch it off at the wall or unplug it when you're done."},{"question":"Should I switch everything off before a holiday?","answer":"CHOICE recommends switching appliances off at the wall [when you go on holiday](https://www.choice.com.au/home-improvement/energy-saving/standby-energy-savers/articles/should-i-turn-my-appliances-off-at-powerpoint?nb=1). Leave the fridge and any medical equipment running, along with anything else that needs to stay on."},{"question":"How many connected devices does a typical Australian home have?","answer":"A CHOICE expert said the average home had [15–17 internet-connected devices in 2018](https://www.choice.com.au/home-improvement/energy-saving/standby-energy-savers/articles/should-i-turn-my-appliances-off-at-powerpoint?nb=1). They expected that number to more than double by 2022. These are older figures from an article last updated in June 2021."},{"question":"Do newer smart speakers use less power than the first ones?","answer":"The published figures here can't settle that. The E Source numbers cover first-generation Google Home and Echo models. Apple's HomePod figure is from 2018. Measure your own speaker with a monitoring plug for a current answer."}]
-categories: [{"id":3,"legacyId":"x4x6ijm6yyzgidc7zrbnx1m2","name":"Energy","slug":"energy","order":0,"updatedAt":"2026-10-16T16:37:46.212Z","createdAt":"2026-08-13T00:43:41.748Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T09:02:36.956Z"
-createdAt: "2026-10-23T07:52:42.503Z"
-_status: "published"
-dateModified: "2026-12-10T09:02:36.956Z"
 ---
 
 Yes. Smart bulbs, plugs, speakers and hubs use a little power while they wait for a command, and [the Australian Government says](https://www.energy.gov.au/smart-homes) a home automation system adds to your standby load. Speakers have the clearest published figures. Google lists 2.4 W for its Nest speakers on standby. Smart devices still generally save more energy than they use.

@@ -1,32 +1,86 @@
 ---
 id: 1
-legacyId: "h8brlfxglq9inv3q3cw4d2qn"
-title: "Which Smart Home Platform Should You Choose in Australia?"
-slug: "best-smart-home-platform-australia"
-excerpt: "Compare Apple Home, Google Home, Amazon Alexa, SmartThings and Home Assistant by hub needs, camera costs, privacy checks and Zigbee or Z-Wave support for Australian homes."
-keyTakeaways: "This guide does not rank Apple Home, Google Home, Amazon Alexa, SmartThings or Home Assistant. The right fit depends on the phones in your household, whether you want camera recording, and how much setup you want to manage. Matter makes the choice less permanent, because one device can work with several apps. You still pick the app you open every day."
-coverImage: {"id":957,"alt":"Which Smart Home Platform Should You Choose in Australia?","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.347Z","createdAt":"2026-10-18T02:08:23.345Z","url":"/media/uploads/best-smart-home-platform-australia-cover-2026-10-18.webp","filename":"best-smart-home-platform-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":20864,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp"
-coverImageAlt: "Which Smart Home Platform Should You Choose in Australia?"
+faq:
+  - answer: Google says that without IPv6 enabled on your home wireless network, setup may appear to succeed at times. Control and other functions can still fail later ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Check that IPv6 is enabled before you rely on Matter devices.
+    question: Do Matter devices need IPv6?
+  - answer: Google says a Thread border router is needed for homes that mix Thread and Wi-Fi Matter devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Google also says battery-powered Thread devices last longer than battery-powered Wi-Fi devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)).
+    question: Do I need a Thread border router?
+slug: best-smart-home-platform-australia
+tags:
+  - Platforms
+  - Apple Home
+  - Google Home
+  - Alexa
+  - Home Assistant
+  - Buying advice
+title: Which Smart Home Platform Should You Choose in Australia?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Compare Apple Home, Google Home, Amazon Alexa, SmartThings and Home Assistant by hub needs, camera costs, privacy checks and Zigbee or Z-Wave support for Australian homes.
 gallery: []
-postType: "buying-guide"
-publishDate: "2026-02-03T00:00:00.000Z"
-dateModified: "2026-12-10T04:41:08.969Z"
-publishedAt: "2026-10-06T18:42:59.551Z"
 featured: true
-tags: ["Platforms","Apple Home","Google Home","Alexa","Home Assistant","Buying advice"]
+legacyId: h8brlfxglq9inv3q3cw4d2qn
+postType: buying-guide
+seoTitle: Comparing Smart Home Platforms in Australia
+createdAt: '2026-08-13T00:43:43.003Z'
+sourceUrl: https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/
+updatedAt: '2026-12-10T04:41:08.969Z'
+categories:
+  - id: 5
+    name: Hubs & Platforms
+    slug: hubs-and-platforms
+    order: 0
+    _status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 957
+  alt: Which Smart Home Platform Should You Choose in Australia?
+  url: /media/uploads/best-smart-home-platform-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: best-smart-home-platform-australia-cover-2026-10-18.webp
+  filesize: 20864
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.345Z'
+  updatedAt: '2026-10-18T02:08:23.347Z'
+publishDate: '2026-02-03T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.551Z'
+seoKeywords: ''
+dateModified: '2026-12-10T04:41:08.969Z'
+keyTakeaways: This guide does not rank Apple Home, Google Home, Amazon Alexa, SmartThings or Home Assistant. The right fit depends on the phones in your household, whether you want camera recording, and how much setup you want to manage. Matter makes the choice less permanent, because one device can work with several apps. You still pick the app you open every day.
+coverImageAlt: Which Smart Home Platform Should You Choose in Australia?
+coverImageUrl: https://nxtsmarthome.com.au/covers/best-smart-home-platform-australia.webp
+seoDescription: Compare Apple Home, Google Home, Alexa, SmartThings and Home Assistant by hub needs, camera storage, privacy and Matter support for Australian homes.
 readingTimeMinutes: 5
-seoTitle: "Comparing Smart Home Platforms in Australia"
-seoDescription: "Compare Apple Home, Google Home, Alexa, SmartThings and Home Assistant by hub needs, camera storage, privacy and Matter support for Australian homes."
-sourceUrl: "https://nxtsmarthome.com.au/hubs-and-platforms/best-smart-home-platform-australia/"
-source: "ai"
-faq: [{"question":"Do Matter devices need IPv6?","answer":"Google says that without IPv6 enabled on your home wireless network, setup may appear to succeed at times. Control and other functions can still fail later ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Check that IPv6 is enabled before you rely on Matter devices."},{"question":"Do I need a Thread border router?","answer":"Google says a Thread border router is needed for homes that mix Thread and Wi-Fi Matter devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG)). Google also says battery-powered Thread devices last longer than battery-powered Wi-Fi devices ([Google Home support page on Matter](https://support.google.com/googlehome/answer/12391458?hl=en-SG))."}]
-categories: [{"id":5,"legacyId":"rdw596573jt32mz2tvel8fjw","name":"Hubs & Platforms","slug":"hubs-and-platforms","order":0,"updatedAt":"2026-10-16T16:37:46.228Z","createdAt":"2026-08-13T00:43:41.866Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T04:41:08.969Z"
-createdAt: "2026-08-13T00:43:43.003Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 This guide does not rank Apple Home, Google Home, Amazon Alexa, SmartThings or Home Assistant. The right fit depends on the phones in your household, whether you want camera recording, and how much setup you want to manage. Matter makes the choice less permanent, because one device can work with several apps. You still pick the app you open every day.

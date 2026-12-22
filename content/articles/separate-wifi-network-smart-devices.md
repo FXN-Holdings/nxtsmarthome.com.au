@@ -1,166 +1,113 @@
 ---
 id: 75
-legacyId: qg31bk2h528rj82ofrefatv8
-title: How to Set Up a Separate Wi-Fi Network for Smart Devices
-slug: separate-wifi-network-smart-devices
-excerpt: >-
-  Splitting your smart bulbs, plugs and speakers onto their own Wi-Fi network
-  improves security and stops laggy streaming. Here's how Australian households
-  can set one up using a standard router or mesh system.
-keyTakeaways: >-
-  Create a guest network or second SSID in your existing router's settings, give
-  it its own strong password, then reset and reconnect your Wi-Fi bulbs, plugs,
-  speakers and cameras to it. Turn client isolation off if devices need to talk
-  to each other locally, and test voice control and automations afterwards. With
-  only two or three plugs and no cameras, it's barely worth doing.
-coverImage:
-  id: 35
-  legacyId: '7490'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.233Z'
-  createdAt: '2026-10-16T16:37:22.789Z'
-  url: >-
-    /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_cover_b2c60d71e9.jpg
-  filename: how_to_set_up_a_separate_wi_fi_network_for_smart_d_cover_b2c60d71e9.jpg
-  mimeType: image/jpeg
-  filesize: 40070
-  width: 1024
-  height: 576
-gallery:
-  - id: 36
-    legacyId: '7489'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.237Z'
-    createdAt: '2026-10-16T16:37:22.794Z'
-    url: >-
-      /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_1_4864322a51.jpg
-    filename: >-
-      how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_1_4864322a51.jpg
-    mimeType: image/jpeg
-    filesize: 60792
-    width: 1024
-    height: 768
-  - id: 37
-    legacyId: '7491'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.246Z'
-    createdAt: '2026-10-16T16:37:22.799Z'
-    url: >-
-      /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_2_7962d4e92b.jpg
-    filename: >-
-      how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_2_7962d4e92b.jpg
-    mimeType: image/jpeg
-    filesize: 64829
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-06T18:42:58.926Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: "A Separate Wi-Fi Network for Smart Home Devices"
-seoDescription: >-
-  Learn how Australian households can create a separate Wi-Fi network for smart
-  bulbs, plugs and speakers to improve security and performance, step by step.
-seoKeywords: >-
-  separate wifi network smart devices, IoT network setup Australia, guest
-  network smart home, smart home wifi security, VLAN smart devices
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17aa7
+    answer: Not usually. Most routers sold in Australia over the last several years, including ISP-supplied units and mesh systems, include a guest network or second SSID feature in their app or web dashboard. Check your router's settings menu first before assuming you need new hardware.
     question: Do I need to buy a new router to set up a separate smart home network?
-    answer: >-
-      Not usually. Most routers sold in Australia over the last several years,
-      including ISP-supplied units and mesh systems, include a guest network or
-      second SSID feature in their app or web dashboard. Check your router's
-      settings menu first before assuming you need new hardware.
   - id: 6ad252dba25e2c0240e17aa8
+    answer: No, in most homes it should have the opposite effect, reducing congestion on your main network. Some devices may need a moment to reconnect after being moved, but ongoing performance is typically unaffected or improved, particularly if you previously had many devices competing for bandwidth on one SSID.
     question: Will splitting my network slow down my smart devices?
-    answer: >-
-      No, in most homes it should have the opposite effect, reducing congestion
-      on your main network. Some devices may need a moment to reconnect after
-      being moved, but ongoing performance is typically unaffected or improved,
-      particularly if you previously had many devices competing for bandwidth on
-      one SSID.
   - id: 6ad252dba25e2c0240e17aa9
-    question: >-
-      Why can't my Alexa or Google Assistant find my smart bulbs after I moved
-      them?
-    answer: >-
-      This is almost always caused by client isolation being enabled on the new
-      network, which stops devices from discovering each other locally. Try
-      disabling isolation on your IoT SSID, or ensure your voice assistant and
-      the devices it controls are on the same network segment.
+    answer: This is almost always caused by client isolation being enabled on the new network, which stops devices from discovering each other locally. Try disabling isolation on your IoT SSID, or ensure your voice assistant and the devices it controls are on the same network segment.
+    question: Why can't my Alexa or Google Assistant find my smart bulbs after I moved them?
   - id: 6ad252dba25e2c0240e17aaa
+    answer: Not quite. A guest network is designed for temporary visitor access and usually blocks devices from talking to each other by default. A dedicated second SSID or VLAN gives you more control, letting you allow local communication between smart devices while still keeping them separate from your main computers and phones.
     question: Is a guest network the same as a proper IoT network?
-    answer: >-
-      Not quite. A guest network is designed for temporary visitor access and
-      usually blocks devices from talking to each other by default. A dedicated
-      second SSID or VLAN gives you more control, letting you allow local
-      communication between smart devices while still keeping them separate from
-      your main computers and phones.
   - id: 6ad252dba25e2c0240e17aab
+    answer: Many households do put all IoT devices on one dedicated network for simplicity. If you want an extra layer of separation for cameras specifically, some more advanced routers support multiple isolated networks, but this adds complexity and isn't necessary for most homes.
     question: Should I put my security cameras on the same network as my smart bulbs?
-    answer: >-
-      Many households do put all IoT devices on one dedicated network for
-      simplicity. If you want an extra layer of separation for cameras
-      specifically, some more advanced routers support multiple isolated
-      networks, but this adds complexity and isn't necessary for most homes.
   - id: 6ad252dba25e2c0240e17aac
+    answer: If you're only changing settings on your own router, this is generally straightforward. If the router belongs to a landlord or is shared under a strata or building internet arrangement, it's worth checking first, since permissions and responsibility for shared equipment can vary between buildings and agreements.
     question: Can I do this in a rented apartment without permission?
-    answer: >-
-      If you're only changing settings on your own router, this is generally
-      straightforward. If the router belongs to a landlord or is shared under a
-      strata or building internet arrangement, it's worth checking first, since
-      permissions and responsibility for shared equipment can vary between
-      buildings and agreements.
+slug: separate-wifi-network-smart-devices
+title: How to Set Up a Separate Wi-Fi Network for Smart Devices
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Splitting your smart bulbs, plugs and speakers onto their own Wi-Fi network improves security and stops laggy streaming. Here's how Australian households can set one up using a standard router or mesh system.
+gallery:
+  - id: 36
+    alt: ''
+    url: /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_1_4864322a51.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_1_4864322a51.jpg
+    filesize: 60792
+    legacyId: '7489'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.794Z'
+    updatedAt: '2026-10-18T01:47:52.237Z'
+  - id: 37
+    alt: ''
+    url: /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_2_7962d4e92b.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_a_separate_wi_fi_network_for_smart_d_gallery_2_7962d4e92b.jpg
+    filesize: 64829
+    legacyId: '7491'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.799Z'
+    updatedAt: '2026-10-18T01:47:52.246Z'
+featured: false
+legacyId: qg31bk2h528rj82ofrefatv8
+postType: how-to-guide
+seoTitle: A Separate Wi-Fi Network for Smart Home Devices
+createdAt: '2026-09-26T21:31:44.759Z'
+updatedAt: '2026-10-18T00:54:59.173Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.173Z'
-createdAt: '2026-09-26T21:31:44.759Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 35
+  alt: ''
+  url: /media/uploads/how_to_set_up_a_separate_wi_fi_network_for_smart_d_cover_b2c60d71e9.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_set_up_a_separate_wi_fi_network_for_smart_d_cover_b2c60d71e9.jpg
+  filesize: 40070
+  legacyId: '7490'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.789Z'
+  updatedAt: '2026-10-18T01:47:52.233Z'
+publishedAt: '2026-10-06T18:42:58.926Z'
+seoKeywords: separate wifi network smart devices, IoT network setup Australia, guest network smart home, smart home wifi security, VLAN smart devices
+keyTakeaways: Create a guest network or second SSID in your existing router's settings, give it its own strong password, then reset and reconnect your Wi-Fi bulbs, plugs, speakers and cameras to it. Turn client isolation off if devices need to talk to each other locally, and test voice control and automations afterwards. With only two or three plugs and no cameras, it's barely worth doing.
+seoDescription: Learn how Australian households can create a separate Wi-Fi network for smart bulbs, plugs and speakers to improve security and performance, step by step.
+readingTimeMinutes: 9
 ---
 Setting up a separate Wi-Fi network for smart devices means creating a second SSID (or guest network) on your existing router. You then connect bulbs, plugs, speakers and cameras to that network instead of your main one. This isolates smart gadgets from your laptops and phones, reducing security risk and network congestion without needing extra hardware in most homes.
 

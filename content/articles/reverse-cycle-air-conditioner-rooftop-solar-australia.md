@@ -1,43 +1,22 @@
 ---
 id: 40
-legacyId: yzxf3wblm3l64mrwzpvdt979
-title: >-
-  Running Your Reverse Cycle Air Conditioner Off Rooftop Solar Instead of the
-  Grid
+faq:
+  - id: 6ad252dba25e2c0240e179de
+    answer: No - the article's whole point is that timing, not storage, does most of the work. Running your split system during peak production hours turns solar you'd otherwise export for a few cents into energy you'd otherwise buy at your retailer's full import rate, which is typically many times your feed-in tariff - check both on your bill. A well-sealed home effectively acts as a slow thermal battery for a few hours.
+    question: Do I need a home battery to use my solar for air conditioning?
+  - id: 6ad252dba25e2c0240e179df
+    answer: No. Reverse cycle units are typically hardwired or on a dedicated 15A circuit, and cutting power at the plug is a poor way to control a compressor. Use an infrared bridge controller instead, and note that any change to hardwired circuits, isolators or dedicated aircon wiring is a job for a licensed electrician working to the Wiring Rules (AS/NZS 3000) - check your state's electrical safety regulator for what counts as electrical work where you live.
+    question: Can I use a 10A smart plug to switch my split system on and off?
+  - id: 6ad252dba25e2c0240e179e0
+    answer: Yes, an IR bridge controller sits in line of sight of the indoor head unit and learns its remote commands, so no wiring is touched. That gets you scheduling, app control and automations. The switchboard-level monitoring step is the part you'd skip, since fitting CT clamps means working inside the switchboard, which is a job for a licensed electrician - check with your state's electrical safety regulator.
+    question: I'm renting - can I still do this without modifying anything?
+  - id: 6ad252dba25e2c0240e179e1
+    answer: Test it before building a schedule around it. Put a temperature logger in the main living area and record how quickly the room drifts back after the unit stops. A double-brick or well-insulated home with good window coverings might hold four or five hours; a 1970s brick veneer with single glazing may lose it in ninety minutes.
+    question: How do I know if pre-cooling will actually hold in my house?
+  - id: 6ad252dba25e2c0240e179e2
+    answer: Possibly not. Check whether your inverter brand already exposes production and export figures to Home Assistant - Fronius and Enphase have official Home Assistant integrations that read the system over your local network (grid export data needs a compatible meter or CT), SolarEdge's official integration is cloud-based and updates every 15 minutes, and Sungrow relies on community-built integrations. If the data is already available, you can build export-triggered automations without buying additional hardware.
+    question: Is it worth buying a separate energy meter if I already have a hybrid inverter?
 slug: reverse-cycle-air-conditioner-rooftop-solar-australia
-excerpt: >-
-  Your split system is probably the biggest single load in the house, and your
-  solar is probably being exported for a few cents. Here's how to line the two
-  up using pre-cooling, smart aircon controllers and real-time energy monitoring
-  - plus where an electrician is legally required.
-keyTakeaways: >-
-  Yes - and the savings come from timing, not hardware. Pre-cool or pre-heat
-  your home between roughly 10am and 3pm while your panels are producing, so you
-  use solar yourself instead of buying the same energy at your retailer's full
-  import rate, rather than exporting it for a few cents. Check both rates on
-  your bill - the gap between them is what you save. An infrared aircon
-  controller plus a simple schedule captures most of the benefit;
-  export-triggered automation captures the rest.
-coverImage:
-  id: 90
-  legacyId: '3985'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.583Z'
-  createdAt: '2026-10-16T16:37:23.060Z'
-  url: >-
-    /media/uploads/running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
-  filename: running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
-  mimeType: image/webp
-  filesize: 136284
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:43:55.173Z'
-dateModified: '2026-09-24T07:23:14.701Z'
-publishedAt: '2026-10-06T22:52:20.131Z'
-featured: false
 tags:
   - reverse cycle air conditioning
   - rooftop solar
@@ -47,112 +26,72 @@ tags:
   - pre-cooling
   - Sensibo
   - Australian energy
-readingTimeMinutes: 7
-seoTitle: 'Run Your Reverse Cycle Aircon Off Solar, Not the Grid'
-seoDescription: >-
-  How Australian homes can shift reverse cycle air conditioning onto rooftop
-  solar using pre-cooling, IR controllers and export-triggered automation.
-seoKeywords: >-
-  reverse cycle air conditioner solar, run aircon off solar Australia, solar
-  self consumption air conditioning, pre-cooling solar, Sensibo Air Australia,
-  smart aircon controller, Home Assistant solar automation, feed-in tariff
-  aircon
+title: Running Your Reverse Cycle Air Conditioner Off Rooftop Solar Instead of the Grid
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179de
-    question: Do I need a home battery to use my solar for air conditioning?
-    answer: >-
-      No - the article's whole point is that timing, not storage, does most of
-      the work. Running your split system during peak production hours turns
-      solar you'd otherwise export for a few cents into energy you'd otherwise
-      buy at your retailer's full import rate, which is typically many times
-      your feed-in tariff - check both on your bill. A well-sealed home
-      effectively acts as a slow thermal battery for a few hours.
-  - id: 6ad252dba25e2c0240e179df
-    question: Can I use a 10A smart plug to switch my split system on and off?
-    answer: >-
-      No. Reverse cycle units are typically hardwired or on a dedicated 15A
-      circuit, and cutting power at the plug is a poor way to control a
-      compressor. Use an infrared bridge controller instead, and note that any
-      change to hardwired circuits, isolators or dedicated aircon wiring is a
-      job for a licensed electrician working to the Wiring Rules (AS/NZS 3000) -
-      check your state's electrical safety regulator for what counts as
-      electrical work where you live.
-  - id: 6ad252dba25e2c0240e179e0
-    question: I'm renting - can I still do this without modifying anything?
-    answer: >-
-      Yes, an IR bridge controller sits in line of sight of the indoor head unit
-      and learns its remote commands, so no wiring is touched. That gets you
-      scheduling, app control and automations. The switchboard-level monitoring
-      step is the part you'd skip, since fitting CT clamps means working inside
-      the switchboard, which is a job for a licensed electrician - check with
-      your state's electrical safety regulator.
-  - id: 6ad252dba25e2c0240e179e1
-    question: How do I know if pre-cooling will actually hold in my house?
-    answer: >-
-      Test it before building a schedule around it. Put a temperature logger in
-      the main living area and record how quickly the room drifts back after the
-      unit stops. A double-brick or well-insulated home with good window
-      coverings might hold four or five hours; a 1970s brick veneer with single
-      glazing may lose it in ninety minutes.
-  - id: 6ad252dba25e2c0240e179e2
-    question: >-
-      Is it worth buying a separate energy meter if I already have a hybrid
-      inverter?
-    answer: >-
-      Possibly not. Check whether your inverter brand already exposes production
-      and export figures to Home Assistant - Fronius and Enphase have official
-      Home Assistant integrations that read the system over your local network
-      (grid export data needs a compatible meter or CT), SolarEdge's official
-      integration is cloud-based and updates every 15 minutes, and Sungrow
-      relies on community-built integrations. If the data is already available,
-      you can build export-triggered automations without buying additional
-      hardware.
+_status: published
+excerpt: Your split system is probably the biggest single load in the house, and your solar is probably being exported for a few cents. Here's how to line the two up using pre-cooling, smart aircon controllers and real-time energy monitoring - plus where an electrician is legally required.
+gallery: []
+featured: false
+legacyId: yzxf3wblm3l64mrwzpvdt979
+postType: informative
+seoTitle: Run Your Reverse Cycle Aircon Off Solar, Not the Grid
+createdAt: '2026-08-23T00:16:50.580Z'
+updatedAt: '2026-10-18T01:35:14.691Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.691Z'
-createdAt: '2026-08-23T00:16:50.580Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 90
+  alt: ''
+  url: /media/uploads/running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: running_your_reverse_cycle_air_conditioner_off_roo_cover_fe11cc5610.webp
+  filesize: 136284
+  legacyId: '3985'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.060Z'
+  updatedAt: '2026-10-18T01:47:52.583Z'
+publishDate: '2026-08-23T00:43:55.173Z'
+publishedAt: '2026-10-06T22:52:20.131Z'
+seoKeywords: reverse cycle air conditioner solar, run aircon off solar Australia, solar self consumption air conditioning, pre-cooling solar, Sensibo Air Australia, smart aircon controller, Home Assistant solar automation, feed-in tariff aircon
+dateModified: '2026-09-24T07:23:14.701Z'
+keyTakeaways: Yes - and the savings come from timing, not hardware. Pre-cool or pre-heat your home between roughly 10am and 3pm while your panels are producing, so you use solar yourself instead of buying the same energy at your retailer's full import rate, rather than exporting it for a few cents. Check both rates on your bill - the gap between them is what you save. An infrared aircon controller plus a simple schedule captures most of the benefit; export-triggered automation captures the rest.
+seoDescription: How Australian homes can shift reverse cycle air conditioning onto rooftop solar using pre-cooling, IR controllers and export-triggered automation.
+readingTimeMinutes: 7
 ---
 Most Australian homes with rooftop solar are quietly giving away their cheapest electricity. The panels peak between roughly 10am and 3pm, nobody's home, and the surplus goes to the grid for a feed-in tariff that is now often only a few cents per kilowatt-hour. In NSW, [IPART's benchmark for solar exports in 2026-27](https://www.ipart.nsw.gov.au/sites/default/files/cm9_documents/Fact-Sheet-All-day-solar-feed-in-tariff-benchmark-tariff-2026-27.PDF) is 3.4-6.5c/kWh. In Victoria, [the Essential Services Commission no longer sets a minimum feed-in tariff](https://www.esc.vic.gov.au/electricity-and-gas/electricity-and-gas-tariffs-and-benchmarks/minimum-feed-tariff). Since 1 July 2025 retailers set their own, which can be as low as zero. Meanwhile the reverse cycle air conditioner - the single hungriest appliance in the house - gets switched on at 6pm when you're buying power back at three to seven times that rate.
 

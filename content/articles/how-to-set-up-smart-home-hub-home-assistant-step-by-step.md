@@ -1,154 +1,107 @@
 ---
 id: 94
-legacyId: t7ry9eid7y69yslpyk8339pd
-title: 'How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step'
-slug: how-to-set-up-smart-home-hub-home-assistant-step-by-step
-excerpt: >-
-  A step-by-step Australian guide to setting up a local Home Assistant smart
-  home hub, covering hardware selection, Zigbee coordinators, and local
-  compliance.
-keyTakeaways: >-
-  Connect a dedicated hub such as Home Assistant Green to your router with
-  Ethernet, power it up, then open homeassistant.local on port 8123 in a browser
-  to create your account and set your location and units. The Green has no
-  built-in radios, so add a USB adapter like the Connect ZBT-1 for Zigbee and
-  Thread. Setup takes roughly twenty minutes.
-coverImage:
-  id: 156
-  legacyId: '8590'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.984Z'
-  createdAt: '2026-10-16T16:37:23.375Z'
-  url: >-
-    /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_cover_4734f34f7a.jpg
-  filename: how_to_set_up_your_own_smart_home_hub_with_home_as_cover_4734f34f7a.jpg
-  mimeType: image/jpeg
-  filesize: 52105
-  width: 1024
-  height: 576
-gallery:
-  - id: 157
-    legacyId: '8591'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.989Z'
-    createdAt: '2026-10-16T16:37:23.380Z'
-    url: >-
-      /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_1_2b9ff3d724.jpg
-    filename: >-
-      how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_1_2b9ff3d724.jpg
-    mimeType: image/jpeg
-    filesize: 81336
-    width: 1024
-    height: 768
-  - id: 158
-    legacyId: '8592'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.994Z'
-    createdAt: '2026-10-16T16:37:23.385Z'
-    url: >-
-      /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_2_24a9a0c45c.jpg
-    filename: >-
-      how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_2_24a9a0c45c.jpg
-    mimeType: image/jpeg
-    filesize: 53085
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-07T10:24:15.036Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: 'How to Set Up Home Assistant Hub: Step by Step'
-seoDescription: >-
-  Learn how to set up a Home Assistant hub in Australia. Complete guide covering
-  hardware, Zigbee setup, local privacy, and Australian wiring rules.
-seoKeywords: >-
-  set up home assistant australia, home assistant green, smart home hub setup,
-  zigbee coordinator
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17b11
+    answer: No, Home Assistant is open-source software that operates completely free of charge. You can run all your automations, dashboard controls, and device integrations locally without paying any recurring fees. The only optional subscription is Home Assistant Cloud through Nabu Casa, which provides encrypted remote connection without router port forwarding, as well as official voice assistant relaying.
     question: Do I need a subscription to run Home Assistant?
-    answer: >-
-      No, Home Assistant is open-source software that operates completely free
-      of charge. You can run all your automations, dashboard controls, and
-      device integrations locally without paying any recurring fees. The only
-      optional subscription is Home Assistant Cloud through Nabu Casa, which
-      provides encrypted remote connection without router port forwarding, as
-      well as official voice assistant relaying.
   - id: 6ad252dca25e2c0240e17b12
+    answer: Yes, Home Assistant operates locally on your home network. Schedules, Zigbee sensors, and local smart lights will continue running even if your National Broadband Network (NBN) connection drops out entirely. You only require an active internet connection to download software updates, access external weather data, or control your devices while away from home.
     question: Can I run Home Assistant without an internet connection?
-    answer: >-
-      Yes, Home Assistant operates locally on your home network. Schedules,
-      Zigbee sensors, and local smart lights will continue running even if your
-      National Broadband Network (NBN) connection drops out entirely. You only
-      require an active internet connection to download software updates, access
-      external weather data, or control your devices while away from home.
   - id: 6ad252dca25e2c0240e17b13
+    answer: No, you do not need an electrician to set up a Home Assistant hub like the Green or Yellow. These hubs use standard plug-in power packs that connect to existing Australian wall outlets. However, if your planned automation setup includes hardwired smart wall switches or behind-wall relay modules, Australian electrical safety laws require that work to be carried out by a licensed electrician.
     question: Do I need an electrician to set up Home Assistant?
-    answer: >-
-      No, you do not need an electrician to set up a Home Assistant hub like the
-      Green or Yellow. These hubs use standard plug-in power packs that connect
-      to existing Australian wall outlets. However, if your planned automation
-      setup includes hardwired smart wall switches or behind-wall relay modules,
-      Australian electrical safety laws require that work to be carried out by a
-      licensed electrician.
   - id: 6ad252dca25e2c0240e17b14
+    answer: Yes, Home Assistant bridges your devices to major platforms. Using the HomeKit Bridge integration, you can expose non-HomeKit devices directly into Apple Home. Similarly, you can connect Home Assistant to Google Home and Amazon Alexa via Home Assistant Cloud or manual developer integrations, allowing you to use your existing voice assistants to control local gear.
     question: Can I use Apple Home and Google Home alongside Home Assistant?
-    answer: >-
-      Yes, Home Assistant bridges your devices to major platforms. Using the
-      HomeKit Bridge integration, you can expose non-HomeKit devices directly
-      into Apple Home. Similarly, you can connect Home Assistant to Google Home
-      and Amazon Alexa via Home Assistant Cloud or manual developer
-      integrations, allowing you to use your existing voice assistants to
-      control local gear.
+slug: how-to-set-up-smart-home-hub-home-assistant-step-by-step
+title: How to Set Up Your Own Smart Home Hub with Home Assistant, Step by Step
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A step-by-step Australian guide to setting up a local Home Assistant smart home hub, covering hardware selection, Zigbee coordinators, and local compliance.
+gallery:
+  - id: 157
+    alt: ''
+    url: /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_1_2b9ff3d724.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_1_2b9ff3d724.jpg
+    filesize: 81336
+    legacyId: '8591'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.380Z'
+    updatedAt: '2026-10-18T01:47:51.989Z'
+  - id: 158
+    alt: ''
+    url: /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_2_24a9a0c45c.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_set_up_your_own_smart_home_hub_with_home_as_gallery_2_24a9a0c45c.jpg
+    filesize: 53085
+    legacyId: '8592'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.385Z'
+    updatedAt: '2026-10-18T01:47:51.994Z'
+featured: false
+legacyId: t7ry9eid7y69yslpyk8339pd
+postType: how-to-guide
+seoTitle: 'How to Set Up Home Assistant Hub: Step by Step'
+createdAt: '2026-10-07T10:07:01.291Z'
+updatedAt: '2026-10-16T16:41:01.242Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-16T16:41:01.242Z'
-createdAt: '2026-10-07T10:07:01.291Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 156
+  alt: ''
+  url: /media/uploads/how_to_set_up_your_own_smart_home_hub_with_home_as_cover_4734f34f7a.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_set_up_your_own_smart_home_hub_with_home_as_cover_4734f34f7a.jpg
+  filesize: 52105
+  legacyId: '8590'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.375Z'
+  updatedAt: '2026-10-18T01:47:51.984Z'
+publishedAt: '2026-10-07T10:24:15.036Z'
+seoKeywords: set up home assistant australia, home assistant green, smart home hub setup, zigbee coordinator
+keyTakeaways: Connect a dedicated hub such as Home Assistant Green to your router with Ethernet, power it up, then open homeassistant.local on port 8123 in a browser to create your account and set your location and units. The Green has no built-in radios, so add a USB adapter like the Connect ZBT-1 for Zigbee and Thread. Setup takes roughly twenty minutes.
+seoDescription: Learn how to set up a Home Assistant hub in Australia. Complete guide covering hardware, Zigbee setup, local privacy, and Australian wiring rules.
+readingTimeMinutes: 8
 ---
 To set up a Home Assistant hub, connect a device like Home Assistant Green to your router with Ethernet. Next, plug in the power supply and open the local setup page. Follow the onboarding prompts to create an admin account, detect local network gear, and attach a Zigbee coordinator.
 

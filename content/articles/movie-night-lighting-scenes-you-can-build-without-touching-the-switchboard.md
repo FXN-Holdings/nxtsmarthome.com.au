@@ -1,39 +1,25 @@
 ---
 id: 37
-legacyId: tvds5vp231r5n9983ut51rak
-title: Movie Night Lighting Scenes You Can Build Without Touching the Switchboard
+faq:
+  - id: 6ad252dba25e2c0240e179cf
+    answer: Not for plug-in gear. Smart bulbs in existing lamps or batten fittings, smart plugs and powerboards, and USB or low-voltage LED strips are all yours to install and take with you. A licensed electrician is required for anything fixed - replacing a wall switch with a smart dimmer, in-ceiling relay modules, hardwired downlights or switchboard work - and tenancy rules on alterations and electrical licensing are set by each state and territory, so check with your local tenancy authority and electrical safety regulator.
+    question: Do I need an electrician for smart movie lighting in a rental?
+  - id: 6ad252dba25e2c0240e179d0
+    answer: Aim for around 6500K neutral white at low output for bias lighting behind the screen, mounted on the back edges so it washes the wall. For general room ambience use 2200-2700K at 5-10% brightness. Deliberate mixing is fine, but accidental mixing tends to look like a sports bar.
+    question: What colour temperature should I use behind the TV versus for room lighting?
+  - id: 6ad252dba25e2c0240e179d1
+    answer: Cheap bulbs often use PWM dimming that becomes visible at very low levels, especially in peripheral vision. If a bulb shimmers at 5%, run it at about 15% instead, or replace it with a better bulb. Tunable-white bulbs frequently dim more smoothly than colour versions.
+    question: Why does my smart bulb flicker when I dim it right down?
+  - id: 6ad252dba25e2c0240e179d2
+    answer: A smart plug is the cheaper path if your lamps already have shades and warm globes you like, but you lose dimming - a plug is only on or off. Pair it with a low-wattage warm globe, such as a 4-5W LED around 400 lumens, for ambience. Choose a mini plug body, since Australian double sockets are tight and a wide plug blocks the second outlet.
+    question: Is a smart plug good enough, or do I need to buy smart bulbs?
+  - id: 6ad252dba25e2c0240e179d3
+    answer: Voice is the free option - "Hey Google, movie night" works with any assistant-linked bulb. A battery-powered Zigbee or Bluetooth button on the coffee table varies in price by brand and by whether it needs a hub, so check the current product page, and it is the most household-friendly. If your streamer or soundbar reports playback state, playback starting can trigger the dim automatically - add an after-sunset condition so an afternoon podcast doesn't black out the room.
+    question: How can I trigger a movie scene without picking up my phone in the dark?
+  - id: 90bdab3b2908d2d0b52e0b82
+    answer: No. A smart bulb needs constant power, so if the wall switch is off it drops off your network and the app, voice assistant and scenes can't reach it until the switch is turned back on. Ask the household to leave that switch on, or put a smart button or remote next to it. Replacing the wall switch with a smart switch avoids the problem, but that is fixed wiring and a job for a licensed electrician.
+    question: Will smart bulbs still work if someone turns off the wall switch?
 slug: movie-night-lighting-scenes-you-can-build-without-touching-the-switchboard
-excerpt: >-
-  Plug-in lamps, a couple of smart bulbs and a backlight strip are enough to
-  build a proper cinema scene in an Australian lounge room - no wiring, no
-  electrician, and nothing fixed to the property. Here's how to lay it out, dim
-  it and trigger it.
-keyTakeaways: >-
-  You can build a proper movie night scene with plug-in gear only: smart bulbs
-  or smart plugs on existing lamps at 5-10% brightness, a 6500K bias light
-  behind the TV, and a voice command or button to fire it all at once. Only
-  hardwired dimmers, ceiling modules and switchboard work require a licensed
-  electrician.
-coverImage:
-  id: 118
-  legacyId: '3982'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.598Z'
-  createdAt: '2026-10-16T16:37:23.200Z'
-  url: >-
-    /media/uploads/movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
-  filename: movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
-  mimeType: image/webp
-  filesize: 64738
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:43:16.569Z'
-dateModified: '2026-12-10T00:00:00.000Z'
-publishedAt: '2026-10-06T22:52:20.973Z'
-featured: false
 tags:
   - Smart Lighting
   - Home Theatre
@@ -41,116 +27,72 @@ tags:
   - Automation
   - Scenes
   - Bias Lighting
-readingTimeMinutes: 6
-seoTitle: 'Movie Night Lighting Scenes: No Switchboard Needed'
-seoDescription: >-
-  Build cinema-style lighting scenes in an Australian lounge room using plug-in
-  smart bulbs, plugs and TV bias lighting - no wiring or electrician required.
-seoKeywords: >-
-  movie night lighting, smart lighting scenes, bias lighting TV, home theatre
-  lighting Australia, smart plug lamp, renter smart home, Home Assistant
-  lighting automation
+title: Movie Night Lighting Scenes You Can Build Without Touching the Switchboard
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179cf
-    question: Do I need an electrician for smart movie lighting in a rental?
-    answer: >-
-      Not for plug-in gear. Smart bulbs in existing lamps or batten fittings,
-      smart plugs and powerboards, and USB or low-voltage LED strips are all
-      yours to install and take with you. A licensed electrician is required for
-      anything fixed - replacing a wall switch with a smart dimmer, in-ceiling
-      relay modules, hardwired downlights or switchboard work - and tenancy
-      rules on alterations and electrical licensing are set by each state and
-      territory, so check with your local tenancy authority and electrical
-      safety regulator.
-  - id: 6ad252dba25e2c0240e179d0
-    question: >-
-      What colour temperature should I use behind the TV versus for room
-      lighting?
-    answer: >-
-      Aim for around 6500K neutral white at low output for bias lighting behind
-      the screen, mounted on the back edges so it washes the wall. For general
-      room ambience use 2200-2700K at 5-10% brightness. Deliberate mixing is
-      fine, but accidental mixing tends to look like a sports bar.
-  - id: 6ad252dba25e2c0240e179d1
-    question: Why does my smart bulb flicker when I dim it right down?
-    answer: >-
-      Cheap bulbs often use PWM dimming that becomes visible at very low levels,
-      especially in peripheral vision. If a bulb shimmers at 5%, run it at about
-      15% instead, or replace it with a better bulb. Tunable-white bulbs
-      frequently dim more smoothly than colour versions.
-  - id: 6ad252dba25e2c0240e179d2
-    question: 'Is a smart plug good enough, or do I need to buy smart bulbs?'
-    answer: >-
-      A smart plug is the cheaper path if your lamps already have shades and
-      warm globes you like, but you lose dimming - a plug is only on or off.
-      Pair it with a low-wattage warm globe, such as a 4-5W LED around 400
-      lumens, for ambience. Choose a mini plug body, since Australian double
-      sockets are tight and a wide plug blocks the second outlet.
-  - id: 6ad252dba25e2c0240e179d3
-    question: How can I trigger a movie scene without picking up my phone in the dark?
-    answer: >-
-      Voice is the free option - "Hey Google, movie night" works with any
-      assistant-linked bulb. A battery-powered Zigbee or Bluetooth button on the
-      coffee table varies in price by brand and by whether it needs a hub, so
-      check the current product page, and it is the most household-friendly. If
-      your streamer or soundbar reports playback state, playback starting can
-      trigger the dim automatically - add an after-sunset condition so an
-      afternoon podcast doesn't black out the room.
-  - id: 90bdab3b2908d2d0b52e0b82
-    question: Will smart bulbs still work if someone turns off the wall switch?
-    answer: >-
-      No. A smart bulb needs constant power, so if the wall switch is off it
-      drops off your network and the app, voice assistant and scenes can't reach
-      it until the switch is turned back on. Ask the household to leave that
-      switch on, or put a smart button or remote next to it. Replacing the wall
-      switch with a smart switch avoids the problem, but that is fixed wiring
-      and a job for a licensed electrician.
+_status: published
+excerpt: Plug-in lamps, a couple of smart bulbs and a backlight strip are enough to build a proper cinema scene in an Australian lounge room - no wiring, no electrician, and nothing fixed to the property. Here's how to lay it out, dim it and trigger it.
+gallery: []
+featured: false
+legacyId: tvds5vp231r5n9983ut51rak
+postType: informative
+seoTitle: 'Movie Night Lighting Scenes: No Switchboard Needed'
+createdAt: '2026-08-23T00:07:42.218Z'
+updatedAt: '2026-10-18T01:35:14.624Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.624Z'
-createdAt: '2026-08-23T00:07:42.218Z'
-_status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 118
+  alt: ''
+  url: /media/uploads/movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: movie_night_lighting_scenes_you_can_build_without_cover_0f5b43e4e6.webp
+  filesize: 64738
+  legacyId: '3982'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.200Z'
+  updatedAt: '2026-10-18T01:47:52.598Z'
+publishDate: '2026-08-23T00:43:16.569Z'
+publishedAt: '2026-10-06T22:52:20.973Z'
+seoKeywords: movie night lighting, smart lighting scenes, bias lighting TV, home theatre lighting Australia, smart plug lamp, renter smart home, Home Assistant lighting automation
+dateModified: '2026-12-10T00:00:00.000Z'
+keyTakeaways: 'You can build a proper movie night scene with plug-in gear only: smart bulbs or smart plugs on existing lamps at 5-10% brightness, a 6500K bias light behind the TV, and a voice command or button to fire it all at once. Only hardwired dimmers, ceiling modules and switchboard work require a licensed electrician.'
+seoDescription: Build cinema-style lighting scenes in an Australian lounge room using plug-in smart bulbs, plugs and TV bias lighting - no wiring or electrician required.
+readingTimeMinutes: 6
 ---
 A good movie night scene is not one dramatic colour-changing light show. It's three or four ordinary lights doing quieter things at the same time. The ceiling light is off, a lamp behind the couch is at around 5-10%, and a strip of white light sits behind the TV so your eyes stop fighting the contrast. All of that can be done with plug-in gear on standard Australian 240V Type I sockets. If you're moving movie night out onto the deck instead, check our guide to [weatherproof outdoor TVs, projectors and speakers](/entertainment-and-audio/outdoor-tvs-projectors-speakers-australian-summer/) built to survive summer heat and rain.
 

@@ -1,21 +1,28 @@
 ---
-title: 'How to Connect a Soundbar to Your TV: A Beginner''s Guide'
+faq:
+  - answer: Use the HDMI cable that came with the soundbar if there is one. Some soundbars, such as the Sony HT-S100F, don't include an HDMI cable, so check the box before you start. Whatever cable you use, plug it into the TV port labelled ARC or eARC, not just any HDMI port.
+    question: Do I need a special HDMI cable for a soundbar?
+  - answer: Use an optical cable if both your TV and soundbar have an optical port. Then set the TV's sound output to optical. Some soundbars, like the Sonos Ray, only connect by optical, so they suit older TVs without ARC.
+    question: What if my TV doesn't have an ARC or eARC port?
+  - answer: Usually, yes. When the soundbar is connected by HDMI ARC and HDMI-CEC is turned on, the TV remote can control the soundbar's volume and power. HDMI-CEC has a different name on each brand, such as Anynet+ on Samsung, SIMPLINK on LG and BRAVIA Sync on Sony.
+    question: Can I keep using my TV remote to change the volume?
+  - answer: Plug them into the TV's other HDMI ports as usual. The TV then sends the sound from those devices to the soundbar through the ARC connection.
+    question: Where do I plug in my set-top box or game console?
 slug: how-to-connect-soundbar-to-tv
-excerpt: >-
-  A step-by-step guide to connecting a soundbar to your TV with HDMI ARC or an
-  optical cable, turning on the right TV settings, and fixing the usual "no
-  sound" problems.
-keyTakeaways: >-
-  Plug the soundbar into the HDMI port on your TV labelled ARC or eARC, then
-  turn on HDMI-CEC in the TV's settings and set its sound output to HDMI ARC.
-  If your TV has no ARC port, use an optical cable instead. Most setups take
-  about 15 minutes and need no tools.
+tags:
+  - Setup
+  - Soundbars
+  - TV
+  - Beginners
+title: 'How to Connect a Soundbar to Your TV: A Beginner''s Guide'
+author:
+  id: 1
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  legacyId: ud61ood1bcell6r9unpjogs1
+source: manual
 compare:
-  title: Three soundbars, three ways to connect
-  products:
-    - sonos-beam-gen-2-compact-smart-soundbar
-    - sony-hts100f-soundbar
-    - sonos-ray-soundbar
   rows:
     - label: Connects with
       values:
@@ -32,70 +39,36 @@ compare:
         - The Sonos app shows which cable and port to use
         - Connect, then choose the TV input on the remote
         - The Sonos app walks you through the optical connection
-coverImage:
-  alt: >-
-    Diagram showing a soundbar connected by HDMI cable to the TV port labelled
-    ARC or eARC
-  caption: 'Diagram: NXT Smart Home'
-  url: /media/uploads/how-to-connect-soundbar-to-tv-cover-v3.jpg
-  filename: how-to-connect-soundbar-to-tv-cover-v3.jpg
-  mimeType: image/jpeg
-  width: 1600
-  height: 900
-coverImageAlt: >-
-  Diagram showing a soundbar connected by HDMI cable to the TV port labelled ARC
-  or eARC
-postType: how-to-guide
-publishDate: '2026-12-10T00:00:00.000Z'
+  title: Three soundbars, three ways to connect
+  products:
+    - sonos-beam-gen-2-compact-smart-soundbar
+    - sony-hts100f-soundbar
+    - sonos-ray-soundbar
+excerpt: A step-by-step guide to connecting a soundbar to your TV with HDMI ARC or an optical cable, turning on the right TV settings, and fixing the usual "no sound" problems.
 featured: false
-tags:
-  - Setup
-  - Soundbars
-  - TV
-  - Beginners
+postType: how-to-guide
 seoTitle: How to Connect a Soundbar to Your TV (HDMI ARC or Optical)
-seoDescription: >-
-  Connect a soundbar to your TV in about 15 minutes. Which port to use, the
-  HDMI-CEC setting for Samsung, LG, Sony and Google TV, and what to do if
-  there's no sound.
-source: manual
-faq:
-  - question: Do I need a special HDMI cable for a soundbar?
-    answer: >-
-      Use the HDMI cable that came with the soundbar if there is one. Some
-      soundbars, such as the Sony HT-S100F, don't include an HDMI cable, so
-      check the box before you start. Whatever cable you use, plug it into the
-      TV port labelled ARC or eARC, not just any HDMI port.
-  - question: What if my TV doesn't have an ARC or eARC port?
-    answer: >-
-      Use an optical cable if both your TV and soundbar have an optical port.
-      Then set the TV's sound output to optical. Some soundbars, like the Sonos
-      Ray, only connect by optical, so they suit older TVs without ARC.
-  - question: Can I keep using my TV remote to change the volume?
-    answer: >-
-      Usually, yes. When the soundbar is connected by HDMI ARC and HDMI-CEC is
-      turned on, the TV remote can control the soundbar's volume and power.
-      HDMI-CEC has a different name on each brand, such as Anynet+ on Samsung,
-      SIMPLINK on LG and BRAVIA Sync on Sony.
-  - question: Where do I plug in my set-top box or game console?
-    answer: >-
-      Plug them into the TV's other HDMI ports as usual. The TV then sends the
-      sound from those devices to the soundbar through the ARC connection.
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  alt: Diagram showing a soundbar connected by HDMI cable to the TV port labelled ARC or eARC
+  url: /media/uploads/how-to-connect-soundbar-to-tv-cover-v3.jpg
+  width: 1600
+  height: 900
+  caption: 'Diagram: NXT Smart Home'
+  filename: how-to-connect-soundbar-to-tv-cover-v3.jpg
+  mimeType: image/jpeg
+publishDate: '2026-12-10T00:00:00.000Z'
+keyTakeaways: Plug the soundbar into the HDMI port on your TV labelled ARC or eARC, then turn on HDMI-CEC in the TV's settings and set its sound output to HDMI ARC. If your TV has no ARC port, use an optical cable instead. Most setups take about 15 minutes and need no tools.
+coverImageAlt: Diagram showing a soundbar connected by HDMI cable to the TV port labelled ARC or eARC
+seoDescription: Connect a soundbar to your TV in about 15 minutes. Which port to use, the HDMI-CEC setting for Samsung, LG, Sony and Google TV, and what to do if there's no sound.
 ---
 
 Connect your soundbar to the HDMI port on your TV labelled ARC or eARC, turn on HDMI-CEC in the TV's settings, and set the TV's sound output to HDMI ARC. If your TV has no ARC port, an optical cable does the same job. This guide walks through each step with the settings for the most common TV brands.

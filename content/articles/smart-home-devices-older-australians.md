@@ -1,132 +1,93 @@
 ---
 id: 10
-legacyId: w2zcft95dnbimkl7z6m3fg2r
-title: Smart Home Devices for Older Australians
+faq:
+  - id: 6ad252daa25e2c0240e17951
+    answer: No. Smart speakers, cameras and sensors are consumer products, not monitored medical alert systems. They have no guaranteed response, no monitoring centre and no reliability obligation, and they stop working in a power or internet outage. If a monitored alarm is needed, buy a monitored alarm — and use smart home devices alongside it, not instead of it.
+    question: Can a smart home replace a personal alarm for an older person?
+  - id: 6ad252daa25e2c0240e17952
+    answer: Some assistive technology can be funded through the Support at Home program's Assistive Technology and Home Modifications (AT-HM) scheme. You need an aged care assessment that approves you for the scheme, and more complex items may need a prescription from a health professional. Whether a particular device qualifies depends on the assessed need, not on the product being marketed as helpful. Speak to the Support at Home provider or care coordinator before buying anything.
+    question: Will aged care funding pay for smart home devices?
+  - id: 6ad252daa25e2c0240e17953
+    answer: Automatic lighting. Lights that come on by themselves at dusk, or when someone walks into a hallway at night, address the most common household hazard with the least learning required. Nothing has to be operated, remembered or charged.
+    question: What is the single most useful device to start with?
+  - id: 6ad252daa25e2c0240e17954
+    answer: They listen for a wake word and send audio to a server once triggered, so they are a genuine privacy consideration rather than a hypothetical one. The more important issue is consent — the person living there should decide, and should know what is in their home and what it does.
+    question: Are voice assistants a privacy risk in an older person's home?
 slug: smart-home-devices-older-australians
-excerpt: >-
-  Which smart home devices genuinely help older Australians stay independent at
-  home, which are the wrong tool entirely, and what to ask before buying.
-keyTakeaways: >-
-  The devices that help most are the dull ones — lighting that comes on by
-  itself, voice control for things that are awkward to reach, and sensors that
-  warn about water or a stove left on. Smart home gear is a convenience and
-  safety aid, not a medical alert system, and it should never be bought as a
-  substitute for one. Decide who will manage the accounts before you buy
-  anything.
-coverImage:
-  id: 4
-  legacyId: '3972'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.718Z'
-  createdAt: '2026-10-16T16:37:22.611Z'
-  url: /media/uploads/Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
-  filename: Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
-  mimeType: image/webp
-  filesize: 61374
-  width: 1536
-  height: 768
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-devices-older-australians.webp'
-coverImageAlt: Smart Home Devices for Older Australians
-gallery: []
-postType: buying-guide
-publishDate: '2026-08-04T00:00:00.000Z'
-dateModified: '2026-09-24T08:36:33.537Z'
-publishedAt: '2026-09-24T08:36:34.662Z'
-featured: false
 tags:
   - Buying advice
   - Accessibility
   - Ageing in place
   - Australia
   - Voice control
-readingTimeMinutes: 5
-seoTitle: Smart Home Devices for Older Australians
-seoDescription: >-
-  Which smart home devices genuinely help older Australians stay independent at
-  home, which are the wrong tool entirely, and what to ask before buying.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/buying-guides/smart-home-devices-older-australians/
+title: Smart Home Devices for Older Australians
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17951
-    question: Can a smart home replace a personal alarm for an older person?
-    answer: >-
-      No. Smart speakers, cameras and sensors are consumer products, not
-      monitored medical alert systems. They have no guaranteed response, no
-      monitoring centre and no reliability obligation, and they stop working in
-      a power or internet outage. If a monitored alarm is needed, buy a
-      monitored alarm — and use smart home devices alongside it, not instead of
-      it.
-  - id: 6ad252daa25e2c0240e17952
-    question: Will aged care funding pay for smart home devices?
-    answer: >-
-      Some assistive technology can be funded through the Support at Home
-      program's Assistive Technology and Home Modifications (AT-HM) scheme. You
-      need an aged care assessment that approves you for the scheme, and more
-      complex items may need a prescription from a health professional. Whether
-      a particular device qualifies depends on the assessed need, not on the
-      product being marketed as helpful. Speak to the Support at Home provider
-      or care coordinator before buying anything.
-  - id: 6ad252daa25e2c0240e17953
-    question: What is the single most useful device to start with?
-    answer: >-
-      Automatic lighting. Lights that come on by themselves at dusk, or when
-      someone walks into a hallway at night, address the most common household
-      hazard with the least learning required. Nothing has to be operated,
-      remembered or charged.
-  - id: 6ad252daa25e2c0240e17954
-    question: Are voice assistants a privacy risk in an older person's home?
-    answer: >-
-      They listen for a wake word and send audio to a server once triggered, so
-      they are a genuine privacy consideration rather than a hypothetical one.
-      The more important issue is consent — the person living there should
-      decide, and should know what is in their home and what it does.
+_status: published
+excerpt: Which smart home devices genuinely help older Australians stay independent at home, which are the wrong tool entirely, and what to ask before buying.
+gallery: []
+featured: false
+legacyId: w2zcft95dnbimkl7z6m3fg2r
+postType: buying-guide
+seoTitle: Smart Home Devices for Older Australians
+createdAt: '2026-08-13T00:43:45.012Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/smart-home-devices-older-australians/
+updatedAt: '2026-10-18T01:35:14.272Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.272Z'
-createdAt: '2026-08-13T00:43:45.012Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 4
+  alt: ''
+  url: /media/uploads/Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: Smart_Home_Devices_for_Older_Australians_c77439d7fa.webp
+  filesize: 61374
+  legacyId: '3972'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.611Z'
+  updatedAt: '2026-10-18T01:47:52.718Z'
+publishDate: '2026-08-04T00:00:00.000Z'
+publishedAt: '2026-09-24T08:36:34.662Z'
+dateModified: '2026-09-24T08:36:33.537Z'
+keyTakeaways: The devices that help most are the dull ones — lighting that comes on by itself, voice control for things that are awkward to reach, and sensors that warn about water or a stove left on. Smart home gear is a convenience and safety aid, not a medical alert system, and it should never be bought as a substitute for one. Decide who will manage the accounts before you buy anything.
+coverImageAlt: Smart Home Devices for Older Australians
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-devices-older-australians.webp
+seoDescription: Which smart home devices genuinely help older Australians stay independent at home, which are the wrong tool entirely, and what to ask before buying.
+readingTimeMinutes: 5
 ---
 Most smart home advice aimed at older people is written by people selling something, and it tends to promise independence in the abstract while recommending devices that create work.
 

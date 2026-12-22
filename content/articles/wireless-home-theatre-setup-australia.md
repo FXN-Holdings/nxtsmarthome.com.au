@@ -1,166 +1,114 @@
 ---
 id: 68
-legacyId: oz9pvh53bxtkkeums5lfqft3
-title: Wireless Home Theatre Setup Guide for Australian Living Rooms
-slug: wireless-home-theatre-setup-australia
-excerpt: >-
-  Skip the tangle of speaker cable. Here's how to build a wireless home theatre
-  in an Australian living room, from soundbar and subwoofer choices to surround
-  sound and multi-room control.
-keyTakeaways: >-
-  Start with a soundbar under the TV, add a wireless subwoofer for bass, then
-  pair wireless rear speakers if you want surround sound, all controlled from
-  one app. Before buying, check that your chosen soundbar, sub and speakers work
-  together, that each spot has a 240V powerpoint nearby, and that your Wi-Fi
-  reaches the living room reliably.
-coverImage:
-  id: 59
-  legacyId: '7442'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.330Z'
-  createdAt: '2026-10-16T16:37:22.911Z'
-  url: >-
-    /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_cover_b329736256.jpg
-  filename: wireless_home_theatre_setup_guide_for_australian_l_cover_b329736256.jpg
-  mimeType: image/jpeg
-  filesize: 62741
-  width: 1024
-  height: 576
-gallery:
-  - id: 60
-    legacyId: '7444'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.335Z'
-    createdAt: '2026-10-16T16:37:22.916Z'
-    url: >-
-      /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_1_2c3108ddba.jpg
-    filename: >-
-      wireless_home_theatre_setup_guide_for_australian_l_gallery_1_2c3108ddba.jpg
-    mimeType: image/jpeg
-    filesize: 72788
-    width: 1024
-    height: 768
-  - id: 61
-    legacyId: '7443'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.341Z'
-    createdAt: '2026-10-16T16:37:22.920Z'
-    url: >-
-      /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.webp
-    filename: >-
-      wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.jpg
-    mimeType: image/jpeg
-    filesize: 134755
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-24T05:10:07.127Z'
-publishedAt: '2026-10-06T18:42:59.783Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: Wireless Home Theatre Setup for Australian Living Rooms
-seoDescription: >-
-  Learn how to build a wireless home theatre in an Australian living room,
-  covering soundbars, subwoofers, surround sound, and renter-friendly setups.
-seoKeywords: >-
-  wireless home theatre setup, wireless soundbar Australia, wireless subwoofer,
-  home theatre renters strata, multi-room audio living room
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a7d
+    answer: No, not for most wireless setups. A soundbar generally acts as the central hub, receiving audio from the TV via HDMI or optical and sending it wirelessly to a subwoofer and any surround speakers. A separate AV receiver is really only needed for more traditional wired multi-channel systems.
     question: Do I need an AV receiver for a wireless home theatre?
-    answer: >-
-      No, not for most wireless setups. A soundbar generally acts as the central
-      hub, receiving audio from the TV via HDMI or optical and sending it
-      wirelessly to a subwoofer and any surround speakers. A separate AV
-      receiver is really only needed for more traditional wired multi-channel
-      systems.
   - id: 6ad252dba25e2c0240e17a7e
+    answer: Wireless subwoofers still use a physical driver and cabinet, so sound quality depends on the room and the unit itself, not the wireless link. The wireless connection mainly removes the cable-running hassle; it doesn't inherently improve or worsen the bass performance compared with an equivalent wired sub.
     question: Will a wireless subwoofer sound as good as a wired one?
-    answer: >-
-      Wireless subwoofers still use a physical driver and cabinet, so sound
-      quality depends on the room and the unit itself, not the wireless link.
-      The wireless connection mainly removes the cable-running hassle; it
-      doesn't inherently improve or worsen the bass performance compared with an
-      equivalent wired sub.
   - id: 6ad252dba25e2c0240e17a7f
+    answer: Generally, yes, since most components sit on furniture or shelves rather than requiring fixed wiring. Wall-mounting a soundbar or TV bracket may still need landlord or body corporate approval, so it's worth checking your lease or strata rules before drilling into any walls.
     question: Can I use wireless home theatre gear in a rental property?
-    answer: >-
-      Generally, yes, since most components sit on furniture or shelves rather
-      than requiring fixed wiring. Wall-mounting a soundbar or TV bracket may
-      still need landlord or body corporate approval, so it's worth checking
-      your lease or strata rules before drilling into any walls.
   - id: 6ad252dba25e2c0240e17a80
+    answer: That depends on your specific ecosystem and Wi-Fi network capacity, but a common setup is a soundbar, one subwoofer and two surround speakers. Adding more speakers increases demand on your home network, so a stable router or mesh system helps avoid dropouts as you scale up.
     question: How many wireless speakers can I realistically run in one living room?
-    answer: >-
-      That depends on your specific ecosystem and Wi-Fi network capacity, but a
-      common setup is a soundbar, one subwoofer and two surround speakers.
-      Adding more speakers increases demand on your home network, so a stable
-      router or mesh system helps avoid dropouts as you scale up.
   - id: 6ad252dba25e2c0240e17a81
+    answer: A Dolby Atmos-capable soundbar can create a sense of height using upward-firing or virtualised audio processing, but the effect varies with room shape, ceiling height and furnishings. It's a genuine upgrade for many living rooms, though it won't fully replicate a dedicated in-ceiling speaker installation.
     question: Is Dolby Atmos worth it without ceiling speakers?
-    answer: >-
-      A Dolby Atmos-capable soundbar can create a sense of height using
-      upward-firing or virtualised audio processing, but the effect varies with
-      room shape, ceiling height and furnishings. It's a genuine upgrade for
-      many living rooms, though it won't fully replicate a dedicated in-ceiling
-      speaker installation.
   - id: 6ad252dba25e2c0240e17a82
+    answer: Confirm the subwoofer and any surround speakers are actually compatible with the soundbar you're considering, since wireless pairing usually only works within the same brand's ecosystem. Also check your TV's HDMI ARC or optical output matches the soundbar's connection options before purchasing.
     question: What should I check before buying a wireless soundbar and subwoofer combo?
-    answer: >-
-      Confirm the subwoofer and any surround speakers are actually compatible
-      with the soundbar you're considering, since wireless pairing usually only
-      works within the same brand's ecosystem. Also check your TV's HDMI ARC or
-      optical output matches the soundbar's connection options before
-      purchasing.
+slug: wireless-home-theatre-setup-australia
+title: Wireless Home Theatre Setup Guide for Australian Living Rooms
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Skip the tangle of speaker cable. Here's how to build a wireless home theatre in an Australian living room, from soundbar and subwoofer choices to surround sound and multi-room control.
+gallery:
+  - id: 60
+    alt: ''
+    url: /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_1_2c3108ddba.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: wireless_home_theatre_setup_guide_for_australian_l_gallery_1_2c3108ddba.jpg
+    filesize: 72788
+    legacyId: '7444'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.916Z'
+    updatedAt: '2026-10-18T01:47:52.335Z'
+  - id: 61
+    alt: ''
+    url: /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: wireless_home_theatre_setup_guide_for_australian_l_gallery_2_02c35c45d7.jpg
+    filesize: 134755
+    legacyId: '7443'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.920Z'
+    updatedAt: '2026-10-18T01:47:52.341Z'
+featured: false
+legacyId: oz9pvh53bxtkkeums5lfqft3
+postType: how-to-guide
+seoTitle: Wireless Home Theatre Setup for Australian Living Rooms
+createdAt: '2026-09-24T05:10:07.105Z'
+updatedAt: '2026-10-18T01:35:14.878Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.878Z'
-createdAt: '2026-09-24T05:10:07.105Z'
-_status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 59
+  alt: ''
+  url: /media/uploads/wireless_home_theatre_setup_guide_for_australian_l_cover_b329736256.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: wireless_home_theatre_setup_guide_for_australian_l_cover_b329736256.jpg
+  filesize: 62741
+  legacyId: '7442'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.911Z'
+  updatedAt: '2026-10-18T01:47:52.330Z'
+publishDate: '2026-09-24T05:10:07.127Z'
+publishedAt: '2026-10-06T18:42:59.783Z'
+seoKeywords: wireless home theatre setup, wireless soundbar Australia, wireless subwoofer, home theatre renters strata, multi-room audio living room
+keyTakeaways: Start with a soundbar under the TV, add a wireless subwoofer for bass, then pair wireless rear speakers if you want surround sound, all controlled from one app. Before buying, check that your chosen soundbar, sub and speakers work together, that each spot has a 240V powerpoint nearby, and that your Wi-Fi reaches the living room reliably.
+seoDescription: Learn how to build a wireless home theatre in an Australian living room, covering soundbars, subwoofers, surround sound, and renter-friendly setups.
+readingTimeMinutes: 8
 ---
 A wireless home theatre setup in an Australian living room typically starts with a Wi-Fi or Bluetooth soundbar under the TV and adds a wireless subwoofer for bass. It can extend to wireless surround speakers and multi-room smart speakers. All of it is controlled from one app without running speaker cable through walls or floors.
 

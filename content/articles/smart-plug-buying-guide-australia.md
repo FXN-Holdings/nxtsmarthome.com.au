@@ -1,23 +1,57 @@
 ---
 id: 17
-legacyId: wah2gjdy30asnysea93br5e4
-title: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
+faq:
+  - id: 6ad252daa25e2c0240e1796f
+    answer: 'Standard Australian household power points are rated at 10 amps, and mainstream smart plugs sold here are typically rated to match. Do not assume every plug is: check the rating stated in the specifications and on the product, because it is the number that decides what you can safely run through it.'
+    question: What current rating do Australian smart plugs have?
+  - id: 6ad252daa25e2c0240e17970
+    answer: Many do. Australian double power points are close together, and a chunky plug body can physically cover the neighbouring socket even when it fits its own. Check the width and depth in the specifications, or look for a low-profile or side-entry design if both sockets are in use.
+    question: Will a smart plug block the second socket on a double power point?
+  - id: 6ad252daa25e2c0240e17971
+    answer: Generally no. Almost all Wi-Fi smart plugs are 2.4 GHz only, which is a common cause of a plug that will not complete setup. If your router combines both bands under one network name, you may need to separate them temporarily during pairing.
+    question: Do smart plugs work on 5 GHz Wi-Fi?
+  - id: 6ad252daa25e2c0240e17972
+    answer: It is worth it if you want the plug to keep working when you change ecosystems, or if you want local control rather than a cloud round trip. It is not worth it if you are committed to one app and happy there. Matter is a compatibility decision, not a performance one.
+    question: Is a Matter smart plug worth paying more for?
+  - id: 6ad252daa25e2c0240e17973
+    answer: Wi-Fi plugs do not need one. Zigbee, Z-Wave and Thread plugs do — they talk to a hub or border router rather than directly to your Wi-Fi. That is a cost to factor in if you do not already have one, and a benefit if you do, because those protocols do not add traffic to your Wi-Fi.
+    question: Do I need a hub?
 slug: smart-plug-buying-guide-australia
-excerpt: >-
-  Most smart plugs look identical and are not. What the 10 amp rating actually
-  means, why the shape matters on a double power point, and the specifications
-  worth checking before you spend.
-keyTakeaways: >-
-  Two specifications decide whether a smart plug is right for the job: its
-  current rating against the appliance you are plugging in, and its physical
-  size against your power point. Everything else — app, ecosystem, energy
-  monitoring — is a preference. Those two are pass or fail.
+tags:
+  - Energy
+  - Smart plugs
+  - Buying advice
+  - Matter
+title: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: manual
+_status: published
 compare:
-  title: Wi-Fi, Thread and Z-Wave plugs at a glance
-  products:
-    - meross-smart-wi-fi-plug-mini-au-mss210
-    - eve-energy-smart-plug-matter-over-thread
-    - fibaro-wall-plug-z-wave-plus-au-plug
   rows:
     - label: Connection
       values:
@@ -44,121 +78,49 @@ compare:
         - Adds to the crowd on 2.4 GHz Wi-Fi
         - Costs a little more
         - Needs a hub
-coverImage:
-  id: 964
-  alt: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.642Z'
-  createdAt: '2026-10-18T02:08:23.642Z'
-  url: /media/uploads/smart-plug-buying-guide-australia-cover-2026-10-18.webp
-  filename: smart-plug-buying-guide-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 16030
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-plug-buying-guide-australia.webp'
-coverImageAlt: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
+  title: Wi-Fi, Thread and Z-Wave plugs at a glance
+  products:
+    - meross-smart-wi-fi-plug-mini-au-mss210
+    - eve-energy-smart-plug-matter-over-thread
+    - fibaro-wall-plug-z-wave-plus-au-plug
+excerpt: Most smart plugs look identical and are not. What the 10 amp rating actually means, why the shape matters on a double power point, and the specifications worth checking before you spend.
 gallery: []
-postType: buying-guide
-publishDate: '2026-08-05T00:00:00.000Z'
-dateModified: '2026-09-24T08:24:25.783Z'
-publishedAt: '2026-10-06T18:43:00.230Z'
 featured: false
-tags:
-  - Energy
-  - Smart plugs
-  - Buying advice
-  - Matter
-readingTimeMinutes: 6
+legacyId: wah2gjdy30asnysea93br5e4
+postType: buying-guide
 seoTitle: 'Smart Plug Buying Guide: What to Check in Australia'
-seoDescription: >-
-  Most smart plugs look identical but are not. Learn what the 10-amp rating
-  means, why plug shape matters on double power points, and which specs to
-  check.
-sourceUrl: 'https://nxtsmarthome.com.au/energy/smart-plug-buying-guide-australia/'
-source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1796f
-    question: What current rating do Australian smart plugs have?
-    answer: >-
-      Standard Australian household power points are rated at 10 amps, and
-      mainstream smart plugs sold here are typically rated to match. Do not
-      assume every plug is: check the rating stated in the specifications and on
-      the product, because it is the number that decides what you can safely run
-      through it.
-  - id: 6ad252daa25e2c0240e17970
-    question: Will a smart plug block the second socket on a double power point?
-    answer: >-
-      Many do. Australian double power points are close together, and a chunky
-      plug body can physically cover the neighbouring socket even when it fits
-      its own. Check the width and depth in the specifications, or look for a
-      low-profile or side-entry design if both sockets are in use.
-  - id: 6ad252daa25e2c0240e17971
-    question: Do smart plugs work on 5 GHz Wi-Fi?
-    answer: >-
-      Generally no. Almost all Wi-Fi smart plugs are 2.4 GHz only, which is a
-      common cause of a plug that will not complete setup. If your router
-      combines both bands under one network name, you may need to separate them
-      temporarily during pairing.
-  - id: 6ad252daa25e2c0240e17972
-    question: Is a Matter smart plug worth paying more for?
-    answer: >-
-      It is worth it if you want the plug to keep working when you change
-      ecosystems, or if you want local control rather than a cloud round trip.
-      It is not worth it if you are committed to one app and happy there. Matter
-      is a compatibility decision, not a performance one.
-  - id: 6ad252daa25e2c0240e17973
-    question: Do I need a hub?
-    answer: >-
-      Wi-Fi plugs do not need one. Zigbee, Z-Wave and Thread plugs do — they
-      talk to a hub or border router rather than directly to your Wi-Fi. That is
-      a cost to factor in if you do not already have one, and a benefit if you
-      do, because those protocols do not add traffic to your Wi-Fi.
+createdAt: '2026-08-13T00:43:46.005Z'
+sourceUrl: https://nxtsmarthome.com.au/energy/smart-plug-buying-guide-australia/
+updatedAt: '2026-10-18T02:08:23.653Z'
 categories:
   - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
     name: Energy
     slug: energy
     order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.653Z'
-createdAt: '2026-08-13T00:43:46.005Z'
-_status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 964
+  alt: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
+  url: /media/uploads/smart-plug-buying-guide-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-plug-buying-guide-australia-cover-2026-10-18.webp
+  filesize: 16030
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.642Z'
+  updatedAt: '2026-10-18T02:08:23.642Z'
+publishDate: '2026-08-05T00:00:00.000Z'
+publishedAt: '2026-10-06T18:43:00.230Z'
+dateModified: '2026-09-24T08:24:25.783Z'
+keyTakeaways: 'Two specifications decide whether a smart plug is right for the job: its current rating against the appliance you are plugging in, and its physical size against your power point. Everything else — app, ecosystem, energy monitoring — is a preference. Those two are pass or fail.'
+coverImageAlt: 'Smart Plug Buying Guide: What to Check Before You Buy in Australia'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-plug-buying-guide-australia.webp
+seoDescription: Most smart plugs look identical but are not. Learn what the 10-amp rating means, why plug shape matters on double power points, and which specs to check.
+readingTimeMinutes: 6
 ---
 Smart plugs are the cheapest way into home automation, and the category where the products look most alike. Two plugs photographed side by side can be identical white rectangles and behave completely differently once they are on the wall.
 

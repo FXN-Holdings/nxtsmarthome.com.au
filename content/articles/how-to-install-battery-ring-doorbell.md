@@ -1,22 +1,31 @@
 ---
-title: 'How to Install a Battery Ring Doorbell (No Wiring): A Beginner''s Guide'
+faq:
+  - answer: 'Not for a battery-only install. You charge the battery over USB and screw or stick the doorbell to the wall, with no connection to your home''s wiring. Connecting it to existing doorbell wiring or a transformer is a different job: check your state''s electrical safety regulator, and use a licensed electrician for anything that involves mains power.'
+    question: Do I need an electrician to install a battery Ring doorbell?
+  - answer: Ring says a battery can take up to 10 hours to charge fully, and needs a USB power source with at least 1 amp of output. Charge it overnight before you start. On models with a removable battery, the light on the battery turns solid green when it's full.
+    question: How long does the battery take to charge?
+  - answer: A battery-only install doesn't ring your old wired chime. You get an alert on your phone through the Ring app, and you can add an Amazon Echo speaker (using Alexa Announcements) or a plug-in Ring Chime so the doorbell is audible around the house.
+    question: How do I hear the doorbell inside the house?
+  - answer: Often, yes. Ring's No-Drill Mount uses adhesive instead of screws, and Ring says it removes with pull-tabs. Ask your landlord or agent in writing before fitting anything outside, and check your state or territory's tenancy authority for the rules on minor changes.
+    question: Can I install a Ring doorbell if I rent?
+  - answer: Both models here connect over 2.4 GHz only. If your router combines both bands under one name, setup usually still works. If it fails, our guide to connecting smart devices to 2.4 GHz Wi-Fi covers the fix.
+    question: Will a Ring doorbell work on 5 GHz Wi-Fi?
 slug: how-to-install-battery-ring-doorbell
-excerpt: >-
-  Step-by-step help to install a battery Ring doorbell with no wiring: charge
-  it, set it up in the Ring app at the front door, check the Wi-Fi signal, then
-  mount it with screws or a no-drill mount if you rent.
-keyTakeaways: >-
-  Charge the battery fully, set the doorbell up in the Ring app while you stand
-  at the front door, and check the Wi-Fi signal before you fix anything. Mount
-  it about 1.2 m off the ground on the door frame or wall. Timber takes the
-  screws directly, brick needs 6 mm holes and anchors, and renters can use
-  Ring's No-Drill Mount instead. No electrician is needed for a battery-only
-  install.
+tags:
+  - Setup
+  - Video Doorbells
+  - Ring
+  - Renters
+  - Beginners
+title: 'How to Install a Battery Ring Doorbell (No Wiring): A Beginner''s Guide'
+author:
+  id: 1
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  legacyId: ud61ood1bcell6r9unpjogs1
+source: manual
 compare:
-  title: Two battery Ring doorbells, two ways to charge
-  products:
-    - ring-battery-doorbell-plus
-    - ring-video-doorbell-2nd-gen
   rows:
     - label: Battery
       values:
@@ -38,80 +47,35 @@ compare:
       values:
         - 8–24 VAC doorbell wiring trickle-charges the battery
         - 8–24 VAC doorbell wiring trickle-charges the battery
-coverImage:
-  alt: >-
-    Diagram of a front door with a Ring doorbell mounted on the frame about
-    1.2 metres above the ground, with four placement tips
-  caption: 'Diagram: NXT Smart Home'
-  url: /media/uploads/how-to-install-battery-ring-doorbell-cover.jpg
-  filename: how-to-install-battery-ring-doorbell-cover.jpg
-  mimeType: image/jpeg
-  width: 1600
-  height: 900
-coverImageAlt: >-
-  Diagram of a front door with a Ring doorbell mounted on the frame about 1.2
-  metres above the ground, with four placement tips
-postType: how-to-guide
-publishDate: '2026-12-10T00:00:00.000Z'
+  title: Two battery Ring doorbells, two ways to charge
+  products:
+    - ring-battery-doorbell-plus
+    - ring-video-doorbell-2nd-gen
+excerpt: 'Step-by-step help to install a battery Ring doorbell with no wiring: charge it, set it up in the Ring app at the front door, check the Wi-Fi signal, then mount it with screws or a no-drill mount if you rent.'
 featured: false
-tags:
-  - Setup
-  - Video Doorbells
-  - Ring
-  - Renters
-  - Beginners
+postType: how-to-guide
 seoTitle: How to Install a Battery Ring Doorbell (No Wiring Needed)
-seoDescription: >-
-  Install a battery Ring doorbell in about 30 minutes, plus charging time.
-  App setup, the right height, Wi-Fi signal checks, brick or timber mounting,
-  and a no-drill option for renters.
-source: manual
-faq:
-  - question: Do I need an electrician to install a battery Ring doorbell?
-    answer: >-
-      Not for a battery-only install. You charge the battery over USB and screw
-      or stick the doorbell to the wall, with no connection to your home's
-      wiring. Connecting it to existing doorbell wiring or a transformer is a
-      different job: check your state's electrical safety regulator, and use a
-      licensed electrician for anything that involves mains power.
-  - question: How long does the battery take to charge?
-    answer: >-
-      Ring says a battery can take up to 10 hours to charge fully, and needs a
-      USB power source with at least 1 amp of output. Charge it overnight
-      before you start. On models with a removable battery, the light on the
-      battery turns solid green when it's full.
-  - question: How do I hear the doorbell inside the house?
-    answer: >-
-      A battery-only install doesn't ring your old wired chime. You get an
-      alert on your phone through the Ring app, and you can add an Amazon Echo
-      speaker (using Alexa Announcements) or a plug-in Ring Chime so the
-      doorbell is audible around the house.
-  - question: Can I install a Ring doorbell if I rent?
-    answer: >-
-      Often, yes. Ring's No-Drill Mount uses adhesive instead of screws, and
-      Ring says it removes with pull-tabs. Ask your landlord or agent in
-      writing before fitting anything outside, and check your state or
-      territory's tenancy authority for the rules on minor changes.
-  - question: Will a Ring doorbell work on 5 GHz Wi-Fi?
-    answer: >-
-      Both models here connect over 2.4 GHz only. If your router combines both
-      bands under one name, setup usually still works. If it fails, our guide
-      to connecting smart devices to 2.4 GHz Wi-Fi covers the fix.
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  alt: Diagram of a front door with a Ring doorbell mounted on the frame about 1.2 metres above the ground, with four placement tips
+  url: /media/uploads/how-to-install-battery-ring-doorbell-cover.jpg
+  width: 1600
+  height: 900
+  caption: 'Diagram: NXT Smart Home'
+  filename: how-to-install-battery-ring-doorbell-cover.jpg
+  mimeType: image/jpeg
+publishDate: '2026-12-10T00:00:00.000Z'
+keyTakeaways: Charge the battery fully, set the doorbell up in the Ring app while you stand at the front door, and check the Wi-Fi signal before you fix anything. Mount it about 1.2 m off the ground on the door frame or wall. Timber takes the screws directly, brick needs 6 mm holes and anchors, and renters can use Ring's No-Drill Mount instead. No electrician is needed for a battery-only install.
+coverImageAlt: Diagram of a front door with a Ring doorbell mounted on the frame about 1.2 metres above the ground, with four placement tips
+seoDescription: Install a battery Ring doorbell in about 30 minutes, plus charging time. App setup, the right height, Wi-Fi signal checks, brick or timber mounting, and a no-drill option for renters.
 ---
 
 Charge the battery overnight, set the doorbell up in the Ring app while you stand at your front door, and check the Wi-Fi signal before you drill a single hole. Then fix it to the door frame about 1.2 m off the ground. A battery Ring doorbell needs no wiring and no electrician, and renters can use a no-drill adhesive mount instead of screws.

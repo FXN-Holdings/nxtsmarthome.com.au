@@ -1,170 +1,114 @@
 ---
 id: 62
-legacyId: mqmifbax0usv79ao30i5vyk5
-title: Why Does My Robot Vacuum Keep Getting Stuck? 9 Fixes
-slug: robot-vacuum-keeps-getting-stuck
-excerpt: >-
-  If your robot vacuum keeps stalling under the couch or tangling on rug
-  tassels, the cause is usually fixable. Here are nine practical checks for
-  Australian homes, plus which models handle tricky floors better.
-keyTakeaways: >-
-  It's usually the floor, not the machine: loose cables, fringed rugs, raised
-  thresholds and low furniture are the common traps, along with hair wound
-  around the brush roll and dusty sensors. Clear the floor, clean the brush,
-  wheels and sensors, set no-go zones and update the firmware. If it still
-  stalls on clear, open floor, contact the retailer or manufacturer under
-  warranty.
-coverImage:
-  id: 137
-  legacyId: '7424'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.406Z'
-  createdAt: '2026-10-16T16:37:23.289Z'
-  url: >-
-    /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_cover_0f38980ffd.jpg
-  filename: why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_cover_0f38980ffd.jpg
-  mimeType: image/jpeg
-  filesize: 88234
-  width: 1024
-  height: 576
-gallery:
-  - id: 138
-    legacyId: '7426'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.410Z'
-    createdAt: '2026-10-16T16:37:23.293Z'
-    url: >-
-      /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_1_41d9626fbb.jpg
-    filename: >-
-      why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_1_41d9626fbb.jpg
-    mimeType: image/jpeg
-    filesize: 101415
-    width: 1024
-    height: 768
-  - id: 139
-    legacyId: '7425'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.414Z'
-    createdAt: '2026-10-16T16:37:23.298Z'
-    url: >-
-      /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_2_32ef0a6f60.jpg
-    filename: >-
-      why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_2_32ef0a6f60.jpg
-    mimeType: image/jpeg
-    filesize: 80059
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-24T04:02:41.859Z'
-publishedAt: '2026-10-06T22:52:21.594Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: "9 Ways to Keep a Robot Vacuum From Getting Stuck"
-seoDescription: >-
-  Robot vacuum stalling under furniture or tangling on rugs? Nine practical
-  fixes for Australian homes, plus which models handle low clearance and pet
-  hair
-seoKeywords: >-
-  robot vacuum getting stuck, robot vacuum stuck under furniture, robot vacuum
-  brush tangled, robot vacuum troubleshooting Australia, anti-tangle robot
-  vacuum
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a59
+    answer: This usually points to a specific obstacle at that location, such as a loose cable, a rug edge, or furniture with tight clearance. Check the exact spot for hair or debris on the brush roll and wheels first, then set it as a no-go zone in the app if the obstacle can't be removed permanently.
     question: Why does my robot vacuum keep stopping in the same spot?
-    answer: >-
-      This usually points to a specific obstacle at that location, such as a
-      loose cable, a rug edge, or furniture with tight clearance. Check the
-      exact spot for hair or debris on the brush roll and wheels first, then set
-      it as a no-go zone in the app if the obstacle can't be removed
-      permanently.
   - id: 6ad252dba25e2c0240e17a5a
+    answer: Yes. Fringed or tasselled rugs are one of the most common causes, since loose threads wrap around the brush roll and jam it. Thick rugs with raised edges can also lift the front wheel enough to trigger a stall. Taping down edges or trimming fringing usually resolves this.
     question: Can rugs cause a robot vacuum to get stuck?
-    answer: >-
-      Yes. Fringed or tasselled rugs are one of the most common causes, since
-      loose threads wrap around the brush roll and jam it. Thick rugs with
-      raised edges can also lift the front wheel enough to trigger a stall.
-      Taping down edges or trimming fringing usually resolves this.
   - id: 6ad252dba25e2c0240e17a5b
-    question: >-
-      Should I clean the brush roll even if my robot vacuum has an anti-tangle
-      design?
-    answer: >-
-      Yes. Anti-tangle brush designs are built to reduce wrapping, not eliminate
-      maintenance entirely. A weekly check, especially in homes with pets or
-      long hair, keeps the brush turning freely and avoids unexpected mid-clean
-      stalls.
+    answer: Yes. Anti-tangle brush designs are built to reduce wrapping, not eliminate maintenance entirely. A weekly check, especially in homes with pets or long hair, keeps the brush turning freely and avoids unexpected mid-clean stalls.
+    question: Should I clean the brush roll even if my robot vacuum has an anti-tangle design?
   - id: 6ad252dba25e2c0240e17a5c
+    answer: Often it's a combination. Open-plan Australian homes with mixed flooring, low furniture and rugs create more opportunities for a robot to misjudge clearance or tangle than a simple carpeted room does. Adjusting no-go zones and furniture layout usually helps more than switching models alone.
     question: Is it my robot vacuum's fault or my floor plan?
-    answer: >-
-      Often it's a combination. Open-plan Australian homes with mixed flooring,
-      low furniture and rugs create more opportunities for a robot to misjudge
-      clearance or tangle than a simple carpeted room does. Adjusting no-go
-      zones and furniture layout usually helps more than switching models alone.
   - id: 6ad252dba25e2c0240e17a5d
+    answer: If the robot stalls repeatedly in a clear, obstacle-free area after you've cleaned the brushes and wheels, wiped the sensors, and checked for firmware updates, it may be a hardware issue covered under warranty. Contact the retailer or manufacturer rather than attempting to open the unit yourself.
     question: When should I contact the manufacturer instead of troubleshooting further?
-    answer: >-
-      If the robot stalls repeatedly in a clear, obstacle-free area after you've
-      cleaned the brushes and wheels, wiped the sensors, and checked for
-      firmware updates, it may be a hardware issue covered under warranty.
-      Contact the retailer or manufacturer rather than attempting to open the
-      unit yourself.
   - id: 6ad252dba25e2c0240e17a5e
+    answer: Not directly. A self-emptying dock manages dust collection, not navigation or tangling. If you're weighing up whether the extra cost of a self-emptying model is worthwhile for your home, our article on <a href="https://nxtsmarthome.com.au/robot-vacuums/self-emptying-robot-vacuum-worth-it">whether self-emptying robot vacuums are worth it</a> breaks down the trade-offs.
     question: Does a self-emptying dock reduce how often a robot vacuum gets stuck?
-    answer: >-
-      Not directly. A self-emptying dock manages dust collection, not navigation
-      or tangling. If you're weighing up whether the extra cost of a
-      self-emptying model is worthwhile for your home, our article on <a
-      href="https://nxtsmarthome.com.au/robot-vacuums/self-emptying-robot-vacuum-worth-it">whether
-      self-emptying robot vacuums are worth it</a> breaks down the trade-offs.
+slug: robot-vacuum-keeps-getting-stuck
+title: Why Does My Robot Vacuum Keep Getting Stuck? 9 Fixes
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: If your robot vacuum keeps stalling under the couch or tangling on rug tassels, the cause is usually fixable. Here are nine practical checks for Australian homes, plus which models handle tricky floors better.
+gallery:
+  - id: 138
+    alt: ''
+    url: /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_1_41d9626fbb.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_1_41d9626fbb.jpg
+    filesize: 101415
+    legacyId: '7426'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.293Z'
+    updatedAt: '2026-10-18T01:47:52.410Z'
+  - id: 139
+    alt: ''
+    url: /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_2_32ef0a6f60.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_gallery_2_32ef0a6f60.jpg
+    filesize: 80059
+    legacyId: '7425'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.298Z'
+    updatedAt: '2026-10-18T01:47:52.414Z'
+featured: false
+legacyId: mqmifbax0usv79ao30i5vyk5
+postType: how-to-guide
+seoTitle: 9 Ways to Keep a Robot Vacuum From Getting Stuck
+createdAt: '2026-09-24T04:02:41.845Z'
+updatedAt: '2026-10-18T01:35:14.857Z'
 categories:
   - id: 7
-    legacyId: y70h3kes2ecvck8ez2an3qwp
     name: Robot Vacuums
     slug: robot-vacuums
     order: 0
-    updatedAt: '2026-10-16T16:37:46.247Z'
-    createdAt: '2026-08-13T00:43:41.976Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.857Z'
-createdAt: '2026-09-24T04:02:41.845Z'
-_status: published
+    legacyId: y70h3kes2ecvck8ez2an3qwp
+    createdAt: '2026-08-13T00:43:41.976Z'
+    updatedAt: '2026-10-16T16:37:46.247Z'
+coverImage:
+  id: 137
+  alt: ''
+  url: /media/uploads/why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_cover_0f38980ffd.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: why_does_my_robot_vacuum_keep_getting_stuck_9_fixe_cover_0f38980ffd.jpg
+  filesize: 88234
+  legacyId: '7424'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.289Z'
+  updatedAt: '2026-10-18T01:47:52.406Z'
+publishDate: '2026-09-24T04:02:41.859Z'
+publishedAt: '2026-10-06T22:52:21.594Z'
+seoKeywords: robot vacuum getting stuck, robot vacuum stuck under furniture, robot vacuum brush tangled, robot vacuum troubleshooting Australia, anti-tangle robot vacuum
+keyTakeaways: 'It''s usually the floor, not the machine: loose cables, fringed rugs, raised thresholds and low furniture are the common traps, along with hair wound around the brush roll and dusty sensors. Clear the floor, clean the brush, wheels and sensors, set no-go zones and update the firmware. If it still stalls on clear, open floor, contact the retailer or manufacturer under warranty.'
+seoDescription: Robot vacuum stalling under furniture or tangling on rugs? Nine practical fixes for Australian homes, plus which models handle low clearance and pet hair
+readingTimeMinutes: 8
 ---
 A robot vacuum usually gets stuck because of low furniture clearance, cables or rug tassels wrapping the brush roll, dirty sensors, or a mapping gap around thresholds and doorways. Most causes are fixable in minutes by clearing the floor, cleaning the brushes and wheels, and adjusting no-go zones in the app rather than replacing the machine.
 

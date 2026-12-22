@@ -1,172 +1,113 @@
 ---
 id: 83
-legacyId: n29pygku9thr6euwcmftveva
-title: 'Amber Electric and Your Smart Home: Automating Wholesale Prices'
-slug: amber-electric-smart-home-automation
-excerpt: >-
-  Amber Electric passes on wholesale electricity prices, which can swing sharply
-  through the day. Here's how Australian smart home gear can help you shift
-  usage automatically, without watching the app all day.
-keyTakeaways: >-
-  Amber Electric charges close to the wholesale price, which changes every five
-  minutes, so automation lets flexible appliances such as pool pumps, storage
-  hot water, dishwashers and EV chargers run in cheap windows without you
-  watching the app. Start with an energy-monitoring smart plug on one or two
-  non-critical loads, set price caps, and use a licensed electrician for
-  anything in the switchboard.
-coverImage:
-  id: 41
-  legacyId: '7545'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.124Z'
-  createdAt: '2026-10-16T16:37:22.822Z'
-  url: >-
-    /media/uploads/amber_electric_and_your_smart_home_automating_whol_cover_bac0f9a642.jpg
-  filename: amber_electric_and_your_smart_home_automating_whol_cover_bac0f9a642.jpg
-  mimeType: image/jpeg
-  filesize: 44070
-  width: 1024
-  height: 576
-gallery:
-  - id: 42
-    legacyId: '7546'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.128Z'
-    createdAt: '2026-10-16T16:37:22.828Z'
-    url: >-
-      /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_1_b9d435e264.jpg
-    filename: >-
-      amber_electric_and_your_smart_home_automating_whol_gallery_1_b9d435e264.jpg
-    mimeType: image/jpeg
-    filesize: 47356
-    width: 1024
-    height: 768
-  - id: 43
-    legacyId: '7547'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.132Z'
-    createdAt: '2026-10-16T16:37:22.833Z'
-    url: >-
-      /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.webp
-    filename: >-
-      amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.jpg
-    mimeType: image/jpeg
-    filesize: 113494
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-06T18:42:59.038Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: 'Amber Electric Smart Home: Automating Wholesale Prices'
-seoDescription: >-
-  How Australian homes on Amber Electric can use smart plugs, relays and
-  monitors to automate appliances around wholesale electricity price swings.
-seoKeywords: >-
-  amber electric smart home, wholesale electricity prices australia, automate
-  appliances amber, smart plug energy monitoring australia, DIN rail relay
-  switchboard
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17ad7
+    answer: It can be, but it depends heavily on your usage pattern and willingness to shift flexible loads to cheaper price windows. Amber charges close to wholesale prices plus a subscription fee, so households with rigid usage patterns may not see the same benefit as those who can automate around price signals. Compare plan terms carefully before switching.
     question: Is Amber Electric cheaper than a standard electricity plan?
-    answer: >-
-      It can be, but it depends heavily on your usage pattern and willingness to
-      shift flexible loads to cheaper price windows. Amber charges close to
-      wholesale prices plus a subscription fee, so households with rigid usage
-      patterns may not see the same benefit as those who can automate around
-      price signals. Compare plan terms carefully before switching.
   - id: 6ad252dba25e2c0240e17ad8
+    answer: In practice, most households automate a handful of flexible appliances like pool pumps, hot water, or EV chargers rather than the whole house. Critical loads like fridges and medical equipment are generally left on continuous power, since chasing price windows isn't worth the risk for things that need to run constantly.
     question: Can I automate my whole house to follow Amber's wholesale prices?
-    answer: >-
-      In practice, most households automate a handful of flexible appliances
-      like pool pumps, hot water, or EV chargers rather than the whole house.
-      Critical loads like fridges and medical equipment are generally left on
-      continuous power, since chasing price windows isn't worth the risk for
-      things that need to run constantly.
   - id: 6ad252dba25e2c0240e17ad9
+    answer: For plug-in devices like smart plugs, generally no, though you should still follow the manufacturer's instructions. For anything involving the switchboard or fixed wiring, such as a DIN rail relay controlling a hot water system, a licensed electrician should carry out or check the installation to meet relevant wiring rules.
     question: Do I need an electrician to set up price-based automation?
-    answer: >-
-      For plug-in devices like smart plugs, generally no, though you should
-      still follow the manufacturer's instructions. For anything involving the
-      switchboard or fixed wiring, such as a DIN rail relay controlling a hot
-      water system, a licensed electrician should carry out or check the
-      installation to meet relevant wiring rules.
   - id: 6ad252dba25e2c0240e17ada
-    question: >-
-      What happens if a price spike happens while an automated appliance is
-      running?
-    answer: >-
-      This depends entirely on how the automation is configured. Well-built
-      rules include price caps so an appliance won't start, or will pause,
-      during unusually high prices. Poorly configured automation could run a
-      device during an expensive window, which is why it's worth testing rules
-      conservatively before relying on them unattended.
+    answer: This depends entirely on how the automation is configured. Well-built rules include price caps so an appliance won't start, or will pause, during unusually high prices. Poorly configured automation could run a device during an expensive window, which is why it's worth testing rules conservatively before relying on them unattended.
+    question: What happens if a price spike happens while an automated appliance is running?
   - id: 6ad252dba25e2c0240e17adb
+    answer: Most smart plugs sold for the Australian market are designed for standard 240V household outlets, but always check the specific product's rated load and compatibility before connecting a high-draw appliance, and avoid using plug-in devices for loads beyond their stated rating.
     question: Will a smart plug or relay work with any Australian power point?
-    answer: >-
-      Most smart plugs sold for the Australian market are designed for standard
-      240V household outlets, but always check the specific product's rated load
-      and compatibility before connecting a high-draw appliance, and avoid using
-      plug-in devices for loads beyond their stated rating.
   - id: 6ad252dba25e2c0240e17adc
-    question: >-
-      Can I use a portable power station to avoid expensive price periods
-      entirely?
-    answer: >-
-      A portable power station can help offset some load during a peak price
-      window if it's charged beforehand, but it's generally not a substitute for
-      a full home battery system when it comes to running major appliances
-      through a sustained peak. Its usefulness will depend on your own usage
-      pattern and the unit's charging behaviour.
+    answer: A portable power station can help offset some load during a peak price window if it's charged beforehand, but it's generally not a substitute for a full home battery system when it comes to running major appliances through a sustained peak. Its usefulness will depend on your own usage pattern and the unit's charging behaviour.
+    question: Can I use a portable power station to avoid expensive price periods entirely?
+slug: amber-electric-smart-home-automation
+title: 'Amber Electric and Your Smart Home: Automating Wholesale Prices'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Amber Electric passes on wholesale electricity prices, which can swing sharply through the day. Here's how Australian smart home gear can help you shift usage automatically, without watching the app all day.
+gallery:
+  - id: 42
+    alt: ''
+    url: /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_1_b9d435e264.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: amber_electric_and_your_smart_home_automating_whol_gallery_1_b9d435e264.jpg
+    filesize: 47356
+    legacyId: '7546'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.828Z'
+    updatedAt: '2026-10-18T01:47:52.128Z'
+  - id: 43
+    alt: ''
+    url: /media/uploads/amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.webp
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: amber_electric_and_your_smart_home_automating_whol_gallery_2_6424174f9b.jpg
+    filesize: 113494
+    legacyId: '7547'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.833Z'
+    updatedAt: '2026-10-18T01:47:52.132Z'
+featured: false
+legacyId: n29pygku9thr6euwcmftveva
+postType: how-to-guide
+seoTitle: 'Amber Electric Smart Home: Automating Wholesale Prices'
+createdAt: '2026-09-30T21:34:15.253Z'
+updatedAt: '2026-10-18T00:54:59.313Z'
 categories:
   - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
     name: Energy
     slug: energy
     order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.313Z'
-createdAt: '2026-09-30T21:34:15.253Z'
-_status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 41
+  alt: ''
+  url: /media/uploads/amber_electric_and_your_smart_home_automating_whol_cover_bac0f9a642.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: amber_electric_and_your_smart_home_automating_whol_cover_bac0f9a642.jpg
+  filesize: 44070
+  legacyId: '7545'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.822Z'
+  updatedAt: '2026-10-18T01:47:52.124Z'
+publishedAt: '2026-10-06T18:42:59.038Z'
+seoKeywords: amber electric smart home, wholesale electricity prices australia, automate appliances amber, smart plug energy monitoring australia, DIN rail relay switchboard
+keyTakeaways: Amber Electric charges close to the wholesale price, which changes every five minutes, so automation lets flexible appliances such as pool pumps, storage hot water, dishwashers and EV chargers run in cheap windows without you watching the app. Start with an energy-monitoring smart plug on one or two non-critical loads, set price caps, and use a licensed electrician for anything in the switchboard.
+seoDescription: How Australian homes on Amber Electric can use smart plugs, relays and monitors to automate appliances around wholesale electricity price swings.
+readingTimeMinutes: 9
 ---
 Amber Electric exposes households to the wholesale electricity price instead of a flat rate, so costs can spike or drop sharply within a day. Smart plugs, energy-monitoring devices and relays let you automate appliances to run during cheaper price windows, reducing manual app-watching while keeping you in control of what switches on and off.
 

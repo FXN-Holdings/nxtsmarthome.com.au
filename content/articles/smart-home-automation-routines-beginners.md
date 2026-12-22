@@ -1,166 +1,114 @@
 ---
 id: 57
-legacyId: sk70x3ijg5vlz65hks43osmh
-title: 'Smart Home Automation for Beginners: Your First 5 Routines'
-slug: smart-home-automation-routines-beginners
-excerpt: >-
-  New to smart home automation? Start with these five practical routines -
-  morning lighting, away mode, appliance scheduling, wind-down and security
-  check-ins - using gear that suits Australian homes.
-keyTakeaways: >-
-  Start with five simple routines rather than a pile of gadgets: morning
-  lighting, an away mode, a scheduled smart plug, an evening wind-down and an
-  on-demand security check-in. Get each one reliable in a single app or hub
-  before adding conditions like sunset times or occupancy sensors.
-coverImage:
-  id: 13
-  legacyId: '7410'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.476Z'
-  createdAt: '2026-10-16T16:37:22.668Z'
-  url: >-
-    /media/uploads/smart_home_automation_for_beginners_your_first_5_r_cover_5cea725e10.jpg
-  filename: smart_home_automation_for_beginners_your_first_5_r_cover_5cea725e10.jpg
-  mimeType: image/jpeg
-  filesize: 50442
-  width: 1024
-  height: 576
-gallery:
-  - id: 14
-    legacyId: '7409'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.481Z'
-    createdAt: '2026-10-16T16:37:22.673Z'
-    url: >-
-      /media/uploads/smart_home_automation_for_beginners_your_first_5_r_gallery_1_ebe99a5074.jpg
-    filename: >-
-      smart_home_automation_for_beginners_your_first_5_r_gallery_1_ebe99a5074.jpg
-    mimeType: image/jpeg
-    filesize: 49397
-    width: 1024
-    height: 768
-  - id: 15
-    legacyId: '7411'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.486Z'
-    createdAt: '2026-10-16T16:37:22.678Z'
-    url: >-
-      /media/uploads/smart_home_automation_for_beginners_your_first_5_r_gallery_2_3fedce78fc.jpg
-    filename: >-
-      smart_home_automation_for_beginners_your_first_5_r_gallery_2_3fedce78fc.jpg
-    mimeType: image/jpeg
-    filesize: 64083
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-24T03:54:28.124Z'
-publishedAt: '2026-10-05T20:22:44.477Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: "5 Smart Home Automation Routines for Beginners"
-seoDescription: >-
-  New to smart home automation? Learn five practical beginner routines -
-  lighting, away mode, plugs, wind-down and security - for Australian homes.
-seoKeywords: >-
-  smart home automation for beginners, first smart home routines, smart home
-  routines Australia, smart plug automation, beginner smart home setup
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a3b
+    answer: Not strictly - many smart plugs, bulbs and cameras work fine through their own app for basic schedules. A hub becomes useful once you want devices from different brands to trigger each other, such as a camera detecting motion and turning on a light. Beginners can start app-only and add a hub later.
     question: Do I need a hub to start automating my home?
-    answer: >-
-      Not strictly - many smart plugs, bulbs and cameras work fine through their
-      own app for basic schedules. A hub becomes useful once you want devices
-      from different brands to trigger each other, such as a camera detecting
-      motion and turning on a light. Beginners can start app-only and add a hub
-      later.
   - id: 6ad252dba25e2c0240e17a3c
-    question: 'What''s the difference between Zigbee, Wi-Fi and Matter devices?'
-    answer: >-
-      Wi-Fi devices connect directly to your router, Zigbee devices form a
-      separate low-power mesh that usually needs a hub or bridge, and Matter is
-      a newer standard designed to let devices from different brands work
-      together more easily. You don't need to choose one exclusively - many
-      households end up with a mix.
+    answer: Wi-Fi devices connect directly to your router, Zigbee devices form a separate low-power mesh that usually needs a hub or bridge, and Matter is a newer standard designed to let devices from different brands work together more easily. You don't need to choose one exclusively - many households end up with a mix.
+    question: What's the difference between Zigbee, Wi-Fi and Matter devices?
   - id: 6ad252dba25e2c0240e17a3d
+    answer: Generally, plug-in and battery-powered devices that don't involve fixed wiring or permanent fittings are lower-risk for renters, but tenancy agreements and strata by-laws vary. It's worth checking your specific lease terms and, for anything involving cameras or shared areas, confirming with your landlord or body corporate first.
     question: Can renters set up smart home routines without breaching a lease?
-    answer: >-
-      Generally, plug-in and battery-powered devices that don't involve fixed
-      wiring or permanent fittings are lower-risk for renters, but tenancy
-      agreements and strata by-laws vary. It's worth checking your specific
-      lease terms and, for anything involving cameras or shared areas,
-      confirming with your landlord or body corporate first.
   - id: 6ad252dba25e2c0240e17a3e
+    answer: Common causes include router placement, network congestion, or too many devices on an older Wi-Fi band. If this becomes a recurring issue, a dedicated troubleshooting guide on fixing devices that keep dropping off Wi-Fi can help narrow down the cause before you start replacing hardware.
     question: Why does my smart light or plug keep disconnecting from Wi-Fi?
-    answer: >-
-      Common causes include router placement, network congestion, or too many
-      devices on an older Wi-Fi band. If this becomes a recurring issue, a
-      dedicated troubleshooting guide on fixing devices that keep dropping off
-      Wi-Fi can help narrow down the cause before you start replacing hardware.
   - id: 6ad252dba25e2c0240e17a3f
+    answer: Smart plugs are designed for standard household loads within their rated limits, but they're not a substitute for basic appliance safety - don't use them with heaters or appliances not designed for unattended use, and always follow the manufacturer's guidance. If you're unsure about a specific appliance, a licensed electrician can advise.
     question: Is it safe to leave smart plugs running appliances while I'm away?
-    answer: >-
-      Smart plugs are designed for standard household loads within their rated
-      limits, but they're not a substitute for basic appliance safety - don't
-      use them with heaters or appliances not designed for unattended use, and
-      always follow the manufacturer's guidance. If you're unsure about a
-      specific appliance, a licensed electrician can advise.
   - id: 6ad252dba25e2c0240e17a40
+    answer: A morning or evening lighting routine is usually the easiest starting point because lighting is simple to automate reliably and the payoff is immediately noticeable. It also teaches you the basic trigger-condition-action structure that every other routine on this list builds on.
     question: What should my very first automation be if I only set up one?
-    answer: >-
-      A morning or evening lighting routine is usually the easiest starting
-      point because lighting is simple to automate reliably and the payoff is
-      immediately noticeable. It also teaches you the basic
-      trigger-condition-action structure that every other routine on this list
-      builds on.
+slug: smart-home-automation-routines-beginners
+title: 'Smart Home Automation for Beginners: Your First 5 Routines'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: New to smart home automation? Start with these five practical routines - morning lighting, away mode, appliance scheduling, wind-down and security check-ins - using gear that suits Australian homes.
+gallery:
+  - id: 14
+    alt: ''
+    url: /media/uploads/smart_home_automation_for_beginners_your_first_5_r_gallery_1_ebe99a5074.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_home_automation_for_beginners_your_first_5_r_gallery_1_ebe99a5074.jpg
+    filesize: 49397
+    legacyId: '7409'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.673Z'
+    updatedAt: '2026-10-18T01:47:52.481Z'
+  - id: 15
+    alt: ''
+    url: /media/uploads/smart_home_automation_for_beginners_your_first_5_r_gallery_2_3fedce78fc.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_home_automation_for_beginners_your_first_5_r_gallery_2_3fedce78fc.jpg
+    filesize: 64083
+    legacyId: '7411'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.678Z'
+    updatedAt: '2026-10-18T01:47:52.486Z'
+featured: false
+legacyId: sk70x3ijg5vlz65hks43osmh
+postType: how-to-guide
+seoTitle: 5 Smart Home Automation Routines for Beginners
+createdAt: '2026-09-24T03:54:28.124Z'
+updatedAt: '2026-10-18T01:20:49.297Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.297Z'
-createdAt: '2026-09-24T03:54:28.124Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 13
+  alt: ''
+  url: /media/uploads/smart_home_automation_for_beginners_your_first_5_r_cover_5cea725e10.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_home_automation_for_beginners_your_first_5_r_cover_5cea725e10.jpg
+  filesize: 50442
+  legacyId: '7410'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.668Z'
+  updatedAt: '2026-10-18T01:47:52.476Z'
+publishDate: '2026-09-24T03:54:28.124Z'
+publishedAt: '2026-10-05T20:22:44.477Z'
+seoKeywords: smart home automation for beginners, first smart home routines, smart home routines Australia, smart plug automation, beginner smart home setup
+keyTakeaways: 'Start with five simple routines rather than a pile of gadgets: morning lighting, an away mode, a scheduled smart plug, an evening wind-down and an on-demand security check-in. Get each one reliable in a single app or hub before adding conditions like sunset times or occupancy sensors.'
+seoDescription: New to smart home automation? Learn five practical beginner routines - lighting, away mode, plugs, wind-down and security - for Australian homes.
+readingTimeMinutes: 7
 ---
 The best way to start smart home automation is with a handful of simple routines rather than dozens of gadgets. A morning lighting scene, an away mode, scheduled appliances, an evening wind-down, and a security check-in cover most beginner needs and teach you how triggers, conditions and actions actually work together.
 

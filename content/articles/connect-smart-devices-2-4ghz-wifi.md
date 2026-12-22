@@ -1,28 +1,103 @@
 ---
 id: 90
-legacyId: "p0q4ccy0eltu5jj1w73rak8y"
-title: "How to Connect Smart Devices to 2.4GHz Wi-Fi on a Dual-Band Router"
-slug: "connect-smart-devices-2-4ghz-wifi"
-excerpt: "Some smart plugs, cameras and doorbells can only join a 2.4GHz network. Here's how to find or create a 2.4GHz network name on a dual-band router, and what to check if pairing still fails."
-keyTakeaways: "Some smart plugs, cameras and doorbells can only join a 2.4GHz network. TP-Link says its Tapo P110 and P110M plugs won't connect on a dual-band router's 5GHz band unless a separate 2.4GHz network name exists. The fix is to give the device a 2.4GHz name it can see, then decide whether to keep it."
-coverImage: {"id":84,"legacyId":"7592","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.028Z","createdAt":"2026-10-16T16:37:23.030Z","url":"/media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_cover_7c3407dd70.jpg","filename":"how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_cover_7c3407dd70.jpg","mimeType":"image/jpeg","filesize":63323,"width":1024,"height":576}
-gallery: [{"id":85,"legacyId":"7590","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.033Z","createdAt":"2026-10-16T16:37:23.036Z","url":"/media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_1_2c3aae042e.jpg","filename":"how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_1_2c3aae042e.jpg","mimeType":"image/jpeg","filesize":48133,"width":1024,"height":768},{"id":86,"legacyId":"7591","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.038Z","createdAt":"2026-10-16T16:37:23.041Z","url":"/media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_2_7204434c3c.jpg","filename":"how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_2_7204434c3c.jpg","mimeType":"image/jpeg","filesize":71320,"width":1024,"height":768}]
-postType: "how-to-guide"
-publishDate: "2026-10-04T05:32:00.501Z"
-publishedAt: "2026-10-06T18:43:00.637Z"
+faq:
+  - answer: The device can see your network but can't use its security type. Ring says the error appears when the device detects a network using [encryption it doesn't support, for example WPA3](https://ring.com/au/en/support/articles/t0ztf/Troubleshooting-Device-Setup-Errors-From-Your-Wifi-Router). A separate 2.4GHz WPA2 network is the fallback Ring suggests.
+    question: What does Ring's "Incompatible network" error mean?
+  - answer: 'Yes. Ring lists special characters as a cause of setup failure. It recommends [removing apostrophes, spaces and symbols](https://ring.com/au/en/support/articles/t0ztf/Troubleshooting-Device-Setup-Errors-From-Your-Wifi-Router) such as !, @, #, $, % and & from the name. A plain name like "Home2G" avoids the issue. If you rename the network, your other devices will need to rejoin it.'
+    question: Can my Wi-Fi network name stop a device from pairing?
+  - answer: Apple advises against it. It says turning off security is [a risk even if it's temporary](https://support.apple.com/en-in/102766). Use WPA2 on the 2.4GHz network instead of dropping security altogether.
+    question: Is it safe to turn off the Wi-Fi password just while I pair a device?
+slug: connect-smart-devices-2-4ghz-wifi
+title: How to Connect Smart Devices to 2.4GHz Wi-Fi on a Dual-Band Router
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Some smart plugs, cameras and doorbells can only join a 2.4GHz network. Here's how to find or create a 2.4GHz network name on a dual-band router, and what to check if pairing still fails.
+gallery:
+  - id: 85
+    alt: ''
+    url: /media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_1_2c3aae042e.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_1_2c3aae042e.jpg
+    filesize: 48133
+    legacyId: '7590'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.036Z'
+    updatedAt: '2026-10-18T01:47:52.033Z'
+  - id: 86
+    alt: ''
+    url: /media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_2_7204434c3c.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_gallery_2_7204434c3c.jpg
+    filesize: 71320
+    legacyId: '7591'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.041Z'
+    updatedAt: '2026-10-18T01:47:52.038Z'
 featured: false
+legacyId: p0q4ccy0eltu5jj1w73rak8y
+postType: how-to-guide
+seoTitle: Connect Smart Devices to 2.4GHz Wi-Fi on a Dual-Band Router
+createdAt: '2026-10-04T05:32:00.485Z'
+updatedAt: '2026-12-10T08:35:28.554Z'
+categories:
+  - id: 9
+    name: Setup Guides
+    slug: setup-guides
+    order: 0
+    _status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 84
+  alt: ''
+  url: /media/uploads/how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_cover_7c3407dd70.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_connect_smart_devices_to_24ghz_wi_fi_on_a_d_cover_7c3407dd70.jpg
+  filesize: 63323
+  legacyId: '7592'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.030Z'
+  updatedAt: '2026-10-18T01:47:52.028Z'
+publishDate: '2026-10-04T05:32:00.501Z'
+publishedAt: '2026-10-06T18:43:00.637Z'
+seoKeywords: ''
+dateModified: '2026-12-10T08:35:28.554Z'
+keyTakeaways: Some smart plugs, cameras and doorbells can only join a 2.4GHz network. TP-Link says its Tapo P110 and P110M plugs won't connect on a dual-band router's 5GHz band unless a separate 2.4GHz network name exists. The fix is to give the device a 2.4GHz name it can see, then decide whether to keep it.
+seoDescription: Some smart plugs, cameras and doorbells only join 2.4GHz Wi-Fi. Here's how to find or create a 2.4GHz network name on a dual-band router.
 readingTimeMinutes: 7
-seoTitle: "Connect Smart Devices to 2.4GHz Wi-Fi on a Dual-Band Router"
-seoDescription: "Some smart plugs, cameras and doorbells only join 2.4GHz Wi-Fi. Here's how to find or create a 2.4GHz network name on a dual-band router."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"What does Ring's \"Incompatible network\" error mean?","answer":"The device can see your network but can't use its security type. Ring says the error appears when the device detects a network using [encryption it doesn't support, for example WPA3](https://ring.com/au/en/support/articles/t0ztf/Troubleshooting-Device-Setup-Errors-From-Your-Wifi-Router). A separate 2.4GHz WPA2 network is the fallback Ring suggests."},{"question":"Can my Wi-Fi network name stop a device from pairing?","answer":"Yes. Ring lists special characters as a cause of setup failure. It recommends [removing apostrophes, spaces and symbols](https://ring.com/au/en/support/articles/t0ztf/Troubleshooting-Device-Setup-Errors-From-Your-Wifi-Router) such as !, @, #, $, % and & from the name. A plain name like \"Home2G\" avoids the issue. If you rename the network, your other devices will need to rejoin it."},{"question":"Is it safe to turn off the Wi-Fi password just while I pair a device?","answer":"Apple advises against it. It says turning off security is [a risk even if it's temporary](https://support.apple.com/en-in/102766). Use WPA2 on the 2.4GHz network instead of dropping security altogether."}]
-categories: [{"id":9,"legacyId":"k7tw9kzpxlnx8qy1mi6fz8fk","name":"Setup Guides","slug":"setup-guides","order":0,"updatedAt":"2026-10-16T16:37:46.263Z","createdAt":"2026-08-13T00:43:42.102Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T08:35:28.554Z"
-createdAt: "2026-10-04T05:32:00.485Z"
-_status: "published"
-dateModified: "2026-12-10T08:35:28.554Z"
 ---
 
 Some smart plugs, cameras and doorbells can only join a 2.4GHz network. TP-Link says its [Tapo P110 and P110M plugs won't connect](https://www.tp-link.com/ph/blog/2464/how-to-use-tapo-smart-plugs-to-save-on-electricity-bills-in-the-philippines/) on a dual-band router's 5GHz band unless a separate 2.4GHz network name exists. The fix is to give the device a 2.4GHz name it can see, then decide whether to keep it.

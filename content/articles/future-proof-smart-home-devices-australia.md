@@ -1,32 +1,87 @@
 ---
 id: 3
-legacyId: "gpimevin494vdqnaui4ayzv5"
-title: "How to Buy Smart Home Devices That Could Still Work in Five Years"
-slug: "future-proof-smart-home-devices-australia"
-excerpt: "A practical guide to choosing smart-home devices for lasting compatibility, support and long-term use."
-keyTakeaways: "A five-year purchase needs more than a compatible app: check what works without the internet, which features depend on a subscription, and the manufacturer’s written support dates. Matter can help accessories work across supported ecosystems, but it is not a promise that a product will remain supported for a particular period. Before paying, compare the exact product’s terms with the functions you need it to retain."
-coverImage: {"id":973,"alt":"Buying Smart Home Devices That Will Still Work in Five Years","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.947Z","createdAt":"2026-10-18T02:08:23.947Z","url":"/media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.webp","filename":"future-proof-smart-home-devices-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":23220,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/future-proof-smart-home-devices-australia.webp"
-coverImageAlt: "Buying Smart Home Devices That Will Still Work in Five Years"
+faq:
+  - answer: Apple lists air conditioners, bridges, lights, locks, outlets, switches, thermostats, blinds and shades, and sensors for motion, ambient light, contact, temperature and humidity ([Apple’s Matter accessory guidance](https://support.apple.com/en-us/102135)). Check the current compatibility details for the specific accessory and platform before buying.
+    question: Which accessory types does Apple Home currently support for Matter?
+  - answer: No. Google’s Nest commitment describes automatic security updates for critical issues that can be resolved remotely ([Google’s Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en)). Arlo separately says firmware updates, bug fixes and feature additions stop after EOS, while many devices retain core functions ([Arlo’s end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services)). Check security updates, software features and cloud services as separate items.
+    question: Does a security-update period mean all features will keep working?
+  - answer: Compare the exact product’s remaining support period, the functions that need a cloud service, and any subscription or hub requirement. For cameras, distinguish live viewing from recorded-video access. For wired devices, verify the product’s electrical and installation requirements before purchase.
+    question: What should I compare for a five-year ownership period?
+slug: future-proof-smart-home-devices-australia
+tags:
+  - Buying advice
+  - Matter
+  - Longevity
+  - Australia
+  - Local control
+title: How to Buy Smart Home Devices That Could Still Work in Five Years
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical guide to choosing smart-home devices for lasting compatibility, support and long-term use.
 gallery: []
-postType: "buying-guide"
-publishDate: "2026-08-04T00:00:00.000Z"
-dateModified: "2026-12-09T23:29:54.979Z"
-publishedAt: "2026-10-06T22:52:20.500Z"
 featured: false
-tags: ["Buying advice","Matter","Longevity","Australia","Local control"]
+legacyId: gpimevin494vdqnaui4ayzv5
+postType: buying-guide
+seoTitle: Buy Smart Home Devices for Five-Year Use
+createdAt: '2026-08-13T00:43:43.365Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/future-proof-smart-home-devices-australia/
+updatedAt: '2026-12-09T23:29:54.979Z'
+categories:
+  - id: 1
+    name: Buying Guides
+    slug: buying-guides
+    order: 0
+    _status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 973
+  alt: Buying Smart Home Devices That Will Still Work in Five Years
+  url: /media/uploads/future-proof-smart-home-devices-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: future-proof-smart-home-devices-australia-cover-2026-10-18.webp
+  filesize: 23220
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.947Z'
+  updatedAt: '2026-10-18T02:08:23.947Z'
+publishDate: '2026-08-04T00:00:00.000Z'
+publishedAt: '2026-10-06T22:52:20.500Z'
+seoKeywords: ''
+dateModified: '2026-12-09T23:29:54.979Z'
+keyTakeaways: 'A five-year purchase needs more than a compatible app: check what works without the internet, which features depend on a subscription, and the manufacturer’s written support dates. Matter can help accessories work across supported ecosystems, but it is not a promise that a product will remain supported for a particular period. Before paying, compare the exact product’s terms with the functions you need it to retain.'
+coverImageAlt: Buying Smart Home Devices That Will Still Work in Five Years
+coverImageUrl: https://nxtsmarthome.com.au/covers/future-proof-smart-home-devices-australia.webp
+seoDescription: Learn how support dates, Matter, subscriptions, storage and Australian installation rules affect whether a smart-home device will suit your home for five years.
 readingTimeMinutes: 8
-seoTitle: "Buy Smart Home Devices for Five-Year Use"
-seoDescription: "Learn how support dates, Matter, subscriptions, storage and Australian installation rules affect whether a smart-home device will suit your home for five years."
-sourceUrl: "https://nxtsmarthome.com.au/buying-guides/future-proof-smart-home-devices-australia/"
-source: "ai"
-faq: [{"question":"Which accessory types does Apple Home currently support for Matter?","answer":"Apple lists air conditioners, bridges, lights, locks, outlets, switches, thermostats, blinds and shades, and sensors for motion, ambient light, contact, temperature and humidity ([Apple’s Matter accessory guidance](https://support.apple.com/en-us/102135)). Check the current compatibility details for the specific accessory and platform before buying."},{"question":"Does a security-update period mean all features will keep working?","answer":"No. Google’s Nest commitment describes automatic security updates for critical issues that can be resolved remotely ([Google’s Nest security-update policy](https://support.google.com/product-documentation/answer/10231940?hl=en)). Arlo separately says firmware updates, bug fixes and feature additions stop after EOS, while many devices retain core functions ([Arlo’s end-of-support information](https://kb.arlo.com/000063018/End-of-Support-for-Arlo-Devices-and-Services)). Check security updates, software features and cloud services as separate items."},{"question":"What should I compare for a five-year ownership period?","answer":"Compare the exact product’s remaining support period, the functions that need a cloud service, and any subscription or hub requirement. For cameras, distinguish live viewing from recorded-video access. For wired devices, verify the product’s electrical and installation requirements before purchase."}]
-categories: [{"id":1,"legacyId":"fznrs0xa43imqgijen01hgus","name":"Buying Guides","slug":"buying-guides","order":0,"updatedAt":"2026-10-16T16:37:46.195Z","createdAt":"2026-08-13T00:43:41.609Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-09T23:29:54.979Z"
-createdAt: "2026-08-13T00:43:43.365Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 A five-year purchase needs more than a compatible app: check what works without the internet, which features depend on a subscription, and the manufacturer’s written support dates. Matter can help accessories work across supported ecosystems, but it is not a promise that a product will remain supported for a particular period. Before paying, compare the exact product’s terms with the functions you need it to retain.

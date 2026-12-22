@@ -1,39 +1,22 @@
 ---
 id: 43
-legacyId: z1thwq33bfbc743zp3yvbsw6
-title: Running a Robot Vacuum Locally in Home Assistant (No Cloud)
+faq:
+  - id: 6ad252dba25e2c0240e179ed
+    answer: 'Check the manufacturer''s warranty terms before you root: modifying the firmware may affect the manufacturer''s warranty. Your consumer guarantees under the Australian Consumer Law are separate from a manufacturer''s warranty (the ACCC website explains them), but how they apply to a modified device isn''t something to assume either way - seek advice for your situation. If it''s an expensive appliance you can''t afford to brick, it''s not worth the risk.'
+    question: Does rooting a robot vacuum for Valetudo void the warranty in Australia?
+  - id: 6ad252dba25e2c0240e179ee
+    answer: Yes. By default the Home Assistant integration authenticates to Ecovacs' servers and exposes plenty of controls, but everything relays through the internet, so automations stop if your WAN drops. The integration also offers a self-hosted server option during setup, based on the community Bumper project, which has its own requirements and limitations. Isolate it on an IoT VLAN or guest network and build automations that degrade gracefully rather than hanging on a vacuum.start call.
+    question: Can I still automate an Ecovacs vacuum in Home Assistant if it only works through the cloud?
+  - id: 6ad252dba25e2c0240e179ef
+    answer: Not yet. Matter 1.2 added a robot vacuum device type and is local by design, but support is still a thin slice compared with vendor apps - Matter 1.2 covered start, progress notifications, cleaning modes and status details, cleaning by room or zone (service areas) came with Matter 1.4, and Home Assistant only added initial support for that in 2026.3. Don't expect live maps, and what you get depends on the vendor and your controller. It's reliable local control of the basics, not a Valetudo replacement.
+    question: Will a Matter robot vacuum give me full local control without rooting?
+  - id: 6ad252dba25e2c0240e179f0
+    answer: Check the exact model number (regional and AU variants differ from EU listings), the firmware version it ships with, and whether Valetudo's supported robots page lists a working rooting method for that exact combination. Support is listed model by model, and rootability can hinge on the firmware version and even the hardware revision or manufacturing date, so check again right before you buy. Units shipping with patched firmware are the most common disappointment.
+    question: What should I check before buying a vacuum specifically to run Valetudo on it?
+  - id: 6ad252dba25e2c0240e179f1
+    answer: USB 3 ports and SSDs throw 2.4 GHz interference, and that's the single biggest cause of flaky Zigbee networks. Use a USB 2.0 extension lead to move the coordinator dongle well away from those ports, and pick a Zigbee channel that doesn't overlap your Wi-Fi - 15, 20 and 25 are the usual safe picks.
+    question: My Zigbee sensors keep dropping out near my Home Assistant box - what's causing it?
 slug: robot-vacuum-local-home-assistant-no-cloud
-excerpt: >-
-  Some robot vacuums will talk to Home Assistant entirely over your own LAN,
-  others refuse to move without a server overseas. Here's how local control
-  actually works, which brands are realistic, what rooting involves, and how to
-  automate cleaning even when the vacuum itself stays cloud-tethered.
-keyTakeaways: >-
-  Only some robot vacuums can run fully locally in Home Assistant — the reliable
-  route is rooting a supported Dreame or Roborock with Valetudo, which gives you
-  MQTT control, live maps and zero internet dependency. If your robot is
-  cloud-only, keep it on an isolated IoT network and make the triggers local
-  with Zigbee sensors instead.
-coverImage:
-  id: 122
-  legacyId: '3992'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.569Z'
-  createdAt: '2026-10-16T16:37:23.219Z'
-  url: >-
-    /media/uploads/running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
-  filename: running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
-  mimeType: image/webp
-  filesize: 50614
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:44:31.254Z'
-dateModified: '2026-09-24T08:10:19.989Z'
-publishedAt: '2026-10-06T22:52:21.173Z'
-featured: false
 tags:
   - Home Assistant
   - Robot Vacuums
@@ -42,117 +25,72 @@ tags:
   - Zigbee
   - Matter
   - Privacy
-readingTimeMinutes: 7
-seoTitle: Robot Vacuum Local Control in Home Assistant
-seoDescription: >-
-  How to run a robot vacuum locally in Home Assistant without the manufacturer's
-  cloud: Valetudo rooting, local APIs, Matter limits and Zigbee triggers.
-seoKeywords: >-
-  robot vacuum home assistant, local robot vacuum control, valetudo australia,
-  dreame home assistant, ecovacs home assistant, matter robot vacuum, zigbee
-  dongle home assistant
+title: Running a Robot Vacuum Locally in Home Assistant (No Cloud)
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179ed
-    question: Does rooting a robot vacuum for Valetudo void the warranty in Australia?
-    answer: >-
-      Check the manufacturer's warranty terms before you root: modifying the
-      firmware may affect the manufacturer's warranty. Your consumer guarantees
-      under the Australian Consumer Law are separate from a manufacturer's
-      warranty (the ACCC website explains them), but how they apply to a
-      modified device isn't something to assume either way - seek advice for
-      your situation. If it's an expensive appliance you can't afford to brick,
-      it's not worth the risk.
-  - id: 6ad252dba25e2c0240e179ee
-    question: >-
-      Can I still automate an Ecovacs vacuum in Home Assistant if it only works
-      through the cloud?
-    answer: >-
-      Yes. By default the Home Assistant integration authenticates to Ecovacs'
-      servers and exposes plenty of controls, but everything relays through the
-      internet, so automations stop if your WAN drops. The integration also
-      offers a self-hosted server option during setup, based on the community
-      Bumper project, which has its own requirements and limitations. Isolate it
-      on an IoT VLAN or guest network and build automations that degrade
-      gracefully rather than hanging on a vacuum.start call.
-  - id: 6ad252dba25e2c0240e179ef
-    question: Will a Matter robot vacuum give me full local control without rooting?
-    answer: >-
-      Not yet. Matter 1.2 added a robot vacuum device type and is local by
-      design, but support is still a thin slice compared with vendor apps -
-      Matter 1.2 covered start, progress notifications, cleaning modes and
-      status details, cleaning by room or zone (service areas) came with Matter
-      1.4, and Home Assistant only added initial support for that in 2026.3.
-      Don't expect live maps, and what you get depends on the vendor and your
-      controller. It's reliable local control of the basics, not a Valetudo
-      replacement.
-  - id: 6ad252dba25e2c0240e179f0
-    question: >-
-      What should I check before buying a vacuum specifically to run Valetudo on
-      it?
-    answer: >-
-      Check the exact model number (regional and AU variants differ from EU
-      listings), the firmware version it ships with, and whether Valetudo's
-      supported robots page lists a working rooting method for that exact
-      combination. Support is listed model by model, and rootability can hinge
-      on the firmware version and even the hardware revision or manufacturing
-      date, so check again right before you buy. Units shipping with patched
-      firmware are the most common disappointment.
-  - id: 6ad252dba25e2c0240e179f1
-    question: >-
-      My Zigbee sensors keep dropping out near my Home Assistant box - what's
-      causing it?
-    answer: >-
-      USB 3 ports and SSDs throw 2.4 GHz interference, and that's the single
-      biggest cause of flaky Zigbee networks. Use a USB 2.0 extension lead to
-      move the coordinator dongle well away from those ports, and pick a Zigbee
-      channel that doesn't overlap your Wi-Fi - 15, 20 and 25 are the usual safe
-      picks.
+_status: published
+excerpt: Some robot vacuums will talk to Home Assistant entirely over your own LAN, others refuse to move without a server overseas. Here's how local control actually works, which brands are realistic, what rooting involves, and how to automate cleaning even when the vacuum itself stays cloud-tethered.
+gallery: []
+featured: false
+legacyId: z1thwq33bfbc743zp3yvbsw6
+postType: informative
+seoTitle: Robot Vacuum Local Control in Home Assistant
+createdAt: '2026-08-23T00:20:10.934Z'
+updatedAt: '2026-10-18T01:35:14.739Z'
 categories:
   - id: 7
-    legacyId: y70h3kes2ecvck8ez2an3qwp
     name: Robot Vacuums
     slug: robot-vacuums
     order: 0
-    updatedAt: '2026-10-16T16:37:46.247Z'
-    createdAt: '2026-08-13T00:43:41.976Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.739Z'
-createdAt: '2026-08-23T00:20:10.934Z'
-_status: published
+    legacyId: y70h3kes2ecvck8ez2an3qwp
+    createdAt: '2026-08-13T00:43:41.976Z'
+    updatedAt: '2026-10-16T16:37:46.247Z'
+coverImage:
+  id: 122
+  alt: ''
+  url: /media/uploads/running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: running_a_robot_vacuum_locally_in_home_assistant_n_cover_0873acdcda.webp
+  filesize: 50614
+  legacyId: '3992'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.219Z'
+  updatedAt: '2026-10-18T01:47:52.569Z'
+publishDate: '2026-08-23T00:44:31.254Z'
+publishedAt: '2026-10-06T22:52:21.173Z'
+seoKeywords: robot vacuum home assistant, local robot vacuum control, valetudo australia, dreame home assistant, ecovacs home assistant, matter robot vacuum, zigbee dongle home assistant
+dateModified: '2026-09-24T08:10:19.989Z'
+keyTakeaways: Only some robot vacuums can run fully locally in Home Assistant — the reliable route is rooting a supported Dreame or Roborock with Valetudo, which gives you MQTT control, live maps and zero internet dependency. If your robot is cloud-only, keep it on an isolated IoT network and make the triggers local with Zigbee sensors instead.
+seoDescription: 'How to run a robot vacuum locally in Home Assistant without the manufacturer''s cloud: Valetudo rooting, local APIs, Matter limits and Zigbee triggers.'
+readingTimeMinutes: 7
 ---
 Most robot vacuums sold in Australia ship as cloud appliances. You press "clean" in the app, the command goes to a server (often in China, sometimes Singapore or the US), and the server tells the robot sitting six metres away to start. It works, right up until the internet drops out, the vendor changes the API, or you'd simply rather your floor plan wasn't sitting on someone else's hardware.
 

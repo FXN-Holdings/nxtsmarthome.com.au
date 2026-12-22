@@ -1,163 +1,108 @@
 ---
 id: 108
-title: Mesh Wi-Fi vs a Dedicated IoT Network for Smart Homes
+faq:
+  - id: 6ad8555ca396458dca9c8868
+    answer: Yes, and many advanced smart homes use both. Your mesh Wi-Fi handles phones, laptops, tablets and Wi-Fi smart devices, while a Zigbee or Thread hub connects low-power sensors and switches on a separate mesh network. The hub itself connects to your Wi-Fi or Ethernet for internet access and cloud integration.
+    question: Can I run both a mesh Wi-Fi network and a separate IoT hub?
+  - id: 6ad8555ca396458dca9c8869
+    answer: Not if the sensors use Wi-Fi, as the frequency separation does not change how much power Wi-Fi radios consume. Battery life improves when you move devices to low-power protocols like Zigbee or Thread, which are designed for battery-powered sensors. These protocols wake only briefly to send updates, unlike Wi-Fi which maintains more active connections.
+    question: Will a dedicated IoT network improve battery life for my sensors?
+  - id: 6ad8555ca396458dca9c886a
+    answer: Most mesh systems require a separate modem provided by your internet service provider. The mesh router connects to your modem via Ethernet. Some newer mesh systems include a modem, but these are less common in Australia. Check whether your chosen mesh system has a WAN port for connecting to your existing modem.
+    question: Do I need a separate modem for a mesh Wi-Fi system?
+  - id: 6ad8555ca396458dca9c886b
+    answer: Most mesh systems do not integrate with third-party routers in a true mesh configuration. You can sometimes use an old router as a wired access point by connecting it via Ethernet and disabling DHCP, but this creates a separate network segment, not a seamless mesh. For best performance, use only the mesh units designed to work together.
+    question: Can I use my old router as an access point with a new mesh system?
+  - id: 6ad8555ca396458dca9c886c
+    answer: Devices on a dedicated protocol hub that supports local control (Zigbee, Thread, or a local automation controller) can continue working without internet. Automations run locally and switches still control lights. Devices that rely on cloud services or voice assistants stop responding to those features until internet returns. Mesh Wi-Fi keeps working locally, but cloud-dependent devices cannot communicate with their servers.
+    question: What happens to my smart devices if my internet goes down?
+  - id: 6ad8555ca396458dca9c886d
+    answer: Manufacturers rarely publish hard limits, but most consumer mesh systems begin showing performance degradation beyond 50-80 active devices on a single network. The limit depends on device activity, not just device count. Ten security cameras uploading constantly stress a network more than fifty smart plugs sending occasional updates. Dedicated IoT networks or protocol hubs extend this limit by removing smart devices from your main network.
+    question: How many smart devices can a typical mesh system handle?
 slug: mesh-wi-fi-vs-dedicated-iot-network-smart-homes
-excerpt: >-
-  Mesh Wi-Fi spreads fast internet across your home, but mixing smart devices
-  with phones and laptops can slow everything down. Dedicated IoT networks keep
-  smart devices separate, reducing congestion and improving security. Here's how
-  to choose the right approach for your setup.
-keyTakeaways: >-
-  For five to ten smart devices, a modern mesh Wi-Fi system on its own is
-  usually fine. Once you run twenty or more, especially cameras or frequently
-  reporting sensors, move them onto a dedicated IoT network or a Zigbee or
-  Thread hub, which eases congestion and keeps a compromised device away from
-  your laptops and phones.
-coverImage:
-  id: 991
-  alt: Mesh Wi-Fi vs a Dedicated IoT Network for Smart Homes
-  caption: AI-generated illustration
-  updatedAt: '2026-10-21T06:02:04.673Z'
-  createdAt: '2026-10-21T06:02:04.673Z'
-  url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
-  filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
-  mimeType: image/webp
-  filesize: 51478
-  width: 1024
-  height: 576
+title: Mesh Wi-Fi vs a Dedicated IoT Network for Smart Homes
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Mesh Wi-Fi spreads fast internet across your home, but mixing smart devices with phones and laptops can slow everything down. Dedicated IoT networks keep smart devices separate, reducing congestion and improving security. Here's how to choose the right approach for your setup.
 gallery:
   - id: 990
     alt: Can I combine different mesh systems? — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-21T06:02:04.643Z'
-    createdAt: '2026-10-21T06:02:04.642Z'
-    url: >-
-      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
-    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
-    mimeType: image/webp
-    filesize: 40014
+    url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-1.webp
+    filesize: 40014
+    mimeType: image/webp
+    createdAt: '2026-10-21T06:02:04.642Z'
+    updatedAt: '2026-10-21T06:02:04.643Z'
   - id: 989
     alt: Which devices benefit most from separation? — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-21T06:02:04.378Z'
-    createdAt: '2026-10-21T06:02:04.377Z'
-    url: >-
-      /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
-    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
-    mimeType: image/webp
-    filesize: 27196
+    url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-gallery-2.webp
+    filesize: 27196
+    mimeType: image/webp
+    createdAt: '2026-10-21T06:02:04.377Z'
+    updatedAt: '2026-10-21T06:02:04.378Z'
 postType: informative
-publishedAt: '2026-10-23T07:44:33.372Z'
-readingTimeMinutes: 9
 seoTitle: Mesh Wi-Fi vs Dedicated IoT Network for Smart Homes
-seoDescription: >-
-  Compare mesh Wi-Fi and dedicated IoT networks for Australian smart homes.
-  Learn which approach suits your devices, coverage needs and budget.
-seoKeywords: >-
-  mesh Wi-Fi, dedicated IoT network, smart home network, Thread border router,
-  Matter devices, Wi-Fi 6, Zigbee mesh
-source: ai
-faq:
-  - id: 6ad8555ca396458dca9c8868
-    question: Can I run both a mesh Wi-Fi network and a separate IoT hub?
-    answer: >-
-      Yes, and many advanced smart homes use both. Your mesh Wi-Fi handles
-      phones, laptops, tablets and Wi-Fi smart devices, while a Zigbee or Thread
-      hub connects low-power sensors and switches on a separate mesh network.
-      The hub itself connects to your Wi-Fi or Ethernet for internet access and
-      cloud integration.
-  - id: 6ad8555ca396458dca9c8869
-    question: Will a dedicated IoT network improve battery life for my sensors?
-    answer: >-
-      Not if the sensors use Wi-Fi, as the frequency separation does not change
-      how much power Wi-Fi radios consume. Battery life improves when you move
-      devices to low-power protocols like Zigbee or Thread, which are designed
-      for battery-powered sensors. These protocols wake only briefly to send
-      updates, unlike Wi-Fi which maintains more active connections.
-  - id: 6ad8555ca396458dca9c886a
-    question: Do I need a separate modem for a mesh Wi-Fi system?
-    answer: >-
-      Most mesh systems require a separate modem provided by your internet
-      service provider. The mesh router connects to your modem via Ethernet.
-      Some newer mesh systems include a modem, but these are less common in
-      Australia. Check whether your chosen mesh system has a WAN port for
-      connecting to your existing modem.
-  - id: 6ad8555ca396458dca9c886b
-    question: Can I use my old router as an access point with a new mesh system?
-    answer: >-
-      Most mesh systems do not integrate with third-party routers in a true mesh
-      configuration. You can sometimes use an old router as a wired access point
-      by connecting it via Ethernet and disabling DHCP, but this creates a
-      separate network segment, not a seamless mesh. For best performance, use
-      only the mesh units designed to work together.
-  - id: 6ad8555ca396458dca9c886c
-    question: What happens to my smart devices if my internet goes down?
-    answer: >-
-      Devices on a dedicated protocol hub that supports local control (Zigbee,
-      Thread, or a local automation controller) can continue working without
-      internet. Automations run locally and switches still control lights.
-      Devices that rely on cloud services or voice assistants stop responding to
-      those features until internet returns. Mesh Wi-Fi keeps working locally,
-      but cloud-dependent devices cannot communicate with their servers.
-  - id: 6ad8555ca396458dca9c886d
-    question: How many smart devices can a typical mesh system handle?
-    answer: >-
-      Manufacturers rarely publish hard limits, but most consumer mesh systems
-      begin showing performance degradation beyond 50-80 active devices on a
-      single network. The limit depends on device activity, not just device
-      count. Ten security cameras uploading constantly stress a network more
-      than fifty smart plugs sending occasional updates. Dedicated IoT networks
-      or protocol hubs extend this limit by removing smart devices from your
-      main network.
+createdAt: '2026-10-21T06:02:04.683Z'
+updatedAt: '2026-10-23T07:44:33.374Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-23T07:44:33.374Z'
-createdAt: '2026-10-21T06:02:04.683Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 991
+  alt: Mesh Wi-Fi vs a Dedicated IoT Network for Smart Homes
+  url: /media/uploads/mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: mesh-wi-fi-vs-a-dedicated-iot-network-for-smart-ho-cover.webp
+  filesize: 51478
+  mimeType: image/webp
+  createdAt: '2026-10-21T06:02:04.673Z'
+  updatedAt: '2026-10-21T06:02:04.673Z'
+publishedAt: '2026-10-23T07:44:33.372Z'
+seoKeywords: mesh Wi-Fi, dedicated IoT network, smart home network, Thread border router, Matter devices, Wi-Fi 6, Zigbee mesh
+keyTakeaways: For five to ten smart devices, a modern mesh Wi-Fi system on its own is usually fine. Once you run twenty or more, especially cameras or frequently reporting sensors, move them onto a dedicated IoT network or a Zigbee or Thread hub, which eases congestion and keeps a compromised device away from your laptops and phones.
+seoDescription: Compare mesh Wi-Fi and dedicated IoT networks for Australian smart homes. Learn which approach suits your devices, coverage needs and budget.
+readingTimeMinutes: 9
 ---
 Mesh Wi-Fi spreads fast internet throughout your home by using multiple access points that talk to each other. A dedicated IoT network keeps smart home devices on a separate wireless channel or protocol, reducing congestion on your main network. Both approaches have clear advantages depending on how many devices you run, what protocols they use, and whether you prioritise speed or separation.
 

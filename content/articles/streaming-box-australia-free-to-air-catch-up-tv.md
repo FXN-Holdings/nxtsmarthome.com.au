@@ -1,40 +1,22 @@
 ---
 id: 36
-legacyId: fzvorf5wxwwmgn40r3jvdm3s
-title: >-
-  Choosing a Streaming Box in Australia When You Still Watch Free-to-Air and
-  Catch-Up TV
+faq:
+  - id: 6ad252dba25e2c0240e179ca
+    answer: No — virtually every streaming box sold in Australia ships without a digital TV tuner, so an antenna cable plugged into one does nothing. Free-to-air keeps coming from the tuner built into your television, with the streaming box sitting on an HDMI input alongside it. If your TV's tuner has failed, a Freeview-certified set-top box is the right product, not a streaming box.
+    question: Can I plug my antenna into a streaming box like an Apple TV or Chromecast?
+  - id: 6ad252dba25e2c0240e179cb
+    answer: Not really. Catch-up picture quality is set by each broadcaster and varies by app and program (ABC, for instance, publishes iview's stream quality on its help pages), so a 4K box won't add detail that was never in the stream. Where 4K does pay off is on Netflix, Disney+, Prime Video, Stan and Kayo.
+    question: Will a 4K streaming box make ABC iview and 7plus look better?
+  - id: 6ad252dba25e2c0240e179cc
+    answer: Look for HDMI-CEC support, branded as Anynet+ on Samsung, SIMPLINK on LG and BRAVIA Sync on Sony. With CEC working, a button on the streaming remote wakes the TV and jumps to the correct input, and the TV remote's channel button takes you straight back to live broadcast. It's also worth checking the streaming remote can control volume and mute on your TV or soundbar.
+    question: How do I avoid juggling multiple remotes when switching between live TV and apps?
+  - id: 6ad252dba25e2c0240e179cd
+    answer: Grey imports often arrive with a two-pin adapter or a power supply that isn't approved for sale here, and Energy Safe Victoria warns that equipment from overseas sellers may not have the correct voltage rating or meet Australian Standards. Look for the Regulatory Compliance Mark (RCM). Anything sold locally should include a Type I plug and a 240V-rated supply. Buying from an Australian retailer such as Amazon AU, eBay AU sellers shipping domestically, JB Hi-Fi, The Good Guys or Harvey Norman generally makes warranty claims simpler. The ACCC says overseas businesses selling directly to Australians must also follow the Australian Consumer Law, but getting a repair, replacement or refund from them can be difficult in practice.
+    question: Is it safe to buy a cheap streaming box from an overseas seller?
+  - id: 6ad252dba25e2c0240e179ce
+    answer: Often it's the connection rather than the hardware. Broadcaster apps are more sensitive to jitter than Netflix because they stitch in ad breaks, so use Ethernet if there's a data point behind the TV, or the 5GHz band otherwise. Also check your NBN tier — Netflix, for example, recommends 15Mbps or higher for a single 4K stream, and on a 25/5 plan with two people streaming, catch-up apps degrade first.
+    question: My catch-up apps buffer during ad breaks — is a new box the fix?
 slug: streaming-box-australia-free-to-air-catch-up-tv
-excerpt: >-
-  Most streaming boxes have no TV tuner, so free-to-air still comes from your
-  antenna. Here's how to pick a box that runs the Australian catch-up apps you
-  actually use, keeps live TV one button away, and doesn't leave you juggling
-  three remotes.
-keyTakeaways: >-
-  Streaming boxes have no TV tuner, so keep your antenna plugged into the TV and
-  buy the box purely for apps — then choose the platform based on whether it
-  carries 7plus, 9Now, 10 play, iview and SBS On Demand, and whether HDMI-CEC
-  lets you jump back to live TV with one button.
-coverImage:
-  id: 10
-  legacyId: '3981'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.603Z'
-  createdAt: '2026-10-16T16:37:22.650Z'
-  url: >-
-    /media/uploads/choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
-  filename: choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
-  mimeType: image/webp
-  filesize: 59854
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:43:05.827Z'
-dateModified: '2026-09-24T07:23:14.701Z'
-publishedAt: '2026-10-05T20:22:43.735Z'
-featured: false
 tags:
   - streaming
   - free-to-air TV
@@ -42,112 +24,72 @@ tags:
   - Android TV
   - home entertainment
   - buying advice
-readingTimeMinutes: 7
-seoTitle: Best Streaming Box for Free-to-Air & Catch-Up TV in AU
-seoDescription: >-
-  How to choose a streaming box in Australia when you still watch free-to-air:
-  tuners, catch-up app support, HDMI-CEC, NBN speeds and local warranty.
-seoKeywords: >-
-  streaming box Australia, catch-up TV apps, free-to-air streaming, Android TV
-  box Australia, NVIDIA Shield TV Pro, 7plus 9Now iview apps, HDMI-CEC streaming
+title: Choosing a Streaming Box in Australia When You Still Watch Free-to-Air and Catch-Up TV
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179ca
-    question: Can I plug my antenna into a streaming box like an Apple TV or Chromecast?
-    answer: >-
-      No — virtually every streaming box sold in Australia ships without a
-      digital TV tuner, so an antenna cable plugged into one does nothing.
-      Free-to-air keeps coming from the tuner built into your television, with
-      the streaming box sitting on an HDMI input alongside it. If your TV's
-      tuner has failed, a Freeview-certified set-top box is the right product,
-      not a streaming box.
-  - id: 6ad252dba25e2c0240e179cb
-    question: Will a 4K streaming box make ABC iview and 7plus look better?
-    answer: >-
-      Not really. Catch-up picture quality is set by each broadcaster and varies
-      by app and program (ABC, for instance, publishes iview's stream quality on
-      its help pages), so a 4K box won't add detail that was never in the
-      stream. Where 4K does pay off is on Netflix, Disney+, Prime Video, Stan
-      and Kayo.
-  - id: 6ad252dba25e2c0240e179cc
-    question: >-
-      How do I avoid juggling multiple remotes when switching between live TV
-      and apps?
-    answer: >-
-      Look for HDMI-CEC support, branded as Anynet+ on Samsung, SIMPLINK on LG
-      and BRAVIA Sync on Sony. With CEC working, a button on the streaming
-      remote wakes the TV and jumps to the correct input, and the TV remote's
-      channel button takes you straight back to live broadcast. It's also worth
-      checking the streaming remote can control volume and mute on your TV or
-      soundbar.
-  - id: 6ad252dba25e2c0240e179cd
-    question: Is it safe to buy a cheap streaming box from an overseas seller?
-    answer: >-
-      Grey imports often arrive with a two-pin adapter or a power supply that
-      isn't approved for sale here, and Energy Safe Victoria warns that
-      equipment from overseas sellers may not have the correct voltage rating or
-      meet Australian Standards. Look for the Regulatory Compliance Mark (RCM).
-      Anything sold locally should include a Type I plug and a 240V-rated
-      supply. Buying from an Australian retailer such as Amazon AU, eBay AU
-      sellers shipping domestically, JB Hi-Fi, The Good Guys or Harvey Norman
-      generally makes warranty claims simpler. The ACCC says overseas businesses
-      selling directly to Australians must also follow the Australian Consumer
-      Law, but getting a repair, replacement or refund from them can be
-      difficult in practice.
-  - id: 6ad252dba25e2c0240e179ce
-    question: My catch-up apps buffer during ad breaks — is a new box the fix?
-    answer: >-
-      Often it's the connection rather than the hardware. Broadcaster apps are
-      more sensitive to jitter than Netflix because they stitch in ad breaks, so
-      use Ethernet if there's a data point behind the TV, or the 5GHz band
-      otherwise. Also check your NBN tier — Netflix, for example, recommends
-      15Mbps or higher for a single 4K stream, and on a 25/5 plan with two
-      people streaming, catch-up apps degrade first.
+_status: published
+excerpt: Most streaming boxes have no TV tuner, so free-to-air still comes from your antenna. Here's how to pick a box that runs the Australian catch-up apps you actually use, keeps live TV one button away, and doesn't leave you juggling three remotes.
+gallery: []
+featured: false
+legacyId: fzvorf5wxwwmgn40r3jvdm3s
+postType: informative
+seoTitle: Best Streaming Box for Free-to-Air & Catch-Up TV in AU
+createdAt: '2026-08-23T00:06:26.868Z'
+updatedAt: '2026-10-18T01:35:14.603Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.603Z'
-createdAt: '2026-08-23T00:06:26.868Z'
-_status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 10
+  alt: ''
+  url: /media/uploads/choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: choosing_a_streaming_box_in_australia_when_you_sti_cover_bf91357b92.webp
+  filesize: 59854
+  legacyId: '3981'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.650Z'
+  updatedAt: '2026-10-18T01:47:52.603Z'
+publishDate: '2026-08-23T00:43:05.827Z'
+publishedAt: '2026-10-05T20:22:43.735Z'
+seoKeywords: streaming box Australia, catch-up TV apps, free-to-air streaming, Android TV box Australia, NVIDIA Shield TV Pro, 7plus 9Now iview apps, HDMI-CEC streaming
+dateModified: '2026-09-24T07:23:14.701Z'
+keyTakeaways: Streaming boxes have no TV tuner, so keep your antenna plugged into the TV and buy the box purely for apps — then choose the platform based on whether it carries 7plus, 9Now, 10 play, iview and SBS On Demand, and whether HDMI-CEC lets you jump back to live TV with one button.
+seoDescription: 'How to choose a streaming box in Australia when you still watch free-to-air: tuners, catch-up app support, HDMI-CEC, NBN speeds and local warranty.'
+readingTimeMinutes: 7
 ---
 Say you're the kind of household that watches the 6pm news on the antenna, then a documentary on iview, then whatever's queued in Netflix. For you, a streaming box is a slightly different purchase to what the overseas reviews describe. The deciding factor usually isn't 4K or Dolby Vision. It's whether the platform runs 7plus, 9Now, 10 play, ABC iview and SBS On Demand properly, and whether getting back to live TV takes one button or five.
 

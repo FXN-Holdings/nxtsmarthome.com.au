@@ -1,166 +1,113 @@
 ---
 id: 89
-legacyId: n4fq3rqh8zhww55h6opyzv9u
-title: How to Automate Your Air Con With Geofencing
-slug: automate-air-con-geofencing
-excerpt: >-
-  Geofencing lets your air conditioner switch on as you approach home and off
-  when you leave, using your phone's location instead of a fixed timer. Here's
-  how it works with Australian split systems, what gear you need, and the
-  trade-offs worth knowing.
-keyTakeaways: >-
-  You need a wifi-enabled air conditioner or a retrofit controller that mimics
-  its remote, plus an app with geofencing and location permission set to
-  "Always". Set your home as the centre point, choose a radius (around 1 to 3
-  kilometres is a common suburban starting point), define arrival and departure
-  actions, then test the boundary a few times before relying on it.
-coverImage:
-  id: 141
-  legacyId: '7587'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.043Z'
-  createdAt: '2026-10-16T16:37:23.307Z'
-  url: >-
-    /media/uploads/how_to_automate_your_air_con_with_geofencing_cover_89ef66feda.jpg
-  filename: how_to_automate_your_air_con_with_geofencing_cover_89ef66feda.jpg
-  mimeType: image/jpeg
-  filesize: 49017
-  width: 1024
-  height: 576
-gallery:
-  - id: 142
-    legacyId: '7589'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.047Z'
-    createdAt: '2026-10-16T16:37:23.311Z'
-    url: >-
-      /media/uploads/how_to_automate_your_air_con_with_geofencing_gallery_1_cd3659c31a.jpg
-    filename: how_to_automate_your_air_con_with_geofencing_gallery_1_cd3659c31a.jpg
-    mimeType: image/jpeg
-    filesize: 52302
-    width: 1024
-    height: 768
-  - id: 143
-    legacyId: '7588'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.051Z'
-    createdAt: '2026-10-16T16:37:23.315Z'
-    url: >-
-      /media/uploads/how_to_automate_your_air_con_with_geofencing_gallery_2_d47ae55c3c.jpg
-    filename: how_to_automate_your_air_con_with_geofencing_gallery_2_d47ae55c3c.jpg
-    mimeType: image/jpeg
-    filesize: 71099
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-06T22:52:21.702Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: "Setting Up Geofencing for Your Air Conditioner"
-seoDescription: >-
-  Learn how geofencing automates your air conditioner based on your phone's
-  location, which Australian smart AC controllers support it, and key setup
-  tips.
-seoKeywords: >-
-  geofencing air con, smart air conditioner automation, geofence aircon
-  australia, smart ac controller, split system wifi control
-source: ai
 faq:
   - id: 6ad252dca25e2c0240e17af5
+    answer: Background location tracking does use some battery, though modern phones are generally efficient at this compared to older models. The impact varies by app and phone, so if you notice a significant battery drain after setting up geofencing, check the app's location accuracy settings and whether it offers a lower-power tracking mode as an alternative.
     question: Does geofencing drain my phone's battery?
-    answer: >-
-      Background location tracking does use some battery, though modern phones
-      are generally efficient at this compared to older models. The impact
-      varies by app and phone, so if you notice a significant battery drain
-      after setting up geofencing, check the app's location accuracy settings
-      and whether it offers a lower-power tracking mode as an alternative.
   - id: 6ad252dca25e2c0240e17af6
+    answer: Yes, in most cases. Retrofit controllers that sit near your existing split system and mimic its infrared remote are the common way to add wifi and location-based control to an older unit, without touching the air conditioner's fixed wiring or needing an electrician.
     question: Can I use geofencing without replacing my air conditioner?
-    answer: >-
-      Yes, in most cases. Retrofit controllers that sit near your existing split
-      system and mimic its infrared remote are the common way to add wifi and
-      location-based control to an older unit, without touching the air
-      conditioner's fixed wiring or needing an electrician.
   - id: 6ad252dca25e2c0240e17af7
+    answer: Most geofencing setups rely on at least one phone leaving the boundary to trigger an "away" action, so if everyone's phone stays at home (even if people go out without them), the system may assume the house is still occupied. It's worth keeping a manual override in the app as a backup for these situations.
     question: What happens if I forget my phone at home?
-    answer: >-
-      Most geofencing setups rely on at least one phone leaving the boundary to
-      trigger an "away" action, so if everyone's phone stays at home (even if
-      people go out without them), the system may assume the house is still
-      occupied. It's worth keeping a manual override in the app as a backup for
-      these situations.
   - id: 6ad252dca25e2c0240e17af8
+    answer: It's generally reliable for everyday use, but like any internet-connected system it depends on your home network, the app's servers, and your phone's location services all working correctly at once. Checking in occasionally, especially after phone software updates, helps catch any silent failures before they become a comfort or cost problem.
     question: Is geofencing reliable enough to leave unattended all the time?
-    answer: >-
-      It's generally reliable for everyday use, but like any internet-connected
-      system it depends on your home network, the app's servers, and your
-      phone's location services all working correctly at once. Checking in
-      occasionally, especially after phone software updates, helps catch any
-      silent failures before they become a comfort or cost problem.
   - id: 6ad252dca25e2c0240e17af9
+    answer: No. Because geofencing relies on your phone sending location updates over the internet to the app's servers, and then the command being relayed to your home controller, an internet outage at either end will stop it from functioning until connectivity is restored.
     question: Will geofencing work if my internet goes down?
-    answer: >-
-      No. Because geofencing relies on your phone sending location updates over
-      the internet to the app's servers, and then the command being relayed to
-      your home controller, an internet outage at either end will stop it from
-      functioning until connectivity is restored.
   - id: 6ad252dca25e2c0240e17afa
+    answer: It can, provided your ducted system or its zone controller has smart connectivity, but the setup is usually more involved than a single split system because of zoning. See our guide on [ducted air con zoning costs](https://nxtsmarthome.com.au/climate/smart-zoning-ducted-air-conditioning-cost-australia) for a sense of what's typically involved before committing to a ducted retrofit.
     question: Does geofencing work for ducted as well as split system air con?
-    answer: >-
-      It can, provided your ducted system or its zone controller has smart
-      connectivity, but the setup is usually more involved than a single split
-      system because of zoning. See our guide on [ducted air con zoning
-      costs](https://nxtsmarthome.com.au/climate/smart-zoning-ducted-air-conditioning-cost-australia)
-      for a sense of what's typically involved before committing to a ducted
-      retrofit.
+slug: automate-air-con-geofencing
+title: How to Automate Your Air Con With Geofencing
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Geofencing lets your air conditioner switch on as you approach home and off when you leave, using your phone's location instead of a fixed timer. Here's how it works with Australian split systems, what gear you need, and the trade-offs worth knowing.
+gallery:
+  - id: 142
+    alt: ''
+    url: /media/uploads/how_to_automate_your_air_con_with_geofencing_gallery_1_cd3659c31a.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_automate_your_air_con_with_geofencing_gallery_1_cd3659c31a.jpg
+    filesize: 52302
+    legacyId: '7589'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.311Z'
+    updatedAt: '2026-10-18T01:47:52.047Z'
+  - id: 143
+    alt: ''
+    url: /media/uploads/how_to_automate_your_air_con_with_geofencing_gallery_2_d47ae55c3c.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_automate_your_air_con_with_geofencing_gallery_2_d47ae55c3c.jpg
+    filesize: 71099
+    legacyId: '7588'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.315Z'
+    updatedAt: '2026-10-18T01:47:52.051Z'
+featured: false
+legacyId: n4fq3rqh8zhww55h6opyzv9u
+postType: how-to-guide
+seoTitle: Setting Up Geofencing for Your Air Conditioner
+createdAt: '2026-10-03T21:32:13.214Z'
+updatedAt: '2026-10-18T00:54:59.413Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.413Z'
-createdAt: '2026-10-03T21:32:13.214Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 141
+  alt: ''
+  url: /media/uploads/how_to_automate_your_air_con_with_geofencing_cover_89ef66feda.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_automate_your_air_con_with_geofencing_cover_89ef66feda.jpg
+  filesize: 49017
+  legacyId: '7587'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.307Z'
+  updatedAt: '2026-10-18T01:47:52.043Z'
+publishedAt: '2026-10-06T22:52:21.702Z'
+seoKeywords: geofencing air con, smart air conditioner automation, geofence aircon australia, smart ac controller, split system wifi control
+keyTakeaways: You need a wifi-enabled air conditioner or a retrofit controller that mimics its remote, plus an app with geofencing and location permission set to "Always". Set your home as the centre point, choose a radius (around 1 to 3 kilometres is a common suburban starting point), define arrival and departure actions, then test the boundary a few times before relying on it.
+seoDescription: Learn how geofencing automates your air conditioner based on your phone's location, which Australian smart AC controllers support it, and key setup tips.
+readingTimeMinutes: 9
 ---
 Geofencing automates your air con by using your smartphone's location to trigger it on as you approach home and off when you leave a set radius, rather than relying on a fixed clock schedule. It needs a wifi-enabled air conditioner or retrofit controller, the relevant app, and location permissions turned on for that app.
 

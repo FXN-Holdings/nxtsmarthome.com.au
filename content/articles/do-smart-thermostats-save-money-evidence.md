@@ -1,172 +1,108 @@
 ---
 id: 106
-title: Do Smart Thermostats Save Money? What the Evidence Shows
+faq:
+  - id: 6ad5b245d6567111ff249bc3
+    answer: Some smart thermostats work with ducted air conditioning systems, but compatibility varies by product and system type. Many models designed for North American forced-air heating do not work with Australian ducted systems. Check the manufacturer's compatibility list before purchasing, and confirm whether your ducted system uses compatible control protocols. Smart AC controllers designed for infrared control work with split systems but not ducted units.
+    question: Do smart thermostats work with ducted air conditioning?
+  - id: 6ad5b245d6567111ff249bc4
+    answer: Actual savings vary widely based on your current usage, energy prices, climate and system efficiency. Manufacturer claims range from $10 per month to 23% on yearly bills, but research shows mixed results. Households that previously left heating or cooling running unnecessarily see the largest savings. Homes already using efficient schedules may see minimal financial benefit, though convenience and remote control remain valuable.
+    question: How much can I actually save per year?
+  - id: 6ad5b245d6567111ff249bc5
+    answer: Setup difficulty depends on the product and your HVAC system. Some models designed for DIY installation connect in minutes with a smartphone app and simple wiring. Others require professional installation, especially for complex systems or when upgrading from non-programmable thermostats. Work involving fixed wiring must be done by a licensed electrician in Australia. Smart AC controllers that use infrared typically require no installation work at all.
+    question: Are smart thermostats hard to set up?
+  - id: 6ad5b245d6567111ff249bc6
+    answer: Most smart thermostats include basic features without a subscription, including remote control, scheduling and learning. Advanced features like detailed energy reports, extended weather integration or multi-unit management sometimes require paid subscriptions. For example, Sensibo's energy saver plan costs AUD2.49 per month for cloud-based energy management across multiple units. Review the feature list to understand what requires payment.
+    question: Do I need a subscription for a smart thermostat?
+  - id: 6ad5b245d6567111ff249bc7
+    answer: Most smart thermostats continue basic heating and cooling control during internet outages, following their last programmed schedule. Remote access via smartphone stops working without internet, and features that depend on cloud processing become unavailable. Learning and weather-based adjustments may not function until connection restores. The device typically reverts to a safe default schedule rather than shutting down entirely.
+    question: Will a smart thermostat work during an internet outage?
+  - id: 6ad5b245d6567111ff249bc8
+    answer: Smart thermostats can help optimise energy use with solar panels by scheduling heating and cooling during peak solar production hours. Some integrate with home energy management systems to coordinate with battery storage, using stored solar energy for climate control rather than drawing from the grid. Matter-compatible devices offer energy tracking that can show how much solar power goes to heating and cooling versus other uses.
+    question: Can smart thermostats help with solar panel systems?
 slug: do-smart-thermostats-save-money-evidence
-excerpt: >-
-  Smart thermostats promise lower energy bills through automation and learning,
-  but the evidence on actual savings is mixed. What you save depends on your
-  usage habits, system compatibility and climate.
-keyTakeaways: >-
-  Sometimes, but not reliably. Research finds heating controls can save energy
-  when properly set up, yet some studies show smart thermostats save no more
-  than other control types. They pay off most for households with irregular
-  schedules or heating and cooling left running unnecessarily; if you already
-  run an efficient schedule, expect little change. Confirm compatibility with
-  your system before buying.
-coverImage:
-  id: 985
-  alt: Do Smart Thermostats Save Money? What the Evidence Shows
-  caption: AI-generated illustration
-  updatedAt: '2026-10-19T06:01:41.905Z'
-  createdAt: '2026-10-19T06:01:41.905Z'
-  url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--cover.webp
-  filename: do-smart-thermostats-save-money-what-the-evidence--cover.webp
-  mimeType: image/webp
-  filesize: 52740
-  width: 1024
-  height: 576
+title: Do Smart Thermostats Save Money? What the Evidence Shows
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart thermostats promise lower energy bills through automation and learning, but the evidence on actual savings is mixed. What you save depends on your usage habits, system compatibility and climate.
 gallery:
   - id: 983
     alt: What smart thermostats actually do — illustration
+    url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-1.webp
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-19T06:01:38.119Z'
-    createdAt: '2026-10-19T06:01:38.117Z'
-    url: >-
-      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-1.webp
     filename: do-smart-thermostats-save-money-what-the-evidence--gallery-1.webp
-    mimeType: image/webp
     filesize: 22936
-    width: 1024
-    height: 768
-  - id: 984
-    alt: >-
-      Australian suburban home exterior at golden hour showing a ducted air
-      conditioning condenser unit on a — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-19T06:01:38.950Z'
-    createdAt: '2026-10-19T06:01:38.949Z'
-    url: >-
-      /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
-    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
     mimeType: image/webp
-    filesize: 178504
+    createdAt: '2026-10-19T06:01:38.117Z'
+    updatedAt: '2026-10-19T06:01:38.119Z'
+  - id: 984
+    alt: Australian suburban home exterior at golden hour showing a ducted air conditioning condenser unit on a — illustration
+    url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: do-smart-thermostats-save-money-what-the-evidence--gallery-2.webp
+    filesize: 178504
+    mimeType: image/webp
+    createdAt: '2026-10-19T06:01:38.949Z'
+    updatedAt: '2026-10-19T06:01:38.950Z'
 postType: informative
-publishedAt: '2026-10-23T07:44:37.344Z'
-readingTimeMinutes: 9
 seoTitle: Do Smart Thermostats Save Money? Evidence & Research
-seoDescription: >-
-  Research on smart thermostat savings is mixed. What you save depends on usage
-  habits, system compatibility and climate. Evidence and factors explained.
-seoKeywords: >-
-  smart thermostats, save money, energy savings, smart thermostat evidence,
-  heating cooling costs, smart home energy, thermostat savings Australia
-source: ai
-faq:
-  - id: 6ad5b245d6567111ff249bc3
-    question: Do smart thermostats work with ducted air conditioning?
-    answer: >-
-      Some smart thermostats work with ducted air conditioning systems, but
-      compatibility varies by product and system type. Many models designed for
-      North American forced-air heating do not work with Australian ducted
-      systems. Check the manufacturer's compatibility list before purchasing,
-      and confirm whether your ducted system uses compatible control protocols.
-      Smart AC controllers designed for infrared control work with split systems
-      but not ducted units.
-  - id: 6ad5b245d6567111ff249bc4
-    question: How much can I actually save per year?
-    answer: >-
-      Actual savings vary widely based on your current usage, energy prices,
-      climate and system efficiency. Manufacturer claims range from $10 per
-      month to 23% on yearly bills, but research shows mixed results. Households
-      that previously left heating or cooling running unnecessarily see the
-      largest savings. Homes already using efficient schedules may see minimal
-      financial benefit, though convenience and remote control remain valuable.
-  - id: 6ad5b245d6567111ff249bc5
-    question: Are smart thermostats hard to set up?
-    answer: >-
-      Setup difficulty depends on the product and your HVAC system. Some models
-      designed for DIY installation connect in minutes with a smartphone app and
-      simple wiring. Others require professional installation, especially for
-      complex systems or when upgrading from non-programmable thermostats. Work
-      involving fixed wiring must be done by a licensed electrician in
-      Australia. Smart AC controllers that use infrared typically require no
-      installation work at all.
-  - id: 6ad5b245d6567111ff249bc6
-    question: Do I need a subscription for a smart thermostat?
-    answer: >-
-      Most smart thermostats include basic features without a subscription,
-      including remote control, scheduling and learning. Advanced features like
-      detailed energy reports, extended weather integration or multi-unit
-      management sometimes require paid subscriptions. For example, Sensibo's
-      energy saver plan costs AUD2.49 per month for cloud-based energy
-      management across multiple units. Review the feature list to understand
-      what requires payment.
-  - id: 6ad5b245d6567111ff249bc7
-    question: Will a smart thermostat work during an internet outage?
-    answer: >-
-      Most smart thermostats continue basic heating and cooling control during
-      internet outages, following their last programmed schedule. Remote access
-      via smartphone stops working without internet, and features that depend on
-      cloud processing become unavailable. Learning and weather-based
-      adjustments may not function until connection restores. The device
-      typically reverts to a safe default schedule rather than shutting down
-      entirely.
-  - id: 6ad5b245d6567111ff249bc8
-    question: Can smart thermostats help with solar panel systems?
-    answer: >-
-      Smart thermostats can help optimise energy use with solar panels by
-      scheduling heating and cooling during peak solar production hours. Some
-      integrate with home energy management systems to coordinate with battery
-      storage, using stored solar energy for climate control rather than drawing
-      from the grid. Matter-compatible devices offer energy tracking that can
-      show how much solar power goes to heating and cooling versus other uses.
+createdAt: '2026-10-19T06:01:41.920Z'
+updatedAt: '2026-10-23T07:44:37.345Z'
 categories:
   - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
     name: Energy
     slug: energy
     order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-23T07:44:37.345Z'
-createdAt: '2026-10-19T06:01:41.920Z'
-_status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 985
+  alt: Do Smart Thermostats Save Money? What the Evidence Shows
+  url: /media/uploads/do-smart-thermostats-save-money-what-the-evidence--cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: do-smart-thermostats-save-money-what-the-evidence--cover.webp
+  filesize: 52740
+  mimeType: image/webp
+  createdAt: '2026-10-19T06:01:41.905Z'
+  updatedAt: '2026-10-19T06:01:41.905Z'
+publishedAt: '2026-10-23T07:44:37.344Z'
+seoKeywords: smart thermostats, save money, energy savings, smart thermostat evidence, heating cooling costs, smart home energy, thermostat savings Australia
+keyTakeaways: Sometimes, but not reliably. Research finds heating controls can save energy when properly set up, yet some studies show smart thermostats save no more than other control types. They pay off most for households with irregular schedules or heating and cooling left running unnecessarily; if you already run an efficient schedule, expect little change. Confirm compatibility with your system before buying.
+seoDescription: Research on smart thermostat savings is mixed. What you save depends on usage habits, system compatibility and climate. Evidence and factors explained.
+readingTimeMinutes: 9
 ---
 Smart thermostats promise lower energy bills through automation and learning, but the evidence on actual savings is mixed. Research shows moderate quality evidence that heating controls can save energy when properly set up, but some studies found smart thermostats do not save more than other control types. What you save depends on your usage habits, system compatibility and climate.
 

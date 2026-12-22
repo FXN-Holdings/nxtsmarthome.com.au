@@ -1,142 +1,95 @@
 ---
 id: 24
-legacyId: fzo0useua0qyei5vmsz20kvv
-title: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
+faq:
+  - id: 6ad252daa25e2c0240e1798e
+    answer: It carries real risk. Devices may be built for a different mains voltage, use a different plug or bulb fitting, or be locked to a regional app account. The ACCC says overseas businesses that directly sell into Australia are expected to follow the Australian Consumer Law, but acknowledges it can be difficult to get a remedy from them. Buying stock sold into the Australian market avoids most of these problems.
+    question: Is it safe to buy smart home devices from overseas sellers?
+  - id: 6ad252daa25e2c0240e1798f
+    answer: That is usually treated as change of mind rather than a fault, so it depends on the retailer's own policy. At the time of writing, Bunnings, Officeworks and Amazon AU all offered change-of-mind returns on unused items in original packaging, with conditions, while The Good Guys may charge a restocking fee on unpacked goods. Check the current policy before you open the box.
+    question: Can I return a smart plug or bulb just because it will not work with my setup?
+  - id: 6ad252daa25e2c0240e17990
+    answer: Both say their own guarantees sit alongside, not in place of, your Australian Consumer Law rights. The ACCC notes that on a marketplace those rights generally apply to the seller you buy from, not the platform, so a seller shipping from overseas can be much harder to pursue than a retailer with a local store.
+    question: Do I get a warranty if I buy from Amazon AU or eBay AU?
+  - id: 6ad252daa25e2c0240e17991
+    answer: At the time of writing, both chains excluded prices from their own marketplace sellers, and Officeworks also excluded grey imports, overseas-shipped goods and marketplace sellers it cannot verify. Its eligible competitors were Australian retailers and Australian-based websites with local stock. Check each retailer's current policy before asking.
+    question: Will Officeworks or Bunnings match an Amazon or marketplace price?
+  - id: 6ad252daa25e2c0240e17992
+    answer: For discretionary purchases, often yes. The two largest discounting windows in Australia are end of financial year in June and the Black Friday period in late November. For a device you need working now, the saving rarely justifies the wait.
+    question: Is it worth waiting for a sale?
 slug: where-to-buy-smart-home-australia
-excerpt: >-
-  Australian retailers stock very different slices of the smart home market, and
-  their returns, price-match and marketplace rules differ just as much.
-keyTakeaways: >-
-  Buy from a retailer with a local store when there is a real chance you will
-  return the device, and check its change-of-mind terms first, because those are
-  the retailer's own rules rather than the law. Bunnings and Officeworks suit
-  practical basics, JB Hi-Fi, The Good Guys and Harvey Norman suit mainstream
-  ecosystem hardware, and Amazon AU or eBay AU suit niche gear. On any
-  marketplace, check who the actual seller is, since consumer guarantee rights
-  generally run against the seller rather than the platform.
-coverImage:
-  id: 970
-  alt: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.859Z'
-  createdAt: '2026-10-18T02:08:23.859Z'
-  url: /media/uploads/where-to-buy-smart-home-australia-cover-2026-10-18.webp
-  filename: where-to-buy-smart-home-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 16716
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/where-to-buy-smart-home-australia.webp'
-coverImageAlt: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
-gallery: []
-postType: product-comparison
-publishDate: '2026-08-04T00:00:00.000Z'
-dateModified: '2026-09-24T12:04:50.396Z'
-publishedAt: '2026-10-05T20:22:44.682Z'
-featured: false
 tags:
   - Buying advice
   - Retailers
   - Australia
   - Warranty
   - Consumer rights
-readingTimeMinutes: 4
-seoTitle: 'Where to Buy Smart Home Gear in Australia: Retailer Guide'
-seoDescription: >-
-  Bunnings, JB Hi-Fi, Officeworks, Amazon AU and more compared on smart home
-  range, change-of-mind returns, price matching and marketplace risk.
-sourceUrl: 'https://nxtsmarthome.com.au/buying-guides/where-to-buy-smart-home-australia/'
+title: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1798e
-    question: Is it safe to buy smart home devices from overseas sellers?
-    answer: >-
-      It carries real risk. Devices may be built for a different mains voltage,
-      use a different plug or bulb fitting, or be locked to a regional app
-      account. The ACCC says overseas businesses that directly sell into
-      Australia are expected to follow the Australian Consumer Law, but
-      acknowledges it can be difficult to get a remedy from them. Buying stock
-      sold into the Australian market avoids most of these problems.
-  - id: 6ad252daa25e2c0240e1798f
-    question: >-
-      Can I return a smart plug or bulb just because it will not work with my
-      setup?
-    answer: >-
-      That is usually treated as change of mind rather than a fault, so it
-      depends on the retailer's own policy. At the time of writing, Bunnings,
-      Officeworks and Amazon AU all offered change-of-mind returns on unused
-      items in original packaging, with conditions, while The Good Guys may
-      charge a restocking fee on unpacked goods. Check the current policy before
-      you open the box.
-  - id: 6ad252daa25e2c0240e17990
-    question: Do I get a warranty if I buy from Amazon AU or eBay AU?
-    answer: >-
-      Both say their own guarantees sit alongside, not in place of, your
-      Australian Consumer Law rights. The ACCC notes that on a marketplace those
-      rights generally apply to the seller you buy from, not the platform, so a
-      seller shipping from overseas can be much harder to pursue than a retailer
-      with a local store.
-  - id: 6ad252daa25e2c0240e17991
-    question: Will Officeworks or Bunnings match an Amazon or marketplace price?
-    answer: >-
-      At the time of writing, both chains excluded prices from their own
-      marketplace sellers, and Officeworks also excluded grey imports,
-      overseas-shipped goods and marketplace sellers it cannot verify. Its
-      eligible competitors were Australian retailers and Australian-based
-      websites with local stock. Check each retailer's current policy before
-      asking.
-  - id: 6ad252daa25e2c0240e17992
-    question: Is it worth waiting for a sale?
-    answer: >-
-      For discretionary purchases, often yes. The two largest discounting
-      windows in Australia are end of financial year in June and the Black
-      Friday period in late November. For a device you need working now, the
-      saving rarely justifies the wait.
+_status: published
+excerpt: Australian retailers stock very different slices of the smart home market, and their returns, price-match and marketplace rules differ just as much.
+gallery: []
+featured: false
+legacyId: fzo0useua0qyei5vmsz20kvv
+postType: product-comparison
+seoTitle: 'Where to Buy Smart Home Gear in Australia: Retailer Guide'
+createdAt: '2026-08-13T00:43:46.854Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/where-to-buy-smart-home-australia/
+updatedAt: '2026-10-18T02:08:23.868Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.868Z'
-createdAt: '2026-08-13T00:43:46.854Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 970
+  alt: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
+  url: /media/uploads/where-to-buy-smart-home-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: where-to-buy-smart-home-australia-cover-2026-10-18.webp
+  filesize: 16716
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.859Z'
+  updatedAt: '2026-10-18T02:08:23.859Z'
+publishDate: '2026-08-04T00:00:00.000Z'
+publishedAt: '2026-10-05T20:22:44.682Z'
+dateModified: '2026-09-24T12:04:50.396Z'
+keyTakeaways: Buy from a retailer with a local store when there is a real chance you will return the device, and check its change-of-mind terms first, because those are the retailer's own rules rather than the law. Bunnings and Officeworks suit practical basics, JB Hi-Fi, The Good Guys and Harvey Norman suit mainstream ecosystem hardware, and Amazon AU or eBay AU suit niche gear. On any marketplace, check who the actual seller is, since consumer guarantee rights generally run against the seller rather than the platform.
+coverImageAlt: 'Where to Buy Smart Home Gear in Australia: Bunnings vs JB Hi-Fi'
+coverImageUrl: https://nxtsmarthome.com.au/covers/where-to-buy-smart-home-australia.webp
+seoDescription: Bunnings, JB Hi-Fi, Officeworks, Amazon AU and more compared on smart home range, change-of-mind returns, price matching and marketplace risk.
+readingTimeMinutes: 4
 ---
 Smart home gear in Australia is sold through retailers that barely overlap. The same shopping list can send you to a hardware store, an electronics chain and a marketplace listing, and knowing who stocks what saves a wasted trip.
 

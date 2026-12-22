@@ -1,150 +1,96 @@
 ---
 id: 13
-legacyId: pp9e0s461lfa1wyxq91l3d0a
-title: 'Smart Home for Renters: What You Can Install Without Drilling or Rewiring'
+faq:
+  - id: 6ad252daa25e2c0240e1795d
+    answer: Usually not without the owner's permission, because it changes the door hardware and can affect the owner's and agent's key access. Some retrofit smart locks fit over the inside of an existing deadbolt or deadlatch, reusing the original screw holes and leaving the outside of the door and the key untouched. That is an easier conversation to have with a property manager, but most leases still treat it as an alteration, so ask first and get permission in writing.
+    question: Can I install a smart lock in a rental?
+  - id: 6ad252daa25e2c0240e1795e
+    answer: Swapping a globe into an existing fitting is not rewiring, and changing it back when you leave takes a minute. In Victoria, LED bulbs that don't need new light fittings are on the official list of changes renters can make without consent; elsewhere, check your lease. Confirm whether your fittings are B22 bayonet or E27 screw before buying, and keep the original globes in a box.
+    question: Will smart bulbs damage the light fittings?
+  - id: 6ad252daa25e2c0240e1795f
+    answer: It depends on the camera and your state. Free-standing indoor cameras need no mounting. Victoria lets renters install security cameras that are not hardwired, are easily removed and do not impact neighbours' privacy without consent, while NSW treats a wireless removable outdoor camera as a change a landlord cannot unreasonably refuse, but you still need permission. Anything that needs drilling needs permission, surveillance and privacy laws apply regardless of your lease, and in an apartment strata by-laws may also restrict cameras on or covering common property.
+    question: Can I put up cameras in a rental?
+  - id: 6ad252daa25e2c0240e17960
+    answer: If the internet service is in your name, the router is generally yours to change. If one was supplied with the property, keep it safe and put it back when you leave. A better router or a mesh system is often the highest-impact smart home upgrade a renter can make.
+    question: Can I replace the router my landlord supplied?
+  - id: 6ad252daa25e2c0240e17961
+    answer: They can, particularly on older or poorly prepared paint. Removable stretch-release strips are much safer than permanent foam tape, and warming the adhesive gently before removal helps. Test on an inconspicuous spot first, and take devices down before they have been up for years. In some states you are expected to repair any damage caused by a modification when you leave.
+    question: Will adhesive mounts damage the paint when I take them down?
+  - id: 6ad252daa25e2c0240e17962
+    answer: Not for Wi-Fi devices such as most smart plugs, which connect straight to your router. Battery sensors that run on Zigbee, Thread or a brand's own radio usually need a hub or border router, which simply sits beside the router. Check what each device needs before you buy, so you do not end up with a sensor that does nothing without an extra box.
+    question: Do I need a hub for renter-friendly devices?
 slug: smart-home-for-renters-australia
-excerpt: >-
-  Plug-in, screw-in, stick-on and free-standing devices cover most of a smart
-  home. Here is what usually needs no permission, what needs a conversation
-  first, and how to take it all with you when you move.
-keyTakeaways: >-
-  Plug-in devices, smart bulbs, adhesive-mounted battery sensors and
-  free-standing cameras cover most of what a smart home does, and they pack into
-  a box on moving day. Fixed wiring always needs a licensed electrician and the
-  owner's permission. Rules for anything in between, from adhesive mounts to
-  outdoor cameras and retrofit locks, differ by state and territory, so check
-  your lease and your state's tenancy authority and get permission in writing.
-coverImage:
-  id: 960
-  alt: 'Smart Home for Renters: What You Can Install Without Drilling or Rewiring'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.504Z'
-  createdAt: '2026-10-18T02:08:23.504Z'
-  url: /media/uploads/smart-home-for-renters-australia-cover-2026-10-18.webp
-  filename: smart-home-for-renters-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 20564
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/smart-home-for-renters-australia.webp'
-coverImageAlt: 'Smart Home for Renters: What You Can Install Without Losing Your Bond'
-gallery: []
-postType: buying-guide
-publishDate: '2026-07-09T00:00:00.000Z'
-dateModified: '2026-09-24T10:28:44.755Z'
-publishedAt: '2026-09-24T10:28:44.802Z'
-featured: false
 tags:
   - Renting
   - Beginners
   - Buying advice
-readingTimeMinutes: 5
-seoTitle: 'Smart Home for Renters: No-Drill Devices and the Rules'
-seoDescription: >-
-  Build a smart home in a rental: plug-in, adhesive and free-standing devices,
-  what needs permission, and how tenancy rules differ between states.
-sourceUrl: 'https://nxtsmarthome.com.au/buying-guides/smart-home-for-renters-australia/'
+title: 'Smart Home for Renters: What You Can Install Without Drilling or Rewiring'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e1795d
-    question: Can I install a smart lock in a rental?
-    answer: >-
-      Usually not without the owner's permission, because it changes the door
-      hardware and can affect the owner's and agent's key access. Some retrofit
-      smart locks fit over the inside of an existing deadbolt or deadlatch,
-      reusing the original screw holes and leaving the outside of the door and
-      the key untouched. That is an easier conversation to have with a property
-      manager, but most leases still treat it as an alteration, so ask first and
-      get permission in writing.
-  - id: 6ad252daa25e2c0240e1795e
-    question: Will smart bulbs damage the light fittings?
-    answer: >-
-      Swapping a globe into an existing fitting is not rewiring, and changing it
-      back when you leave takes a minute. In Victoria, LED bulbs that don't need
-      new light fittings are on the official list of changes renters can make
-      without consent; elsewhere, check your lease. Confirm whether your
-      fittings are B22 bayonet or E27 screw before buying, and keep the original
-      globes in a box.
-  - id: 6ad252daa25e2c0240e1795f
-    question: Can I put up cameras in a rental?
-    answer: >-
-      It depends on the camera and your state. Free-standing indoor cameras need
-      no mounting. Victoria lets renters install security cameras that are not
-      hardwired, are easily removed and do not impact neighbours' privacy
-      without consent, while NSW treats a wireless removable outdoor camera as a
-      change a landlord cannot unreasonably refuse, but you still need
-      permission. Anything that needs drilling needs permission, surveillance
-      and privacy laws apply regardless of your lease, and in an apartment
-      strata by-laws may also restrict cameras on or covering common property.
-  - id: 6ad252daa25e2c0240e17960
-    question: Can I replace the router my landlord supplied?
-    answer: >-
-      If the internet service is in your name, the router is generally yours to
-      change. If one was supplied with the property, keep it safe and put it
-      back when you leave. A better router or a mesh system is often the
-      highest-impact smart home upgrade a renter can make.
-  - id: 6ad252daa25e2c0240e17961
-    question: Will adhesive mounts damage the paint when I take them down?
-    answer: >-
-      They can, particularly on older or poorly prepared paint. Removable
-      stretch-release strips are much safer than permanent foam tape, and
-      warming the adhesive gently before removal helps. Test on an inconspicuous
-      spot first, and take devices down before they have been up for years. In
-      some states you are expected to repair any damage caused by a modification
-      when you leave.
-  - id: 6ad252daa25e2c0240e17962
-    question: Do I need a hub for renter-friendly devices?
-    answer: >-
-      Not for Wi-Fi devices such as most smart plugs, which connect straight to
-      your router. Battery sensors that run on Zigbee, Thread or a brand's own
-      radio usually need a hub or border router, which simply sits beside the
-      router. Check what each device needs before you buy, so you do not end up
-      with a sensor that does nothing without an extra box.
+_status: published
+excerpt: Plug-in, screw-in, stick-on and free-standing devices cover most of a smart home. Here is what usually needs no permission, what needs a conversation first, and how to take it all with you when you move.
+gallery: []
+featured: false
+legacyId: pp9e0s461lfa1wyxq91l3d0a
+postType: buying-guide
+seoTitle: 'Smart Home for Renters: No-Drill Devices and the Rules'
+createdAt: '2026-08-13T00:43:45.423Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/smart-home-for-renters-australia/
+updatedAt: '2026-10-18T02:08:23.515Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.515Z'
-createdAt: '2026-08-13T00:43:45.423Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 960
+  alt: 'Smart Home for Renters: What You Can Install Without Drilling or Rewiring'
+  url: /media/uploads/smart-home-for-renters-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-for-renters-australia-cover-2026-10-18.webp
+  filesize: 20564
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.504Z'
+  updatedAt: '2026-10-18T02:08:23.504Z'
+publishDate: '2026-07-09T00:00:00.000Z'
+publishedAt: '2026-09-24T10:28:44.802Z'
+dateModified: '2026-09-24T10:28:44.755Z'
+keyTakeaways: Plug-in devices, smart bulbs, adhesive-mounted battery sensors and free-standing cameras cover most of what a smart home does, and they pack into a box on moving day. Fixed wiring always needs a licensed electrician and the owner's permission. Rules for anything in between, from adhesive mounts to outdoor cameras and retrofit locks, differ by state and territory, so check your lease and your state's tenancy authority and get permission in writing.
+coverImageAlt: 'Smart Home for Renters: What You Can Install Without Losing Your Bond'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-for-renters-australia.webp
+seoDescription: 'Build a smart home in a rental: plug-in, adhesive and free-standing devices, what needs permission, and how tenancy rules differ between states.'
+readingTimeMinutes: 5
 ---
 There is a persistent assumption that smart homes are for homeowners. It is wrong. Most smart home functionality needs no wiring and no drilling, and it all comes with you when you move.
 

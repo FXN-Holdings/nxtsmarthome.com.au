@@ -1,194 +1,121 @@
 ---
 id: 50
-legacyId: f9c3gz32vdkwix96sizab13u
-title: How Smart Plugs and Energy Monitors Can Cut Your Australian Power Bill
-slug: smart-plugs-energy-monitors-lower-power-bill-australia
-excerpt: >-
-  Smart plugs and energy monitors won't rewire your home, but they can show you
-  where your electricity is going and help you cut waste from standby power,
-  forgotten devices and peak-tariff usage — no solar or battery required.
-keyTakeaways: >-
-  A smart plug doesn't save energy on its own; the savings come from acting on
-  what monitoring shows you. Standby power can account for up to 3% of household
-  energy use, according to energy.gov.au — but fridges, freezers and medical
-  equipment should stay on. On a time-of-use or demand tariff, moving flexible
-  loads out of peak periods matters more than trimming standby; check your bill
-  for your plan's windows. Check a plug's load and motor ratings before using it
-  with anything that heats, cools or runs a motor. Hardwired loads need an
-  in-wall relay or switchboard monitor, fitted by a licensed electrician. Start
-  with two or three suspect appliances and a few weeks of data before buying
-  more plugs.
-coverImage:
-  id: 87
-  legacyId: '7371'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.538Z'
-  createdAt: '2026-10-16T16:37:23.046Z'
-  url: >-
-    /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_cover_3114b96606.jpg
-  filename: how_smart_plugs_and_energy_monitors_can_cut_your_a_cover_3114b96606.jpg
-  mimeType: image/jpeg
-  filesize: 34327
-  width: 1024
-  height: 576
-gallery:
-  - id: 88
-    legacyId: '7373'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.542Z'
-    createdAt: '2026-10-16T16:37:23.050Z'
-    url: >-
-      /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_1_0b4ec112bd.jpg
-    filename: >-
-      how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_1_0b4ec112bd.jpg
-    mimeType: image/jpeg
-    filesize: 67327
-    width: 1024
-    height: 768
-  - id: 89
-    legacyId: '7372'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.547Z'
-    createdAt: '2026-10-16T16:37:23.055Z'
-    url: >-
-      /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_2_b328bd470a.jpg
-    filename: >-
-      how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_2_b328bd470a.jpg
-    mimeType: image/jpeg
-    filesize: 43469
-    width: 1024
-    height: 768
-postType: product-review
-publishDate: '2026-09-24T01:48:32.525Z'
-dateModified: '2026-12-10T00:00:00.000Z'
-publishedAt: '2026-10-06T19:26:46.563Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: 'Smart Plugs & Energy Monitors: Cut Power Bills in Australia'
-seoDescription: >-
-  How smart plugs and energy monitors help Australian homes cut standby waste,
-  shift loads off peak tariffs and find costly appliances, no solar needed.
-seoKeywords: >-
-  smart plugs Australia, energy monitor smart plug, cut power bill Australia,
-  smart plug energy monitoring, reduce electricity bill Australia
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a11
+    answer: 'They can help, but the plug itself doesn''t save energy. It shows you where energy is being used and lets you switch off or schedule devices that run unnecessarily. Savings depend on what you plug in: a plug on a modern low-standby device may use about as much as it saves, while finding an old second fridge or an entertainment unit left on around the clock can make a noticeable difference over a billing cycle.'
     question: Do smart plugs really reduce electricity bills in Australia?
-    answer: >-
-      They can help, but the plug itself doesn't save energy. It shows you where
-      energy is being used and lets you switch off or schedule devices that run
-      unnecessarily. Savings depend on what you plug in: a plug on a modern
-      low-standby device may use about as much as it saves, while finding an old
-      second fridge or an entertainment unit left on around the clock can make a
-      noticeable difference over a billing cycle.
   - id: 6ad252dba25e2c0240e17a12
+    answer: A basic smart plug only offers remote or scheduled on/off switching. An energy monitor measures how much electricity an appliance, or your whole home, uses over time. Some plugs combine both. For lowering your bill, choose a plug that specifically lists energy monitoring and reports cumulative kilowatt-hours.
     question: What's the difference between a smart plug and an energy monitor?
-    answer: >-
-      A basic smart plug only offers remote or scheduled on/off switching. An
-      energy monitor measures how much electricity an appliance, or your whole
-      home, uses over time. Some plugs combine both. For lowering your bill,
-      choose a plug that specifically lists energy monitoring and reports
-      cumulative kilowatt-hours.
   - id: 6ad252dba25e2c0240e17a13
+    answer: Check your electricity bill or your retailer's plan details, which list whether you pay peak, off-peak and shoulder rates and when each applies. The windows are set by your retailer and vary by state, so don't rely on general figures. Government comparison services such as Energy Made Easy, or Victorian Energy Compare in Victoria, can help you compare plans.
     question: How do I know if I'm on a time-of-use tariff?
-    answer: >-
-      Check your electricity bill or your retailer's plan details, which list
-      whether you pay peak, off-peak and shoulder rates and when each applies.
-      The windows are set by your retailer and vary by state, so don't rely on
-      general figures. Government comparison services such as Energy Made Easy,
-      or Victorian Energy Compare in Victoria, can help you compare plans.
   - id: 6ad252dba25e2c0240e17a14
-    question: 'Which appliances should I monitor first, and how many plugs do I need?'
-    answer: >-
-      There's no fixed number. Most households start with two or three plugs on
-      likely culprits such as an old fridge or freezer, an entertainment unit or
-      a games console, monitor them for a week or two, then decide whether to
-      replace, reschedule or leave each one. Use the plug to measure a fridge or
-      freezer, not to switch it off.
+    answer: There's no fixed number. Most households start with two or three plugs on likely culprits such as an old fridge or freezer, an entertainment unit or a games console, monitor them for a week or two, then decide whether to replace, reschedule or leave each one. Use the plug to measure a fridge or freezer, not to switch it off.
+    question: Which appliances should I monitor first, and how many plugs do I need?
   - id: 6ad252dba25e2c0240e17a15
+    answer: Plug-in smart plugs and monitors connect to an existing powerpoint and don't need an electrician. In-wall relays and whole-home monitors that connect at the switchboard involve fixed wiring, which is a job for a licensed electrician. Check your state or territory's electrical safety regulator for the rules where you live.
     question: Do I need an electrician to install a smart plug or energy monitor?
-    answer: >-
-      Plug-in smart plugs and monitors connect to an existing powerpoint and
-      don't need an electrician. In-wall relays and whole-home monitors that
-      connect at the switchboard involve fixed wiring, which is a job for a
-      licensed electrician. Check your state or territory's electrical safety
-      regulator for the rules where you live.
   - id: 6ad252dba25e2c0240e17a16
+    answer: Plug-in smart plugs don't alter the property's fixed wiring and can be taken with you when you move, which makes them a common choice for renters. Anything involving fixed wiring is different and will usually need the owner's or body corporate's approval. Tenancy rules and strata by-laws vary by state, so check your lease, your by-laws or your state's tenancy authority if you're unsure.
     question: Can renters use smart plugs without landlord permission?
-    answer: >-
-      Plug-in smart plugs don't alter the property's fixed wiring and can be
-      taken with you when you move, which makes them a common choice for
-      renters. Anything involving fixed wiring is different and will usually
-      need the owner's or body corporate's approval. Tenancy rules and strata
-      by-laws vary by state, so check your lease, your by-laws or your state's
-      tenancy authority if you're unsure.
   - id: 165e397d9b0774051cb2bde8
+    answer: A little, all the time. The plug's own electronics and Wi-Fi radio stay on even when the appliance is switched off, and models with energy monitoring tend to draw a bit more. The figure is usually on the spec sheet or in the manual. It adds only a small amount to a year's bill, but it means a smart plug on a device that already draws almost nothing on standby can cost more than it saves. Put plugs on the appliances worth measuring or scheduling.
     question: How much power does a smart plug use by itself?
-    answer: >-
-      A little, all the time. The plug's own electronics and Wi-Fi radio stay on
-      even when the appliance is switched off, and models with energy monitoring
-      tend to draw a bit more. The figure is usually on the spec sheet or in the
-      manual. It adds only a small amount to a year's bill, but it means a smart
-      plug on a device that already draws almost nothing on standby can cost
-      more than it saves. Put plugs on the appliances worth measuring or
-      scheduling.
   - id: bc115dc8a81deef94b7be65f
+    answer: Accurate enough to rank your appliances and track changes over time, which is what you need them for. Consumer smart plugs are not billing-grade meters, and readings for very small loads are the least reliable. Your electricity meter and your retailer's bill remain the record; use the plug to find out which appliances are worth acting on.
     question: Are smart plug energy readings accurate?
-    answer: >-
-      Accurate enough to rank your appliances and track changes over time, which
-      is what you need them for. Consumer smart plugs are not billing-grade
-      meters, and readings for very small loads are the least reliable. Your
-      electricity meter and your retailer's bill remain the record; use the plug
-      to find out which appliances are worth acting on.
+slug: smart-plugs-energy-monitors-lower-power-bill-australia
+title: How Smart Plugs and Energy Monitors Can Cut Your Australian Power Bill
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart plugs and energy monitors won't rewire your home, but they can show you where your electricity is going and help you cut waste from standby power, forgotten devices and peak-tariff usage — no solar or battery required.
+gallery:
+  - id: 88
+    alt: ''
+    url: /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_1_0b4ec112bd.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_1_0b4ec112bd.jpg
+    filesize: 67327
+    legacyId: '7373'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.050Z'
+    updatedAt: '2026-10-18T01:47:52.542Z'
+  - id: 89
+    alt: ''
+    url: /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_2_b328bd470a.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_smart_plugs_and_energy_monitors_can_cut_your_a_gallery_2_b328bd470a.jpg
+    filesize: 43469
+    legacyId: '7372'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.055Z'
+    updatedAt: '2026-10-18T01:47:52.547Z'
+featured: false
+legacyId: f9c3gz32vdkwix96sizab13u
+postType: product-review
+seoTitle: 'Smart Plugs & Energy Monitors: Cut Power Bills in Australia'
+createdAt: '2026-09-24T01:48:32.525Z'
+updatedAt: '2026-10-18T01:20:49.229Z'
 categories:
   - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
     name: Energy
     slug: energy
     order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.229Z'
-createdAt: '2026-09-24T01:48:32.525Z'
-_status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 87
+  alt: ''
+  url: /media/uploads/how_smart_plugs_and_energy_monitors_can_cut_your_a_cover_3114b96606.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_smart_plugs_and_energy_monitors_can_cut_your_a_cover_3114b96606.jpg
+  filesize: 34327
+  legacyId: '7371'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.046Z'
+  updatedAt: '2026-10-18T01:47:52.538Z'
+publishDate: '2026-09-24T01:48:32.525Z'
+publishedAt: '2026-10-06T19:26:46.563Z'
+seoKeywords: smart plugs Australia, energy monitor smart plug, cut power bill Australia, smart plug energy monitoring, reduce electricity bill Australia
+dateModified: '2026-12-10T00:00:00.000Z'
+keyTakeaways: A smart plug doesn't save energy on its own; the savings come from acting on what monitoring shows you. Standby power can account for up to 3% of household energy use, according to energy.gov.au — but fridges, freezers and medical equipment should stay on. On a time-of-use or demand tariff, moving flexible loads out of peak periods matters more than trimming standby; check your bill for your plan's windows. Check a plug's load and motor ratings before using it with anything that heats, cools or runs a motor. Hardwired loads need an in-wall relay or switchboard monitor, fitted by a licensed electrician. Start with two or three suspect appliances and a few weeks of data before buying more plugs.
+seoDescription: How smart plugs and energy monitors help Australian homes cut standby waste, shift loads off peak tariffs and find costly appliances, no solar needed.
+readingTimeMinutes: 7
 ---
 Smart plugs and energy monitors can help lower your power bill by showing which appliances actually cost the most to run, then letting you schedule, automate or switch them off remotely. The savings come from trimming standby power, moving flexible loads out of peak-tariff periods and catching faulty or forgotten devices before they quietly add to your bill. None of it needs solar panels or a battery.
 

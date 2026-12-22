@@ -1,32 +1,89 @@
 ---
 id: 11
-legacyId: "pe4wurwf69gcoh3dx0y7nltr"
-title: "Do Smart Home Devices Still Work When the Internet Drops?"
-slug: "smart-home-devices-without-internet"
-excerpt: "Locally controlled Zigbee, Z-Wave, Thread and Matter devices keep working when the NBN drops. Cloud-dependent gear doesn't. Here's how to tell which is which and what to make local first."
-keyTakeaways: "Smart devices that are controlled locally keep working when the NBN drops. These include Zigbee, Z-Wave, Thread and Matter devices run through a hub in your home, such as Home Assistant. Devices that need a brand's own cloud can't be reached during an outage, even with your Wi-Fi still on."
-coverImage: {"id":958,"alt":"Do Smart Home Devices Still Work When the Internet Drops?","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:23.407Z","createdAt":"2026-10-18T02:08:23.407Z","url":"/media/uploads/smart-home-devices-without-internet-cover-2026-10-18.webp","filename":"smart-home-devices-without-internet-cover-2026-10-18.webp","mimeType":"image/webp","filesize":13850,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/smart-home-devices-without-internet.webp"
-coverImageAlt: "Do Smart Home Devices Still Work When the Internet Drops?"
+faq:
+  - answer: Yes, in Google Home. Removing a Matter device from your home [resets its settings and any automations or routines](https://support.google.com/googlehome/answer/13127223?hl=en) set up for it. Note your routines before you remove it.
+    question: Will I lose automations if I remove a Matter device and add it again?
+  - answer: Yes. Under the Matter standard, each device should support [at least 5 controllers at once](https://www.home-assistant.io/connectivity/matter/). Remember that each app needs [its own Matter hub](https://support.google.com/googlehome/answer/13127223?hl=en).
+    question: Can one Matter device work with Google Home and Apple Home at the same time?
+  - answer: Some. Through Matter, Hue lights get [only basic controls](https://www.home-assistant.io/connectivity/matter/). Features like dynamic scenes and entertainment mode need the official Hue integration.
+    question: Do Philips Hue lights lose features over Matter?
+  - answer: Apple says footage is processed [on your Apple Home hub or in Private Cloud Compute](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). For iCloud+ users, it's stored encrypted in iCloud for 10 days.
+    question: Where does Apple Home camera footage go?
+slug: smart-home-devices-without-internet
+tags:
+  - Local control
+  - Reliability
+  - Hubs
+  - Matter
+  - Australia
+title: Do Smart Home Devices Still Work When the Internet Drops?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Locally controlled Zigbee, Z-Wave, Thread and Matter devices keep working when the NBN drops. Cloud-dependent gear doesn't. Here's how to tell which is which and what to make local first.
 gallery: []
-postType: "informative"
-publishDate: "2026-08-03T00:00:00.000Z"
-dateModified: "2026-12-10T07:03:30.735Z"
-publishedAt: "2026-09-24T08:36:35.058Z"
 featured: false
-tags: ["Local control","Reliability","Hubs","Matter","Australia"]
+legacyId: pe4wurwf69gcoh3dx0y7nltr
+postType: informative
+seoTitle: Do Smart Home Devices Work When the Internet Drops?
+createdAt: '2026-08-13T00:43:45.212Z'
+sourceUrl: https://nxtsmarthome.com.au/hubs-and-platforms/smart-home-devices-without-internet/
+updatedAt: '2026-12-10T07:03:30.735Z'
+categories:
+  - id: 5
+    name: Hubs & Platforms
+    slug: hubs-and-platforms
+    order: 0
+    _status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 958
+  alt: Do Smart Home Devices Still Work When the Internet Drops?
+  url: /media/uploads/smart-home-devices-without-internet-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-devices-without-internet-cover-2026-10-18.webp
+  filesize: 13850
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.407Z'
+  updatedAt: '2026-10-18T02:08:23.407Z'
+publishDate: '2026-08-03T00:00:00.000Z'
+publishedAt: '2026-09-24T08:36:35.058Z'
+seoKeywords: ''
+dateModified: '2026-12-10T07:03:30.735Z'
+keyTakeaways: Smart devices that are controlled locally keep working when the NBN drops. These include Zigbee, Z-Wave, Thread and Matter devices run through a hub in your home, such as Home Assistant. Devices that need a brand's own cloud can't be reached during an outage, even with your Wi-Fi still on.
+coverImageAlt: Do Smart Home Devices Still Work When the Internet Drops?
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-devices-without-internet.webp
+seoDescription: Which smart home devices keep working during an NBN outage, why cloud-based gear drops off, and how to test your own devices for local control.
 readingTimeMinutes: 8
-seoTitle: "Do Smart Home Devices Work When the Internet Drops?"
-seoDescription: "Which smart home devices keep working during an NBN outage, why cloud-based gear drops off, and how to test your own devices for local control."
-sourceUrl: "https://nxtsmarthome.com.au/hubs-and-platforms/smart-home-devices-without-internet/"
-source: "ai"
-faq: [{"question":"Will I lose automations if I remove a Matter device and add it again?","answer":"Yes, in Google Home. Removing a Matter device from your home [resets its settings and any automations or routines](https://support.google.com/googlehome/answer/13127223?hl=en) set up for it. Note your routines before you remove it."},{"question":"Can one Matter device work with Google Home and Apple Home at the same time?","answer":"Yes. Under the Matter standard, each device should support [at least 5 controllers at once](https://www.home-assistant.io/connectivity/matter/). Remember that each app needs [its own Matter hub](https://support.google.com/googlehome/answer/13127223?hl=en)."},{"question":"Do Philips Hue lights lose features over Matter?","answer":"Some. Through Matter, Hue lights get [only basic controls](https://www.home-assistant.io/connectivity/matter/). Features like dynamic scenes and entertainment mode need the official Hue integration."},{"question":"Where does Apple Home camera footage go?","answer":"Apple says footage is processed [on your Apple Home hub or in Private Cloud Compute](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/). For iCloud+ users, it's stored encrypted in iCloud for 10 days."}]
-categories: [{"id":5,"legacyId":"rdw596573jt32mz2tvel8fjw","name":"Hubs & Platforms","slug":"hubs-and-platforms","order":0,"updatedAt":"2026-10-16T16:37:46.228Z","createdAt":"2026-08-13T00:43:41.866Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T07:03:30.735Z"
-createdAt: "2026-08-13T00:43:45.212Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 Smart devices that are controlled locally keep working when the NBN drops. These include Zigbee, Z-Wave, Thread and Matter devices run through a hub in your home, such as [Home Assistant](https://www.home-assistant.io/faq/works-without-internet/). Devices that need a brand's own cloud [can't be reached during an outage](https://www.home-assistant.io/faq/works-without-internet/), even with your Wi-Fi still on.

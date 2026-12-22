@@ -1,167 +1,113 @@
 ---
 id: 82
-legacyId: r42gj8jaxsmbiasog9ntkrvk
-title: How to Switch Smart Home Platforms Without Starting Over
-slug: switch-smart-home-platforms
-excerpt: >-
-  Thinking about moving from one smart home app to another? Here's how
-  Australian households can switch platforms while keeping most of their
-  existing lights, sensors and locks working.
-keyTakeaways: >-
-  Treat the hardware and the app as separate things. Keep Zigbee and Z-Wave
-  devices alive on a dedicated coordinator, use Matter to bring compatible
-  accessories across, and run the new platform alongside the old one while you
-  move devices in small batches. Expect to rebuild automations by hand and
-  re-pair app-locked Wi-Fi gear, and retire the old hub last.
-coverImage:
-  id: 129
-  legacyId: '7539'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.136Z'
-  createdAt: '2026-10-16T16:37:23.253Z'
-  url: >-
-    /media/uploads/how_to_switch_smart_home_platforms_without_startin_cover_b9eea16b31.jpg
-  filename: how_to_switch_smart_home_platforms_without_startin_cover_b9eea16b31.jpg
-  mimeType: image/jpeg
-  filesize: 50356
-  width: 1024
-  height: 576
-gallery:
-  - id: 130
-    legacyId: '7538'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.141Z'
-    createdAt: '2026-10-16T16:37:23.257Z'
-    url: >-
-      /media/uploads/how_to_switch_smart_home_platforms_without_startin_gallery_1_3b28bd60e6.jpg
-    filename: >-
-      how_to_switch_smart_home_platforms_without_startin_gallery_1_3b28bd60e6.jpg
-    mimeType: image/jpeg
-    filesize: 67702
-    width: 1024
-    height: 768
-  - id: 131
-    legacyId: '7537'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.146Z'
-    createdAt: '2026-10-16T16:37:23.262Z'
-    url: >-
-      /media/uploads/how_to_switch_smart_home_platforms_without_startin_gallery_2_6f0f8e1132.jpg
-    filename: >-
-      how_to_switch_smart_home_platforms_without_startin_gallery_2_6f0f8e1132.jpg
-    mimeType: image/jpeg
-    filesize: 49351
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-06T22:52:21.332Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: "Moving Your Devices to a New Smart Home Platform"
-seoDescription: >-
-  Moving smart home apps or hubs? Learn how Australian households can switch
-  platforms while keeping Zigbee, Z-Wave and Matter devices working.
-seoKeywords: >-
-  switch smart home platforms, change smart home hub, migrate smart home
-  devices, Zigbee coordinator Australia, Matter smart home migration, smart home
-  platform switch Australia
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17ad1
+    answer: Usually yes, provided you keep a Zigbee coordinator running, such as a USB dongle or a Matter-and-Zigbee hub. The devices pair to the coordinator, not directly to the app, so as long as the coordinator stays active you can generally point a new platform at the same Zigbee mesh without re-buying hardware.
     question: Can I keep my Zigbee devices if I switch smart home apps?
-    answer: >-
-      Usually yes, provided you keep a Zigbee coordinator running, such as a USB
-      dongle or a Matter-and-Zigbee hub. The devices pair to the coordinator,
-      not directly to the app, so as long as the coordinator stays active you
-      can generally point a new platform at the same Zigbee mesh without
-      re-buying hardware.
   - id: 6ad252dba25e2c0240e17ad2
+    answer: No, automations and scenes are typically stored within the app itself and don't transfer automatically between platforms. Plan to rebuild your most-used routines manually on the new system, testing each one before moving on to the next, rather than assuming everything will carry across on its own.
     question: Will my automations transfer to a new platform automatically?
-    answer: >-
-      No, automations and scenes are typically stored within the app itself and
-      don't transfer automatically between platforms. Plan to rebuild your
-      most-used routines manually on the new system, testing each one before
-      moving on to the next, rather than assuming everything will carry across
-      on its own.
   - id: 6ad252dba25e2c0240e17ad3
+    answer: Matter is designed to make this easier by allowing certified devices to be shared or moved between compatible ecosystems without a full factory reset in many cases. Support still varies by device and firmware, so check compatibility for each product before relying on it, particularly for older devices that may need a firmware update first.
     question: Does Matter make switching platforms easier?
-    answer: >-
-      Matter is designed to make this easier by allowing certified devices to be
-      shared or moved between compatible ecosystems without a full factory reset
-      in many cases. Support still varies by device and firmware, so check
-      compatibility for each product before relying on it, particularly for
-      older devices that may need a firmware update first.
   - id: 6ad252dba25e2c0240e17ad4
+    answer: Generally no, if you're only re-pairing existing plug-in or battery-powered devices to a new app. However, if your migration involves new fixed wiring, such as replacing a light switch or installing a hardwired doorbell, that work should be done by a licensed electrician in line with AS/NZS wiring rules.
     question: Do I need an electrician to switch smart home platforms?
-    answer: >-
-      Generally no, if you're only re-pairing existing plug-in or
-      battery-powered devices to a new app. However, if your migration involves
-      new fixed wiring, such as replacing a light switch or installing a
-      hardwired doorbell, that work should be done by a licensed electrician in
-      line with AS/NZS wiring rules.
   - id: 6ad252dba25e2c0240e17ad5
+    answer: Renters can switch platforms just as easily as owners, since it's mostly a software and pairing exercise rather than a wiring change. The main consideration is whether any device involved is fixed or requires drilling, which may need landlord or strata approval regardless of which platform you're moving to.
     question: Should renters avoid switching smart home platforms?
-    answer: >-
-      Renters can switch platforms just as easily as owners, since it's mostly a
-      software and pairing exercise rather than a wiring change. The main
-      consideration is whether any device involved is fixed or requires
-      drilling, which may need landlord or strata approval regardless of which
-      platform you're moving to.
   - id: 6ad252dba25e2c0240e17ad6
+    answer: Run the new hub or app alongside your existing setup rather than replacing it outright. Migrate a single low-risk device first, such as one lamp or sensor, confirm it behaves as expected for a few days, and only then move the rest of your devices in small batches.
     question: What's the safest way to test a new platform before committing?
-    answer: >-
-      Run the new hub or app alongside your existing setup rather than replacing
-      it outright. Migrate a single low-risk device first, such as one lamp or
-      sensor, confirm it behaves as expected for a few days, and only then move
-      the rest of your devices in small batches.
+slug: switch-smart-home-platforms
+title: How to Switch Smart Home Platforms Without Starting Over
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Thinking about moving from one smart home app to another? Here's how Australian households can switch platforms while keeping most of their existing lights, sensors and locks working.
+gallery:
+  - id: 130
+    alt: ''
+    url: /media/uploads/how_to_switch_smart_home_platforms_without_startin_gallery_1_3b28bd60e6.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_switch_smart_home_platforms_without_startin_gallery_1_3b28bd60e6.jpg
+    filesize: 67702
+    legacyId: '7538'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.257Z'
+    updatedAt: '2026-10-18T01:47:52.141Z'
+  - id: 131
+    alt: ''
+    url: /media/uploads/how_to_switch_smart_home_platforms_without_startin_gallery_2_6f0f8e1132.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_switch_smart_home_platforms_without_startin_gallery_2_6f0f8e1132.jpg
+    filesize: 49351
+    legacyId: '7537'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.262Z'
+    updatedAt: '2026-10-18T01:47:52.146Z'
+featured: false
+legacyId: r42gj8jaxsmbiasog9ntkrvk
+postType: how-to-guide
+seoTitle: Moving Your Devices to a New Smart Home Platform
+createdAt: '2026-09-30T05:31:47.117Z'
+updatedAt: '2026-10-18T00:54:59.296Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.296Z'
-createdAt: '2026-09-30T05:31:47.117Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 129
+  alt: ''
+  url: /media/uploads/how_to_switch_smart_home_platforms_without_startin_cover_b9eea16b31.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_switch_smart_home_platforms_without_startin_cover_b9eea16b31.jpg
+  filesize: 50356
+  legacyId: '7539'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.253Z'
+  updatedAt: '2026-10-18T01:47:52.136Z'
+publishedAt: '2026-10-06T22:52:21.332Z'
+seoKeywords: switch smart home platforms, change smart home hub, migrate smart home devices, Zigbee coordinator Australia, Matter smart home migration, smart home platform switch Australia
+keyTakeaways: Treat the hardware and the app as separate things. Keep Zigbee and Z-Wave devices alive on a dedicated coordinator, use Matter to bring compatible accessories across, and run the new platform alongside the old one while you move devices in small batches. Expect to rebuild automations by hand and re-pair app-locked Wi-Fi gear, and retire the old hub last.
+seoDescription: Moving smart home apps or hubs? Learn how Australian households can switch platforms while keeping Zigbee, Z-Wave and Matter devices working.
+readingTimeMinutes: 9
 ---
 You can switch smart home platforms without starting over by keeping protocol-based devices like Zigbee and Z-Wave sensors on independent hubs, using Matter to re-pair compatible accessories, and migrating automations gradually. The trick is separating hardware (bulbs, sensors, locks) from the app ecosystem controlling them, rather than replacing everything at once.
 

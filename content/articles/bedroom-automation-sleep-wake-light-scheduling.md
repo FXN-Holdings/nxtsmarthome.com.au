@@ -1,153 +1,108 @@
 ---
 id: 101
-title: 'Bedroom Automation: Sleep, Wake and Light Scheduling'
+faq:
+  - id: 6ad297269db76ccf47170138
+    answer: Some smart bulbs support basic schedules within their own app, but most require a hub for reliable automation and sensor integration. Bulbs with Bluetooth control typically offer limited scheduling, while Zigbee and Z-Wave bulbs need a hub for routines and conditional triggers.
+    question: Can I automate bedroom lights without a hub?
+  - id: 6ad297269db76ccf47170139
+    answer: Wake-up lights suit people who respond well to gradual brightness increases. They work best in dark rooms and when positioned where light reaches your eyes. Some users pair a wake-up light with a quiet alarm as backup. Effectiveness varies by individual.
+    question: Do wake-up lights work as well as alarm clocks?
+  - id: 6ad297269db76ccf4717013a
+    answer: Create a manual toggle routine or use a hub mode that disables bedroom automations. Some platforms support geofencing, so automations pause when your phone leaves a location radius. Set the mode before travel and re-enable it on return.
+    question: How do I stop bedroom automations when I am away?
+  - id: 6ad297269db76ccf4717013b
+    answer: Circadian colour temperature shifts require tunable white or RGB bulbs. Standard dimmable bulbs can dim but cannot change colour temperature. If your current bulbs are fixed-temperature, replace them with tunable white models that support your hub's protocol.
+    question: Can I use circadian lighting with existing dimmable bulbs?
+  - id: 6ad297269db76ccf4717013c
+    answer: Standard motion sensors detect movement and may trigger from rolling over. Use an occupancy sensor with presence detection or set a long no-motion delay so brief movements do not turn lights on. Alternatively, position sensors to cover the floor path rather than the bed.
+    question: Will bedroom sensors trigger lights if I roll over in bed?
+  - id: 6ad297269db76ccf4717013d
+    answer: Smart bulbs draw standby power when off, usually under one watt. Smart switches cut power completely when off, but the switch itself draws a small amount for wireless communication. Total standby consumption for a bedroom setup is typically under five watts.
+    question: Do smart lights use power when turned off by automation?
 slug: bedroom-automation-sleep-wake-light-scheduling
-excerpt: >-
-  Automate your bedroom lighting to match your sleep schedule. This guide
-  explains how to use smart lights, hubs and sensors to create bedtime dimming,
-  wake-up routines and circadian schedules that work with your body clock.
-keyTakeaways: >-
-  Start with one light and a hub that runs time-based routines: fade from 1 per
-  cent warm white to full cool white in the 30 minutes before you wake, and dim
-  to about 5 per cent warm white in the 30 minutes before sleep. Test both for a
-  week, then add motion sensors, curtain motors or sunrise-linked timing once
-  the basics work.
-coverImage:
-  id: 204
-  alt: bedroom automation sleep wake and light scheduling cover
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.891Z'
-  createdAt: '2026-10-16T21:29:10.296Z'
-  url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
-  filename: bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
-  mimeType: image/webp
-  filesize: 19478
-  width: 1024
-  height: 576
+title: 'Bedroom Automation: Sleep, Wake and Light Scheduling'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Automate your bedroom lighting to match your sleep schedule. This guide explains how to use smart lights, hubs and sensors to create bedtime dimming, wake-up routines and circadian schedules that work with your body clock.
 gallery:
   - id: 203
     alt: bedroom automation sleep wake and light scheduling gallery 1
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.897Z'
-    createdAt: '2026-10-16T21:29:08.216Z'
-    url: >-
-      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
-    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
-    mimeType: image/webp
-    filesize: 28526
+    url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-1.webp
+    filesize: 28526
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:29:08.216Z'
+    updatedAt: '2026-10-18T01:47:51.897Z'
   - id: 205
     alt: bedroom automation sleep wake and light scheduling gallery 2
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.903Z'
-    createdAt: '2026-10-16T21:29:10.412Z'
-    url: >-
-      /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
-    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
-    mimeType: image/webp
-    filesize: 31870
+    url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: bedroom-automation-sleep-wake-and-light-scheduling-gallery-2.webp
+    filesize: 31870
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:29:10.412Z'
+    updatedAt: '2026-10-18T01:47:51.903Z'
 postType: informative
-publishedAt: '2026-10-16T21:33:03.488Z'
-readingTimeMinutes: 9
-seoTitle: "Bedroom Lighting Routines for Sleep and Waking Up"
-seoDescription: >-
-  Automate bedroom lighting for sleep and wake routines. Learn how smart lights,
-  hubs and sensors create bedtime dimming and sunrise wake-ups.
-seoKeywords: >-
-  bedroom automation, smart lighting, wake up routine, circadian lighting, sleep
-  automation, smart home bedroom, light scheduling
-source: ai
-faq:
-  - id: 6ad297269db76ccf47170138
-    question: Can I automate bedroom lights without a hub?
-    answer: >-
-      Some smart bulbs support basic schedules within their own app, but most
-      require a hub for reliable automation and sensor integration. Bulbs with
-      Bluetooth control typically offer limited scheduling, while Zigbee and
-      Z-Wave bulbs need a hub for routines and conditional triggers.
-  - id: 6ad297269db76ccf47170139
-    question: Do wake-up lights work as well as alarm clocks?
-    answer: >-
-      Wake-up lights suit people who respond well to gradual brightness
-      increases. They work best in dark rooms and when positioned where light
-      reaches your eyes. Some users pair a wake-up light with a quiet alarm as
-      backup. Effectiveness varies by individual.
-  - id: 6ad297269db76ccf4717013a
-    question: How do I stop bedroom automations when I am away?
-    answer: >-
-      Create a manual toggle routine or use a hub mode that disables bedroom
-      automations. Some platforms support geofencing, so automations pause when
-      your phone leaves a location radius. Set the mode before travel and
-      re-enable it on return.
-  - id: 6ad297269db76ccf4717013b
-    question: Can I use circadian lighting with existing dimmable bulbs?
-    answer: >-
-      Circadian colour temperature shifts require tunable white or RGB bulbs.
-      Standard dimmable bulbs can dim but cannot change colour temperature. If
-      your current bulbs are fixed-temperature, replace them with tunable white
-      models that support your hub's protocol.
-  - id: 6ad297269db76ccf4717013c
-    question: Will bedroom sensors trigger lights if I roll over in bed?
-    answer: >-
-      Standard motion sensors detect movement and may trigger from rolling over.
-      Use an occupancy sensor with presence detection or set a long no-motion
-      delay so brief movements do not turn lights on. Alternatively, position
-      sensors to cover the floor path rather than the bed.
-  - id: 6ad297269db76ccf4717013d
-    question: Do smart lights use power when turned off by automation?
-    answer: >-
-      Smart bulbs draw standby power when off, usually under one watt. Smart
-      switches cut power completely when off, but the switch itself draws a
-      small amount for wireless communication. Total standby consumption for a
-      bedroom setup is typically under five watts.
+seoTitle: Bedroom Lighting Routines for Sleep and Waking Up
+createdAt: '2026-10-16T21:29:10.443Z'
+updatedAt: '2026-10-18T01:20:49.371Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.371Z'
-createdAt: '2026-10-16T21:29:10.443Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 204
+  alt: bedroom automation sleep wake and light scheduling cover
+  url: /media/uploads/bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: bedroom-automation-sleep-wake-and-light-scheduling-cover.webp
+  filesize: 19478
+  mimeType: image/webp
+  createdAt: '2026-10-16T21:29:10.296Z'
+  updatedAt: '2026-10-18T01:47:51.891Z'
+publishedAt: '2026-10-16T21:33:03.488Z'
+seoKeywords: bedroom automation, smart lighting, wake up routine, circadian lighting, sleep automation, smart home bedroom, light scheduling
+keyTakeaways: 'Start with one light and a hub that runs time-based routines: fade from 1 per cent warm white to full cool white in the 30 minutes before you wake, and dim to about 5 per cent warm white in the 30 minutes before sleep. Test both for a week, then add motion sensors, curtain motors or sunrise-linked timing once the basics work.'
+seoDescription: Automate bedroom lighting for sleep and wake routines. Learn how smart lights, hubs and sensors create bedtime dimming and sunrise wake-ups.
+readingTimeMinutes: 9
 ---
 Bedroom automation uses smart lights, sensors and routines to dim lights before sleep, wake you gently with gradual brightness, and adjust colour temperature throughout the day. Most systems rely on a hub to schedule these changes, and some can respond to motion or sunrise times without manual input each night.
 

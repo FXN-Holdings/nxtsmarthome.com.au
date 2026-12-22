@@ -1,24 +1,55 @@
 ---
 id: 80
-legacyId: o01yb97n4loy3i2w399id78s
-title: Aqara Hub M3 vs Philips Hue Bridge vs SmartThings Station
+faq:
+  - id: 6ad252dba25e2c0240e17ac5
+    answer: A handful of Hue bulbs can sometimes work directly with a compatible voice assistant without a bridge, but you'll get more reliable multi-room scenes, dimming schedules and Zigbee-based accessories with the Philips Hue Bridge in place. If you're planning to add motion sensors, dimmer switches or more bulbs over time, adding the bridge early tends to make the setup smoother.
+    question: Do I need a hub if I only have a few Philips Hue bulbs?
+  - id: 6ad252dba25e2c0240e17ac6
+    answer: Yes, and many Australian households do — it's common to run a Hue Bridge for lighting alongside a broader hub like the Aqara Hub M3 or SmartThings Station for sensors and other devices. Just be aware that overlapping ecosystems can mean managing more than one app, so it's worth checking whether Matter support lets you bring devices into a single control screen.
+    question: Can I use more than one of these hubs in the same house?
+  - id: 6ad252dba25e2c0240e17ac7
+    answer: SmartThings is primarily built around Samsung's ecosystem, but Matter support is designed to improve cross-platform compatibility generally. Whether a specific Apple accessory or automation works exactly as expected can vary, so it's worth checking current compatibility details with the retailer or manufacturer before assuming full interoperability.
+    question: Does the SmartThings Station work with Apple devices?
+  - id: 6ad252dba25e2c0240e17ac8
+    answer: Local Zigbee and Thread communication between a hub and paired devices generally continues to function without internet access, but cloud-based features like remote access, voice assistant control and some automations typically won't. For more detail on what tends to keep working and what doesn't, see our guide on smart home devices and internet outages.
+    question: Will any of these hubs work during an NBN outage?
+  - id: 6ad252dba25e2c0240e17ac9
+    answer: All three hubs plug into a standard power point and connect wirelessly, so there's typically no fixed wiring involved, which is usually the main concern for renters and strata properties. That said, tenancy and strata rules can vary, so it's worth a quick check with your property manager if you're unsure, and always use a licensed electrician for anything involving your home's fixed electrical circuits.
+    question: Is it safe for renters to install any of these hubs?
+  - id: 6ad252dba25e2c0240e17aca
+    answer: The Philips Hue Bridge is generally considered the more straightforward starting point if lighting is your main goal, since the app and ecosystem are built around that one purpose. The Aqara Hub M3 and SmartThings Station involve a few more decisions upfront, since they're designed to coordinate a wider range of device types across brands.
+    question: Which of these three hubs is easiest to set up for a first-time smart home?
 slug: aqara-m3-vs-hue-bridge-vs-smartthings-station
-excerpt: >-
-  Aqara Hub M3, Philips Hue Bridge and Samsung SmartThings Station all connect
-  smart devices, but they suit different homes. Here's how they compare for
-  Australian renters and owners.
-keyTakeaways: >-
-  Choose the Philips Hue Bridge if you mainly want colour-changing lighting, the
-  Aqara Hub M3 if you plan to connect a wide mix of Zigbee sensors and Thread
-  accessories locally, and the SmartThings Station if you're a Samsung household
-  that likes a built-in phone charger. None of the three supports Z-Wave out of
-  the box.
+title: Aqara Hub M3 vs Philips Hue Bridge vs SmartThings Station
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
 compare:
-  title: Aqara M3 vs Hue Bridge vs SmartThings Station at a glance
-  products:
-    - aqara-hub-m3-matter-zigbee-coordinator
-    - philips-hue-bridge-v2
-    - samsung-smartthings-station-with-15w-wireless-charger
   rows:
     - label: Best for
       values:
@@ -50,159 +81,71 @@ compare:
         - Plugs into a 240V power point, no wiring
         - Plugs into a 240V power point, no wiring
         - Plugs into a 240V power point, no wiring
-coverImage:
-  id: 126
-  legacyId: '7522'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.165Z'
-  createdAt: '2026-10-16T16:37:23.237Z'
-  url: >-
-    /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_cover_35d1953c67.jpg
-  filename: aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_cover_35d1953c67.jpg
-  mimeType: image/jpeg
-  filesize: 53046
-  width: 1024
-  height: 576
+  title: Aqara M3 vs Hue Bridge vs SmartThings Station at a glance
+  products:
+    - aqara-hub-m3-matter-zigbee-coordinator
+    - philips-hue-bridge-v2
+    - samsung-smartthings-station-with-15w-wireless-charger
+excerpt: Aqara Hub M3, Philips Hue Bridge and Samsung SmartThings Station all connect smart devices, but they suit different homes. Here's how they compare for Australian renters and owners.
 gallery:
   - id: 127
-    legacyId: '7524'
     alt: ''
+    url: /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_1_432bbcf487.jpg
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.170Z'
-    createdAt: '2026-10-16T16:37:23.242Z'
-    url: >-
-      /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_1_432bbcf487.jpg
     filename: aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_1_432bbcf487.jpg
-    mimeType: image/jpeg
     filesize: 80719
-    width: 1024
-    height: 768
-  - id: 128
-    legacyId: '7523'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.175Z'
-    createdAt: '2026-10-16T16:37:23.247Z'
-    url: >-
-      /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_2_1807bc67a0.jpg
-    filename: aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_2_1807bc67a0.jpg
+    legacyId: '7524'
     mimeType: image/jpeg
-    filesize: 66614
+    createdAt: '2026-10-16T16:37:23.242Z'
+    updatedAt: '2026-10-18T01:47:52.170Z'
+  - id: 128
+    alt: ''
+    url: /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_2_1807bc67a0.jpg
     width: 1024
     height: 768
-postType: product-comparison
-publishDate: '2026-09-29T05:32:06.107Z'
-publishedAt: '2026-10-06T22:52:21.275Z'
+    caption: AI-generated illustration
+    filename: aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_gallery_2_1807bc67a0.jpg
+    filesize: 66614
+    legacyId: '7523'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.247Z'
+    updatedAt: '2026-10-18T01:47:52.175Z'
 featured: false
-readingTimeMinutes: 9
-seoTitle: "Comparing Aqara M3, Hue Bridge and SmartThings Station"
-seoDescription: >-
-  Comparing the Aqara Hub M3, Philips Hue Bridge and SmartThings Station for
-  Australian homes, covering Zigbee, Matter, setup and which suits renters best.
-seoKeywords: >-
-  aqara hub m3, philips hue bridge, smartthings station, smart home hub
-  comparison australia, zigbee hub australia, matter hub australia
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17ac5
-    question: Do I need a hub if I only have a few Philips Hue bulbs?
-    answer: >-
-      A handful of Hue bulbs can sometimes work directly with a compatible voice
-      assistant without a bridge, but you'll get more reliable multi-room
-      scenes, dimming schedules and Zigbee-based accessories with the Philips
-      Hue Bridge in place. If you're planning to add motion sensors, dimmer
-      switches or more bulbs over time, adding the bridge early tends to make
-      the setup smoother.
-  - id: 6ad252dba25e2c0240e17ac6
-    question: Can I use more than one of these hubs in the same house?
-    answer: >-
-      Yes, and many Australian households do — it's common to run a Hue Bridge
-      for lighting alongside a broader hub like the Aqara Hub M3 or SmartThings
-      Station for sensors and other devices. Just be aware that overlapping
-      ecosystems can mean managing more than one app, so it's worth checking
-      whether Matter support lets you bring devices into a single control
-      screen.
-  - id: 6ad252dba25e2c0240e17ac7
-    question: Does the SmartThings Station work with Apple devices?
-    answer: >-
-      SmartThings is primarily built around Samsung's ecosystem, but Matter
-      support is designed to improve cross-platform compatibility generally.
-      Whether a specific Apple accessory or automation works exactly as expected
-      can vary, so it's worth checking current compatibility details with the
-      retailer or manufacturer before assuming full interoperability.
-  - id: 6ad252dba25e2c0240e17ac8
-    question: Will any of these hubs work during an NBN outage?
-    answer: >-
-      Local Zigbee and Thread communication between a hub and paired devices
-      generally continues to function without internet access, but cloud-based
-      features like remote access, voice assistant control and some automations
-      typically won't. For more detail on what tends to keep working and what
-      doesn't, see our guide on smart home devices and internet outages.
-  - id: 6ad252dba25e2c0240e17ac9
-    question: Is it safe for renters to install any of these hubs?
-    answer: >-
-      All three hubs plug into a standard power point and connect wirelessly, so
-      there's typically no fixed wiring involved, which is usually the main
-      concern for renters and strata properties. That said, tenancy and strata
-      rules can vary, so it's worth a quick check with your property manager if
-      you're unsure, and always use a licensed electrician for anything
-      involving your home's fixed electrical circuits.
-  - id: 6ad252dba25e2c0240e17aca
-    question: >-
-      Which of these three hubs is easiest to set up for a first-time smart
-      home?
-    answer: >-
-      The Philips Hue Bridge is generally considered the more straightforward
-      starting point if lighting is your main goal, since the app and ecosystem
-      are built around that one purpose. The Aqara Hub M3 and SmartThings
-      Station involve a few more decisions upfront, since they're designed to
-      coordinate a wider range of device types across brands.
+legacyId: o01yb97n4loy3i2w399id78s
+postType: product-comparison
+seoTitle: Comparing Aqara M3, Hue Bridge and SmartThings Station
+createdAt: '2026-09-29T05:32:06.078Z'
+updatedAt: '2026-10-18T00:54:59.262Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.262Z'
-createdAt: '2026-09-29T05:32:06.078Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 126
+  alt: ''
+  url: /media/uploads/aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_cover_35d1953c67.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: aqara_hub_m3_vs_philips_hue_bridge_vs_smartthings_cover_35d1953c67.jpg
+  filesize: 53046
+  legacyId: '7522'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.237Z'
+  updatedAt: '2026-10-18T01:47:52.165Z'
+publishDate: '2026-09-29T05:32:06.107Z'
+publishedAt: '2026-10-06T22:52:21.275Z'
+seoKeywords: aqara hub m3, philips hue bridge, smartthings station, smart home hub comparison australia, zigbee hub australia, matter hub australia
+keyTakeaways: Choose the Philips Hue Bridge if you mainly want colour-changing lighting, the Aqara Hub M3 if you plan to connect a wide mix of Zigbee sensors and Thread accessories locally, and the SmartThings Station if you're a Samsung household that likes a built-in phone charger. None of the three supports Z-Wave out of the box.
+seoDescription: Comparing the Aqara Hub M3, Philips Hue Bridge and SmartThings Station for Australian homes, covering Zigbee, Matter, setup and which suits renters best.
+readingTimeMinutes: 9
 ---
 For most Australian homes, the Philips Hue Bridge is the simplest choice if you're mainly after colour-changing lighting. The Aqara Hub M3 suits households wanting to connect a wide range of Zigbee sensors and Thread accessories locally. The SmartThings Station fits Samsung households wanting one device that also charges a phone.
 

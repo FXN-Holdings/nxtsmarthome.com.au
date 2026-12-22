@@ -1,164 +1,108 @@
 ---
 id: 109
-title: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'
+faq:
+  - id: 6ad9a6ea942d97cc94d4a9d8
+    answer: The Tapo P110 and P110M provide real-time energy tracking with day, month, and year readout. TP-Link does not publish a formal accuracy specification. User reports and general sensor quality suggest readings within 2-5% of calibrated meters for loads above 50W, though individual units may vary. For appliances under 10W, expect larger percentage errors due to sensor noise.
+    question: How accurate are TP-Link Tapo smart plugs for energy monitoring?
+  - id: 6ad9a6ea942d97cc94d4a9d9
+    answer: Most consumer smart plugs measure apparent power (volt-amps) rather than true power (watts) for devices with poor power factor. This can overestimate energy use by 10-30% for inductive loads like fans, motors, or old transformers. Higher-end models calculate power factor and display real power, but this feature is uncommon in budget plugs.
+    question: Do smart plugs measure real power or apparent power?
+  - id: 6ad9a6ea942d97cc94d4a9da
+    answer: No. Smart plug measurements are indicative, not billing-grade. Australian electricity retailers use calibrated, sealed meters that meet national standards. These meters are tested and certified for revenue metering. Smart plug accuracy is not guaranteed to the same level, so readings may differ by several per cent. Use smart plugs to track trends and compare appliances, not to challenge official billing.
+    question: Can I use a smart plug's data to dispute my electricity bill?
+  - id: 6ad9a6ea942d97cc94d4a9db
+    answer: Yes. Smart plugs measure any power flow, including standby consumption. Many appliances draw 1-10W when off but plugged in. This phantom load adds up over time, and a smart plug can reveal it. Accuracy is lower at very low wattages, but you will still see which devices consume power when idle.
+    question: Will a smart plug work with appliances that have standby modes?
+  - id: 6ad9a6ea942d97cc94d4a9dc
+    answer: Not always. Matter defines a standard for control and status, but energy monitoring is an optional cluster. Some platforms and controllers do not yet display energy data even if the plug supports it. The Meross Matter Smart Plug's energy monitoring is confirmed working with the Meross app and Home Assistant, but not all platforms. Check compatibility before assuming energy features will work in your chosen ecosystem.
+    question: Do Matter smart plugs report energy data to all platforms?
+  - id: 6ad9a6ea942d97cc94d4a9dd
+    answer: Most smart plugs update real-time power readings every 2-10 seconds and log cumulative energy (kilowatt-hours) continuously. The app refreshes when you open it or at intervals you set. Some plugs cache data locally and upload summaries to the cloud hourly or daily to save bandwidth and battery in battery-powered models (though plug-in models do not have this constraint).
+    question: How often do smart plugs update energy readings?
 slug: smart-plug-energy-monitoring-accuracy-australia
-excerpt: >-
-  Smart plugs with energy monitoring measure power use in real time, but the
-  accuracy varies by model and method. Most consumer-grade plugs deliver results
-  within 1-5% of calibrated meters when measuring steady loads, though accuracy
-  drops with low-wattage devices or fluctuating consumption.
-keyTakeaways: >-
-  Accurate enough for spotting trends and comparing appliances, but not
-  billing-grade. Readings are most reliable on steady loads, and user reports
-  suggest typical plugs land within 2 to 5% of meter totals for appliances over
-  100W; below 5 to 10W, or with motors and other inductive loads, errors grow.
-  For bill disputes or solar export credits, rely on your meter.
-coverImage:
-  id: 994
-  alt: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-22T06:02:18.235Z'
-  createdAt: '2026-10-22T06:02:18.235Z'
-  url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
-  filename: smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
-  mimeType: image/webp
-  filesize: 20400
-  width: 1024
-  height: 576
+title: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart plugs with energy monitoring measure power use in real time, but the accuracy varies by model and method. Most consumer-grade plugs deliver results within 1-5% of calibrated meters when measuring steady loads, though accuracy drops with low-wattage devices or fluctuating consumption.
 gallery:
   - id: 992
     alt: How energy monitoring smart plugs measure power — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-22T06:02:16.476Z'
-    createdAt: '2026-10-22T06:02:16.473Z'
-    url: >-
-      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
-    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
-    mimeType: image/webp
-    filesize: 14628
+    url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-1.webp
+    filesize: 14628
+    mimeType: image/webp
+    createdAt: '2026-10-22T06:02:16.473Z'
+    updatedAt: '2026-10-22T06:02:16.476Z'
   - id: 993
     alt: How accurate are popular smart plugs in Australia? — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-22T06:02:16.510Z'
-    createdAt: '2026-10-22T06:02:16.510Z'
-    url: >-
-      /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
-    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
-    mimeType: image/webp
-    filesize: 59606
+    url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: smart-plug-energy-monitoring-how-accurate-is-the-d-gallery-2.webp
+    filesize: 59606
+    mimeType: image/webp
+    createdAt: '2026-10-22T06:02:16.510Z'
+    updatedAt: '2026-10-22T06:02:16.510Z'
 postType: informative
-publishedAt: '2026-10-23T07:44:21.538Z'
-readingTimeMinutes: 9
-seoTitle: "How Accurate Are Smart Plug Energy Readings?"
-seoDescription: >-
-  Smart plug energy monitoring accuracy explained: sensor types, factors that
-  affect readings, and what to expect from consumer plugs in Australia.
-seoKeywords: >-
-  smart plug energy monitoring, energy monitoring accuracy, smart plug accuracy
-  Australia, TP-Link Tapo P110M, Meross Matter plug, energy tracking smart plug
-source: ai
-faq:
-  - id: 6ad9a6ea942d97cc94d4a9d8
-    question: How accurate are TP-Link Tapo smart plugs for energy monitoring?
-    answer: >-
-      The Tapo P110 and P110M provide real-time energy tracking with day, month,
-      and year readout. TP-Link does not publish a formal accuracy
-      specification. User reports and general sensor quality suggest readings
-      within 2-5% of calibrated meters for loads above 50W, though individual
-      units may vary. For appliances under 10W, expect larger percentage errors
-      due to sensor noise.
-  - id: 6ad9a6ea942d97cc94d4a9d9
-    question: Do smart plugs measure real power or apparent power?
-    answer: >-
-      Most consumer smart plugs measure apparent power (volt-amps) rather than
-      true power (watts) for devices with poor power factor. This can
-      overestimate energy use by 10-30% for inductive loads like fans, motors,
-      or old transformers. Higher-end models calculate power factor and display
-      real power, but this feature is uncommon in budget plugs.
-  - id: 6ad9a6ea942d97cc94d4a9da
-    question: Can I use a smart plug's data to dispute my electricity bill?
-    answer: >-
-      No. Smart plug measurements are indicative, not billing-grade. Australian
-      electricity retailers use calibrated, sealed meters that meet national
-      standards. These meters are tested and certified for revenue metering.
-      Smart plug accuracy is not guaranteed to the same level, so readings may
-      differ by several per cent. Use smart plugs to track trends and compare
-      appliances, not to challenge official billing.
-  - id: 6ad9a6ea942d97cc94d4a9db
-    question: Will a smart plug work with appliances that have standby modes?
-    answer: >-
-      Yes. Smart plugs measure any power flow, including standby consumption.
-      Many appliances draw 1-10W when off but plugged in. This phantom load adds
-      up over time, and a smart plug can reveal it. Accuracy is lower at very
-      low wattages, but you will still see which devices consume power when
-      idle.
-  - id: 6ad9a6ea942d97cc94d4a9dc
-    question: Do Matter smart plugs report energy data to all platforms?
-    answer: >-
-      Not always. Matter defines a standard for control and status, but energy
-      monitoring is an optional cluster. Some platforms and controllers do not
-      yet display energy data even if the plug supports it. The Meross Matter
-      Smart Plug's energy monitoring is confirmed working with the Meross app
-      and Home Assistant, but not all platforms. Check compatibility before
-      assuming energy features will work in your chosen ecosystem.
-  - id: 6ad9a6ea942d97cc94d4a9dd
-    question: How often do smart plugs update energy readings?
-    answer: >-
-      Most smart plugs update real-time power readings every 2-10 seconds and
-      log cumulative energy (kilowatt-hours) continuously. The app refreshes
-      when you open it or at intervals you set. Some plugs cache data locally
-      and upload summaries to the cloud hourly or daily to save bandwidth and
-      battery in battery-powered models (though plug-in models do not have this
-      constraint).
+seoTitle: How Accurate Are Smart Plug Energy Readings?
+createdAt: '2026-10-22T06:02:18.244Z'
+updatedAt: '2026-10-23T07:44:21.540Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-23T07:44:21.540Z'
-createdAt: '2026-10-22T06:02:18.244Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 994
+  alt: 'Smart Plug Energy Monitoring: How Accurate Is the Data?'
+  url: /media/uploads/smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-plug-energy-monitoring-how-accurate-is-the-d-cover.webp
+  filesize: 20400
+  mimeType: image/webp
+  createdAt: '2026-10-22T06:02:18.235Z'
+  updatedAt: '2026-10-22T06:02:18.235Z'
+publishedAt: '2026-10-23T07:44:21.538Z'
+seoKeywords: smart plug energy monitoring, energy monitoring accuracy, smart plug accuracy Australia, TP-Link Tapo P110M, Meross Matter plug, energy tracking smart plug
+keyTakeaways: Accurate enough for spotting trends and comparing appliances, but not billing-grade. Readings are most reliable on steady loads, and user reports suggest typical plugs land within 2 to 5% of meter totals for appliances over 100W; below 5 to 10W, or with motors and other inductive loads, errors grow. For bill disputes or solar export credits, rely on your meter.
+seoDescription: 'Smart plug energy monitoring accuracy explained: sensor types, factors that affect readings, and what to expect from consumer plugs in Australia.'
+readingTimeMinutes: 9
 ---
 Smart plugs with energy monitoring measure power use in real time, but the accuracy varies by model and method. Most consumer-grade plugs deliver results within 1-5% of calibrated meters when measuring steady loads, though accuracy drops with low-wattage devices or fluctuating consumption. Understanding what affects accuracy helps you choose the right plug and interpret its data correctly.
 

@@ -1,29 +1,88 @@
 ---
 id: 30
-legacyId: "yfz73kxap9ufab1s8n1sgddj"
-title: "Wiring a Video Doorbell to an Australian Chime and Transformer Without Breaking the Rules"
-slug: "wiring-video-doorbell-australian-chime-transformer"
-excerpt: "Your existing chime wiring can power a wired video doorbell only if the transformer is low-voltage AC and correctly rated. Here's how to read the label, which Ring and Nest models fit, and when you need a licensed electrician."
-keyTakeaways: "Your existing wiring can power a wired video doorbell only if it runs off a correctly rated low-voltage AC transformer. The Ring Video Doorbell Wired needs 8–24 VAC at 8–40VA. The wired Nest Doorbell needs 16–24 V AC at 10–40 VA. In Australia, Ring requires a licensed electrician for the wiring. Google requires one for any new transformer."
-coverImage: {"id":119,"legacyId":"3976","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.639Z","createdAt":"2026-10-16T16:37:23.204Z","url":"/media/uploads/wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp","filename":"wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp","mimeType":"image/webp","filesize":78544,"width":1536,"height":768}
+faq:
+  - answer: For the Ring and Nest wired models listed above, the specs are given in AC. Ring's figures specifically state 50/60Hz. The only DC exception covered here is Ring's own 24Vdc Plug-In Adapter for the Video Doorbell Wired.
+    question: Does the transformer have to be AC at 50/60Hz?
+  - answer: Yes, for the models covered in this guide. The Ring Video Doorbell Wired, the Ring Pro models, the Wired Doorbell 2K Plus and the wired Nest Doorbell all list 40VA as the upper limit.
+    question: Is 40VA the maximum for every model?
+  - answer: Not with Ring, in many cases. Ring names Deta models as examples of integrated-transformer chimes that aren't compatible with its video doorbells. Ask your electrician to check the exact model.
+    question: My chime is a Deta with a built-in transformer. Can I keep it?
+  - answer: Yes. Google says it can connect to doorbell system wires for continuous charging, or run on battery alone if the system isn't compatible.
+    question: Can the Nest battery doorbell use my old bell wires?
+slug: wiring-video-doorbell-australian-chime-transformer
+tags:
+  - video doorbells
+  - home security
+  - wiring
+  - installation
+  - australian standards
+  - smart doorbell
+title: Wiring a Video Doorbell to an Australian Chime and Transformer Without Breaking the Rules
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Your existing chime wiring can power a wired video doorbell only if the transformer is low-voltage AC and correctly rated. Here's how to read the label, which Ring and Nest models fit, and when you need a licensed electrician.
 gallery: []
-postType: "informative"
-publishDate: "2026-08-23T00:41:52.772Z"
-dateModified: "2026-12-10T13:53:27.707Z"
-publishedAt: "2026-10-06T22:52:21.025Z"
 featured: false
-tags: ["video doorbells","home security","wiring","installation","australian standards","smart doorbell"]
+legacyId: yfz73kxap9ufab1s8n1sgddj
+postType: informative
+seoTitle: Wiring a Video Doorbell to an Australian Chime
+createdAt: '2026-08-23T00:01:22.842Z'
+updatedAt: '2026-12-10T13:53:27.707Z'
+categories:
+  - id: 8
+    name: Security & Cameras
+    slug: security
+    order: 0
+    _status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 119
+  alt: ''
+  url: /media/uploads/wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: wiring_a_video_doorbell_to_an_australian_chime_and_cover_2eef2cfe55.webp
+  filesize: 78544
+  legacyId: '3976'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:23.204Z'
+  updatedAt: '2026-10-18T01:47:52.639Z'
+publishDate: '2026-08-23T00:41:52.772Z'
+publishedAt: '2026-10-06T22:52:21.025Z'
+seoKeywords: ''
+dateModified: '2026-12-10T13:53:27.707Z'
+keyTakeaways: Your existing wiring can power a wired video doorbell only if it runs off a correctly rated low-voltage AC transformer. The Ring Video Doorbell Wired needs 8–24 VAC at 8–40VA. The wired Nest Doorbell needs 16–24 V AC at 10–40 VA. In Australia, Ring requires a licensed electrician for the wiring. Google requires one for any new transformer.
+seoDescription: Check your chime and transformer before buying a wired Ring or Nest doorbell. Voltage and VA specs, label reading, RCM rules and Australian electrician requirements.
 readingTimeMinutes: 6
-seoTitle: "Wiring a Video Doorbell to an Australian Chime"
-seoDescription: "Check your chime and transformer before buying a wired Ring or Nest doorbell. Voltage and VA specs, label reading, RCM rules and Australian electrician requirements."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"Does the transformer have to be AC at 50/60Hz?","answer":"For the Ring and Nest wired models listed above, the specs are given in AC. Ring's figures specifically state 50/60Hz. The only DC exception covered here is Ring's own 24Vdc Plug-In Adapter for the Video Doorbell Wired."},{"question":"Is 40VA the maximum for every model?","answer":"Yes, for the models covered in this guide. The Ring Video Doorbell Wired, the Ring Pro models, the Wired Doorbell 2K Plus and the wired Nest Doorbell all list 40VA as the upper limit."},{"question":"My chime is a Deta with a built-in transformer. Can I keep it?","answer":"Not with Ring, in many cases. Ring names Deta models as examples of integrated-transformer chimes that aren't compatible with its video doorbells. Ask your electrician to check the exact model."},{"question":"Can the Nest battery doorbell use my old bell wires?","answer":"Yes. Google says it can connect to doorbell system wires for continuous charging, or run on battery alone if the system isn't compatible."}]
-categories: [{"id":8,"legacyId":"a1agni04sox35zmd5s78oa85","name":"Security & Cameras","slug":"security","order":0,"updatedAt":"2026-10-16T16:37:46.256Z","createdAt":"2026-08-13T00:43:42.038Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T13:53:27.707Z"
-createdAt: "2026-08-23T00:01:22.842Z"
-_status: "published"
 ---
 
 Your existing wiring can power a wired video doorbell only if it runs off a correctly rated low-voltage AC transformer. The [Ring Video Doorbell Wired needs 8–24 VAC at 8–40VA](https://ring.com/au/en/support/products/doorbells/video-doorbell-wired?page=1&redirect=true). The [wired Nest Doorbell needs 16–24 V AC at 10–40 VA](https://support.google.com/googlehome/answer/12153643?hl=en). In Australia, Ring requires a licensed electrician for the wiring. Google requires one for [any new transformer](https://support.google.com/googlehome/answer/9247132?hl=en).

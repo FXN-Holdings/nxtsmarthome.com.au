@@ -1,150 +1,108 @@
 ---
 id: 110
-title: 'Smart Home Terminology: A Plain-English Glossary'
+faq:
+  - id: 6adaf84d248b7f5098160393
+    answer: No. Wi-Fi devices connect directly to your router and do not need a hub. Zigbee and Thread devices require a compatible hub or border router. Some ecosystems, like Philips Hue, need their own proprietary hub even though alternatives exist.
+    question: Do I need a hub for every smart home device?
+  - id: 6adaf84d248b7f5098160394
+    answer: Most smart devices in Australia require 2.4 GHz and will not connect to 5 GHz networks. A handful of newer cameras and hubs support dual-band, but the vast majority need 2.4 GHz.
+    question: Can I use 5 GHz Wi-Fi for smart home devices?
+  - id: 6adaf84d248b7f5098160395
+    answer: Zigbee is a wireless protocol that needs a hub and works mainly within its own ecosystem. Matter is a compatibility standard that runs over Wi-Fi or Thread and lets devices from different brands work together across platforms.
+    question: What is the difference between Zigbee and Matter?
+  - id: 6adaf84d248b7f5098160396
+    answer: It depends on the device and platform. Some work locally when your internet drops, while others rely entirely on cloud servers. Matter and local hubs often provide better offline functionality than cloud-only devices.
+    question: Do smart devices work without internet?
+  - id: 6adaf84d248b7f5098160397
+    answer: RCM certification confirms the device meets Australian electrical safety and electromagnetic compatibility standards. Any mains-powered smart device sold legally in Australia must carry the RCM mark.
+    question: What does RCM certification tell me about a smart device?
+  - id: 6adaf84d248b7f5098160398
+    answer: No. Guest networks usually have AP isolation enabled, which prevents your phone from discovering or controlling devices. Smart devices should connect to your main network with AP isolation disabled.
+    question: Can I connect smart devices to my guest Wi-Fi network?
 slug: smart-home-terminology-plain-english-glossary
-excerpt: >-
-  A practical guide to the technical terms and jargon you'll encounter when
-  setting up Australian smart home devices, from Wi-Fi bands and protocols to
-  hubs and certifications.
-keyTakeaways: >-
-  The terms that matter most when buying are the wireless ones: most smart
-  devices in Australia need a 2.4 GHz Wi-Fi network, Zigbee devices need a
-  compatible hub, and Matter lets different brands work together, with Thread-
-  based Matter devices needing a Thread border router. For safety, look for the
-  RCM mark, which shows a product meets Australian electrical safety standards.
-coverImage:
-  id: 995
-  alt: 'Smart Home Terminology: A Plain-English Glossary'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-23T06:01:49.220Z'
-  createdAt: '2026-10-23T06:01:49.219Z'
-  url: /media/uploads/smart-home-terminology-a-plain-english-glossary-cover.webp
-  filename: smart-home-terminology-a-plain-english-glossary-cover.webp
-  mimeType: image/webp
-  filesize: 30524
-  width: 1024
-  height: 576
+title: 'Smart Home Terminology: A Plain-English Glossary'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical guide to the technical terms and jargon you'll encounter when setting up Australian smart home devices, from Wi-Fi bands and protocols to hubs and certifications.
 gallery:
   - id: 997
     alt: Thread and Thread border routers — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-23T06:01:49.749Z'
-    createdAt: '2026-10-23T06:01:49.749Z'
-    url: >-
-      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-1.webp
-    filename: smart-home-terminology-a-plain-english-glossary-gallery-1.webp
-    mimeType: image/webp
-    filesize: 31532
+    url: /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: smart-home-terminology-a-plain-english-glossary-gallery-1.webp
+    filesize: 31532
+    mimeType: image/webp
+    createdAt: '2026-10-23T06:01:49.749Z'
+    updatedAt: '2026-10-23T06:01:49.749Z'
   - id: 996
     alt: IR and RF remote control — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-23T06:01:49.569Z'
-    createdAt: '2026-10-23T06:01:49.569Z'
-    url: >-
-      /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-2.webp
-    filename: smart-home-terminology-a-plain-english-glossary-gallery-2.webp
-    mimeType: image/webp
-    filesize: 172700
+    url: /media/uploads/smart-home-terminology-a-plain-english-glossary-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: smart-home-terminology-a-plain-english-glossary-gallery-2.webp
+    filesize: 172700
+    mimeType: image/webp
+    createdAt: '2026-10-23T06:01:49.569Z'
+    updatedAt: '2026-10-23T06:01:49.569Z'
 postType: informative
-publishedAt: '2026-10-23T07:44:16.072Z'
-readingTimeMinutes: 8
 seoTitle: 'Smart Home Terms Explained: Australian Glossary'
-seoDescription: >-
-  Plain-English definitions of Wi-Fi bands, hubs, protocols, certifications and
-  technical terms you'll encounter setting up smart home devices in Australia.
-seoKeywords: >-
-  smart home terminology, smart hub, Zigbee, Matter, Thread, 2.4 GHz Wi-Fi, RCM
-  certification, smart home glossary, Wi-Fi protocols, Australian smart home
-source: ai
-faq:
-  - id: 6adaf84d248b7f5098160393
-    question: Do I need a hub for every smart home device?
-    answer: >-
-      No. Wi-Fi devices connect directly to your router and do not need a hub.
-      Zigbee and Thread devices require a compatible hub or border router. Some
-      ecosystems, like Philips Hue, need their own proprietary hub even though
-      alternatives exist.
-  - id: 6adaf84d248b7f5098160394
-    question: Can I use 5 GHz Wi-Fi for smart home devices?
-    answer: >-
-      Most smart devices in Australia require 2.4 GHz and will not connect to 5
-      GHz networks. A handful of newer cameras and hubs support dual-band, but
-      the vast majority need 2.4 GHz.
-  - id: 6adaf84d248b7f5098160395
-    question: What is the difference between Zigbee and Matter?
-    answer: >-
-      Zigbee is a wireless protocol that needs a hub and works mainly within its
-      own ecosystem. Matter is a compatibility standard that runs over Wi-Fi or
-      Thread and lets devices from different brands work together across
-      platforms.
-  - id: 6adaf84d248b7f5098160396
-    question: Do smart devices work without internet?
-    answer: >-
-      It depends on the device and platform. Some work locally when your
-      internet drops, while others rely entirely on cloud servers. Matter and
-      local hubs often provide better offline functionality than cloud-only
-      devices.
-  - id: 6adaf84d248b7f5098160397
-    question: What does RCM certification tell me about a smart device?
-    answer: >-
-      RCM certification confirms the device meets Australian electrical safety
-      and electromagnetic compatibility standards. Any mains-powered smart
-      device sold legally in Australia must carry the RCM mark.
-  - id: 6adaf84d248b7f5098160398
-    question: Can I connect smart devices to my guest Wi-Fi network?
-    answer: >-
-      No. Guest networks usually have AP isolation enabled, which prevents your
-      phone from discovering or controlling devices. Smart devices should
-      connect to your main network with AP isolation disabled.
+createdAt: '2026-10-23T06:01:49.764Z'
+updatedAt: '2026-10-23T07:44:16.079Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-23T07:44:16.079Z'
-createdAt: '2026-10-23T06:01:49.764Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 995
+  alt: 'Smart Home Terminology: A Plain-English Glossary'
+  url: /media/uploads/smart-home-terminology-a-plain-english-glossary-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-terminology-a-plain-english-glossary-cover.webp
+  filesize: 30524
+  mimeType: image/webp
+  createdAt: '2026-10-23T06:01:49.219Z'
+  updatedAt: '2026-10-23T06:01:49.220Z'
+publishedAt: '2026-10-23T07:44:16.072Z'
+seoKeywords: smart home terminology, smart hub, Zigbee, Matter, Thread, 2.4 GHz Wi-Fi, RCM certification, smart home glossary, Wi-Fi protocols, Australian smart home
+keyTakeaways: 'The terms that matter most when buying are the wireless ones: most smart devices in Australia need a 2.4 GHz Wi-Fi network, Zigbee devices need a compatible hub, and Matter lets different brands work together, with Thread- based Matter devices needing a Thread border router. For safety, look for the RCM mark, which shows a product meets Australian electrical safety standards.'
+seoDescription: Plain-English definitions of Wi-Fi bands, hubs, protocols, certifications and technical terms you'll encounter setting up smart home devices in Australia.
+readingTimeMinutes: 8
 ---
 Smart home devices rely on wireless protocols, hubs and standards that manufacturers assume buyers already understand. This glossary explains the technical terms you'll encounter when comparing products, troubleshooting connections or reading Australian safety certifications, without the marketing fluff.
 

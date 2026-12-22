@@ -1,32 +1,85 @@
 ---
 id: 8
-legacyId: "n7tjmlkpchm0rheyxc39d6ml"
-title: "Buying Second-Hand Smart Home Devices in Australia"
-slug: "second-hand-smart-home-devices-australia"
-excerpt: "Check account removal, the RCM and installation needs before you pay for a used smart home device in Australia."
-keyTakeaways: "Buy a second-hand smart device only after the seller has removed it from their account. This matters most for cameras and doorbells. For anything that runs on mains power, look for the Regulatory Compliance Mark (RCM). If it has to be wired into your home, budget for a licensed electrician."
-coverImage: {"id":978,"alt":"Buying Second-Hand Smart Home Devices in Australia","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:24.132Z","createdAt":"2026-10-18T02:08:24.132Z","url":"/media/uploads/second-hand-smart-home-devices-australia-cover-2026-10-18.webp","filename":"second-hand-smart-home-devices-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":24688,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/second-hand-smart-home-devices-australia.webp"
-coverImageAlt: "Buying Second-Hand Smart Home Devices in Australia"
+faq:
+  - answer: Contact the seller first and ask them to remove it. You can also request ownership through Ring. The device can [stay on the previous owner's account for up to 15 days](https://support.ring.com/hc/en-us/articles/360038010351-I-Would-Like-to-Take-Over-Change-Ownership-of-Ring-Devices), and Ring sends them three emails about the request in that time.
+    question: I already bought a Ring device that is on someone else's account. What can I do?
+  - answer: Remove each device in the app that controls it before it leaves your home. For Ring, deleting the app from your phone is not enough. If you are in Victoria and selling mains-powered equipment that has not been safety tested, check the labelling rule above.
+    question: I am selling my old smart gear. What should I do first?
+slug: second-hand-smart-home-devices-australia
+tags:
+  - Buying advice
+  - Second-hand
+  - Consumer rights
+  - Australia
+  - Warranty
+title: Buying Second-Hand Smart Home Devices in Australia
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Check account removal, the RCM and installation needs before you pay for a used smart home device in Australia.
 gallery: []
-postType: "buying-guide"
-publishDate: "2026-08-04T00:00:00.000Z"
-dateModified: "2026-12-10T03:54:42.316Z"
-publishedAt: "2026-10-06T22:52:21.383Z"
 featured: false
-tags: ["Buying advice","Second-hand","Consumer rights","Australia","Warranty"]
+legacyId: n7tjmlkpchm0rheyxc39d6ml
+postType: buying-guide
+seoTitle: Second-Hand Smart Home Gear — What to Check Before Buying
+createdAt: '2026-08-13T00:43:44.449Z'
+sourceUrl: https://nxtsmarthome.com.au/buying-guides/second-hand-smart-home-devices-australia/
+updatedAt: '2026-12-10T03:54:42.316Z'
+categories:
+  - id: 1
+    name: Buying Guides
+    slug: buying-guides
+    order: 0
+    _status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 978
+  alt: Buying Second-Hand Smart Home Devices in Australia
+  url: /media/uploads/second-hand-smart-home-devices-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: second-hand-smart-home-devices-australia-cover-2026-10-18.webp
+  filesize: 24688
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:24.132Z'
+  updatedAt: '2026-10-18T02:08:24.132Z'
+publishDate: '2026-08-04T00:00:00.000Z'
+publishedAt: '2026-10-06T22:52:21.383Z'
+seoKeywords: ''
+dateModified: '2026-12-10T03:54:42.316Z'
+keyTakeaways: Buy a second-hand smart device only after the seller has removed it from their account. This matters most for cameras and doorbells. For anything that runs on mains power, look for the Regulatory Compliance Mark (RCM). If it has to be wired into your home, budget for a licensed electrician.
+coverImageAlt: Buying Second-Hand Smart Home Devices in Australia
+coverImageUrl: https://nxtsmarthome.com.au/covers/second-hand-smart-home-devices-australia.webp
+seoDescription: Buying used smart home gear in Australia? Check the seller's account removal, look for the RCM and plan for an electrician before you pay.
 readingTimeMinutes: 5
-seoTitle: "Second-Hand Smart Home Gear — What to Check Before Buying"
-seoDescription: "Buying used smart home gear in Australia? Check the seller's account removal, look for the RCM and plan for an electrician before you pay."
-sourceUrl: "https://nxtsmarthome.com.au/buying-guides/second-hand-smart-home-devices-australia/"
-source: "ai"
-faq: [{"question":"I already bought a Ring device that is on someone else's account. What can I do?","answer":"Contact the seller first and ask them to remove it. You can also request ownership through Ring. The device can [stay on the previous owner's account for up to 15 days](https://support.ring.com/hc/en-us/articles/360038010351-I-Would-Like-to-Take-Over-Change-Ownership-of-Ring-Devices), and Ring sends them three emails about the request in that time."},{"question":"I am selling my old smart gear. What should I do first?","answer":"Remove each device in the app that controls it before it leaves your home. For Ring, deleting the app from your phone is not enough. If you are in Victoria and selling mains-powered equipment that has not been safety tested, check the labelling rule above."}]
-categories: [{"id":1,"legacyId":"fznrs0xa43imqgijen01hgus","name":"Buying Guides","slug":"buying-guides","order":0,"updatedAt":"2026-10-16T16:37:46.195Z","createdAt":"2026-08-13T00:43:41.609Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T03:54:42.316Z"
-createdAt: "2026-08-13T00:43:44.449Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 Buy a second-hand smart device only after the seller has removed it from their account. This matters most for cameras and doorbells. For anything that runs on mains power, look for the Regulatory Compliance Mark (RCM). If it has to be wired into your home, budget for a licensed electrician.

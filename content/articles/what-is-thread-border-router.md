@@ -1,28 +1,105 @@
 ---
 id: 73
-legacyId: "xl60ycgfpnb0ay9twhuc08n5"
-title: "What Is a Thread Border Router (and Do You Already Own One)?"
-slug: "what-is-thread-border-router"
-excerpt: "A Thread border router links your Thread smart devices to your home Wi-Fi or Ethernet. Many Apple TV, HomePod and Google Nest devices already act as one. Here's how to check which ones you have."
-keyTakeaways: "A Thread border router creates a Thread wireless network and connects it to your home Wi-Fi or Ethernet. You may already own one. Apple's HomePod mini, HomePod (2nd generation) and Apple TV 4K are all on Apple's list of Thread-enabled home hubs. So are Google's Nest Hub (2nd gen), Nest Hub Max and Google TV Streamer."
-coverImage: {"id":977,"alt":"What Is a Thread Border Router (and Do You Already Own One)?","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:24.092Z","createdAt":"2026-10-18T02:08:24.092Z","url":"/media/uploads/what-is-thread-border-router-cover-2026-10-18.webp","filename":"what-is-thread-border-router-cover-2026-10-18.webp","mimeType":"image/webp","filesize":18754,"width":1024,"height":576}
-gallery: [{"id":76,"legacyId":"7476","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.268Z","createdAt":"2026-10-16T16:37:22.991Z","url":"/media/uploads/what_is_a_thread_border_router_and_do_you_already_gallery_1_78711976c1.jpg","filename":"what_is_a_thread_border_router_and_do_you_already_gallery_1_78711976c1.jpg","mimeType":"image/jpeg","filesize":79439,"width":1024,"height":768},{"id":77,"legacyId":"7475","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.272Z","createdAt":"2026-10-16T16:37:22.996Z","url":"/media/uploads/what_is_a_thread_border_router_and_do_you_already_gallery_2_c2c0265b88.jpg","filename":"what_is_a_thread_border_router_and_do_you_already_gallery_2_c2c0265b88.jpg","mimeType":"image/jpeg","filesize":86328,"width":1024,"height":768}]
-postType: "informative"
-publishDate: "2026-09-25T21:32:47.026Z"
-publishedAt: "2026-10-06T18:43:00.434Z"
+faq:
+  - answer: Check that IPv6 is turned on in your router. Google says that without IPv6, setup [may appear to succeed](https://support.google.com/googlenest/answer/12391458?hl=en), but control eventually fails because Matter needs it.
+    question: Why did my Matter device set up fine, then stop working?
+  - answer: In the Google TV Streamer's case, it means the streamer's Thread is [not currently active](https://support.google.com/googletv/answer/15178609?hl=en&co=GENIE.Platform%3DAndroid) and isn't communicating with Thread devices. Check that Thread hasn't been switched off in its settings.
+    question: What does "Your device requires a Thread border router" mean?
+  - answer: |-
+      Thread-enabled iPhones on iOS 18 can pair and manage Thread accessories locally. Apple notes this [may require an update](https://support.apple.com/en-us/102135) from the accessory maker, so check the maker's app for firmware.
+
+      For more on how Matter ties border routers, hubs and devices together, see our guide to [what Matter is](/hubs-and-platforms/what-is-matter-smart-home-australia).
+    question: My iPhone won't pair a Thread accessory directly. Why?
+slug: what-is-thread-border-router
+title: What Is a Thread Border Router (and Do You Already Own One)?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A Thread border router links your Thread smart devices to your home Wi-Fi or Ethernet. Many Apple TV, HomePod and Google Nest devices already act as one. Here's how to check which ones you have.
+gallery:
+  - id: 76
+    alt: ''
+    url: /media/uploads/what_is_a_thread_border_router_and_do_you_already_gallery_1_78711976c1.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: what_is_a_thread_border_router_and_do_you_already_gallery_1_78711976c1.jpg
+    filesize: 79439
+    legacyId: '7476'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.991Z'
+    updatedAt: '2026-10-18T01:47:52.268Z'
+  - id: 77
+    alt: ''
+    url: /media/uploads/what_is_a_thread_border_router_and_do_you_already_gallery_2_c2c0265b88.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: what_is_a_thread_border_router_and_do_you_already_gallery_2_c2c0265b88.jpg
+    filesize: 86328
+    legacyId: '7475'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.996Z'
+    updatedAt: '2026-10-18T01:47:52.272Z'
 featured: false
+legacyId: xl60ycgfpnb0ay9twhuc08n5
+postType: informative
+seoTitle: What Is a Thread Border Router? Do You Already Own One?
+createdAt: '2026-09-25T21:32:47.001Z'
+updatedAt: '2026-12-10T08:32:38.530Z'
+categories:
+  - id: 5
+    name: Hubs & Platforms
+    slug: hubs-and-platforms
+    order: 0
+    _status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 977
+  alt: What Is a Thread Border Router (and Do You Already Own One)?
+  url: /media/uploads/what-is-thread-border-router-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: what-is-thread-border-router-cover-2026-10-18.webp
+  filesize: 18754
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:24.092Z'
+  updatedAt: '2026-10-18T02:08:24.092Z'
+publishDate: '2026-09-25T21:32:47.026Z'
+publishedAt: '2026-10-06T18:43:00.434Z'
+seoKeywords: ''
+dateModified: '2026-12-10T08:32:38.530Z'
+keyTakeaways: A Thread border router creates a Thread wireless network and connects it to your home Wi-Fi or Ethernet. You may already own one. Apple's HomePod mini, HomePod (2nd generation) and Apple TV 4K are all on Apple's list of Thread-enabled home hubs. So are Google's Nest Hub (2nd gen), Nest Hub Max and Google TV Streamer.
+seoDescription: A Thread border router links Thread smart devices to your Wi-Fi. See which Apple TV, HomePod and Google Nest devices already act as one in your home.
 readingTimeMinutes: 6
-seoTitle: "What Is a Thread Border Router? Do You Already Own One?"
-seoDescription: "A Thread border router links Thread smart devices to your Wi-Fi. See which Apple TV, HomePod and Google Nest devices already act as one in your home."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"Why did my Matter device set up fine, then stop working?","answer":"Check that IPv6 is turned on in your router. Google says that without IPv6, setup [may appear to succeed](https://support.google.com/googlenest/answer/12391458?hl=en), but control eventually fails because Matter needs it."},{"question":"What does \"Your device requires a Thread border router\" mean?","answer":"In the Google TV Streamer's case, it means the streamer's Thread is [not currently active](https://support.google.com/googletv/answer/15178609?hl=en&co=GENIE.Platform%3DAndroid) and isn't communicating with Thread devices. Check that Thread hasn't been switched off in its settings."},{"question":"My iPhone won't pair a Thread accessory directly. Why?","answer":"Thread-enabled iPhones on iOS 18 can pair and manage Thread accessories locally. Apple notes this [may require an update](https://support.apple.com/en-us/102135) from the accessory maker, so check the maker's app for firmware.\n\nFor more on how Matter ties border routers, hubs and devices together, see our guide to [what Matter is](/hubs-and-platforms/what-is-matter-smart-home-australia)."}]
-categories: [{"id":5,"legacyId":"rdw596573jt32mz2tvel8fjw","name":"Hubs & Platforms","slug":"hubs-and-platforms","order":0,"updatedAt":"2026-10-16T16:37:46.228Z","createdAt":"2026-08-13T00:43:41.866Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T08:32:38.530Z"
-createdAt: "2026-09-25T21:32:47.001Z"
-_status: "published"
-dateModified: "2026-12-10T08:32:38.530Z"
 ---
 
 A Thread border router creates a Thread wireless network and connects it to your home Wi-Fi or Ethernet. You may already own one. Apple's HomePod mini, HomePod (2nd generation) and Apple TV 4K are [all on Apple's list](https://support.apple.com/en-us/102135) of Thread-enabled home hubs. So are Google's [Nest Hub (2nd gen), Nest Hub Max](https://support.google.com/googletv/answer/15178609?hl=en&co=GENIE.Platform%3DAndroid) and Google TV Streamer.

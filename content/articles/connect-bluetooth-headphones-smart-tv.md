@@ -1,27 +1,102 @@
 ---
 id: 78
-legacyId: "rknj404unj3z7xb0z0rjkrf7"
-title: "How to Connect Bluetooth Headphones to Your Smart TV"
-slug: "connect-bluetooth-headphones-smart-tv"
-excerpt: "Check that your TV supports Bluetooth audio, put the headphones in pairing mode, then open the right menu. Menu paths, pairing fixes and two-headphone options for Samsung, Google TV and Apple TV 4K."
-keyTakeaways: "To connect Bluetooth headphones to a smart TV, first check that your model supports Bluetooth audio. Then put the headphones in pairing mode and open the TV's sound or accessories menu. On recent Samsung TVs that menu is Sound Output. On Google TV it's Remote and accessories. Apple TV 4K handles AirPods and ordinary Bluetooth headphones."
-coverImage: {"id":38,"legacyId":"7509","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.193Z","createdAt":"2026-10-16T16:37:22.804Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg","mimeType":"image/jpeg","filesize":75043,"width":1024,"height":576}
-gallery: [{"id":39,"legacyId":"7507","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.197Z","createdAt":"2026-10-16T16:37:22.809Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg","mimeType":"image/jpeg","filesize":50634,"width":1024,"height":768},{"id":40,"legacyId":"7508","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.202Z","createdAt":"2026-10-16T16:37:22.817Z","url":"/media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg","filename":"how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg","mimeType":"image/jpeg","filesize":67769,"width":1024,"height":768}]
-postType: "how-to-guide"
-publishedAt: "2026-10-06T18:42:58.983Z"
+faq:
+  - answer: On a Samsung TV, [the sound output automatically changes back to the TV speakers](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/) when Bluetooth headphones are powered off. You don't need to go back into the menu.
+    question: What happens when I switch my headphones off?
+  - answer: Yes. Google says you can [connect several Bluetooth devices, like headphones or game controllers](https://support.google.com/googletv/answer/10049908?hl=en-au). The limit applies only to audio devices.
+    question: Can I keep a game controller connected alongside headphones on Google TV?
+  - answer: Samsung says you [can't use Bluetooth devices and the Wi-Fi Speaker Surround Setup or TV SoundConnect at the same time](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/).
+    question: Why did my Samsung surround speakers stop when I connected headphones?
+slug: connect-bluetooth-headphones-smart-tv
+title: How to Connect Bluetooth Headphones to Your Smart TV
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Check that your TV supports Bluetooth audio, put the headphones in pairing mode, then open the right menu. Menu paths, pairing fixes and two-headphone options for Samsung, Google TV and Apple TV 4K.
+gallery:
+  - id: 39
+    alt: ''
+    url: /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_connect_bluetooth_headphones_to_your_smart_gallery_1_4a4bd846ec.jpg
+    filesize: 50634
+    legacyId: '7507'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.809Z'
+    updatedAt: '2026-10-18T01:47:52.197Z'
+  - id: 40
+    alt: ''
+    url: /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_connect_bluetooth_headphones_to_your_smart_gallery_2_108a4289a2.jpg
+    filesize: 67769
+    legacyId: '7508'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.817Z'
+    updatedAt: '2026-10-18T01:47:52.202Z'
 featured: false
+legacyId: rknj404unj3z7xb0z0rjkrf7
+postType: how-to-guide
+seoTitle: Connect Bluetooth Headphones to a Smart TV
+createdAt: '2026-09-28T05:32:07.785Z'
+updatedAt: '2026-12-10T08:33:36.609Z'
+categories:
+  - id: 4
+    name: Entertainment
+    slug: entertainment
+    order: 0
+    _status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 38
+  alt: ''
+  url: /media/uploads/how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_connect_bluetooth_headphones_to_your_smart_cover_d487830ad3.jpg
+  filesize: 75043
+  legacyId: '7509'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.804Z'
+  updatedAt: '2026-10-18T01:47:52.193Z'
+publishedAt: '2026-10-06T18:42:58.983Z'
+seoKeywords: ''
+dateModified: '2026-12-10T08:33:36.609Z'
+keyTakeaways: To connect Bluetooth headphones to a smart TV, first check that your model supports Bluetooth audio. Then put the headphones in pairing mode and open the TV's sound or accessories menu. On recent Samsung TVs that menu is Sound Output. On Google TV it's Remote and accessories. Apple TV 4K handles AirPods and ordinary Bluetooth headphones.
+seoDescription: 'How to pair Bluetooth headphones with Samsung, Google TV and Apple TV 4K: menu paths, fixes for pairing problems, audio lag and using two pairs at once.'
 readingTimeMinutes: 5
-seoTitle: "Connect Bluetooth Headphones to a Smart TV"
-seoDescription: "How to pair Bluetooth headphones with Samsung, Google TV and Apple TV 4K: menu paths, fixes for pairing problems, audio lag and using two pairs at once."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"What happens when I switch my headphones off?","answer":"On a Samsung TV, [the sound output automatically changes back to the TV speakers](https://www.samsung.com/au/support/tv-audio-video/pair-two-bluetooth-headphones-to-tv/) when Bluetooth headphones are powered off. You don't need to go back into the menu."},{"question":"Can I keep a game controller connected alongside headphones on Google TV?","answer":"Yes. Google says you can [connect several Bluetooth devices, like headphones or game controllers](https://support.google.com/googletv/answer/10049908?hl=en-au). The limit applies only to audio devices."},{"question":"Why did my Samsung surround speakers stop when I connected headphones?","answer":"Samsung says you [can't use Bluetooth devices and the Wi-Fi Speaker Surround Setup or TV SoundConnect at the same time](https://www.samsung.com/au/support/tv-audio-video/connect-bluetooth-audio-device/)."}]
-categories: [{"id":4,"legacyId":"c5hknftxl6l8oaumjew123m5","name":"Entertainment","slug":"entertainment","order":0,"updatedAt":"2026-10-16T16:37:46.220Z","createdAt":"2026-08-13T00:43:41.808Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T08:33:36.609Z"
-createdAt: "2026-09-28T05:32:07.785Z"
-_status: "published"
-dateModified: "2026-12-10T08:33:36.609Z"
 ---
 
 To connect Bluetooth headphones to a smart TV, first check that your model supports Bluetooth audio. Then put the headphones in pairing mode and open the TV's sound or accessories menu. On recent Samsung TVs that menu is Sound Output. On Google TV it's Remote and accessories. Apple TV 4K handles AirPods and ordinary Bluetooth headphones.

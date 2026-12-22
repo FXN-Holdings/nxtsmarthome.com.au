@@ -1,159 +1,113 @@
 ---
 id: 59
-legacyId: xjl0ora4oyrg5a0wddl9j04a
-title: How to Factory Reset Common Smart Home Devices
-slug: factory-reset-smart-home-devices
-excerpt: >-
-  A practical, device-by-device guide to factory resetting smart plugs, bulbs,
-  speakers, cameras and hubs in Australian homes, including what to check before
-  you reset and how to rebuild your setup afterwards.
-keyTakeaways: >-
-  Most devices reset by holding a physical button for 5 to 15 seconds until the
-  light flashes, by switching power off and on a set number of times (common for
-  smart bulbs), or through a reset option in the manufacturer's app. The exact
-  method varies by brand, so check the app or manual first, and note your
-  automations and Wi-Fi details before you wipe anything.
-coverImage:
-  id: 172
-  legacyId: '7417'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.448Z'
-  createdAt: '2026-10-16T16:37:23.529Z'
-  url: >-
-    /media/uploads/how_to_factory_reset_common_smart_home_devices_cover_c1674d72ca.jpg
-  filename: how_to_factory_reset_common_smart_home_devices_cover_c1674d72ca.jpg
-  mimeType: image/jpeg
-  filesize: 39603
-  width: 1024
-  height: 576
-gallery:
-  - id: 173
-    legacyId: '7415'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.452Z'
-    createdAt: '2026-10-16T16:37:23.534Z'
-    url: >-
-      /media/uploads/how_to_factory_reset_common_smart_home_devices_gallery_1_b91cc4098d.jpg
-    filename: how_to_factory_reset_common_smart_home_devices_gallery_1_b91cc4098d.jpg
-    mimeType: image/jpeg
-    filesize: 48240
-    width: 1024
-    height: 768
-  - id: 174
-    legacyId: '7416'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.457Z'
-    createdAt: '2026-10-16T16:37:23.539Z'
-    url: >-
-      /media/uploads/how_to_factory_reset_common_smart_home_devices_gallery_2_6969291e4b.jpg
-    filename: how_to_factory_reset_common_smart_home_devices_gallery_2_6969291e4b.jpg
-    mimeType: image/jpeg
-    filesize: 64837
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishedAt: '2026-10-16T21:40:43.950Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: How to Factory Reset Common Smart Home Devices (AU Guide)
-seoDescription: >-
-  Learn how to factory reset smart plugs, bulbs, speakers, cameras and hubs in
-  Australian homes, with practical steps and what to check before and after.
-seoKeywords: >-
-  factory reset smart home devices, reset smart plug, reset smart bulb, reset
-  smart speaker, reset zigbee hub, smart home troubleshooting australia
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a47
+    answer: Yes, a factory reset clears stored Wi-Fi credentials along with account links and automations. You'll need to re-enter your network name and password when setting the device up again, so have these details ready before you start the reset to avoid a half-finished setup.
     question: Will a factory reset delete my Wi-Fi password from the device?
-    answer: >-
-      Yes, a factory reset clears stored Wi-Fi credentials along with account
-      links and automations. You'll need to re-enter your network name and
-      password when setting the device up again, so have these details ready
-      before you start the reset to avoid a half-finished setup.
   - id: 6ad252dba25e2c0240e17a48
+    answer: Usually not. A factory reset on a smart device doesn't affect your router settings. However, if devices were struggling to reconnect due to network issues rather than the device itself, checking router settings first may solve the problem without needing a reset at all.
     question: Do I need to reset my router too?
-    answer: >-
-      Usually not. A factory reset on a smart device doesn't affect your router
-      settings. However, if devices were struggling to reconnect due to network
-      issues rather than the device itself, checking router settings first may
-      solve the problem without needing a reset at all.
   - id: 6ad252dba25e2c0240e17a49
+    answer: Many devices support a physical button reset that doesn't require the app, though some newer devices increasingly push app-based resets as the primary method. If a physical reset doesn't respond, the app or manufacturer's support page is the next step.
     question: Can I factory reset a smart device without the app?
-    answer: >-
-      Many devices support a physical button reset that doesn't require the app,
-      though some newer devices increasingly push app-based resets as the
-      primary method. If a physical reset doesn't respond, the app or
-      manufacturer's support page is the next step.
   - id: 6ad252dba25e2c0240e17a4a
+    answer: App-level or button resets on the switch itself are generally fine for a homeowner or renter to perform. Any work involving the fixed wiring behind the switch plate should be handled by a licensed electrician, in keeping with Australian wiring standards.
     question: Is it safe to factory reset a hardwired smart switch myself?
-    answer: >-
-      App-level or button resets on the switch itself are generally fine for a
-      homeowner or renter to perform. Any work involving the fixed wiring behind
-      the switch plate should be handled by a licensed electrician, in keeping
-      with Australian wiring standards.
   - id: 6ad252dba25e2c0240e17a4b
+    answer: Timing is the most common issue; many devices need the button held for an exact duration, not more or less. Firmware that's out of date can also interfere. Checking the specific model's official instructions, rather than a general guide, is the most reliable way to resolve this.
     question: Why won't my device go into reset mode?
-    answer: >-
-      Timing is the most common issue; many devices need the button held for an
-      exact duration, not more or less. Firmware that's out of date can also
-      interfere. Checking the specific model's official instructions, rather
-      than a general guide, is the most reliable way to resolve this.
   - id: 6ad252dba25e2c0240e17a4c
+    answer: Not always. A factory reset typically clears the device itself, but footage already uploaded to a cloud account may remain until you delete it separately through the app or account settings, so it's worth checking both.
     question: Does factory resetting delete camera footage stored in the cloud?
-    answer: >-
-      Not always. A factory reset typically clears the device itself, but
-      footage already uploaded to a cloud account may remain until you delete it
-      separately through the app or account settings, so it's worth checking
-      both.
+slug: factory-reset-smart-home-devices
+title: How to Factory Reset Common Smart Home Devices
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical, device-by-device guide to factory resetting smart plugs, bulbs, speakers, cameras and hubs in Australian homes, including what to check before you reset and how to rebuild your setup afterwards.
+gallery:
+  - id: 173
+    alt: ''
+    url: /media/uploads/how_to_factory_reset_common_smart_home_devices_gallery_1_b91cc4098d.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_factory_reset_common_smart_home_devices_gallery_1_b91cc4098d.jpg
+    filesize: 48240
+    legacyId: '7415'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.534Z'
+    updatedAt: '2026-10-18T01:47:52.452Z'
+  - id: 174
+    alt: ''
+    url: /media/uploads/how_to_factory_reset_common_smart_home_devices_gallery_2_6969291e4b.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_factory_reset_common_smart_home_devices_gallery_2_6969291e4b.jpg
+    filesize: 64837
+    legacyId: '7416'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.539Z'
+    updatedAt: '2026-10-18T01:47:52.457Z'
+featured: false
+legacyId: xjl0ora4oyrg5a0wddl9j04a
+postType: how-to-guide
+seoTitle: How to Factory Reset Common Smart Home Devices (AU Guide)
+createdAt: '2026-09-24T03:56:51.162Z'
+updatedAt: '2026-10-18T00:54:58.871Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:58.871Z'
-createdAt: '2026-09-24T03:56:51.162Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 172
+  alt: ''
+  url: /media/uploads/how_to_factory_reset_common_smart_home_devices_cover_c1674d72ca.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_factory_reset_common_smart_home_devices_cover_c1674d72ca.jpg
+  filesize: 39603
+  legacyId: '7417'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.529Z'
+  updatedAt: '2026-10-18T01:47:52.448Z'
+publishedAt: '2026-10-16T21:40:43.950Z'
+seoKeywords: factory reset smart home devices, reset smart plug, reset smart bulb, reset smart speaker, reset zigbee hub, smart home troubleshooting australia
+keyTakeaways: Most devices reset by holding a physical button for 5 to 15 seconds until the light flashes, by switching power off and on a set number of times (common for smart bulbs), or through a reset option in the manufacturer's app. The exact method varies by brand, so check the app or manual first, and note your automations and Wi-Fi details before you wipe anything.
+seoDescription: Learn how to factory reset smart plugs, bulbs, speakers, cameras and hubs in Australian homes, with practical steps and what to check before and after.
+readingTimeMinutes: 7
 ---
 Most smart home devices are factory reset by holding a physical button for 5–15 seconds until the light flashes, cycling power a set number of times, or using a reset option inside the manufacturer's app. The exact method varies by brand, so always check the device's app or manual first, since forcing the wrong sequence can sometimes require a firmware repair.
 

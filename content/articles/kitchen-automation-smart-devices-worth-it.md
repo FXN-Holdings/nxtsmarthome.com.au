@@ -1,112 +1,90 @@
 ---
 id: 100
-title: 'Kitchen Automation: Which Smart Devices Actually Earn Their Place'
+faq: []
 slug: kitchen-automation-smart-devices-worth-it
-excerpt: >-
-  Smart kettles, fridges and dishwashers promise convenience, but most add
-  complexity without solving real problems. Learn which kitchen automation
-  genuinely saves time and which devices deliver more hassle than help.
-keyTakeaways: >-
-  Automate the kitchen devices that run unattended, need scheduling or are worth
-  monitoring while you're away: leak sensors under the sink, smart plugs on slow
-  cookers or coffee machines with a mechanical switch, and dishwashers with
-  delay start on time-of-use plans. Smart kettles, screen fridges and
-  remote-preheat ovens mostly add cost and hassle.
-coverImage:
-  id: 202
-  alt: kitchen automation which smart devices actually ea cover
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:51.908Z'
-  createdAt: '2026-10-16T21:27:39.036Z'
-  url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-cover.webp
-  filename: kitchen-automation-which-smart-devices-actually-ea-cover.webp
-  mimeType: image/webp
-  filesize: 35198
-  width: 1024
-  height: 576
+title: 'Kitchen Automation: Which Smart Devices Actually Earn Their Place'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart kettles, fridges and dishwashers promise convenience, but most add complexity without solving real problems. Learn which kitchen automation genuinely saves time and which devices deliver more hassle than help.
 gallery:
   - id: 200
     alt: kitchen automation which smart devices actually ea gallery 1
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.914Z'
-    createdAt: '2026-10-16T21:27:27.649Z'
-    url: >-
-      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
-    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
-    mimeType: image/webp
-    filesize: 22972
+    url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-1.webp
+    filesize: 22972
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:27:27.649Z'
+    updatedAt: '2026-10-18T01:47:51.914Z'
   - id: 201
     alt: kitchen automation which smart devices actually ea gallery 2
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:51.919Z'
-    createdAt: '2026-10-16T21:27:31.057Z'
-    url: >-
-      /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
-    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
-    mimeType: image/webp
-    filesize: 64626
+    url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: kitchen-automation-which-smart-devices-actually-ea-gallery-2.webp
+    filesize: 64626
+    mimeType: image/webp
+    createdAt: '2026-10-16T21:27:31.057Z'
+    updatedAt: '2026-10-18T01:47:51.919Z'
 postType: informative
-publishedAt: '2026-10-16T21:33:07.399Z'
-readingTimeMinutes: 9
 seoTitle: 'Kitchen Automation: Smart Devices Worth the Money'
-seoDescription: >-
-  Most smart kitchen devices add hassle. Learn which automation genuinely saves
-  time in an Australian kitchen and which appliances to skip.
-seoKeywords: >-
-  kitchen automation, smart kitchen devices, smart plug kitchen, smart
-  dishwasher, smart fridge, kitchen leak detector, home automation hub, Zigbee
-  kitchen, smart appliances Australia
-source: ai
-faq: []
+createdAt: '2026-10-16T21:27:39.053Z'
+updatedAt: '2026-10-18T01:35:14.909Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.909Z'
-createdAt: '2026-10-16T21:27:39.053Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 202
+  alt: kitchen automation which smart devices actually ea cover
+  url: /media/uploads/kitchen-automation-which-smart-devices-actually-ea-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: kitchen-automation-which-smart-devices-actually-ea-cover.webp
+  filesize: 35198
+  mimeType: image/webp
+  createdAt: '2026-10-16T21:27:39.036Z'
+  updatedAt: '2026-10-18T01:47:51.908Z'
+publishedAt: '2026-10-16T21:33:07.399Z'
+seoKeywords: kitchen automation, smart kitchen devices, smart plug kitchen, smart dishwasher, smart fridge, kitchen leak detector, home automation hub, Zigbee kitchen, smart appliances Australia
+keyTakeaways: 'Automate the kitchen devices that run unattended, need scheduling or are worth monitoring while you''re away: leak sensors under the sink, smart plugs on slow cookers or coffee machines with a mechanical switch, and dishwashers with delay start on time-of-use plans. Smart kettles, screen fridges and remote-preheat ovens mostly add cost and hassle.'
+seoDescription: Most smart kitchen devices add hassle. Learn which automation genuinely saves time in an Australian kitchen and which appliances to skip.
+readingTimeMinutes: 9
 ---
 Most smart kitchen devices add an app and a higher price tag without solving a problem you actually have. A smart kettle that boils water via your phone rarely beats walking three metres. A smart fridge with a screen adds cost and another thing to update. The devices worth automating in a kitchen are those that run unattended, need scheduling, or benefit from remote monitoring when you're genuinely away from the room.
 

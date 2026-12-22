@@ -1,41 +1,22 @@
 ---
 id: 44
-legacyId: v8de8ky7nmskx4ndyoo7zczj
-title: >-
-  How to Set Up a Zigbee Mesh That Reaches the Garage and Granny Flat in a
-  Double Brick Home
+faq:
+  - id: 6ad252dba25e2c0240e179f2
+    answer: No. Battery devices never repeat a signal — only mains-powered gear like smart plugs, downlight drivers and relays act as routers. A mesh built solely from sensors won't extend anywhere, so plan a chain of mains-powered routers roughly every 6–10 metres instead.
+    question: Will adding more battery-powered door and motion sensors help extend my Zigbee network?
+  - id: 6ad252dba25e2c0240e179f3
+    answer: 'Move it before you buy anything: put the dongle on a 1–2 m USB 2.0 extension lead so it hangs clear of the chassis and any noisy USB 3.0 drives. Then mount it high and central, out of the metal comms cabinet. Home Assistant''s ZHA documentation also suggests considering an adapter with an external antenna for more flexibility, and trying different orientations.'
+    question: My Zigbee coordinator is a USB stick in my NAS cupboard and range is terrible. What should I change first?
+  - id: 6ad252dba25e2c0240e179f4
+    answer: Lock your 2.4 GHz Wi-Fi to channel 1, 6 or 11, then put Zigbee on 15, 20 or 25, which sit in the gaps. Home Assistant's ZHA documentation recommends only 15, 20 or 25 to avoid interoperability problems; avoid channel 26. Do this early — changing channels later can force a re-pair of some battery sensors.
+    question: Which Zigbee channel should I use so it doesn't clash with my 2.4 GHz Wi-Fi?
+  - id: 6ad252dba25e2c0240e179f5
+    answer: 'Don''t DIY it. Treat it as electrical work for a licensed electrician: a hardwired relay, downlight driver or new outdoor circuit is fixed wiring, and rules differ by state and territory, so check with your state''s electrical safety regulator. Plug-in devices are fine, but use IP-rated gear outdoors — an indoor plug isn''t weatherproof.'
+    question: Can I install a Zigbee relay behind my outdoor light myself?
+  - id: 6ad252dba25e2c0240e179f6
+    answer: Check the LQI values on your Zigbee2MQTT or ZHA network map — but there's no universal threshold — Home Assistant warns LQI and RSSI can be misleading on their own, so compare each device against its own history and look for long chains of hops back to the coordinator. Also watch for sensors that change parent every few hours, and test with the microwave and aircon running.
+    question: How do I tell if a link in my mesh is too weak before I buy another repeater?
 slug: zigbee-mesh-garage-granny-flat-double-brick-home
-excerpt: >-
-  Double brick, foil sarking and a Colorbond garage will stop a Zigbee mesh
-  dead. Here's how to place your coordinator, chain mains-powered repeaters
-  through the right windows and doorways, pick a channel that dodges your Wi-Fi,
-  and decide when the granny flat needs its own hub instead.
-keyTakeaways: >-
-  Zigbee reaches a detached garage or granny flat through hops, not power: chain
-  mains-powered routers (plugs, relays, downlights) every 6–10 metres along a
-  path that goes around brick — out a window or doorway — rather than through
-  it. If the last gap is still too far, run a second coordinator in the granny
-  flat over Ethernet or Wi-Fi and join the two meshes in software.
-coverImage:
-  id: 2
-  legacyId: '3994'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.564Z'
-  createdAt: '2026-10-16T16:37:22.597Z'
-  url: >-
-    /media/uploads/how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
-  filename: how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
-  mimeType: image/webp
-  filesize: 156092
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:44:43.174Z'
-dateModified: '2026-09-24T07:23:14.701Z'
-publishedAt: '2026-09-24T07:23:14.918Z'
-featured: false
 tags:
   - Zigbee
   - Home Assistant
@@ -43,111 +24,72 @@ tags:
   - Mesh Networks
   - Australian Homes
   - Troubleshooting
-readingTimeMinutes: 8
-seoTitle: 'Zigbee Mesh for Garage & Granny Flat: Double Brick'
-seoDescription: >-
-  Extend a Zigbee mesh through double brick to a detached garage or granny flat:
-  coordinator placement, repeater chains, channel choice and second hubs.
-seoKeywords: >-
-  zigbee mesh double brick, zigbee range garage, zigbee repeater australia,
-  zigbee coordinator placement, granny flat smart home, zigbee channel wifi
-  interference, home assistant zigbee australia
+title: How to Set Up a Zigbee Mesh That Reaches the Garage and Granny Flat in a Double Brick Home
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179f2
-    question: >-
-      Will adding more battery-powered door and motion sensors help extend my
-      Zigbee network?
-    answer: >-
-      No. Battery devices never repeat a signal — only mains-powered gear like
-      smart plugs, downlight drivers and relays act as routers. A mesh built
-      solely from sensors won't extend anywhere, so plan a chain of
-      mains-powered routers roughly every 6–10 metres instead.
-  - id: 6ad252dba25e2c0240e179f3
-    question: >-
-      My Zigbee coordinator is a USB stick in my NAS cupboard and range is
-      terrible. What should I change first?
-    answer: >-
-      Move it before you buy anything: put the dongle on a 1–2 m USB 2.0
-      extension lead so it hangs clear of the chassis and any noisy USB 3.0
-      drives. Then mount it high and central, out of the metal comms cabinet.
-      Home Assistant's ZHA documentation also suggests considering an adapter
-      with an external antenna for more flexibility, and trying different
-      orientations.
-  - id: 6ad252dba25e2c0240e179f4
-    question: >-
-      Which Zigbee channel should I use so it doesn't clash with my 2.4 GHz
-      Wi-Fi?
-    answer: >-
-      Lock your 2.4 GHz Wi-Fi to channel 1, 6 or 11, then put Zigbee on 15, 20
-      or 25, which sit in the gaps. Home Assistant's ZHA documentation
-      recommends only 15, 20 or 25 to avoid interoperability problems; avoid
-      channel 26. Do this early — changing channels later can force a re-pair of
-      some battery sensors.
-  - id: 6ad252dba25e2c0240e179f5
-    question: Can I install a Zigbee relay behind my outdoor light myself?
-    answer: >-
-      Don't DIY it. Treat it as electrical work for a licensed electrician: a
-      hardwired relay, downlight driver or new outdoor circuit is fixed wiring,
-      and rules differ by state and territory, so check with your state's
-      electrical safety regulator. Plug-in devices are fine, but use IP-rated
-      gear outdoors — an indoor plug isn't weatherproof.
-  - id: 6ad252dba25e2c0240e179f6
-    question: >-
-      How do I tell if a link in my mesh is too weak before I buy another
-      repeater?
-    answer: >-
-      Check the LQI values on your Zigbee2MQTT or ZHA network map — but there's
-      no universal threshold — Home Assistant warns LQI and RSSI can be
-      misleading on their own, so compare each device against its own history
-      and look for long chains of hops back to the coordinator. Also watch for
-      sensors that change parent every few hours, and test with the microwave
-      and aircon running.
+_status: published
+excerpt: Double brick, foil sarking and a Colorbond garage will stop a Zigbee mesh dead. Here's how to place your coordinator, chain mains-powered repeaters through the right windows and doorways, pick a channel that dodges your Wi-Fi, and decide when the granny flat needs its own hub instead.
+gallery: []
+featured: false
+legacyId: v8de8ky7nmskx4ndyoo7zczj
+postType: informative
+seoTitle: 'Zigbee Mesh for Garage & Granny Flat: Double Brick'
+createdAt: '2026-08-23T00:20:31.214Z'
+updatedAt: '2026-10-18T01:35:14.756Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.756Z'
-createdAt: '2026-08-23T00:20:31.214Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 2
+  alt: ''
+  url: /media/uploads/how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: how_to_set_up_a_zigbee_mesh_that_reaches_the_garag_cover_880b541a25.webp
+  filesize: 156092
+  legacyId: '3994'
+  mimeType: image/webp
+  createdAt: '2026-10-16T16:37:22.597Z'
+  updatedAt: '2026-10-18T01:47:52.564Z'
+publishDate: '2026-08-23T00:44:43.174Z'
+publishedAt: '2026-09-24T07:23:14.918Z'
+seoKeywords: zigbee mesh double brick, zigbee range garage, zigbee repeater australia, zigbee coordinator placement, granny flat smart home, zigbee channel wifi interference, home assistant zigbee australia
+dateModified: '2026-09-24T07:23:14.701Z'
+keyTakeaways: 'Zigbee reaches a detached garage or granny flat through hops, not power: chain mains-powered routers (plugs, relays, downlights) every 6–10 metres along a path that goes around brick — out a window or doorway — rather than through it. If the last gap is still too far, run a second coordinator in the granny flat over Ethernet or Wi-Fi and join the two meshes in software.'
+seoDescription: 'Extend a Zigbee mesh through double brick to a detached garage or granny flat: coordinator placement, repeater chains, channel choice and second hubs.'
+readingTimeMinutes: 8
 ---
 Double brick homes are brilliant for thermal mass and terrible for 2.4 GHz radio. Add foil-faced sarking, a rendered wall or two, a Colorbond garage and a granny flat 15 metres down the driveway. At that point, a Zigbee network that works perfectly inside the house can fall apart the moment you try to add a door sensor to the shed.
 

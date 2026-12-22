@@ -1,40 +1,22 @@
 ---
 id: 35
-legacyId: g0gioimoybhil61s7ihgqmpq
-title: >-
-  Getting Smart Lighting Into a Rental Without Touching the Wiring or Losing
-  Your Bond
+faq:
+  - id: 6ad252dba25e2c0240e179c5
+    answer: No — integrated LED downlights combine the LED, driver and housing into one hardwired unit, so swapping them means altering fixed wiring. That's work for a licensed electrician — the NSW Government describes DIY electrical work as dangerous and illegal, and Energy Safe Victoria gives the same warning. Check your state's electrical safety regulator for the detail. Screwing in a globe is fine; rewiring a fitting is not.
+    question: Can I replace the round sealed downlights in my rental with smart ones?
+  - id: 6ad252dba25e2c0240e179c6
+    answer: Stick a battery-powered Zigbee or Thread wireless button beside the existing switch so people press that instead — it sends a radio command rather than cutting mains. Prices vary by brand and ecosystem, so check current retailer prices. Cheaper options are a plastic switch guard or gaffer tape over the switch, or just a remote on the coffee table.
+    question: How do I stop a housemate flicking the wall switch and killing my smart globes?
+  - id: 6ad252dba25e2c0240e179c7
+    answer: 'Not always — our double GPOs sit close together and a bulky plug can block the socket beside it, so look for "mini" models. Buy units with Type I angled pins rated for 240V rather than imported US or EU plugs on an adaptor, and check the load rating: a 10A outlet plug is fine for lamps but not heaters or dryers.'
+    question: Will smart plugs fit an Australian double power point?
+  - id: 6ad252dba25e2c0240e179c8
+    answer: Under about five lights, Wi-Fi globes are simplest — no hub required. Beyond roughly ten devices, Zigbee or Thread wins for movers, because the globes pair to the hub rather than the network, so a move means re-onboarding one device instead of twenty.
+    question: Is Wi-Fi or Zigbee better if I move house every year or two?
+  - id: 6ad252dba25e2c0240e179c9
+    answer: Adhesive mounting sits in a grey area — some leases have "alterations or additions" clauses, and the rules differ by state and territory, so check your state's tenancy authority and your lease before any change. A short email to the agent asking permission costs nothing and creates a paper trail; screw-in globes and plug-in devices that don't touch the fixed wiring are generally the lowest-risk changes.
+    question: Do I need my landlord's permission to put up stick-on smart switches or LED strips?
 slug: smart-lighting-rental-australia-no-wiring
-excerpt: >-
-  You don't need to touch a single wire to get automated, colour-changing,
-  voice-controlled lighting into a rental. Here's how to build a system out of
-  bulbs, plugs and battery-powered switches — and pack the whole lot into a box
-  on moving day without leaving a mark.
-keyTakeaways: >-
-  You can get full smart lighting into a rental using only smart globes, smart
-  plugs for lamps and battery-powered stick-on switches — none of which touch
-  the fixed wiring. Keep the original globes in a labelled box and the move-out
-  reset takes about half an hour.
-coverImage:
-  id: 66
-  legacyId: '3980'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.608Z'
-  createdAt: '2026-10-16T16:37:22.943Z'
-  url: >-
-    /media/uploads/getting_smart_lighting_into_a_rental_without_touch_cover_0985ef8e66.jpg
-  filename: getting_smart_lighting_into_a_rental_without_touch_cover_0985ef8e66.jpg
-  mimeType: image/jpeg
-  filesize: 66170
-  width: 1536
-  height: 768
-gallery: []
-postType: informative
-publishDate: '2026-08-23T00:42:53.865Z'
-dateModified: '2026-09-24T08:10:19.989Z'
-publishedAt: '2026-10-06T18:43:00.029Z'
-featured: false
 tags:
   - smart lighting
   - renters
@@ -43,107 +25,72 @@ tags:
   - Zigbee
   - Matter
   - Australia
-readingTimeMinutes: 7
-seoTitle: 'Smart Lighting for Renters in Australia: No Wiring Needed'
-seoDescription: >-
-  Add smart lighting to an Australian rental without touching wiring. Use smart
-  globes, plugs, and wireless switches that protect your rental bond.
-seoKeywords: >-
-  smart lighting rental Australia, renter smart home, smart globes Australia,
-  B22 smart bulb, smart plug lamp, no wiring smart lighting, bond safe smart
-  home, Zigbee Matter renters
+title: Getting Smart Lighting Into a Rental Without Touching the Wiring or Losing Your Bond
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: ai
-faq:
-  - id: 6ad252dba25e2c0240e179c5
-    question: Can I replace the round sealed downlights in my rental with smart ones?
-    answer: >-
-      No — integrated LED downlights combine the LED, driver and housing into
-      one hardwired unit, so swapping them means altering fixed wiring. That's
-      work for a licensed electrician — the NSW Government describes DIY
-      electrical work as dangerous and illegal, and Energy Safe Victoria gives
-      the same warning. Check your state's electrical safety regulator for the
-      detail. Screwing in a globe is fine; rewiring a fitting is not.
-  - id: 6ad252dba25e2c0240e179c6
-    question: >-
-      How do I stop a housemate flicking the wall switch and killing my smart
-      globes?
-    answer: >-
-      Stick a battery-powered Zigbee or Thread wireless button beside the
-      existing switch so people press that instead — it sends a radio command
-      rather than cutting mains. Prices vary by brand and ecosystem, so check
-      current retailer prices. Cheaper options are a plastic switch guard or
-      gaffer tape over the switch, or just a remote on the coffee table.
-  - id: 6ad252dba25e2c0240e179c7
-    question: Will smart plugs fit an Australian double power point?
-    answer: >-
-      Not always — our double GPOs sit close together and a bulky plug can block
-      the socket beside it, so look for "mini" models. Buy units with Type I
-      angled pins rated for 240V rather than imported US or EU plugs on an
-      adaptor, and check the load rating: a 10A outlet plug is fine for lamps
-      but not heaters or dryers.
-  - id: 6ad252dba25e2c0240e179c8
-    question: Is Wi-Fi or Zigbee better if I move house every year or two?
-    answer: >-
-      Under about five lights, Wi-Fi globes are simplest — no hub required.
-      Beyond roughly ten devices, Zigbee or Thread wins for movers, because the
-      globes pair to the hub rather than the network, so a move means
-      re-onboarding one device instead of twenty.
-  - id: 6ad252dba25e2c0240e179c9
-    question: >-
-      Do I need my landlord's permission to put up stick-on smart switches or
-      LED strips?
-    answer: >-
-      Adhesive mounting sits in a grey area — some leases have "alterations or
-      additions" clauses, and the rules differ by state and territory, so check
-      your state's tenancy authority and your lease before any change. A short
-      email to the agent asking permission costs nothing and creates a paper
-      trail; screw-in globes and plug-in devices that don't touch the fixed
-      wiring are generally the lowest-risk changes.
+_status: published
+excerpt: You don't need to touch a single wire to get automated, colour-changing, voice-controlled lighting into a rental. Here's how to build a system out of bulbs, plugs and battery-powered switches — and pack the whole lot into a box on moving day without leaving a mark.
+gallery: []
+featured: false
+legacyId: g0gioimoybhil61s7ihgqmpq
+postType: informative
+seoTitle: 'Smart Lighting for Renters in Australia: No Wiring Needed'
+createdAt: '2026-08-23T00:05:17.178Z'
+updatedAt: '2026-10-18T01:35:14.579Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.579Z'
-createdAt: '2026-08-23T00:05:17.178Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 66
+  alt: ''
+  url: /media/uploads/getting_smart_lighting_into_a_rental_without_touch_cover_0985ef8e66.jpg
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: getting_smart_lighting_into_a_rental_without_touch_cover_0985ef8e66.jpg
+  filesize: 66170
+  legacyId: '3980'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.943Z'
+  updatedAt: '2026-10-18T01:47:52.608Z'
+publishDate: '2026-08-23T00:42:53.865Z'
+publishedAt: '2026-10-06T18:43:00.029Z'
+seoKeywords: smart lighting rental Australia, renter smart home, smart globes Australia, B22 smart bulb, smart plug lamp, no wiring smart lighting, bond safe smart home, Zigbee Matter renters
+dateModified: '2026-09-24T08:10:19.989Z'
+keyTakeaways: You can get full smart lighting into a rental using only smart globes, smart plugs for lamps and battery-powered stick-on switches — none of which touch the fixed wiring. Keep the original globes in a labelled box and the move-out reset takes about half an hour.
+seoDescription: Add smart lighting to an Australian rental without touching wiring. Use smart globes, plugs, and wireless switches that protect your rental bond.
+readingTimeMinutes: 7
 ---
 Renting shouldn't mean living with a bare 60-watt equivalent globe on a builder-grade batten holder. The good news is that almost everything interesting in smart lighting now happens *above* the wiring — in the globe, in the plug, or on a stick-on switch that never touches your walls' internals.
 

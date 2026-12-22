@@ -1,173 +1,108 @@
 ---
 id: 105
-title: Who Can See Your Smart Home Data and How It's Used
+faq:
+  - id: 6ad460da1cae204e47fc02e3
+    answer: Manufacturers' privacy policies govern whether they sell data. Most major brands state they don't sell customer data directly. However, they may share aggregated or anonymised data with partners, or use your data to deliver targeted advertising. Read the specific privacy policy for each device and manufacturer to understand their practices.
+    question: Can smart home device manufacturers sell my data to other companies?
+  - id: 6ad460da1cae204e47fc02e4
+    answer: Australian law allows government agencies to access data under specific circumstances, typically requiring warrants or legal process. Smart home manufacturers may be compelled to provide data in response to valid legal requests. Your data privacy primarily depends on the manufacturer's policies and the strength of your account security rather than government surveillance concerns for most households.
+    question: Do I need to worry about government access to my smart home data?
+  - id: 6ad460da1cae204e47fc02e5
+    answer: When manufacturers cease operations, cloud-dependent devices may stop functioning entirely. Your data could be transferred to another company, deleted, or become inaccessible. Some manufacturers' terms of service address this scenario, but enforcement remains uncertain. Choosing devices that offer local control options provides some protection against manufacturer business failures.
+    question: What happens to my smart home data if the manufacturer goes out of business?
+  - id: 6ad460da1cae204e47fc02e6
+    answer: Your internet service provider can see that you're connecting to specific servers and the volume of data transferred. They can identify that you're using smart home devices and potentially determine which services based on the destinations of your network traffic. However, encrypted connections prevent them from seeing the specific commands you send or the detailed data your devices collect.
+    question: Can my internet service provider see what smart home devices I'm using?
+  - id: 6ad460da1cae204e47fc02e7
+    answer: Factory resetting removes data stored locally on the device but typically doesn't delete information already uploaded to manufacturer cloud servers. You need to separately delete your account data through the manufacturer's app or website. Some manufacturers automatically schedule data deletion after account closure, while others retain certain information. Check the manufacturer's data retention policy for specific timelines.
+    question: Will factory resetting a device delete all my data from manufacturer servers?
+  - id: 6ad460da1cae204e47fc02e8
+    answer: Power source doesn't directly determine privacy. Battery-powered devices often communicate less frequently to conserve power, potentially generating less data traffic. However, they still collect and transmit usage information when they do connect. The device's design, manufacturer policies, and your privacy settings matter more than how it receives power.
+    question: Are battery-powered smart home devices more private than mains-powered ones?
 slug: who-can-see-your-smart-home-data
-excerpt: >-
-  Smart home devices collect usage patterns, location data, preferences and even
-  biometric information. This guide explains who accesses that data, what
-  Australian regulations require, and how to understand what your devices are
-  sharing.
-keyTakeaways: >-
-  The device maker has the most access, since it runs the cloud servers that
-  store your usage history. The platform you control things through (Google,
-  Amazon, Apple or Samsung) and any third-party apps you've given permission to
-  can also see parts of it, and some data can shape the ads you see. Review your
-  privacy settings, prefer local control where you can, and check connected apps
-  regularly.
-coverImage:
-  id: 980
-  alt: Who Can See Your Smart Home Data and How It's Used
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T06:01:52.186Z'
-  createdAt: '2026-10-18T06:01:52.184Z'
-  url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-cover.webp
-  filename: who-can-see-your-smart-home-data-and-how-its-used-cover.webp
-  mimeType: image/webp
-  filesize: 35722
-  width: 1024
-  height: 576
+title: Who Can See Your Smart Home Data and How It's Used
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Smart home devices collect usage patterns, location data, preferences and even biometric information. This guide explains who accesses that data, what Australian regulations require, and how to understand what your devices are sharing.
 gallery:
   - id: 981
     alt: What data do smart home devices actually collect? — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T06:01:52.289Z'
-    createdAt: '2026-10-18T06:01:52.289Z'
-    url: >-
-      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
-    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
-    mimeType: image/webp
-    filesize: 19462
+    url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-1.webp
+    filesize: 19462
+    mimeType: image/webp
+    createdAt: '2026-10-18T06:01:52.289Z'
+    updatedAt: '2026-10-18T06:01:52.289Z'
   - id: 982
     alt: Do local-only systems eliminate privacy concerns? — illustration
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T06:02:02.020Z'
-    createdAt: '2026-10-18T06:02:02.020Z'
-    url: >-
-      /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
-    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
-    mimeType: image/webp
-    filesize: 48796
+    url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
     width: 1024
     height: 768
+    caption: AI-generated illustration
+    filename: who-can-see-your-smart-home-data-and-how-its-used-gallery-2.webp
+    filesize: 48796
+    mimeType: image/webp
+    createdAt: '2026-10-18T06:02:02.020Z'
+    updatedAt: '2026-10-18T06:02:02.020Z'
 postType: informative
-publishedAt: '2026-10-23T07:44:40.989Z'
-readingTimeMinutes: 8
 seoTitle: Who Can See Your Smart Home Data? Australia 2026
-seoDescription: >-
-  Smart devices collect usage, location and biometric data. Learn who can access
-  it, what Australian regulations require, and how to protect your privacy.
-seoKeywords: >-
-  smart home data privacy, who can see smart home data, smart device data
-  collection, smart home privacy Australia, data sharing smart devices, smart
-  home security
-source: ai
-faq:
-  - id: 6ad460da1cae204e47fc02e3
-    question: Can smart home device manufacturers sell my data to other companies?
-    answer: >-
-      Manufacturers' privacy policies govern whether they sell data. Most major
-      brands state they don't sell customer data directly. However, they may
-      share aggregated or anonymised data with partners, or use your data to
-      deliver targeted advertising. Read the specific privacy policy for each
-      device and manufacturer to understand their practices.
-  - id: 6ad460da1cae204e47fc02e4
-    question: Do I need to worry about government access to my smart home data?
-    answer: >-
-      Australian law allows government agencies to access data under specific
-      circumstances, typically requiring warrants or legal process. Smart home
-      manufacturers may be compelled to provide data in response to valid legal
-      requests. Your data privacy primarily depends on the manufacturer's
-      policies and the strength of your account security rather than government
-      surveillance concerns for most households.
-  - id: 6ad460da1cae204e47fc02e5
-    question: >-
-      What happens to my smart home data if the manufacturer goes out of
-      business?
-    answer: >-
-      When manufacturers cease operations, cloud-dependent devices may stop
-      functioning entirely. Your data could be transferred to another company,
-      deleted, or become inaccessible. Some manufacturers' terms of service
-      address this scenario, but enforcement remains uncertain. Choosing devices
-      that offer local control options provides some protection against
-      manufacturer business failures.
-  - id: 6ad460da1cae204e47fc02e6
-    question: Can my internet service provider see what smart home devices I'm using?
-    answer: >-
-      Your internet service provider can see that you're connecting to specific
-      servers and the volume of data transferred. They can identify that you're
-      using smart home devices and potentially determine which services based on
-      the destinations of your network traffic. However, encrypted connections
-      prevent them from seeing the specific commands you send or the detailed
-      data your devices collect.
-  - id: 6ad460da1cae204e47fc02e7
-    question: >-
-      Will factory resetting a device delete all my data from manufacturer
-      servers?
-    answer: >-
-      Factory resetting removes data stored locally on the device but typically
-      doesn't delete information already uploaded to manufacturer cloud servers.
-      You need to separately delete your account data through the manufacturer's
-      app or website. Some manufacturers automatically schedule data deletion
-      after account closure, while others retain certain information. Check the
-      manufacturer's data retention policy for specific timelines.
-  - id: 6ad460da1cae204e47fc02e8
-    question: >-
-      Are battery-powered smart home devices more private than mains-powered
-      ones?
-    answer: >-
-      Power source doesn't directly determine privacy. Battery-powered devices
-      often communicate less frequently to conserve power, potentially
-      generating less data traffic. However, they still collect and transmit
-      usage information when they do connect. The device's design, manufacturer
-      policies, and your privacy settings matter more than how it receives
-      power.
+createdAt: '2026-10-18T06:02:02.038Z'
+updatedAt: '2026-10-23T07:44:40.990Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-23T07:44:40.990Z'
-createdAt: '2026-10-18T06:02:02.038Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 980
+  alt: Who Can See Your Smart Home Data and How It's Used
+  url: /media/uploads/who-can-see-your-smart-home-data-and-how-its-used-cover.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: who-can-see-your-smart-home-data-and-how-its-used-cover.webp
+  filesize: 35722
+  mimeType: image/webp
+  createdAt: '2026-10-18T06:01:52.184Z'
+  updatedAt: '2026-10-18T06:01:52.186Z'
+publishedAt: '2026-10-23T07:44:40.989Z'
+seoKeywords: smart home data privacy, who can see smart home data, smart device data collection, smart home privacy Australia, data sharing smart devices, smart home security
+keyTakeaways: The device maker has the most access, since it runs the cloud servers that store your usage history. The platform you control things through (Google, Amazon, Apple or Samsung) and any third-party apps you've given permission to can also see parts of it, and some data can shape the ads you see. Review your privacy settings, prefer local control where you can, and check connected apps regularly.
+seoDescription: Smart devices collect usage, location and biometric data. Learn who can access it, what Australian regulations require, and how to protect your privacy.
+readingTimeMinutes: 8
 ---
 Smart home devices collect usage patterns, location data, personal preferences, and in some cases biometric data like voice or facial recognition. Device manufacturers, cloud service providers, third-party app developers you've granted permission to, and potentially advertisers can access portions of this information depending on your device and privacy settings.
 

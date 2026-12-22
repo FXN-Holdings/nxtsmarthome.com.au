@@ -1,166 +1,113 @@
 ---
 id: 79
-legacyId: tdmr7lvhi3qixkzmp6f9j013
-title: 'Share House Smart Home: Gear That''s Cheap to Split and Easy to Move'
-slug: smart-home-devices-students-share-houses
-excerpt: >-
-  Living with housemates or renting on a student budget? Here are the smart home
-  devices that suit share houses best: cheap to buy, easy to split, and simple
-  to take with you when the lease ends.
-keyTakeaways: >-
-  Stick to plug-in, portable gear: smart plugs for individual rooms, a shared
-  smart speaker for the kitchen or lounge, and a streaming device for the common
-  TV. They're cheap to split, need no drilling or wiring, and pack up easily at
-  the end of a lease. Most share houses with only a handful of devices are
-  better off skipping a hub.
-coverImage:
-  id: 91
-  legacyId: '7519'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.179Z'
-  createdAt: '2026-10-16T16:37:23.070Z'
-  url: >-
-    /media/uploads/best_smart_home_devices_for_students_and_share_hou_cover_27e335e9f3.jpg
-  filename: best_smart_home_devices_for_students_and_share_hou_cover_27e335e9f3.jpg
-  mimeType: image/jpeg
-  filesize: 68412
-  width: 1024
-  height: 576
-gallery:
-  - id: 92
-    legacyId: '7521'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.184Z'
-    createdAt: '2026-10-16T16:37:23.075Z'
-    url: >-
-      /media/uploads/best_smart_home_devices_for_students_and_share_hou_gallery_1_5cc130b34b.jpg
-    filename: >-
-      best_smart_home_devices_for_students_and_share_hou_gallery_1_5cc130b34b.jpg
-    mimeType: image/jpeg
-    filesize: 49386
-    width: 1024
-    height: 768
-  - id: 93
-    legacyId: '7520'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.189Z'
-    createdAt: '2026-10-16T16:37:23.080Z'
-    url: >-
-      /media/uploads/best_smart_home_devices_for_students_and_share_hou_gallery_2_3d70ebb790.jpg
-    filename: >-
-      best_smart_home_devices_for_students_and_share_hou_gallery_2_3d70ebb790.jpg
-    mimeType: image/jpeg
-    filesize: 62087
-    width: 1024
-    height: 768
-postType: buying-guide
-publishedAt: '2026-10-06T22:52:20.192Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: Share House Smart Home Gear for Students
-seoDescription: >-
-  A practical Australian buying guide to smart plugs, speakers and streaming
-  devices that suit students and share houses — no drilling, easy to split, easy
-seoKeywords: >-
-  smart home devices for share houses, smart home for students australia, smart
-  plug share house, renter friendly smart home, share house smart speaker
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17abf
+    answer: A single smart plug is usually the cheapest entry point, since it plugs into an existing power point and controls whatever appliance is already connected — a lamp, fan, or heater. It needs no installation, works with a phone app, and is easy for one housemate to own outright without splitting costs with anyone else.
     question: What's the cheapest way to start a smart home in a share house?
-    answer: >-
-      A single smart plug is usually the cheapest entry point, since it plugs
-      into an existing power point and controls whatever appliance is already
-      connected — a lamp, fan, or heater. It needs no installation, works with a
-      phone app, and is easy for one housemate to own outright without splitting
-      costs with anyone else.
   - id: 6ad252dba25e2c0240e17ac0
+    answer: Plug-in devices like smart plugs, streaming sticks, and smart speakers generally don't require landlord approval because they don't alter the property. Anything involving drilling, fixed wiring, or permanent fittings is a different matter and should be checked against your lease terms, ideally with your property manager, before installing.
     question: Can I install smart home devices if I'm renting?
-    answer: >-
-      Plug-in devices like smart plugs, streaming sticks, and smart speakers
-      generally don't require landlord approval because they don't alter the
-      property. Anything involving drilling, fixed wiring, or permanent fittings
-      is a different matter and should be checked against your lease terms,
-      ideally with your property manager, before installing.
   - id: 6ad252dba25e2c0240e17ac1
+    answer: It depends on the device. Personal items like a smart plug in someone's own room can sit on that person's individual account. Shared devices, like a common-area speaker or streaming box, are usually easier managed under one agreed account, with a plan for what happens to access if that person moves out.
     question: Do share house housemates need separate accounts for smart devices?
-    answer: >-
-      It depends on the device. Personal items like a smart plug in someone's
-      own room can sit on that person's individual account. Shared devices, like
-      a common-area speaker or streaming box, are usually easier managed under
-      one agreed account, with a plan for what happens to access if that person
-      moves out.
   - id: 6ad252dba25e2c0240e17ac2
+    answer: A hub can be worthwhile for a stable household with several smart devices from different brands, since it brings everything into one app. For share houses with high turnover or only a few devices, the ownership and account-transfer issues that come with a shared hub often outweigh the convenience.
     question: Is a smart home hub worth buying for a share house?
-    answer: >-
-      A hub can be worthwhile for a stable household with several smart devices
-      from different brands, since it brings everything into one app. For share
-      houses with high turnover or only a few devices, the ownership and
-      account-transfer issues that come with a shared hub often outweigh the
-      convenience.
   - id: 6ad252dba25e2c0240e17ac3
+    answer: Most plug-in devices, like smart plugs, speakers, and streaming boxes, will work in a new rental because they just need a standard 240V power point and a Wi-Fi connection. You'll typically need to reconnect them to the new home's Wi-Fi network, but the hardware itself moves with you.
     question: Will smart home devices still work if I move to a new rental?
-    answer: >-
-      Most plug-in devices, like smart plugs, speakers, and streaming boxes,
-      will work in a new rental because they just need a standard 240V power
-      point and a Wi-Fi connection. You'll typically need to reconnect them to
-      the new home's Wi-Fi network, but the hardware itself moves with you.
   - id: 6ad252dba25e2c0240e17ac4
+    answer: No, none of the devices covered in this guide require an electrician, since they all plug into existing power points rather than connecting to fixed wiring. If your share house later considers anything involving switchboard work or wired-in fittings, that job should be done by a licensed electrician.
     question: Do I need an electrician for any of these devices?
-    answer: >-
-      No, none of the devices covered in this guide require an electrician,
-      since they all plug into existing power points rather than connecting to
-      fixed wiring. If your share house later considers anything involving
-      switchboard work or wired-in fittings, that job should be done by a
-      licensed electrician.
+slug: smart-home-devices-students-share-houses
+title: 'Share House Smart Home: Gear That''s Cheap to Split and Easy to Move'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: 'Living with housemates or renting on a student budget? Here are the smart home devices that suit share houses best: cheap to buy, easy to split, and simple to take with you when the lease ends.'
+gallery:
+  - id: 92
+    alt: ''
+    url: /media/uploads/best_smart_home_devices_for_students_and_share_hou_gallery_1_5cc130b34b.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: best_smart_home_devices_for_students_and_share_hou_gallery_1_5cc130b34b.jpg
+    filesize: 49386
+    legacyId: '7521'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.075Z'
+    updatedAt: '2026-10-18T01:47:52.184Z'
+  - id: 93
+    alt: ''
+    url: /media/uploads/best_smart_home_devices_for_students_and_share_hou_gallery_2_3d70ebb790.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: best_smart_home_devices_for_students_and_share_hou_gallery_2_3d70ebb790.jpg
+    filesize: 62087
+    legacyId: '7520'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.080Z'
+    updatedAt: '2026-10-18T01:47:52.189Z'
+featured: false
+legacyId: tdmr7lvhi3qixkzmp6f9j013
+postType: buying-guide
+seoTitle: Share House Smart Home Gear for Students
+createdAt: '2026-09-28T21:31:34.180Z'
+updatedAt: '2026-10-18T00:54:59.244Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.244Z'
-createdAt: '2026-09-28T21:31:34.180Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 91
+  alt: ''
+  url: /media/uploads/best_smart_home_devices_for_students_and_share_hou_cover_27e335e9f3.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: best_smart_home_devices_for_students_and_share_hou_cover_27e335e9f3.jpg
+  filesize: 68412
+  legacyId: '7519'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.070Z'
+  updatedAt: '2026-10-18T01:47:52.179Z'
+publishedAt: '2026-10-06T22:52:20.192Z'
+seoKeywords: smart home devices for share houses, smart home for students australia, smart plug share house, renter friendly smart home, share house smart speaker
+keyTakeaways: 'Stick to plug-in, portable gear: smart plugs for individual rooms, a shared smart speaker for the kitchen or lounge, and a streaming device for the common TV. They''re cheap to split, need no drilling or wiring, and pack up easily at the end of a lease. Most share houses with only a handful of devices are better off skipping a hub.'
+seoDescription: A practical Australian buying guide to smart plugs, speakers and streaming devices that suit students and share houses — no drilling, easy to split, easy
+readingTimeMinutes: 9
 ---
 For students and share houses, the best smart home devices are plug-in and portable rather than wired in: smart plugs, a smart speaker, and a streaming device for the shared TV. They're cheap to split between housemates, need no drilling, and pack up easily when someone moves out at the end of a lease.
 

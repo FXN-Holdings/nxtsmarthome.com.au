@@ -1,23 +1,55 @@
 ---
 id: 67
-legacyId: v0ezs5ktpzvkuee4wl5jcpam
-title: 'Echo Show vs Google Nest Hub: Which Smart Display Is Better?'
+faq:
+  - id: 6ad252dba25e2c0240e17a77
+    answer: The Echo Show 10 is built specifically for video calls, with a screen that turns to follow you around the room as you move. The Nest Hub (2nd Gen) doesn't include a camera on the unit, so it isn't designed for video calling in the same way. If video calls are a priority, the Echo Show 10 is the more purpose-built option of the two.
+    question: Which is better for video calls, Echo Show or Nest Hub?
+  - id: 6ad252dba25e2c0240e17a78
+    answer: Generally, smart displays work best within their own ecosystem. The Nest Hub is built around Google Assistant, while the Echo Show runs on Alexa. Some third-party smart home devices support both platforms, but the display itself will typically only respond to its native assistant, so mixing brands can mean running two separate apps.
+    question: Can I use a Google Nest Hub with Alexa devices, or vice versa?
+  - id: 6ad252dba25e2c0240e17a79
+    answer: It's positioned as a bedside display with sleep sensing, and its smaller size compared with the Echo Show 10 suits a bedside table better than a larger, motorised unit. If you want a screen mainly for alarms, weather, and a quiet night-time interface, it's a reasonable fit for that role.
+    question: Is the Google Nest Hub good for a bedroom?
+  - id: 6ad252dba25e2c0240e17a7a
+    answer: No, both work as standalone devices for music, weather, timers, and video calls out of the box. A separate hub becomes relevant only if you're connecting devices that use specific protocols, such as Zigbee, which is where a speaker with a built-in hub, like the Echo 4th Gen, can help simplify things on the Alexa side.
+    question: Do I need a smart home hub to use these displays?
+  - id: 6ad252dba25e2c0240e17a7b
+    answer: Both devices rely on power and an internet connection to function normally, so they won't work as intended during an outage or Wi-Fi dropout. Some basic clock or timer functions may persist briefly, but voice commands, video calls and streaming all depend on connectivity.
+    question: Will a smart display work during a power outage or Wi-Fi dropout?
+  - id: 6ad252dba25e2c0240e17a7c
+    answer: It can simplify day-to-day use, since a matching camera and display (for example, a Google Nest Cam with a Nest Hub) are designed to work together in the same app, meaning you can view camera feeds directly on the display without extra setup. This isn't essential, but it does reduce the number of apps you need to manage.
+    question: Is it worth buying both a camera and a display from the same ecosystem?
 slug: echo-show-vs-nest-hub
-excerpt: >-
-  Comparing the Amazon Echo Show 10 and Google Nest Hub for Australian homes,
-  covering ecosystem fit, bedside use, video calls, and how each pairs with
-  cameras and speakers.
-keyTakeaways: >-
-  Neither is outright better, so pick the one that matches the voice assistant
-  your other devices already use. The Echo Show 10 suits Alexa households
-  wanting a screen that turns to follow you during video calls, while the
-  smaller Nest Hub suits Google Home users after a bedside display with sleep
-  sensing, though it has no camera for video calls.
+title: 'Echo Show vs Google Nest Hub: Which Smart Display Is Better?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
 compare:
-  title: Echo Show 10 vs Nest Hub at a glance
-  products:
-    - amazon-echo-show-10-3rd-gen-hd-display
-    - google-nest-hub-2nd-gen-smart-display
   rows:
     - label: Voice assistant
       values:
@@ -47,154 +79,69 @@ compare:
       values:
         - Supplied 240V plug pack, no wiring needed
         - Supplied 240V plug pack, no wiring needed
-coverImage:
-  id: 28
-  legacyId: '7440'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.348Z'
-  createdAt: '2026-10-16T16:37:22.749Z'
-  url: >-
-    /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_cover_4030cb074b.jpg
-  filename: echo_show_vs_google_nest_hub_which_smart_display_i_cover_4030cb074b.jpg
-  mimeType: image/jpeg
-  filesize: 51142
-  width: 1024
-  height: 576
+  title: Echo Show 10 vs Nest Hub at a glance
+  products:
+    - amazon-echo-show-10-3rd-gen-hd-display
+    - google-nest-hub-2nd-gen-smart-display
+excerpt: Comparing the Amazon Echo Show 10 and Google Nest Hub for Australian homes, covering ecosystem fit, bedside use, video calls, and how each pairs with cameras and speakers.
 gallery:
   - id: 29
-    legacyId: '7441'
     alt: ''
+    url: /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_gallery_1_93e93d36be.jpg
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.354Z'
-    createdAt: '2026-10-16T16:37:22.755Z'
-    url: >-
-      /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_gallery_1_93e93d36be.jpg
-    filename: >-
-      echo_show_vs_google_nest_hub_which_smart_display_i_gallery_1_93e93d36be.jpg
-    mimeType: image/jpeg
+    filename: echo_show_vs_google_nest_hub_which_smart_display_i_gallery_1_93e93d36be.jpg
     filesize: 48201
-    width: 1024
-    height: 768
-  - id: 30
-    legacyId: '7439'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.359Z'
-    createdAt: '2026-10-16T16:37:22.760Z'
-    url: >-
-      /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_gallery_2_968f06f295.jpg
-    filename: >-
-      echo_show_vs_google_nest_hub_which_smart_display_i_gallery_2_968f06f295.jpg
+    legacyId: '7441'
     mimeType: image/jpeg
-    filesize: 97401
+    createdAt: '2026-10-16T16:37:22.755Z'
+    updatedAt: '2026-10-18T01:47:52.354Z'
+  - id: 30
+    alt: ''
+    url: /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_gallery_2_968f06f295.jpg
     width: 1024
     height: 768
-postType: product-comparison
-publishedAt: '2026-10-06T18:42:58.636Z'
+    caption: AI-generated illustration
+    filename: echo_show_vs_google_nest_hub_which_smart_display_i_gallery_2_968f06f295.jpg
+    filesize: 97401
+    legacyId: '7439'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.760Z'
+    updatedAt: '2026-10-18T01:47:52.359Z'
 featured: false
-readingTimeMinutes: 7
+legacyId: v0ezs5ktpzvkuee4wl5jcpam
+postType: product-comparison
 seoTitle: Echo Show vs Google Nest Hub for Australian Homes
-seoDescription: >-
-  Comparing the Amazon Echo Show 10 and Google Nest Hub for Australian
-  homes—ecosystem fit, video calls, bedside use, and pairing with cameras and
-  speakers.
-seoKeywords: >-
-  echo show vs google nest hub, smart display comparison australia, amazon echo
-  show 10, google nest hub 2nd gen, alexa vs google assistant smart home
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17a77
-    question: 'Which is better for video calls, Echo Show or Nest Hub?'
-    answer: >-
-      The Echo Show 10 is built specifically for video calls, with a screen that
-      turns to follow you around the room as you move. The Nest Hub (2nd Gen)
-      doesn't include a camera on the unit, so it isn't designed for video
-      calling in the same way. If video calls are a priority, the Echo Show 10
-      is the more purpose-built option of the two.
-  - id: 6ad252dba25e2c0240e17a78
-    question: 'Can I use a Google Nest Hub with Alexa devices, or vice versa?'
-    answer: >-
-      Generally, smart displays work best within their own ecosystem. The Nest
-      Hub is built around Google Assistant, while the Echo Show runs on Alexa.
-      Some third-party smart home devices support both platforms, but the
-      display itself will typically only respond to its native assistant, so
-      mixing brands can mean running two separate apps.
-  - id: 6ad252dba25e2c0240e17a79
-    question: Is the Google Nest Hub good for a bedroom?
-    answer: >-
-      It's positioned as a bedside display with sleep sensing, and its smaller
-      size compared with the Echo Show 10 suits a bedside table better than a
-      larger, motorised unit. If you want a screen mainly for alarms, weather,
-      and a quiet night-time interface, it's a reasonable fit for that role.
-  - id: 6ad252dba25e2c0240e17a7a
-    question: Do I need a smart home hub to use these displays?
-    answer: >-
-      No, both work as standalone devices for music, weather, timers, and video
-      calls out of the box. A separate hub becomes relevant only if you're
-      connecting devices that use specific protocols, such as Zigbee, which is
-      where a speaker with a built-in hub, like the Echo 4th Gen, can help
-      simplify things on the Alexa side.
-  - id: 6ad252dba25e2c0240e17a7b
-    question: Will a smart display work during a power outage or Wi-Fi dropout?
-    answer: >-
-      Both devices rely on power and an internet connection to function
-      normally, so they won't work as intended during an outage or Wi-Fi
-      dropout. Some basic clock or timer functions may persist briefly, but
-      voice commands, video calls and streaming all depend on connectivity.
-  - id: 6ad252dba25e2c0240e17a7c
-    question: Is it worth buying both a camera and a display from the same ecosystem?
-    answer: >-
-      It can simplify day-to-day use, since a matching camera and display (for
-      example, a Google Nest Cam with a Nest Hub) are designed to work together
-      in the same app, meaning you can view camera feeds directly on the display
-      without extra setup. This isn't essential, but it does reduce the number
-      of apps you need to manage.
+createdAt: '2026-09-24T05:08:25.258Z'
+updatedAt: '2026-10-18T00:55:16.765Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:55:16.765Z'
-createdAt: '2026-09-24T05:08:25.258Z'
-_status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 28
+  alt: ''
+  url: /media/uploads/echo_show_vs_google_nest_hub_which_smart_display_i_cover_4030cb074b.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: echo_show_vs_google_nest_hub_which_smart_display_i_cover_4030cb074b.jpg
+  filesize: 51142
+  legacyId: '7440'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.749Z'
+  updatedAt: '2026-10-18T01:47:52.348Z'
+publishedAt: '2026-10-06T18:42:58.636Z'
+seoKeywords: echo show vs google nest hub, smart display comparison australia, amazon echo show 10, google nest hub 2nd gen, alexa vs google assistant smart home
+keyTakeaways: Neither is outright better, so pick the one that matches the voice assistant your other devices already use. The Echo Show 10 suits Alexa households wanting a screen that turns to follow you during video calls, while the smaller Nest Hub suits Google Home users after a bedside display with sleep sensing, though it has no camera for video calls.
+seoDescription: Comparing the Amazon Echo Show 10 and Google Nest Hub for Australian homes—ecosystem fit, video calls, bedside use, and pairing with cameras and speakers.
+readingTimeMinutes: 7
 ---
 The Amazon Echo Show 10 suits households already using Alexa who want a screen that turns to face you during video calls. The Google Nest Hub suits Google Home users after a compact bedside display with sleep sensing. Neither is outright better—the right pick depends on which voice assistant and smart home ecosystem your other devices already use.
 

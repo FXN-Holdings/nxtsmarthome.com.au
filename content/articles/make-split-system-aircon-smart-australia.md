@@ -1,154 +1,98 @@
 ---
 id: 4
-legacyId: jvov9czdvvon0yms4bvkrl86
-title: How to Make Your Split System Air Conditioner Smart (Without Replacing It)
+faq:
+  - id: 6ad252daa25e2c0240e17935
+    answer: Because infrared controllers are one-way. They send the same signal your remote does and assume the command worked. If someone used the physical remote, or the signal was blocked, the app's idea of the state drifts out of sync. Controllers with an IR receiver watch for remote presses and update themselves, and a room temperature sensor or power monitor helps a basic blaster infer the real state.
+    question: Why does my smart home say the aircon is on when it is off?
+  - id: 6ad252daa25e2c0240e17936
+    answer: 'Not for a plug-in infrared controller, which runs from a USB power supply and does not touch the air conditioner. Manufacturer Wi-Fi adaptors that connect to the indoor unit''s control board are different: some manufacturers say they should only be fitted by an authorised installer, and electrical work is regulated by each state and territory. Check with the manufacturer, your installer and your state''s electrical safety regulator.'
+    question: Do I need an electrician to add app control to my split system?
+  - id: 6ad252daa25e2c0240e17937
+    answer: 'A plug-in infrared controller sits outside the unit and simply mimics your remote, so it does not involve opening the air conditioner. An adaptor that connects inside the indoor unit is different: use the manufacturer''s own adaptor where possible, have it fitted by the installer the manufacturer specifies, and check your warranty terms before anyone opens the unit.'
+    question: Will a smart controller void my air conditioner warranty?
+  - id: 6ad252daa25e2c0240e17938
+    answer: Usually not with an infrared controller, because ducted systems generally use a wall controller rather than an infrared remote. Many ducted manufacturers offer their own Wi-Fi adaptor or app-capable controller, and there are third-party controllers designed for ducted zoning. Treat it as a job for your installer.
+    question: Can I control a ducted system this way?
+  - id: 6ad252daa25e2c0240e17939
+    answer: Many of these controllers, including the Sensibo Air, connect on 2.4GHz only. If your router combines 2.4GHz and 5GHz under one network name and pairing fails, check your router settings for a way to separate the bands during setup, and make sure the controller is within good Wi-Fi range.
+    question: Why won't my IR controller connect to my Wi-Fi?
+  - id: 6ad252daa25e2c0240e1793a
+    answer: For many homes, yes. Government energy advice puts heating and cooling at roughly 20 to 50 per cent of home energy use depending on climate zone. Most of the benefit comes from not running the aircon when nobody is home, pre-conditioning instead of running all afternoon, and sensible setpoints, rather than from the device itself.
+    question: Is it worth automating air conditioning at all?
 slug: make-split-system-aircon-smart-australia
-excerpt: >-
-  You rarely need a new air conditioner to get app, voice and geofenced control.
-  Here is how smart IR controllers, manufacturer Wi-Fi adaptors and wired
-  controllers compare for Australian split systems, where to put an IR
-  controller, how to set it up, and when the job needs an installer.
-keyTakeaways: >-
-  A smart infrared controller placed in line of sight of the indoor unit copies
-  your existing remote and adds app, voice and geofenced control with no wiring,
-  but basic models cannot tell whether the aircon is actually on. Sensor-led
-  controllers such as the Sensibo Air add room temperature and humidity readings
-  and watch for remote presses, while a manufacturer Wi-Fi adaptor gives true
-  two-way status on compatible units and some must be fitted by an authorised
-  installer.
-coverImage:
-  id: 107
-  legacyId: '3942'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.742Z'
-  createdAt: '2026-10-16T16:37:23.145Z'
-  url: >-
-    /media/uploads/How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.webp
-  filename: >-
-    How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.jpg
-  mimeType: image/jpeg
-  filesize: 147944
-  width: 1536
-  height: 768
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/make-split-system-aircon-smart-australia.webp
-coverImageAlt: How to Make Your Split System Air Conditioner Smart (Without Replacing It)
-gallery: []
-postType: how-to-guide
-publishDate: '2026-05-28T00:00:00.000Z'
-dateModified: '2026-09-24T10:51:32.036Z'
-publishedAt: '2026-10-06T22:52:20.706Z'
-featured: false
 tags:
   - Air conditioning
   - Climate
   - Automation
   - Setup
-readingTimeMinutes: 5
-seoTitle: Make Your Split System Smart Without Replacing It
-seoDescription: >-
-  Add app and voice control to an existing Australian split system: IR
-  controllers vs Wi-Fi adaptors, placement, setup and when to call an installer.
-sourceUrl: 'https://nxtsmarthome.com.au/climate/make-split-system-aircon-smart-australia/'
+title: How to Make Your Split System Air Conditioner Smart (Without Replacing It)
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17935
-    question: Why does my smart home say the aircon is on when it is off?
-    answer: >-
-      Because infrared controllers are one-way. They send the same signal your
-      remote does and assume the command worked. If someone used the physical
-      remote, or the signal was blocked, the app's idea of the state drifts out
-      of sync. Controllers with an IR receiver watch for remote presses and
-      update themselves, and a room temperature sensor or power monitor helps a
-      basic blaster infer the real state.
-  - id: 6ad252daa25e2c0240e17936
-    question: Do I need an electrician to add app control to my split system?
-    answer: >-
-      Not for a plug-in infrared controller, which runs from a USB power supply
-      and does not touch the air conditioner. Manufacturer Wi-Fi adaptors that
-      connect to the indoor unit's control board are different: some
-      manufacturers say they should only be fitted by an authorised installer,
-      and electrical work is regulated by each state and territory. Check with
-      the manufacturer, your installer and your state's electrical safety
-      regulator.
-  - id: 6ad252daa25e2c0240e17937
-    question: Will a smart controller void my air conditioner warranty?
-    answer: >-
-      A plug-in infrared controller sits outside the unit and simply mimics your
-      remote, so it does not involve opening the air conditioner. An adaptor
-      that connects inside the indoor unit is different: use the manufacturer's
-      own adaptor where possible, have it fitted by the installer the
-      manufacturer specifies, and check your warranty terms before anyone opens
-      the unit.
-  - id: 6ad252daa25e2c0240e17938
-    question: Can I control a ducted system this way?
-    answer: >-
-      Usually not with an infrared controller, because ducted systems generally
-      use a wall controller rather than an infrared remote. Many ducted
-      manufacturers offer their own Wi-Fi adaptor or app-capable controller, and
-      there are third-party controllers designed for ducted zoning. Treat it as
-      a job for your installer.
-  - id: 6ad252daa25e2c0240e17939
-    question: Why won't my IR controller connect to my Wi-Fi?
-    answer: >-
-      Many of these controllers, including the Sensibo Air, connect on 2.4GHz
-      only. If your router combines 2.4GHz and 5GHz under one network name and
-      pairing fails, check your router settings for a way to separate the bands
-      during setup, and make sure the controller is within good Wi-Fi range.
-  - id: 6ad252daa25e2c0240e1793a
-    question: Is it worth automating air conditioning at all?
-    answer: >-
-      For many homes, yes. Government energy advice puts heating and cooling at
-      roughly 20 to 50 per cent of home energy use depending on climate zone.
-      Most of the benefit comes from not running the aircon when nobody is home,
-      pre-conditioning instead of running all afternoon, and sensible setpoints,
-      rather than from the device itself.
+_status: published
+excerpt: You rarely need a new air conditioner to get app, voice and geofenced control. Here is how smart IR controllers, manufacturer Wi-Fi adaptors and wired controllers compare for Australian split systems, where to put an IR controller, how to set it up, and when the job needs an installer.
+gallery: []
+featured: false
+legacyId: jvov9czdvvon0yms4bvkrl86
+postType: how-to-guide
+seoTitle: Make Your Split System Smart Without Replacing It
+createdAt: '2026-08-13T00:43:43.773Z'
+sourceUrl: https://nxtsmarthome.com.au/climate/make-split-system-aircon-smart-australia/
+updatedAt: '2026-10-18T01:35:14.192Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.192Z'
-createdAt: '2026-08-13T00:43:43.773Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 107
+  alt: ''
+  url: /media/uploads/How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.webp
+  width: 1536
+  height: 768
+  caption: AI-generated illustration
+  filename: How_to_Make_Your_Split_System_Air_Conditioner_Smart_Without_Replacing_It_25feffddea.jpg
+  filesize: 147944
+  legacyId: '3942'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.145Z'
+  updatedAt: '2026-10-18T01:47:52.742Z'
+publishDate: '2026-05-28T00:00:00.000Z'
+publishedAt: '2026-10-06T22:52:20.706Z'
+dateModified: '2026-09-24T10:51:32.036Z'
+keyTakeaways: A smart infrared controller placed in line of sight of the indoor unit copies your existing remote and adds app, voice and geofenced control with no wiring, but basic models cannot tell whether the aircon is actually on. Sensor-led controllers such as the Sensibo Air add room temperature and humidity readings and watch for remote presses, while a manufacturer Wi-Fi adaptor gives true two-way status on compatible units and some must be fitted by an authorised installer.
+coverImageAlt: How to Make Your Split System Air Conditioner Smart (Without Replacing It)
+coverImageUrl: https://nxtsmarthome.com.au/covers/make-split-system-aircon-smart-australia.webp
+seoDescription: 'Add app and voice control to an existing Australian split system: IR controllers vs Wi-Fi adaptors, placement, setup and when to call an installer.'
+readingTimeMinutes: 5
 ---
 Most smart home advice about climate control is written for American central heating and cooling with a single wall thermostat. That is not how most Australian homes work.
 

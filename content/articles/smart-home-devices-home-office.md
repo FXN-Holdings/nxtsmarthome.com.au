@@ -1,165 +1,113 @@
 ---
 id: 71
-legacyId: ty4r1f37ltwpjod6hi08nzg2
-title: 'Smarter Home Office: Power, Air, Voice Control and Security'
-slug: smart-home-devices-home-office
-excerpt: >-
-  A practical guide to smart home devices that genuinely help a home office run
-  better, covering energy monitoring, air quality, voice control and security,
-  with buying and setup tips for Australian renters and homeowners.
-keyTakeaways: >-
-  Start with a smart plug with energy monitoring to track and switch off desk
-  gear, then add an air purifier suited to a small room, a smart speaker for
-  hands-free timers and reminders, and an indoor camera if you keep valuable
-  equipment there. All of them plug in without rewiring, so add one or two at a
-  time and keep what earns its place.
-coverImage:
-  id: 94
-  legacyId: '7460'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.289Z'
-  createdAt: '2026-10-16T16:37:23.085Z'
-  url: >-
-    /media/uploads/best_smart_home_devices_for_a_home_office_cover_6353331973.jpg
-  filename: best_smart_home_devices_for_a_home_office_cover_6353331973.jpg
-  mimeType: image/jpeg
-  filesize: 47459
-  width: 1024
-  height: 576
-gallery:
-  - id: 95
-    legacyId: '7459'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.293Z'
-    createdAt: '2026-10-16T16:37:23.089Z'
-    url: >-
-      /media/uploads/best_smart_home_devices_for_a_home_office_gallery_1_6da725a250.jpg
-    filename: best_smart_home_devices_for_a_home_office_gallery_1_6da725a250.jpg
-    mimeType: image/jpeg
-    filesize: 47367
-    width: 1024
-    height: 768
-  - id: 96
-    legacyId: '7461'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.297Z'
-    createdAt: '2026-10-16T16:37:23.094Z'
-    url: >-
-      /media/uploads/best_smart_home_devices_for_a_home_office_gallery_2_3a31a7a5a4.jpg
-    filename: best_smart_home_devices_for_a_home_office_gallery_2_3a31a7a5a4.jpg
-    mimeType: image/jpeg
-    filesize: 89622
-    width: 1024
-    height: 768
-postType: buying-guide
-publishedAt: '2026-10-06T22:52:20.255Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: 'Smart Devices for a Home Office: Power, Air and Voice'
-seoDescription: >-
-  A practical Australian buying guide to smart plugs, air purifiers, speakers
-  and cameras for a home office, with setup tips for renters and strata.
-seoKeywords: >-
-  smart home office devices australia, smart plug home office, air purifier home
-  office, smart speaker for work from home, home office security camera
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a8f
+    answer: No. Each of the devices covered here, including the Tapo P110 smart plug, Tapo C220 camera, Breville purifier and Echo Dot Max speaker, can be set up and controlled through its own app without a separate hub. A hub becomes more useful once you're running several devices across different brands and want unified automation or scheduling.
     question: Do I need a smart hub to use these home office devices?
-    answer: >-
-      No. Each of the devices covered here, including the Tapo P110 smart plug,
-      Tapo C220 camera, Breville purifier and Echo Dot Max speaker, can be set
-      up and controlled through its own app without a separate hub. A hub
-      becomes more useful once you're running several devices across different
-      brands and want unified automation or scheduling.
   - id: 6ad252dba25e2c0240e17a90
+    answer: A smart plug with energy monitoring shows you how much power a connected device is drawing, which can help you identify things left running unnecessarily, like a monitor on standby overnight. Whether that translates into meaningful savings depends on what you plug in and how you act on the information; the plug itself doesn't reduce consumption on its own.
     question: Will a smart plug actually reduce my home office power bill?
-    answer: >-
-      A smart plug with energy monitoring shows you how much power a connected
-      device is drawing, which can help you identify things left running
-      unnecessarily, like a monitor on standby overnight. Whether that
-      translates into meaningful savings depends on what you plug in and how you
-      act on the information; the plug itself doesn't reduce consumption on its
-      own.
   - id: 6ad252dba25e2c0240e17a91
+    answer: It can be, particularly in a shared household or if the camera's field of view extends beyond your desk. It's worth positioning the camera thoughtfully, telling household members it's there, and using a strong password on the associated account. We wouldn't treat any specific privacy rule as settled law here, so use your own judgement about placement.
     question: Is an indoor camera in a home office a privacy concern?
-    answer: >-
-      It can be, particularly in a shared household or if the camera's field of
-      view extends beyond your desk. It's worth positioning the camera
-      thoughtfully, telling household members it's there, and using a strong
-      password on the associated account. We wouldn't treat any specific privacy
-      rule as settled law here, so use your own judgement about placement.
   - id: 6ad252dba25e2c0240e17a92
+    answer: Generally yes, since both plug into a standard power point and connect over Wi-Fi without needing fixed wiring. If you want to mount a camera on a wall or shelf, check your lease for what's allowed and prefer removable mounting options over drilling where possible.
     question: Can I set up a home office camera or smart plug as a renter?
-    answer: >-
-      Generally yes, since both plug into a standard power point and connect
-      over Wi-Fi without needing fixed wiring. If you want to mount a camera on
-      a wall or shelf, check your lease for what's allowed and prefer removable
-      mounting options over drilling where possible.
   - id: 6ad252dba25e2c0240e17a93
+    answer: There's no fixed number, but starting with one or two devices that solve a specific problem, such as a smart plug for power monitoring or a purifier for air quality, lets you evaluate whether the app and routine actually fit your day before adding more. Overloading a small room with devices and apps can create more hassle than it solves.
     question: How many smart devices should I start with in a home office?
-    answer: >-
-      There's no fixed number, but starting with one or two devices that solve a
-      specific problem, such as a smart plug for power monitoring or a purifier
-      for air quality, lets you evaluate whether the app and routine actually
-      fit your day before adding more. Overloading a small room with devices and
-      apps can create more hassle than it solves.
   - id: 6ad252dba25e2c0240e17a94
+    answer: The devices discussed here are designed to work with standard 240V Australian power points and typical home Wi-Fi networks. If you're considering anything beyond plug-in devices, such as new wiring or a hardwired camera, it's best to consult a licensed electrician to ensure the work meets AS/NZS requirements.
     question: Do these devices work with the electrical setup in Australian homes?
-    answer: >-
-      The devices discussed here are designed to work with standard 240V
-      Australian power points and typical home Wi-Fi networks. If you're
-      considering anything beyond plug-in devices, such as new wiring or a
-      hardwired camera, it's best to consult a licensed electrician to ensure
-      the work meets AS/NZS requirements.
+slug: smart-home-devices-home-office
+title: 'Smarter Home Office: Power, Air, Voice Control and Security'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical guide to smart home devices that genuinely help a home office run better, covering energy monitoring, air quality, voice control and security, with buying and setup tips for Australian renters and homeowners.
+gallery:
+  - id: 95
+    alt: ''
+    url: /media/uploads/best_smart_home_devices_for_a_home_office_gallery_1_6da725a250.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: best_smart_home_devices_for_a_home_office_gallery_1_6da725a250.jpg
+    filesize: 47367
+    legacyId: '7459'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.089Z'
+    updatedAt: '2026-10-18T01:47:52.293Z'
+  - id: 96
+    alt: ''
+    url: /media/uploads/best_smart_home_devices_for_a_home_office_gallery_2_3a31a7a5a4.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: best_smart_home_devices_for_a_home_office_gallery_2_3a31a7a5a4.jpg
+    filesize: 89622
+    legacyId: '7461'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.094Z'
+    updatedAt: '2026-10-18T01:47:52.297Z'
+featured: false
+legacyId: ty4r1f37ltwpjod6hi08nzg2
+postType: buying-guide
+seoTitle: 'Smart Devices for a Home Office: Power, Air and Voice'
+createdAt: '2026-09-24T21:32:40.930Z'
+updatedAt: '2026-10-18T00:54:59.106Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.106Z'
-createdAt: '2026-09-24T21:32:40.930Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 94
+  alt: ''
+  url: /media/uploads/best_smart_home_devices_for_a_home_office_cover_6353331973.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: best_smart_home_devices_for_a_home_office_cover_6353331973.jpg
+  filesize: 47459
+  legacyId: '7460'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.085Z'
+  updatedAt: '2026-10-18T01:47:52.289Z'
+publishedAt: '2026-10-06T22:52:20.255Z'
+seoKeywords: smart home office devices australia, smart plug home office, air purifier home office, smart speaker for work from home, home office security camera
+keyTakeaways: Start with a smart plug with energy monitoring to track and switch off desk gear, then add an air purifier suited to a small room, a smart speaker for hands-free timers and reminders, and an indoor camera if you keep valuable equipment there. All of them plug in without rewiring, so add one or two at a time and keep what earns its place.
+seoDescription: A practical Australian buying guide to smart plugs, air purifiers, speakers and cameras for a home office, with setup tips for renters and strata.
+readingTimeMinutes: 9
 ---
 The best smart home devices for a home office in Australia are a smart plug with energy monitoring, an air purifier suited to a small room, and a smart speaker for hands-free scheduling. Rounding out the list is an indoor security camera, for reassurance around expensive gear. Together they cover power costs, air quality, daily routines and equipment security without any rewiring.
 

@@ -1,171 +1,114 @@
 ---
 id: 65
-legacyId: kzntmr7kt5n24ff73gn28thf
-title: 'Smart Lighting for Kids'' Rooms: Night Lights and Wake-Up Routines'
-slug: smart-lighting-kids-rooms
-excerpt: >-
-  A practical guide to setting up smart night lights and gentle wake-up lighting
-  in Australian kids' rooms, covering bulb choice, colour, automations, and safe
-  wall control for parents and children.
-keyTakeaways: >-
-  Use a dimmable smart bulb set to a very low warm or amber glow as the night
-  light, aimed at a wall or ceiling rather than the bed, and schedule a 15 to 30
-  minute dim-to-bright ramp before wake time. Add a battery-powered wireless
-  switch so nobody needs a phone at 2am, and keep the automations simple enough
-  for a babysitter.
-coverImage:
-  id: 67
-  legacyId: '7435'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.363Z'
-  createdAt: '2026-10-16T16:37:22.948Z'
-  url: >-
-    /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_cover_aa155070f2.jpg
-  filename: smart_lighting_for_kids_rooms_night_lights_and_wak_cover_aa155070f2.jpg
-  mimeType: image/jpeg
-  filesize: 51739
-  width: 1024
-  height: 576
-gallery:
-  - id: 68
-    legacyId: '7434'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.368Z'
-    createdAt: '2026-10-16T16:37:22.952Z'
-    url: >-
-      /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_1_da7f7eff7d.jpg
-    filename: >-
-      smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_1_da7f7eff7d.jpg
-    mimeType: image/jpeg
-    filesize: 48719
-    width: 1024
-    height: 768
-  - id: 69
-    legacyId: '7433'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.373Z'
-    createdAt: '2026-10-16T16:37:22.957Z'
-    url: >-
-      /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_2_7b355856b1.jpg
-    filename: >-
-      smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_2_7b355856b1.jpg
-    mimeType: image/jpeg
-    filesize: 84898
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-24T04:08:13.661Z'
-publishedAt: '2026-10-06T18:43:00.131Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: 'Smart Lighting for Kids'' Rooms: Night Lights and Wake-Up'
-seoDescription: >-
-  How to set up smart night lights and gentle wake-up lighting routines in
-  Australian kids' rooms, including bulb choice, wall switches, and
-  rental-friendly
-seoKeywords: >-
-  smart night light for kids, kids room smart lighting Australia, smart wake up
-  light, smart bulb night light, gentle wake up routine lighting
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a6b
+    answer: A warm amber or warm white tone is generally considered gentler than cool white or blue light for winding down and staying settled overnight. Many parents dim it as low as the bulb allows and position it away from direct eye contact with the bed, rather than relying on colour alone to make it "sleep friendly."
     question: What's the best colour for a kids' night light?
-    answer: >-
-      A warm amber or warm white tone is generally considered gentler than cool
-      white or blue light for winding down and staying settled overnight. Many
-      parents dim it as low as the bulb allows and position it away from direct
-      eye contact with the bed, rather than relying on colour alone to make it
-      "sleep friendly."
   - id: 6ad252dba25e2c0240e17a6c
+    answer: Yes, most smart bulb apps let you schedule a gradual brightness increase over a set period, effectively simulating a slow sunrise before a fixed wake time. Results vary by child, so treat it as one part of a wind-down and wake-up routine rather than a guaranteed way to improve waking behaviour.
     question: Can I set a smart light to gradually turn on in the morning?
-    answer: >-
-      Yes, most smart bulb apps let you schedule a gradual brightness increase
-      over a set period, effectively simulating a slow sunrise before a fixed
-      wake time. Results vary by child, so treat it as one part of a wind-down
-      and wake-up routine rather than a guaranteed way to improve waking
-      behaviour.
   - id: 6ad252dba25e2c0240e17a6d
+    answer: Not necessarily. Standalone Wi-Fi bulbs can run schedules independently through their own app. A bridge-based system adds more colour options and can integrate with wider home automations, but it's an extra cost and setup step that's only worth it if you're planning to expand smart lighting to other rooms too.
     question: Do I need a hub or bridge for kids' room smart lighting?
-    answer: >-
-      Not necessarily. Standalone Wi-Fi bulbs can run schedules independently
-      through their own app. A bridge-based system adds more colour options and
-      can integrate with wider home automations, but it's an extra cost and
-      setup step that's only worth it if you're planning to expand smart
-      lighting to other rooms too.
   - id: 6ad252dba25e2c0240e17a6e
+    answer: Standard 240V smart bulbs used within their intended fittings are designed for continuous use, similar to a regular night light. As with any electrical fitting, use bulbs and fixtures as intended and have any wiring concerns checked by a licensed electrician rather than relying on general advice online.
     question: Is it safe to leave a smart bulb on dim all night?
-    answer: >-
-      Standard 240V smart bulbs used within their intended fittings are designed
-      for continuous use, similar to a regular night light. As with any
-      electrical fitting, use bulbs and fixtures as intended and have any wiring
-      concerns checked by a licensed electrician rather than relying on general
-      advice online.
   - id: 6ad252dba25e2c0240e17a6f
-    question: >-
-      Can renters install smart lighting in a kids' room without breaching their
-      lease?
-    answer: >-
-      Often yes, using screw-in smart bulbs in existing light fittings or
-      battery-powered wireless switches that don't require altering fixed
-      wiring. Always check your specific lease terms and strata rules first,
-      since requirements can differ between properties, and avoid any changes to
-      hardwired switches without landlord approval and a licensed electrician.
+    answer: Often yes, using screw-in smart bulbs in existing light fittings or battery-powered wireless switches that don't require altering fixed wiring. Always check your specific lease terms and strata rules first, since requirements can differ between properties, and avoid any changes to hardwired switches without landlord approval and a licensed electrician.
+    question: Can renters install smart lighting in a kids' room without breaching their lease?
   - id: 6ad252dba25e2c0240e17a70
+    answer: Most Wi-Fi connected bulbs need a working internet connection for app control and scheduled automations, though many will still turn on and off via a normal wall switch if the network is down. During a power outage, none of them will operate, so a simple battery-powered backup light is worth having in a kids' room.
     question: Will a smart night light work during a Wi-Fi or power outage?
-    answer: >-
-      Most Wi-Fi connected bulbs need a working internet connection for app
-      control and scheduled automations, though many will still turn on and off
-      via a normal wall switch if the network is down. During a power outage,
-      none of them will operate, so a simple battery-powered backup light is
-      worth having in a kids' room.
+slug: smart-lighting-kids-rooms
+title: 'Smart Lighting for Kids'' Rooms: Night Lights and Wake-Up Routines'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: A practical guide to setting up smart night lights and gentle wake-up lighting in Australian kids' rooms, covering bulb choice, colour, automations, and safe wall control for parents and children.
+gallery:
+  - id: 68
+    alt: ''
+    url: /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_1_da7f7eff7d.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_1_da7f7eff7d.jpg
+    filesize: 48719
+    legacyId: '7434'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.952Z'
+    updatedAt: '2026-10-18T01:47:52.368Z'
+  - id: 69
+    alt: ''
+    url: /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_2_7b355856b1.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_lighting_for_kids_rooms_night_lights_and_wak_gallery_2_7b355856b1.jpg
+    filesize: 84898
+    legacyId: '7433'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.957Z'
+    updatedAt: '2026-10-18T01:47:52.373Z'
+featured: false
+legacyId: kzntmr7kt5n24ff73gn28thf
+postType: how-to-guide
+seoTitle: 'Smart Lighting for Kids'' Rooms: Night Lights and Wake-Up'
+createdAt: '2026-09-24T04:08:13.643Z'
+updatedAt: '2026-10-18T01:20:49.515Z'
 categories:
   - id: 6
-    legacyId: lbjx41g8uqij9ktmnodxn4x2
     name: Lighting
     slug: lighting
     order: 0
-    updatedAt: '2026-10-16T16:37:46.238Z'
-    createdAt: '2026-08-13T00:43:41.919Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:20:49.515Z'
-createdAt: '2026-09-24T04:08:13.643Z'
-_status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 67
+  alt: ''
+  url: /media/uploads/smart_lighting_for_kids_rooms_night_lights_and_wak_cover_aa155070f2.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_lighting_for_kids_rooms_night_lights_and_wak_cover_aa155070f2.jpg
+  filesize: 51739
+  legacyId: '7435'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.948Z'
+  updatedAt: '2026-10-18T01:47:52.363Z'
+publishDate: '2026-09-24T04:08:13.661Z'
+publishedAt: '2026-10-06T18:43:00.131Z'
+seoKeywords: smart night light for kids, kids room smart lighting Australia, smart wake up light, smart bulb night light, gentle wake up routine lighting
+keyTakeaways: Use a dimmable smart bulb set to a very low warm or amber glow as the night light, aimed at a wall or ceiling rather than the bed, and schedule a 15 to 30 minute dim-to-bright ramp before wake time. Add a battery-powered wireless switch so nobody needs a phone at 2am, and keep the automations simple enough for a babysitter.
+seoDescription: How to set up smart night lights and gentle wake-up lighting routines in Australian kids' rooms, including bulb choice, wall switches, and rental-friendly
+readingTimeMinutes: 7
 ---
 The best smart lighting setup for a kids' room usually pairs a dimmable, warm-toned smart bulb for a night light with a scheduled "wake-up" routine that slowly brightens before morning. Add a wireless wall switch so parents (and eventually kids) can control it without a phone, and keep automations simple enough that a babysitter can follow them.
 

@@ -1,32 +1,85 @@
 ---
 id: 9
-legacyId: "whvyqcd5aapi2xxtj9tzhh9z"
-title: "Smart Bulbs vs Smart Switches: What Australian Homes Should Buy"
-slug: "smart-bulbs-vs-smart-switches-australia"
-excerpt: "Compare bulb-based colour and app control with switch-based control for Australian homes, including wiring, dimming and renter considerations."
-keyTakeaways: "The better choice depends on whether you want control at the bulb level or one switch for several connected lights. Hue smart bulbs can control individual lights or the whole setup, and may offer colour or adjustable white-light tones. See Hue's bulb-size guide. The Eufy Smart Switch can control connected devices without requiring smart bulbs. See Eufy's Smart Switch guidance. Before buying either option, check the fitting, the switch-box wiring and whether existing LED bulbs are dimmable. If fixed wiring is being considered, check the local electrical requirements before proceeding."
-coverImage: {"id":979,"alt":"Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy","caption":"AI-generated illustration","updatedAt":"2026-10-18T02:08:24.168Z","createdAt":"2026-10-18T02:08:24.168Z","url":"/media/uploads/smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp","filename":"smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp","mimeType":"image/webp","filesize":10336,"width":1024,"height":576}
-coverImageUrl: "https://nxtsmarthome.com.au/covers/smart-bulbs-vs-smart-switches-australia.webp"
-coverImageAlt: "Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy"
+faq:
+  - answer: Yes, for the Eufy Smart Switch, smart bulbs are not required. Eufy says its switch controls whatever device is wired to it. Check the selected switch's wiring and load requirements, and confirm whether it has the functions you want.
+    question: Can a smart switch control ordinary bulbs?
+  - answer: No. Dimming depends on the switch and bulb combination. Hue says its wired dimmer only works with dimmable bulbs, while TP-Link says dimming performance varies between bulb types, brands and models. Check the compatibility information for both products before buying.
+    question: Can a smart switch dim any LED?
+slug: smart-bulbs-vs-smart-switches-australia
+tags:
+  - Lighting
+  - Smart bulbs
+  - Smart switches
+  - Renting
+  - Buying advice
+title: 'Smart Bulbs vs Smart Switches: What Australian Homes Should Buy'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Compare bulb-based colour and app control with switch-based control for Australian homes, including wiring, dimming and renter considerations.
 gallery: []
-postType: "buying-guide"
-publishDate: "2026-03-05T00:00:00.000Z"
-dateModified: "2026-12-09T23:23:06.763Z"
-publishedAt: "2026-10-06T22:52:20.377Z"
 featured: true
-tags: ["Lighting","Smart bulbs","Smart switches","Renting","Buying advice"]
+legacyId: whvyqcd5aapi2xxtj9tzhh9z
+postType: buying-guide
+seoTitle: Smart Bulbs vs Smart Switches for Australian Homes
+createdAt: '2026-08-13T00:43:44.604Z'
+sourceUrl: https://nxtsmarthome.com.au/lighting/smart-bulbs-vs-smart-switches-australia/
+updatedAt: '2026-12-09T23:23:06.763Z'
+categories:
+  - id: 6
+    name: Lighting
+    slug: lighting
+    order: 0
+    _status: published
+    legacyId: lbjx41g8uqij9ktmnodxn4x2
+    createdAt: '2026-08-13T00:43:41.919Z'
+    updatedAt: '2026-10-16T16:37:46.238Z'
+coverImage:
+  id: 979
+  alt: 'Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy'
+  url: /media/uploads/smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-bulbs-vs-smart-switches-australia-cover-2026-10-18.webp
+  filesize: 10336
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:24.168Z'
+  updatedAt: '2026-10-18T02:08:24.168Z'
+publishDate: '2026-03-05T00:00:00.000Z'
+publishedAt: '2026-10-06T22:52:20.377Z'
+seoKeywords: ''
+dateModified: '2026-12-09T23:23:06.763Z'
+keyTakeaways: The better choice depends on whether you want control at the bulb level or one switch for several connected lights. Hue smart bulbs can control individual lights or the whole setup, and may offer colour or adjustable white-light tones. See Hue's bulb-size guide. The Eufy Smart Switch can control connected devices without requiring smart bulbs. See Eufy's Smart Switch guidance. Before buying either option, check the fitting, the switch-box wiring and whether existing LED bulbs are dimmable. If fixed wiring is being considered, check the local electrical requirements before proceeding.
+coverImageAlt: 'Smart Bulbs vs Smart Switches: What Australian Homes Should Actually Buy'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-bulbs-vs-smart-switches-australia.webp
+seoDescription: Compare smart bulbs and smart switches for Australian homes, from fitting bases and neutral wires to dimming, wiring and renter-friendly options.
 readingTimeMinutes: 6
-seoTitle: "Smart Bulbs vs Smart Switches for Australian Homes"
-seoDescription: "Compare smart bulbs and smart switches for Australian homes, from fitting bases and neutral wires to dimming, wiring and renter-friendly options."
-sourceUrl: "https://nxtsmarthome.com.au/lighting/smart-bulbs-vs-smart-switches-australia/"
-source: "ai"
-faq: [{"question":"Can a smart switch control ordinary bulbs?","answer":"Yes, for the Eufy Smart Switch, smart bulbs are not required. Eufy says its switch controls whatever device is wired to it. Check the selected switch's wiring and load requirements, and confirm whether it has the functions you want."},{"question":"Can a smart switch dim any LED?","answer":"No. Dimming depends on the switch and bulb combination. Hue says its wired dimmer only works with dimmable bulbs, while TP-Link says dimming performance varies between bulb types, brands and models. Check the compatibility information for both products before buying."}]
-categories: [{"id":6,"legacyId":"lbjx41g8uqij9ktmnodxn4x2","name":"Lighting","slug":"lighting","order":0,"updatedAt":"2026-10-16T16:37:46.238Z","createdAt":"2026-08-13T00:43:41.919Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-09T23:23:06.763Z"
-createdAt: "2026-08-13T00:43:44.604Z"
-_status: "published"
-seoKeywords: ""
 ---
 
 The better choice depends on whether you want control at the bulb level or one switch for several connected lights. Hue smart bulbs can control individual lights or the whole setup, and may offer colour or adjustable white-light tones. [See Hue's bulb-size guide](https://www.philips-hue.com/en-au/explore-hue/blog/bulb-size-guide). The Eufy Smart Switch can control connected devices without requiring smart bulbs. [See Eufy's Smart Switch guidance](https://service.eufy.com/article-description/Q-A-for-Smart-Switch). Before buying either option, check the fitting, the switch-box wiring and whether existing LED bulbs are dimmable. If fixed wiring is being considered, check the local electrical requirements before proceeding.

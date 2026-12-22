@@ -1,173 +1,114 @@
 ---
 id: 53
-legacyId: um2dl3zo7t8d950wrlvc7nf1
-title: 'Standby Power: Which Appliances Cost the Most to Leave On?'
-slug: standby-power-costs-appliances-australia
-excerpt: >-
-  Standby power quietly adds dollars to every Australian power bill. Here's
-  which appliances are the worst offenders, how to measure the real cost, and
-  which smart plugs make it easy to find out.
-keyTakeaways: >-
-  Entertainment setups are usually the worst, with game consoles in rest mode,
-  soundbars, subwoofers and pay TV boxes drawing power around the clock, while
-  printers, older TVs and idle pool pumps can also add up. Typical figures are
-  only a rough guide, so measure your own gear with an energy-monitoring smart
-  plug, and use a licensed electrician for anything hardwired.
-coverImage:
-  id: 104
-  legacyId: '7399'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.518Z'
-  createdAt: '2026-10-16T16:37:23.131Z'
-  url: >-
-    /media/uploads/standby_power_which_appliances_cost_the_most_to_le_cover_5fd1779f12.jpg
-  filename: standby_power_which_appliances_cost_the_most_to_le_cover_5fd1779f12.jpg
-  mimeType: image/jpeg
-  filesize: 54347
-  width: 1024
-  height: 576
-gallery:
-  - id: 105
-    legacyId: '7398'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.522Z'
-    createdAt: '2026-10-16T16:37:23.135Z'
-    url: >-
-      /media/uploads/standby_power_which_appliances_cost_the_most_to_le_gallery_1_defa45de51.jpg
-    filename: >-
-      standby_power_which_appliances_cost_the_most_to_le_gallery_1_defa45de51.jpg
-    mimeType: image/jpeg
-    filesize: 39754
-    width: 1024
-    height: 768
-  - id: 106
-    legacyId: '7397'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.526Z'
-    createdAt: '2026-10-16T16:37:23.140Z'
-    url: >-
-      /media/uploads/standby_power_which_appliances_cost_the_most_to_le_gallery_2_b2b6f0262f.jpg
-    filename: >-
-      standby_power_which_appliances_cost_the_most_to_le_gallery_2_b2b6f0262f.jpg
-    mimeType: image/jpeg
-    filesize: 84493
-    width: 1024
-    height: 768
-postType: informative
-publishDate: '2026-09-24T03:41:23.171Z'
-publishedAt: '2026-10-06T22:52:20.652Z'
-featured: false
-readingTimeMinutes: 8
-seoTitle: "Which Appliances Use the Most Standby Power?"
-seoDescription: >-
-  Find out which appliances waste the most standby power in Australian homes,
-  how to measure it with smart plugs, and practical ways to cut the cost.
-seoKeywords: >-
-  standby power, phantom load, vampire power, energy monitoring smart plug,
-  standby power Australia, reduce power bill, smart power board
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a23
-    question: >-
-      Which single appliance usually wastes the most standby power in an
-      Australian home?
-    answer: >-
-      There's no universal answer — it depends on the specific brand, model and
-      age of your appliances. Home theatre systems with multiple always-on
-      components (TV, soundbar, subwoofer, console) are commonly cited as high
-      standby users, but the only way to know for certain in your own home is to
-      measure individual devices with an energy-monitoring smart plug.
+    answer: There's no universal answer — it depends on the specific brand, model and age of your appliances. Home theatre systems with multiple always-on components (TV, soundbar, subwoofer, console) are commonly cited as high standby users, but the only way to know for certain in your own home is to measure individual devices with an energy-monitoring smart plug.
+    question: Which single appliance usually wastes the most standby power in an Australian home?
   - id: 6ad252dba25e2c0240e17a24
+    answer: Yes, generally — cutting power at the wall stops standby draw entirely, whereas leaving a device in "off" or standby mode via its remote often still allows some current to flow. The amount you save depends on the appliance and how long it sits idle, so measuring first helps you prioritise which devices are worth the habit change.
     question: Does turning things off at the wall actually save money?
-    answer: >-
-      Yes, generally — cutting power at the wall stops standby draw entirely,
-      whereas leaving a device in "off" or standby mode via its remote often
-      still allows some current to flow. The amount you save depends on the
-      appliance and how long it sits idle, so measuring first helps you
-      prioritise which devices are worth the habit change.
   - id: 6ad252dba25e2c0240e17a25
+    answer: This is generally discouraged. Fridges and freezers have compressors that shouldn't be repeatedly interrupted, and continuous monitoring plugs are better suited to entertainment gear, chargers and small appliances. See our guide on <a href="https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia">what not to plug into a smart plug</a> for more on this.
     question: Can I use a smart plug on my fridge or freezer to monitor standby power?
-    answer: >-
-      This is generally discouraged. Fridges and freezers have compressors that
-      shouldn't be repeatedly interrupted, and continuous monitoring plugs are
-      better suited to entertainment gear, chargers and small appliances. See
-      our guide on <a
-      href="https://nxtsmarthome.com.au/energy/what-not-to-plug-into-a-smart-plug-australia">what
-      not to plug into a smart plug</a> for more on this.
   - id: 6ad252dba25e2c0240e17a26
-    question: >-
-      Is it worth buying several energy-monitoring smart plugs just to find
-      standby waste?
-    answer: >-
-      If you're serious about identifying where your bill is going, yes — a
-      handful of plugs rotated around different appliances over a few weeks
-      gives you real data rather than guesswork. Many households find a small
-      number of monitoring plugs pays for itself once they identify one or two
-      high-draw devices worth switching off or replacing.
+    answer: If you're serious about identifying where your bill is going, yes — a handful of plugs rotated around different appliances over a few weeks gives you real data rather than guesswork. Many households find a small number of monitoring plugs pays for itself once they identify one or two high-draw devices worth switching off or replacing.
+    question: Is it worth buying several energy-monitoring smart plugs just to find standby waste?
   - id: 6ad252dba25e2c0240e17a27
+    answer: Consoles set to allow instant wake or background downloads typically draw more in standby than those fully powered down, though the exact figure depends on the console and its settings. If you want to check, an energy-monitoring smart plug on that specific outlet will show you the real draw for your unit.
     question: Do gaming consoles really use much power in standby or rest mode?
-    answer: >-
-      Consoles set to allow instant wake or background downloads typically draw
-      more in standby than those fully powered down, though the exact figure
-      depends on the console and its settings. If you want to check, an
-      energy-monitoring smart plug on that specific outlet will show you the
-      real draw for your unit.
   - id: 6ad252dba25e2c0240e17a28
+    answer: If you suspect a large continuous load like a pool pump, heat pump or ducted air conditioner is running when it shouldn't be, that's a switchboard-level question best handled by a licensed electrician, since it involves fixed wiring rather than something you can measure or change safely yourself.
     question: Should I get an electrician to check my switchboard for standby waste?
-    answer: >-
-      If you suspect a large continuous load like a pool pump, heat pump or
-      ducted air conditioner is running when it shouldn't be, that's a
-      switchboard-level question best handled by a licensed electrician, since
-      it involves fixed wiring rather than something you can measure or change
-      safely yourself.
+slug: standby-power-costs-appliances-australia
+title: 'Standby Power: Which Appliances Cost the Most to Leave On?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Standby power quietly adds dollars to every Australian power bill. Here's which appliances are the worst offenders, how to measure the real cost, and which smart plugs make it easy to find out.
+gallery:
+  - id: 105
+    alt: ''
+    url: /media/uploads/standby_power_which_appliances_cost_the_most_to_le_gallery_1_defa45de51.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: standby_power_which_appliances_cost_the_most_to_le_gallery_1_defa45de51.jpg
+    filesize: 39754
+    legacyId: '7398'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.135Z'
+    updatedAt: '2026-10-18T01:47:52.522Z'
+  - id: 106
+    alt: ''
+    url: /media/uploads/standby_power_which_appliances_cost_the_most_to_le_gallery_2_b2b6f0262f.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: standby_power_which_appliances_cost_the_most_to_le_gallery_2_b2b6f0262f.jpg
+    filesize: 84493
+    legacyId: '7397'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.140Z'
+    updatedAt: '2026-10-18T01:47:52.526Z'
+featured: false
+legacyId: um2dl3zo7t8d950wrlvc7nf1
+postType: informative
+seoTitle: Which Appliances Use the Most Standby Power?
+createdAt: '2026-09-24T03:41:23.152Z'
+updatedAt: '2026-10-18T01:35:14.836Z'
 categories:
   - id: 3
-    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
     name: Energy
     slug: energy
     order: 0
-    updatedAt: '2026-10-16T16:37:46.212Z'
-    createdAt: '2026-08-13T00:43:41.748Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T01:35:14.836Z'
-createdAt: '2026-09-24T03:41:23.152Z'
-_status: published
+    legacyId: x4x6ijm6yyzgidc7zrbnx1m2
+    createdAt: '2026-08-13T00:43:41.748Z'
+    updatedAt: '2026-10-16T16:37:46.212Z'
+coverImage:
+  id: 104
+  alt: ''
+  url: /media/uploads/standby_power_which_appliances_cost_the_most_to_le_cover_5fd1779f12.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: standby_power_which_appliances_cost_the_most_to_le_cover_5fd1779f12.jpg
+  filesize: 54347
+  legacyId: '7399'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.131Z'
+  updatedAt: '2026-10-18T01:47:52.518Z'
+publishDate: '2026-09-24T03:41:23.171Z'
+publishedAt: '2026-10-06T22:52:20.652Z'
+seoKeywords: standby power, phantom load, vampire power, energy monitoring smart plug, standby power Australia, reduce power bill, smart power board
+keyTakeaways: Entertainment setups are usually the worst, with game consoles in rest mode, soundbars, subwoofers and pay TV boxes drawing power around the clock, while printers, older TVs and idle pool pumps can also add up. Typical figures are only a rough guide, so measure your own gear with an energy-monitoring smart plug, and use a licensed electrician for anything hardwired.
+seoDescription: Find out which appliances waste the most standby power in Australian homes, how to measure it with smart plugs, and practical ways to cut the cost.
+readingTimeMinutes: 8
 ---
 Standby power charges vary by appliance, but entertainment systems (game consoles, soundbars, subwoofers), pay TV boxes, printers and always-on routers typically waste the most, often drawing power around the clock even when switched "off". Older televisions, idle pool pumps and networked office gear can also add noticeable dollars to a quarterly bill without anyone using them.
 

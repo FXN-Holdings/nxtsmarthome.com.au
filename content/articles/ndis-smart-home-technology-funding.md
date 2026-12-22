@@ -1,27 +1,104 @@
 ---
 id: 92
-legacyId: "c3lpqrwvzydpco5j33x491a8"
-title: "Smart Home Technology and NDIS Funding: What Can Be Covered?"
-slug: "ndis-smart-home-technology-funding"
-excerpt: "There's no blanket yes or no on NDIS funding for smart home tech. Here's where to look in the NDIS Act and the 2024 supports rules, plus which accessibility features Google and Apple home controls offer."
-keyTakeaways: "There's no blanket yes or no. The NDIS Act deals with this in Section 34, headed \"Reasonable and necessary supports\". The 2024 supports rules then split supports into those that are NDIS supports and those that generally aren't. Check where your device sits in both, then talk to your planner before you buy anything."
-coverImage: {"id":184,"legacyId":"8579","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.014Z","createdAt":"2026-10-16T16:37:23.589Z","url":"/media/uploads/smart_home_technology_and_ndis_funding_what_can_be_cover_a5c0782597.jpg","filename":"smart_home_technology_and_ndis_funding_what_can_be_cover_a5c0782597.jpg","mimeType":"image/jpeg","filesize":77164,"width":1024,"height":576}
-gallery: [{"id":185,"legacyId":"8580","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.020Z","createdAt":"2026-10-16T16:37:23.594Z","url":"/media/uploads/smart_home_technology_and_ndis_funding_what_can_be_gallery_1_0fa26f83d4.jpg","filename":"smart_home_technology_and_ndis_funding_what_can_be_gallery_1_0fa26f83d4.jpg","mimeType":"image/jpeg","filesize":22190,"width":1024,"height":768},{"id":186,"legacyId":"8578","alt":"","caption":"AI-generated illustration","updatedAt":"2026-10-18T01:47:52.024Z","createdAt":"2026-10-16T16:37:23.599Z","url":"/media/uploads/smart_home_technology_and_ndis_funding_what_can_be_gallery_2_67d7c8b92b.jpg","filename":"smart_home_technology_and_ndis_funding_what_can_be_gallery_2_67d7c8b92b.jpg","mimeType":"image/jpeg","filesize":38838,"width":1024,"height":768}]
-postType: "informative"
-publishedAt: "2026-10-16T21:41:02.420Z"
+faq:
+  - answer: Maybe not. The compilation linked here shows the Act ["as amended and in force on 18 October 2023"](https://www.legislation.gov.au/C2013A00020/2023-10-18/2023-10-18/text/original/epub/OEBPS/document_1/document_1.html). Later changes won't be in it. Look for the latest compilation on the Federal Register of Legislation.
+    question: Is the version of the NDIS Act I'm reading up to date?
+  - answer: They were made under the [National Disability Insurance Scheme Amendment (Getting the NDIS Back on Track No. 1) Act 2024](https://www.legislation.gov.au/F2024L01257/asmade/text). Check the date on any guide you read against that.
+    question: Where did the 2024 supports rules come from?
+  - answer: No. Google says to [use the Google Home app on your phone or tablet](https://support.google.com/googlenest/answer/9286728) to change accessibility settings for a speaker or display. Whoever sets it up needs access to that app.
+    question: Do I change Google speaker accessibility settings on the speaker?
+  - answer: Check the rated temperature range for the model. The Aqara FP2 is rated for [-10°C to 40°C](https://www.aqara.com/en/product/presence-sensor-fp2/specs/). If the room gets hotter than that, pick a different spot or a different model.
+    question: Will a presence sensor work in a hot garage or sunroom?
+slug: ndis-smart-home-technology-funding
+title: 'Smart Home Technology and NDIS Funding: What Can Be Covered?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: There's no blanket yes or no on NDIS funding for smart home tech. Here's where to look in the NDIS Act and the 2024 supports rules, plus which accessibility features Google and Apple home controls offer.
+gallery:
+  - id: 185
+    alt: ''
+    url: /media/uploads/smart_home_technology_and_ndis_funding_what_can_be_gallery_1_0fa26f83d4.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_home_technology_and_ndis_funding_what_can_be_gallery_1_0fa26f83d4.jpg
+    filesize: 22190
+    legacyId: '8580'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.594Z'
+    updatedAt: '2026-10-18T01:47:52.020Z'
+  - id: 186
+    alt: ''
+    url: /media/uploads/smart_home_technology_and_ndis_funding_what_can_be_gallery_2_67d7c8b92b.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: smart_home_technology_and_ndis_funding_what_can_be_gallery_2_67d7c8b92b.jpg
+    filesize: 38838
+    legacyId: '8578'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.599Z'
+    updatedAt: '2026-10-18T01:47:52.024Z'
 featured: false
+legacyId: c3lpqrwvzydpco5j33x491a8
+postType: informative
+seoTitle: 'NDIS Funding for Smart Home Tech: What Can Be Covered'
+createdAt: '2026-10-06T21:35:43.346Z'
+updatedAt: '2026-12-10T07:04:25.667Z'
+categories:
+  - id: 1
+    name: Buying Guides
+    slug: buying-guides
+    order: 0
+    _status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 184
+  alt: ''
+  url: /media/uploads/smart_home_technology_and_ndis_funding_what_can_be_cover_a5c0782597.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_home_technology_and_ndis_funding_what_can_be_cover_a5c0782597.jpg
+  filesize: 77164
+  legacyId: '8579'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.589Z'
+  updatedAt: '2026-10-18T01:47:52.014Z'
+publishedAt: '2026-10-16T21:41:02.420Z'
+seoKeywords: ''
+dateModified: '2026-12-10T07:04:25.667Z'
+keyTakeaways: There's no blanket yes or no. The NDIS Act deals with this in Section 34, headed "Reasonable and necessary supports". The 2024 supports rules then split supports into those that are NDIS supports and those that generally aren't. Check where your device sits in both, then talk to your planner before you buy anything.
+seoDescription: 'How NDIS rules apply to smart home devices: reasonable and necessary supports, the 2024 supports schedules, plan management and built-in accessibility features.'
 readingTimeMinutes: 5
-seoTitle: "NDIS Funding for Smart Home Tech: What Can Be Covered"
-seoDescription: "How NDIS rules apply to smart home devices: reasonable and necessary supports, the 2024 supports schedules, plan management and built-in accessibility features."
-seoKeywords: ""
-source: "ai"
-faq: [{"question":"Is the version of the NDIS Act I'm reading up to date?","answer":"Maybe not. The compilation linked here shows the Act [\"as amended and in force on 18 October 2023\"](https://www.legislation.gov.au/C2013A00020/2023-10-18/2023-10-18/text/original/epub/OEBPS/document_1/document_1.html). Later changes won't be in it. Look for the latest compilation on the Federal Register of Legislation."},{"question":"Where did the 2024 supports rules come from?","answer":"They were made under the [National Disability Insurance Scheme Amendment (Getting the NDIS Back on Track No. 1) Act 2024](https://www.legislation.gov.au/F2024L01257/asmade/text). Check the date on any guide you read against that."},{"question":"Do I change Google speaker accessibility settings on the speaker?","answer":"No. Google says to [use the Google Home app on your phone or tablet](https://support.google.com/googlenest/answer/9286728) to change accessibility settings for a speaker or display. Whoever sets it up needs access to that app."},{"question":"Will a presence sensor work in a hot garage or sunroom?","answer":"Check the rated temperature range for the model. The Aqara FP2 is rated for [-10°C to 40°C](https://www.aqara.com/en/product/presence-sensor-fp2/specs/). If the room gets hotter than that, pick a different spot or a different model."}]
-categories: [{"id":1,"legacyId":"fznrs0xa43imqgijen01hgus","name":"Buying Guides","slug":"buying-guides","order":0,"updatedAt":"2026-10-16T16:37:46.195Z","createdAt":"2026-08-13T00:43:41.609Z","_status":"published"}]
-author: {"id":1,"legacyId":"ud61ood1bcell6r9unpjogs1","name":"K Curtis","slug":"k-curtis","role":"Editor","bio":"Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.","sameAs":[{"href":"https://www.linkedin.com/in/kritincurtis/","label":"LinkedIn"}],"avatar":{"id":192,"legacyId":"7598","alt":"","caption":"","updatedAt":"2026-10-16T16:37:46.186Z","createdAt":"2026-10-16T16:37:23.627Z","url":"/media/uploads/my_Photo_Copy_d906a8ec01.jpg","filename":"my_Photo_Copy_d906a8ec01.jpg","mimeType":"image/jpeg","filesize":95777,"width":741,"height":834},"updatedAt":"2026-10-18T01:59:10.245Z","createdAt":"2026-08-22T21:05:59.312Z","_status":"published"}
-updatedAt: "2026-12-10T07:04:25.667Z"
-createdAt: "2026-10-06T21:35:43.346Z"
-_status: "published"
-dateModified: "2026-12-10T07:04:25.667Z"
 ---
 
 There's no blanket yes or no. The NDIS Act deals with this in [Section 34, headed "Reasonable and necessary supports"](https://www.legislation.gov.au/C2013A00020/2023-10-18/2023-10-18/text/original/epub/OEBPS/document_1/document_1.html). The [2024 supports rules](https://www.legislation.gov.au/F2024L01257/asmade/text) then split supports into those that are NDIS supports and those that generally aren't. Check where your device sits in both, then talk to your planner before you buy anything.

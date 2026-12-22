@@ -1,127 +1,91 @@
 ---
 id: 19
-legacyId: usna4go63wd1fhzzlwzjx9yb
-title: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
+faq:
+  - id: 6ad252daa25e2c0240e17978
+    answer: Generally not for synchronised playback. Multi-room grouping relies on proprietary synchronisation, so mixing brands usually means separate systems that cannot play in sync. The main exceptions are speakers supporting a common standard such as AirPlay 2, which can group across brands within Apple's ecosystem, and Chromecast built-in for Google's.
+    question: Can I mix speaker brands for multi-room audio?
+  - id: 6ad252daa25e2c0240e17979
+    answer: Many do. Several Amazon Echo models, Google Nest displays and Apple HomePods act as hubs and Thread border routers, which lets automations run and lets you control devices remotely. Check the specific model — capabilities vary within a product line, and the cheapest models often omit hub functionality.
+    question: Do smart speakers work as a smart home hub?
+  - id: 6ad252daa25e2c0240e1797a
+    answer: The device continuously processes audio locally to detect its wake word, but does not stream audio until it thinks it heard one. False triggers do happen, and short recordings are sent when they do. Every major platform has a physical microphone mute switch, and reviewing and deleting voice history is worth setting up when you first configure the device.
+    question: Is the microphone always listening?
+  - id: 6ad252daa25e2c0240e1797b
+    answer: No, and this is worth checking before buying. Service support varies by platform and by country, and some services work through casting but not native voice control. If you rely on a specific service, confirm it works the way you want on that speaker in Australia before committing.
+    question: Do all streaming services work on all speakers?
 slug: smart-speakers-multiroom-audio-australia
-excerpt: >-
-  Which smart speaker ecosystem to commit to, how multi-room audio actually
-  works, and what to check before buying speakers for an Australian household.
-keyTakeaways: >-
-  Choose the speaker ecosystem that matches your phones and your smart home
-  platform, not the one with the best sound. Multi-room audio only works
-  reliably within one ecosystem, so the first speaker effectively decides the
-  rest.
-coverImage:
-  id: 965
-  alt: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.676Z'
-  createdAt: '2026-10-18T02:08:23.676Z'
-  url: /media/uploads/smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
-  filename: smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 13904
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/smart-speakers-multiroom-audio-australia.webp
-coverImageAlt: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
-gallery: []
-postType: buying-guide
-publishDate: '2026-07-23T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-06T18:42:59.298Z'
-featured: false
 tags:
   - Smart speakers
   - Audio
   - Multi-room
   - Buying advice
-readingTimeMinutes: 5
-seoTitle: Smart Speakers and Multi-Room Audio in Australia
-seoDescription: >-
-  Which smart speaker ecosystem to commit to, how multi-room audio actually
-  works, and what to check before buying speakers for an Australian household.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/entertainment/smart-speakers-multiroom-audio-australia/
+title: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17978
-    question: Can I mix speaker brands for multi-room audio?
-    answer: >-
-      Generally not for synchronised playback. Multi-room grouping relies on
-      proprietary synchronisation, so mixing brands usually means separate
-      systems that cannot play in sync. The main exceptions are speakers
-      supporting a common standard such as AirPlay 2, which can group across
-      brands within Apple's ecosystem, and Chromecast built-in for Google's.
-  - id: 6ad252daa25e2c0240e17979
-    question: Do smart speakers work as a smart home hub?
-    answer: >-
-      Many do. Several Amazon Echo models, Google Nest displays and Apple
-      HomePods act as hubs and Thread border routers, which lets automations run
-      and lets you control devices remotely. Check the specific model —
-      capabilities vary within a product line, and the cheapest models often
-      omit hub functionality.
-  - id: 6ad252daa25e2c0240e1797a
-    question: Is the microphone always listening?
-    answer: >-
-      The device continuously processes audio locally to detect its wake word,
-      but does not stream audio until it thinks it heard one. False triggers do
-      happen, and short recordings are sent when they do. Every major platform
-      has a physical microphone mute switch, and reviewing and deleting voice
-      history is worth setting up when you first configure the device.
-  - id: 6ad252daa25e2c0240e1797b
-    question: Do all streaming services work on all speakers?
-    answer: >-
-      No, and this is worth checking before buying. Service support varies by
-      platform and by country, and some services work through casting but not
-      native voice control. If you rely on a specific service, confirm it works
-      the way you want on that speaker in Australia before committing.
+_status: published
+excerpt: Which smart speaker ecosystem to commit to, how multi-room audio actually works, and what to check before buying speakers for an Australian household.
+gallery: []
+featured: false
+legacyId: usna4go63wd1fhzzlwzjx9yb
+postType: buying-guide
+seoTitle: Smart Speakers and Multi-Room Audio in Australia
+createdAt: '2026-08-13T00:43:46.213Z'
+sourceUrl: https://nxtsmarthome.com.au/entertainment/smart-speakers-multiroom-audio-australia/
+updatedAt: '2026-10-18T02:08:23.685Z'
 categories:
   - id: 4
-    legacyId: c5hknftxl6l8oaumjew123m5
     name: Entertainment
     slug: entertainment
     order: 0
-    updatedAt: '2026-10-16T16:37:46.220Z'
-    createdAt: '2026-08-13T00:43:41.808Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.685Z'
-createdAt: '2026-08-13T00:43:46.213Z'
-_status: published
+    legacyId: c5hknftxl6l8oaumjew123m5
+    createdAt: '2026-08-13T00:43:41.808Z'
+    updatedAt: '2026-10-16T16:37:46.220Z'
+coverImage:
+  id: 965
+  alt: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
+  url: /media/uploads/smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-speakers-multiroom-audio-australia-cover-2026-10-18.webp
+  filesize: 13904
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.676Z'
+  updatedAt: '2026-10-18T02:08:23.676Z'
+publishDate: '2026-07-23T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.298Z'
+dateModified: '2026-08-01T00:00:00.000Z'
+keyTakeaways: Choose the speaker ecosystem that matches your phones and your smart home platform, not the one with the best sound. Multi-room audio only works reliably within one ecosystem, so the first speaker effectively decides the rest.
+coverImageAlt: 'Smart Speakers and Multi-Room Audio: How to Choose in Australia'
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-speakers-multiroom-audio-australia.webp
+seoDescription: Which smart speaker ecosystem to commit to, how multi-room audio actually works, and what to check before buying speakers for an Australian household.
+readingTimeMinutes: 5
 ---
 Smart speakers are usually someone's first smart home purchase, and they quietly determine a lot of what follows. The speaker you buy first tends to decide your voice assistant, often your smart home platform, and — because multi-room audio does not cross ecosystems — every speaker you buy afterwards.
 

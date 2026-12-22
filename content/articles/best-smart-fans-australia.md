@@ -1,23 +1,55 @@
 ---
 id: 54
-legacyId: mxbnhllig6zovyi3ar4knllj
-title: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'
+faq:
+  - id: 6ad252dba25e2c0240e17a29
+    answer: Bladeless fans like Dyson's Cool and Hot+Cool ranges are generally marketed on airflow smoothness and added air purification rather than raw cooling power. Whether they cool a room "better" than a standard pedestal fan depends on room size and airflow pattern, so they're best thought of as a multi-function appliance rather than a guaranteed upgrade in raw cooling output.
+    question: Are bladeless fans actually better for cooling than regular pedestal fans?
+  - id: 6ad252dba25e2c0240e17a2a
+    answer: Generally yes, since it typically attaches to or sits near the existing unit without needing permanent wiring changes, but always check your lease terms first, as some agreements restrict adding devices to fixed appliances. This isn't tenancy law advice, just a practical starting point before you buy.
+    question: Can I use a smart AC controller like Sensibo Sky if I rent my home?
+  - id: 6ad252dba25e2c0240e17a2b
+    answer: Power use varies by mode; running as a heater draws more than running as a fan alone, and continuous purification adds some background use too. Since exact wattage isn't listed here, check the product's own specifications before estimating running costs against your electricity plan.
+    question: Do smart fan-purifiers use a lot of power?
+  - id: 6ad252dba25e2c0240e17a2c
+    answer: Not necessarily. If you have ducted reverse-cycle AC, a thermostat like the ecobee Smart Thermostat Premium paired with SmartSensors can balance temperature across rooms, while a fan-purifier is more useful for single-room comfort and air quality. The two serve different jobs and can work well together rather than replacing each other.
+    question: Do I need a smart thermostat as well as a smart fan?
+  - id: 6ad252dba25e2c0240e17a2d
+    answer: Fan-purifiers don't remove humidity from the air, they only move it around, so they won't fix a genuinely humid room on their own. If humidity is the main issue, particularly in bathrooms or laundries, our guide to <a href="https://nxtsmarthome.com.au/climate/bathroom-humidity-sensor-exhaust-fan-automation-australia">humidity sensors and exhaust fan automation</a> is more directly relevant.
+    question: Will a smart fan help with humidity as well as heat?
+  - id: 6ad252dba25e2c0240e17a2e
+    answer: Confirm it's designed for 240V Australian power and sold through an Australian retailer with local support, check the room size it's realistically suited to, and think about whether you need heating as well as cooling. Avoid relying on overseas listings or specs that aren't confirmed for the local market.
+    question: What should I check before buying a smart fan or fan-purifier in Australia?
 slug: best-smart-fans-australia
-excerpt: >-
-  A practical guide to smart fans and fan-purifiers for Australian summers,
-  covering bladeless Dyson options, pairing fans with smart AC control, and what
-  renters and strata residents should check before buying.
-keyTakeaways: >-
-  Genuinely smart standalone fans are rare in Australia, so the most useful
-  setup is a fan-purifier such as Dyson's Cool or Hot+Cool range paired with a
-  smart AC controller like the Sensibo Sky. Most of these are freestanding or
-  clip onto an existing unit, which suits renters, but check your lease or
-  strata by-laws before making any permanent changes.
+title: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
 compare:
-  title: Dyson TP07 vs HP09 at a glance
-  products:
-    - dyson-purifier-cool-autoreact-tp07
-    - dyson-purifier-hot-cool-formaldehyde-hp09
   rows:
     - label: What it does
       values:
@@ -39,154 +71,69 @@ compare:
       values:
         - Hybrid, not a dedicated high-volume cooling fan
         - Draws more power heating than as a fan
-coverImage:
-  id: 975
-  alt: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:24.020Z'
-  createdAt: '2026-10-18T02:08:24.020Z'
-  url: /media/uploads/best-smart-fans-australia-cover-2026-10-18.webp
-  filename: best-smart-fans-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 35492
-  width: 1024
-  height: 576
+  title: Dyson TP07 vs HP09 at a glance
+  products:
+    - dyson-purifier-cool-autoreact-tp07
+    - dyson-purifier-hot-cool-formaldehyde-hp09
+excerpt: A practical guide to smart fans and fan-purifiers for Australian summers, covering bladeless Dyson options, pairing fans with smart AC control, and what renters and strata residents should check before buying.
 gallery:
   - id: 116
-    legacyId: '7400'
     alt: ''
+    url: /media/uploads/best_smart_fans_in_australia_for_summer_2026_gallery_1_49b27eb5e4.jpg
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.510Z'
-    createdAt: '2026-10-16T16:37:23.190Z'
-    url: >-
-      /media/uploads/best_smart_fans_in_australia_for_summer_2026_gallery_1_49b27eb5e4.jpg
     filename: best_smart_fans_in_australia_for_summer_2026_gallery_1_49b27eb5e4.jpg
-    mimeType: image/jpeg
     filesize: 56757
-    width: 1024
-    height: 768
-  - id: 117
-    legacyId: '7401'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.514Z'
-    createdAt: '2026-10-16T16:37:23.195Z'
-    url: >-
-      /media/uploads/best_smart_fans_in_australia_for_summer_2026_gallery_2_6de01cdec4.jpg
-    filename: best_smart_fans_in_australia_for_summer_2026_gallery_2_6de01cdec4.jpg
+    legacyId: '7400'
     mimeType: image/jpeg
-    filesize: 48948
+    createdAt: '2026-10-16T16:37:23.190Z'
+    updatedAt: '2026-10-18T01:47:52.510Z'
+  - id: 117
+    alt: ''
+    url: /media/uploads/best_smart_fans_in_australia_for_summer_2026_gallery_2_6de01cdec4.jpg
     width: 1024
     height: 768
-postType: buying-guide
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-06T22:52:20.907Z'
+    caption: AI-generated illustration
+    filename: best_smart_fans_in_australia_for_summer_2026_gallery_2_6de01cdec4.jpg
+    filesize: 48948
+    legacyId: '7401'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.195Z'
+    updatedAt: '2026-10-18T01:47:52.514Z'
 featured: false
-readingTimeMinutes: 7
+legacyId: mxbnhllig6zovyi3ar4knllj
+postType: buying-guide
 seoTitle: 'Smart Fans in Australia: What Works for Summer'
-seoDescription: >-
-  A practical guide to smart fans, fan-purifiers and paired AC control for
-  Australian summers, covering renters, strata and real setup tips.
-seoKeywords: >-
-  smart fans Australia, Dyson Purifier Cool, smart cooling fan Australia, smart
-  AC controller, summer cooling smart home
-source: ai
-faq:
-  - id: 6ad252dba25e2c0240e17a29
-    question: Are bladeless fans actually better for cooling than regular pedestal fans?
-    answer: >-
-      Bladeless fans like Dyson's Cool and Hot+Cool ranges are generally
-      marketed on airflow smoothness and added air purification rather than raw
-      cooling power. Whether they cool a room "better" than a standard pedestal
-      fan depends on room size and airflow pattern, so they're best thought of
-      as a multi-function appliance rather than a guaranteed upgrade in raw
-      cooling output.
-  - id: 6ad252dba25e2c0240e17a2a
-    question: Can I use a smart AC controller like Sensibo Sky if I rent my home?
-    answer: >-
-      Generally yes, since it typically attaches to or sits near the existing
-      unit without needing permanent wiring changes, but always check your lease
-      terms first, as some agreements restrict adding devices to fixed
-      appliances. This isn't tenancy law advice, just a practical starting point
-      before you buy.
-  - id: 6ad252dba25e2c0240e17a2b
-    question: Do smart fan-purifiers use a lot of power?
-    answer: >-
-      Power use varies by mode; running as a heater draws more than running as a
-      fan alone, and continuous purification adds some background use too. Since
-      exact wattage isn't listed here, check the product's own specifications
-      before estimating running costs against your electricity plan.
-  - id: 6ad252dba25e2c0240e17a2c
-    question: Do I need a smart thermostat as well as a smart fan?
-    answer: >-
-      Not necessarily. If you have ducted reverse-cycle AC, a thermostat like
-      the ecobee Smart Thermostat Premium paired with SmartSensors can balance
-      temperature across rooms, while a fan-purifier is more useful for
-      single-room comfort and air quality. The two serve different jobs and can
-      work well together rather than replacing each other.
-  - id: 6ad252dba25e2c0240e17a2d
-    question: Will a smart fan help with humidity as well as heat?
-    answer: >-
-      Fan-purifiers don't remove humidity from the air, they only move it
-      around, so they won't fix a genuinely humid room on their own. If humidity
-      is the main issue, particularly in bathrooms or laundries, our guide to <a
-      href="https://nxtsmarthome.com.au/climate/bathroom-humidity-sensor-exhaust-fan-automation-australia">humidity
-      sensors and exhaust fan automation</a> is more directly relevant.
-  - id: 6ad252dba25e2c0240e17a2e
-    question: >-
-      What should I check before buying a smart fan or fan-purifier in
-      Australia?
-    answer: >-
-      Confirm it's designed for 240V Australian power and sold through an
-      Australian retailer with local support, check the room size it's
-      realistically suited to, and think about whether you need heating as well
-      as cooling. Avoid relying on overseas listings or specs that aren't
-      confirmed for the local market.
+createdAt: '2026-09-24T03:45:01.920Z'
+updatedAt: '2026-10-18T02:08:24.030Z'
 categories:
   - id: 2
-    legacyId: kr7s0nrg74tdavub6vyhm1of
     name: Climate
     slug: climate
     order: 0
-    updatedAt: '2026-10-16T16:37:46.204Z'
-    createdAt: '2026-08-13T00:43:41.690Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:24.030Z'
-createdAt: '2026-09-24T03:45:01.920Z'
-_status: published
+    legacyId: kr7s0nrg74tdavub6vyhm1of
+    createdAt: '2026-08-13T00:43:41.690Z'
+    updatedAt: '2026-10-16T16:37:46.204Z'
+coverImage:
+  id: 975
+  alt: 'Smart Fans in Australia: Fan-Purifiers and AC Control for Summer'
+  url: /media/uploads/best-smart-fans-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: best-smart-fans-australia-cover-2026-10-18.webp
+  filesize: 35492
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:24.020Z'
+  updatedAt: '2026-10-18T02:08:24.020Z'
+publishedAt: '2026-10-06T22:52:20.907Z'
+seoKeywords: smart fans Australia, Dyson Purifier Cool, smart cooling fan Australia, smart AC controller, summer cooling smart home
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: Genuinely smart standalone fans are rare in Australia, so the most useful setup is a fan-purifier such as Dyson's Cool or Hot+Cool range paired with a smart AC controller like the Sensibo Sky. Most of these are freestanding or clip onto an existing unit, which suits renters, but check your lease or strata by-laws before making any permanent changes.
+seoDescription: A practical guide to smart fans, fan-purifiers and paired AC control for Australian summers, covering renters, strata and real setup tips.
+readingTimeMinutes: 7
 ---
 Genuinely "smart" standalone fans are still a small category in Australia. So the most useful options are smart fan-purifiers like Dyson's Cool and Hot+Cool ranges, paired with a smart AC controller. That way airflow and your split system work together automatically based on room temperature, rather than running both on manual guesswork all summer.
 

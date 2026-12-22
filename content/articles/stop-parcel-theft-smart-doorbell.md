@@ -1,167 +1,114 @@
 ---
 id: 74
-legacyId: ml1h59zzq6py17q2k9vbfhox
-title: How to Stop Parcel Theft With Smart Doorbells and Lockers
-slug: stop-parcel-theft-smart-doorbell
-excerpt: >-
-  Porch piracy is a real headache for Australian households ordering online.
-  Here's how smart doorbells, package alerts and lockers work together to catch
-  and deter parcel thieves, plus what to check before you buy.
-keyTakeaways: >-
-  Use a video doorbell with a wide or dual-camera view and package zones to
-  alert you, record evidence and let you talk to couriers, then add a lockable
-  parcel box so deliveries aren't left exposed. Renters and strata residents
-  should check their lease or by-laws before fixing a box to walls or common
-  property.
-coverImage:
-  id: 78
-  legacyId: '7477'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.250Z'
-  createdAt: '2026-10-16T16:37:23.000Z'
-  url: >-
-    /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_cover_7ad54de8ff.jpg
-  filename: how_to_stop_parcel_theft_with_smart_doorbells_and_cover_7ad54de8ff.jpg
-  mimeType: image/jpeg
-  filesize: 85852
-  width: 1024
-  height: 576
-gallery:
-  - id: 79
-    legacyId: '7478'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.255Z'
-    createdAt: '2026-10-16T16:37:23.006Z'
-    url: >-
-      /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_1_22db443cfd.jpg
-    filename: how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_1_22db443cfd.jpg
-    mimeType: image/jpeg
-    filesize: 93307
-    width: 1024
-    height: 768
-  - id: 80
-    legacyId: '7479'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.259Z'
-    createdAt: '2026-10-16T16:37:23.011Z'
-    url: >-
-      /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_2_45752282b1.jpg
-    filename: how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_2_45752282b1.jpg
-    mimeType: image/jpeg
-    filesize: 69681
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-26T05:31:54.547Z'
-publishedAt: '2026-10-06T18:43:00.485Z'
-featured: false
-readingTimeMinutes: 9
-seoTitle: Stop Parcel Theft With Smart Doorbells and Lockers
-seoDescription: >-
-  Learn how smart doorbells and lockable parcel boxes work together to deter
-  porch piracy in Australian homes, with tips for renters, strata and setup.
-seoKeywords: >-
-  parcel theft, smart doorbell, porch piracy Australia, video doorbell package
-  alerts, parcel locker, security camera doorstep
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17aa1
-    question: 'Do smart doorbells actually stop parcel theft, or just record it?'
-    answer: >-
-      They mostly deter and document rather than physically prevent theft. A
-      visible camera and the possibility of two-way talk can put off
-      opportunistic thieves, and recorded footage gives you evidence for police
-      reports or courier claims. For genuine physical prevention, pairing a
-      doorbell with a lockable parcel box adds a real barrier.
+    answer: They mostly deter and document rather than physically prevent theft. A visible camera and the possibility of two-way talk can put off opportunistic thieves, and recorded footage gives you evidence for police reports or courier claims. For genuine physical prevention, pairing a doorbell with a lockable parcel box adds a real barrier.
+    question: Do smart doorbells actually stop parcel theft, or just record it?
   - id: 6ad252dba25e2c0240e17aa2
+    answer: Battery-powered doorbells are usually the easiest option for renters since they don't require altering existing wiring, though you should still check your lease about drilling holes or removing existing hardware. If you want a wired doorbell connected to your building's chime system, that's fixed wiring work and should involve a licensed electrician.
     question: Can I install a video doorbell if I'm renting?
-    answer: >-
-      Battery-powered doorbells are usually the easiest option for renters since
-      they don't require altering existing wiring, though you should still check
-      your lease about drilling holes or removing existing hardware. If you want
-      a wired doorbell connected to your building's chime system, that's fixed
-      wiring work and should involve a licensed electrician.
   - id: 6ad252dba25e2c0240e17aa3
-    question: >-
-      What's the difference between local recording and cloud storage for a
-      doorbell?
-    answer: >-
-      Local recording stores footage on a device you own, such as a memory card
-      or hub, and generally avoids ongoing subscription costs. Cloud storage
-      keeps footage off-site and often makes it easier to access remotely, but
-      usually comes with a monthly fee. Some doorbells support both, so it's
-      worth checking before you buy.
+    answer: Local recording stores footage on a device you own, such as a memory card or hub, and generally avoids ongoing subscription costs. Cloud storage keeps footage off-site and often makes it easier to access remotely, but usually comes with a monthly fee. Some doorbells support both, so it's worth checking before you buy.
+    question: What's the difference between local recording and cloud storage for a doorbell?
   - id: 6ad252dba25e2c0240e17aa4
+    answer: It depends on the building. Some newer apartment complexes have built-in communal parcel locker systems, while others don't. Where there's no shared system, a personal lockbox near your unit door can work, but check strata by-laws first if it needs to be fixed to common property.
     question: Will a parcel locker work for an apartment with shared entry?
-    answer: >-
-      It depends on the building. Some newer apartment complexes have built-in
-      communal parcel locker systems, while others don't. Where there's no
-      shared system, a personal lockbox near your unit door can work, but check
-      strata by-laws first if it needs to be fixed to common property.
   - id: 6ad252dba25e2c0240e17aa5
+    answer: Approval requirements vary and aren't always clear-cut, particularly around cameras that capture shared walkways or a neighbour's entry. It's sensible to check your strata by-laws or local council guidance, and to think carefully about camera placement to avoid unnecessarily capturing other residents' private space.
     question: Do I need council or strata approval to install a doorbell camera?
-    answer: >-
-      Approval requirements vary and aren't always clear-cut, particularly
-      around cameras that capture shared walkways or a neighbour's entry. It's
-      sensible to check your strata by-laws or local council guidance, and to
-      think carefully about camera placement to avoid unnecessarily capturing
-      other residents' private space.
   - id: 6ad252dba25e2c0240e17aa6
+    answer: Look at the field of view and whether it covers the ground in front of your door, whether the app supports custom motion zones, night vision quality, and how footage is stored. Also confirm whether it needs battery charging or wiring, since that affects both maintenance and installation requirements.
     question: What should I check before buying a smart doorbell for parcel alerts?
-    answer: >-
-      Look at the field of view and whether it covers the ground in front of
-      your door, whether the app supports custom motion zones, night vision
-      quality, and how footage is stored. Also confirm whether it needs battery
-      charging or wiring, since that affects both maintenance and installation
-      requirements.
+slug: stop-parcel-theft-smart-doorbell
+title: How to Stop Parcel Theft With Smart Doorbells and Lockers
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Porch piracy is a real headache for Australian households ordering online. Here's how smart doorbells, package alerts and lockers work together to catch and deter parcel thieves, plus what to check before you buy.
+gallery:
+  - id: 79
+    alt: ''
+    url: /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_1_22db443cfd.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_1_22db443cfd.jpg
+    filesize: 93307
+    legacyId: '7478'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.006Z'
+    updatedAt: '2026-10-18T01:47:52.255Z'
+  - id: 80
+    alt: ''
+    url: /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_2_45752282b1.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_stop_parcel_theft_with_smart_doorbells_and_gallery_2_45752282b1.jpg
+    filesize: 69681
+    legacyId: '7479'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.011Z'
+    updatedAt: '2026-10-18T01:47:52.259Z'
+featured: false
+legacyId: ml1h59zzq6py17q2k9vbfhox
+postType: how-to-guide
+seoTitle: Stop Parcel Theft With Smart Doorbells and Lockers
+createdAt: '2026-09-26T05:31:54.531Z'
+updatedAt: '2026-10-18T00:54:59.158Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:59.158Z'
-createdAt: '2026-09-26T05:31:54.531Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 78
+  alt: ''
+  url: /media/uploads/how_to_stop_parcel_theft_with_smart_doorbells_and_cover_7ad54de8ff.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_stop_parcel_theft_with_smart_doorbells_and_cover_7ad54de8ff.jpg
+  filesize: 85852
+  legacyId: '7477'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.000Z'
+  updatedAt: '2026-10-18T01:47:52.250Z'
+publishDate: '2026-09-26T05:31:54.547Z'
+publishedAt: '2026-10-06T18:43:00.485Z'
+seoKeywords: parcel theft, smart doorbell, porch piracy Australia, video doorbell package alerts, parcel locker, security camera doorstep
+keyTakeaways: Use a video doorbell with a wide or dual-camera view and package zones to alert you, record evidence and let you talk to couriers, then add a lockable parcel box so deliveries aren't left exposed. Renters and strata residents should check their lease or by-laws before fixing a box to walls or common property.
+seoDescription: Learn how smart doorbells and lockable parcel boxes work together to deter porch piracy in Australian homes, with tips for renters, strata and setup.
+readingTimeMinutes: 9
 ---
 Smart doorbells help stop parcel theft by recording footage of your porch, sending phone alerts when someone approaches, and letting you speak to couriers remotely. Pairing a doorbell with a lockable parcel box or locker adds physical security, so even if a delivery arrives while you're out, it isn't sitting exposed on the doorstep for anyone to grab.
 

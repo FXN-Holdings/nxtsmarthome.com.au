@@ -1,118 +1,96 @@
 ---
 id: 84
-legacyId: gh8ghz7wwy1yqyjwhbh8mqn7
-title: 'Smart Door and Window Sensors: How to Set Up Entry Alerts'
+faq: []
 slug: door-window-sensors-entry-alerts
-excerpt: >-
-  Learn how smart door and window sensors work, which Australian-available kits
-  suit different homes, and how to set up reliable entry alerts without voiding
-  a rental agreement or breaching strata rules.
-keyTakeaways: >-
-  Stick a magnetic sensor on each door or window you want watched, pair it with
-  a compatible hub or app, then set push notifications for "open" and "open too
-  long" events. Most kits use adhesive pads and take under ten minutes per
-  sensor with no wiring, though renters should check their lease or strata
-  by-laws first.
-coverImage:
-  id: 19
-  legacyId: '7550'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.110Z'
-  createdAt: '2026-10-16T16:37:22.699Z'
-  url: >-
-    /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_cover_c44e92f45d.jpg
-  filename: smart_door_and_window_sensors_how_to_set_up_entry_cover_c44e92f45d.jpg
-  mimeType: image/jpeg
-  filesize: 53888
-  width: 1024
-  height: 576
+title: 'Smart Door and Window Sensors: How to Set Up Entry Alerts'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Learn how smart door and window sensors work, which Australian-available kits suit different homes, and how to set up reliable entry alerts without voiding a rental agreement or breaching strata rules.
 gallery:
   - id: 20
-    legacyId: '7548'
     alt: ''
+    url: /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_gallery_1_6cb869c774.jpg
+    width: 1024
+    height: 768
     caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.115Z'
-    createdAt: '2026-10-16T16:37:22.705Z'
-    url: >-
-      /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_gallery_1_6cb869c774.jpg
     filename: smart_door_and_window_sensors_how_to_set_up_entry_gallery_1_6cb869c774.jpg
-    mimeType: image/jpeg
     filesize: 58397
-    width: 1024
-    height: 768
-  - id: 21
-    legacyId: '7549'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.119Z'
-    createdAt: '2026-10-16T16:37:22.710Z'
-    url: >-
-      /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_gallery_2_34cecbdeb9.jpg
-    filename: smart_door_and_window_sensors_how_to_set_up_entry_gallery_2_34cecbdeb9.jpg
+    legacyId: '7548'
     mimeType: image/jpeg
-    filesize: 55005
+    createdAt: '2026-10-16T16:37:22.705Z'
+    updatedAt: '2026-10-18T01:47:52.115Z'
+  - id: 21
+    alt: ''
+    url: /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_gallery_2_34cecbdeb9.jpg
     width: 1024
     height: 768
-postType: how-to-guide
-publishDate: '2026-10-01T05:31:49.589Z'
-publishedAt: '2026-10-05T20:22:45.317Z'
+    caption: AI-generated illustration
+    filename: smart_door_and_window_sensors_how_to_set_up_entry_gallery_2_34cecbdeb9.jpg
+    filesize: 55005
+    legacyId: '7549'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:22.710Z'
+    updatedAt: '2026-10-18T01:47:52.119Z'
 featured: false
-readingTimeMinutes: 9
+legacyId: gh8ghz7wwy1yqyjwhbh8mqn7
+postType: how-to-guide
 seoTitle: 'Smart Door and Window Sensors: Entry Alert Setup Guide (AU)'
-seoDescription: >-
-  How door and window sensors work, which kits suit Australian homes, renters
-  and strata, and how to set up reliable entry alerts step by step.
-seoKeywords: >-
-  door and window sensors, smart home entry alerts, door sensor setup Australia,
-  window sensor notifications, smart security sensors Australia
-source: ai
-faq: []
+createdAt: '2026-10-01T05:31:49.559Z'
+updatedAt: '2026-10-17T23:48:55.528Z'
 categories:
   - id: 8
-    legacyId: a1agni04sox35zmd5s78oa85
     name: Security & Cameras
     slug: security
     order: 0
-    updatedAt: '2026-10-16T16:37:46.256Z'
-    createdAt: '2026-08-13T00:43:42.038Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-17T23:48:55.528Z'
-createdAt: '2026-10-01T05:31:49.559Z'
-_status: published
+    legacyId: a1agni04sox35zmd5s78oa85
+    createdAt: '2026-08-13T00:43:42.038Z'
+    updatedAt: '2026-10-16T16:37:46.256Z'
+coverImage:
+  id: 19
+  alt: ''
+  url: /media/uploads/smart_door_and_window_sensors_how_to_set_up_entry_cover_c44e92f45d.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart_door_and_window_sensors_how_to_set_up_entry_cover_c44e92f45d.jpg
+  filesize: 53888
+  legacyId: '7550'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:22.699Z'
+  updatedAt: '2026-10-18T01:47:52.110Z'
+publishDate: '2026-10-01T05:31:49.589Z'
+publishedAt: '2026-10-05T20:22:45.317Z'
+seoKeywords: door and window sensors, smart home entry alerts, door sensor setup Australia, window sensor notifications, smart security sensors Australia
+keyTakeaways: Stick a magnetic sensor on each door or window you want watched, pair it with a compatible hub or app, then set push notifications for "open" and "open too long" events. Most kits use adhesive pads and take under ten minutes per sensor with no wiring, though renters should check their lease or strata by-laws first.
+seoDescription: How door and window sensors work, which kits suit Australian homes, renters and strata, and how to set up reliable entry alerts step by step.
+readingTimeMinutes: 9
 ---
 <p>To set up entry alerts, fit a magnetic door or window sensor to each opening you want monitored, pair it with a compatible hub or app over Wi-Fi or a mesh protocol, then configure push notifications for "open" and "open too long" events. Most kits take under ten minutes per sensor using adhesive mounting, no wiring required.</p>
 

@@ -1,120 +1,83 @@
 ---
 id: 26
-legacyId: qw21vw7fyolwgoqhosc6mpq6
-title: 'Smart Home Hubs in Australia: Do You Need One, and Which Hub Suits You?'
-slug: smart-home-hub-buying-guide-australia
-excerpt: >-
-  Not every home needs a smart home hub. This Australian guide explains when one
-  helps, how Zigbee, Thread and Matter fit in, and how to pick a hub that suits
-  your phone and devices.
-keyTakeaways: >-
-  If you only have a few Wi-Fi gadgets, you may not need a hub yet. Once you add
-  Zigbee, Z-Wave or Thread devices, or want different brands to work together,
-  pick a hub that matches your phone first: Apple Home for iPhone households,
-  Google Home for Android, Alexa or SmartThings for mixed homes. Check which
-  protocols your devices use and favour local control, and treat Matter as a
-  safety net rather than the only factor.
-coverImage:
-  id: 972
-  alt: 'Smart Home Hubs in Australia: Do You Need One, and Which Hub Suits You?'
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.916Z'
-  createdAt: '2026-10-18T02:08:23.916Z'
-  url: /media/uploads/smart-home-hub-buying-guide-australia-cover-2026-10-18.webp
-  filename: smart-home-hub-buying-guide-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 15388
-  width: 1024
-  height: 576
-gallery: []
-postType: informative
-publishDate: '2026-08-13T02:07:10.138Z'
-dateModified: '2026-09-24T12:04:50.681Z'
-publishedAt: '2026-10-05T20:22:44.807Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: 'Smart Home Hub Buying Guide Australia: Which Hub to Choose'
-seoDescription: >-
-  Do you need a smart home hub? How Zigbee, Thread and Matter fit in, what's
-  sold in Australia, and how to match a hub to your phone and devices.
-source: ai
 faq:
   - id: 6ad252daa25e2c0240e17997
+    answer: Often not straight away. Google Nest and Amazon Echo speakers already work as basic hubs for many compatible devices. A separate hub becomes worthwhile once you add Zigbee or Z-Wave devices, or want more advanced automations than the speaker app allows.
     question: Do I need a smart home hub if I already have a Google or Amazon speaker?
-    answer: >-
-      Often not straight away. Google Nest and Amazon Echo speakers already work
-      as basic hubs for many compatible devices. A separate hub becomes
-      worthwhile once you add Zigbee or Z-Wave devices, or want more advanced
-      automations than the speaker app allows.
   - id: 6ad252daa25e2c0240e17998
+    answer: Not entirely. Matter makes devices from different brands work together, but you still need a controller to set them up and run automations, and Matter devices that use Thread also need a Thread border router. Many recent smart speakers, streamers and some Wi-Fi routers can fill that role, so check what you already own first.
     question: Does Matter mean I don't need a hub at all?
-    answer: >-
-      Not entirely. Matter makes devices from different brands work together,
-      but you still need a controller to set them up and run automations, and
-      Matter devices that use Thread also need a Thread border router. Many
-      recent smart speakers, streamers and some Wi-Fi routers can fill that
-      role, so check what you already own first.
   - id: 6ad252daa25e2c0240e17999
+    answer: It depends on the hub. Some run core functions such as lights and locks locally during an internet outage, while others rely on the cloud and stop responding without a connection. If outages happen where you live, check how much keeps working offline before you buy, and remember the hub itself needs power.
     question: Can a smart home hub work without internet?
-    answer: >-
-      It depends on the hub. Some run core functions such as lights and locks
-      locally during an internet outage, while others rely on the cloud and stop
-      responding without a connection. If outages happen where you live, check
-      how much keeps working offline before you buy, and remember the hub itself
-      needs power.
   - id: 6ad252daa25e2c0240e1799a
+    answer: Samsung Australia stopped selling a standalone SmartThings hub in 2023 and moved hub functionality into selected Samsung TVs, soundbars, monitors and fridges. The SmartThings app is still active. If you want SmartThings, check whether a Samsung device you already own includes the built-in hub before buying anything new.
     question: Can I still buy a Samsung SmartThings hub in Australia?
-    answer: >-
-      Samsung Australia stopped selling a standalone SmartThings hub in 2023 and
-      moved hub functionality into selected Samsung TVs, soundbars, monitors and
-      fridges. The SmartThings app is still active. If you want SmartThings,
-      check whether a Samsung device you already own includes the built-in hub
-      before buying anything new.
+slug: smart-home-hub-buying-guide-australia
+title: 'Smart Home Hubs in Australia: Do You Need One, and Which Hub Suits You?'
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Not every home needs a smart home hub. This Australian guide explains when one helps, how Zigbee, Thread and Matter fit in, and how to pick a hub that suits your phone and devices.
+gallery: []
+featured: false
+legacyId: qw21vw7fyolwgoqhosc6mpq6
+postType: informative
+seoTitle: 'Smart Home Hub Buying Guide Australia: Which Hub to Choose'
+createdAt: '2026-08-13T02:07:10.138Z'
+updatedAt: '2026-10-18T02:08:23.924Z'
 categories:
   - id: 1
-    legacyId: fznrs0xa43imqgijen01hgus
     name: Buying Guides
     slug: buying-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.195Z'
-    createdAt: '2026-08-13T00:43:41.609Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.924Z'
-createdAt: '2026-08-13T02:07:10.138Z'
-_status: published
+    legacyId: fznrs0xa43imqgijen01hgus
+    createdAt: '2026-08-13T00:43:41.609Z'
+    updatedAt: '2026-10-16T16:37:46.195Z'
+coverImage:
+  id: 972
+  alt: 'Smart Home Hubs in Australia: Do You Need One, and Which Hub Suits You?'
+  url: /media/uploads/smart-home-hub-buying-guide-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-hub-buying-guide-australia-cover-2026-10-18.webp
+  filesize: 15388
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.916Z'
+  updatedAt: '2026-10-18T02:08:23.916Z'
+publishDate: '2026-08-13T02:07:10.138Z'
+publishedAt: '2026-10-05T20:22:44.807Z'
+dateModified: '2026-09-24T12:04:50.681Z'
+keyTakeaways: 'If you only have a few Wi-Fi gadgets, you may not need a hub yet. Once you add Zigbee, Z-Wave or Thread devices, or want different brands to work together, pick a hub that matches your phone first: Apple Home for iPhone households, Google Home for Android, Alexa or SmartThings for mixed homes. Check which protocols your devices use and favour local control, and treat Matter as a safety net rather than the only factor.'
+seoDescription: Do you need a smart home hub? How Zigbee, Thread and Matter fit in, what's sold in Australia, and how to match a hub to your phone and devices.
+readingTimeMinutes: 7
 ---
 ## Do you need a hub?
 

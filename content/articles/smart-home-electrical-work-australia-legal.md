@@ -1,125 +1,91 @@
 ---
 id: 12
-legacyId: zymq0c47hvvoy1wory6zg9wk
-title: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
+faq:
+  - id: 6ad252daa25e2c0240e17959
+    answer: No. The legality has nothing to do with whether you do it safely — it is about licensing. Replacing a wall switch is fixed wiring work and requires a licensed electrician in every Australian jurisdiction, regardless of your competence or precautions.
+    question: Can I replace a light switch myself if I turn off the power at the switchboard?
+  - id: 6ad252daa25e2c0240e1795a
+    answer: Completely unrestricted. Anything that connects via a standard plug and socket is a consumer appliance. Smart plugs, plug-in cameras, sensors, hubs, speakers and battery devices are all yours to install.
+    question: What about plugging in a smart plug or setting up a camera?
+  - id: 6ad252daa25e2c0240e1795b
+    answer: It can. Insurers commonly exclude claims arising from unlicensed electrical work, and a fire investigation that traces the cause to non-compliant wiring is a bad position to be in. This is a serious financial risk beyond the fine.
+    question: Does DIY electrical work void my home insurance?
+  - id: 6ad252daa25e2c0240e1795c
+    answer: Only with the owner's written permission, and it still requires a licensed electrician. Most tenants are better served by smart bulbs and plug-in devices, which leave no trace and move with you.
+    question: Can I install a smart switch in a rental property?
 slug: smart-home-electrical-work-australia-legal
-excerpt: >-
-  Most overseas smart home guides assume DIY wiring is fine. In Australia it is
-  illegal. Here is exactly where the line sits, and what it means for your
-  project.
-keyTakeaways: >-
-  In every Australian state and territory, fixed electrical wiring work must be
-  done by a licensed electrician — including replacing a light switch or a power
-  point. Anything that plugs into a socket is yours to install freely.
-coverImage:
-  id: 959
-  alt: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.469Z'
-  createdAt: '2026-10-18T02:08:23.469Z'
-  url: >-
-    /media/uploads/smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
-  filename: smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 56298
-  width: 1024
-  height: 576
-coverImageUrl: >-
-  https://nxtsmarthome.com.au/covers/smart-home-electrical-work-australia-legal.webp
-coverImageAlt: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
-gallery: []
-postType: informative
-publishDate: '2026-03-19T00:00:00.000Z'
-dateModified: '2026-10-18T01:07:58.540Z'
-publishedAt: '2026-10-06T18:42:59.454Z'
-featured: false
 tags:
   - Australia
   - Electrical safety
   - Smart switches
   - Regulations
-readingTimeMinutes: 5
-seoTitle: 'Smart Home Electrical Work: What Is Legal in Australia?'
-seoDescription: >-
-  Learn what smart home electrical work is legal to do yourself in Australia,
-  where DIY restrictions apply, and what requires a licensed electrician.
-sourceUrl: >-
-  https://nxtsmarthome.com.au/setup-guides/smart-home-electrical-work-australia-legal/
+title: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17959
-    question: >-
-      Can I replace a light switch myself if I turn off the power at the
-      switchboard?
-    answer: >-
-      No. The legality has nothing to do with whether you do it safely — it is
-      about licensing. Replacing a wall switch is fixed wiring work and requires
-      a licensed electrician in every Australian jurisdiction, regardless of
-      your competence or precautions.
-  - id: 6ad252daa25e2c0240e1795a
-    question: What about plugging in a smart plug or setting up a camera?
-    answer: >-
-      Completely unrestricted. Anything that connects via a standard plug and
-      socket is a consumer appliance. Smart plugs, plug-in cameras, sensors,
-      hubs, speakers and battery devices are all yours to install.
-  - id: 6ad252daa25e2c0240e1795b
-    question: Does DIY electrical work void my home insurance?
-    answer: >-
-      It can. Insurers commonly exclude claims arising from unlicensed
-      electrical work, and a fire investigation that traces the cause to
-      non-compliant wiring is a bad position to be in. This is a serious
-      financial risk beyond the fine.
-  - id: 6ad252daa25e2c0240e1795c
-    question: Can I install a smart switch in a rental property?
-    answer: >-
-      Only with the owner's written permission, and it still requires a licensed
-      electrician. Most tenants are better served by smart bulbs and plug-in
-      devices, which leave no trace and move with you.
+_status: published
+excerpt: Most overseas smart home guides assume DIY wiring is fine. In Australia it is illegal. Here is exactly where the line sits, and what it means for your project.
+gallery: []
+featured: false
+legacyId: zymq0c47hvvoy1wory6zg9wk
+postType: informative
+seoTitle: 'Smart Home Electrical Work: What Is Legal in Australia?'
+createdAt: '2026-08-13T00:43:45.319Z'
+sourceUrl: https://nxtsmarthome.com.au/setup-guides/smart-home-electrical-work-australia-legal/
+updatedAt: '2026-10-18T02:08:23.479Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.479Z'
-createdAt: '2026-08-13T00:43:45.319Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 959
+  alt: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
+  url: /media/uploads/smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: smart-home-electrical-work-australia-legal-cover-2026-10-18.webp
+  filesize: 56298
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.469Z'
+  updatedAt: '2026-10-18T02:08:23.469Z'
+publishDate: '2026-03-19T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.454Z'
+dateModified: '2026-10-18T01:07:58.540Z'
+keyTakeaways: In every Australian state and territory, fixed electrical wiring work must be done by a licensed electrician — including replacing a light switch or a power point. Anything that plugs into a socket is yours to install freely.
+coverImageAlt: What Smart Home Electrical Work Can You Legally Do Yourself in Australia?
+coverImageUrl: https://nxtsmarthome.com.au/covers/smart-home-electrical-work-australia-legal.webp
+seoDescription: Learn what smart home electrical work is legal to do yourself in Australia, where DIY restrictions apply, and what requires a licensed electrician.
+readingTimeMinutes: 5
 ---
 If you read smart home guides written in the United States or the United Kingdom, you will find plenty of confident instructions for swapping out a light switch. Turn off the breaker, note the wires, connect the new switch, done.
 

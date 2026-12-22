@@ -1,165 +1,114 @@
 ---
 id: 58
-legacyId: lw9zlqrj81fexl5tl28choj0
-title: How to Name Smart Devices So Voice Commands Actually Work
-slug: name-smart-devices-voice-commands
-excerpt: >-
-  Voice assistants misfire far more often because of clumsy device names than
-  faulty hardware. Here's how to name and organise your Australian smart home so
-  'turn on the lounge lamp' actually works, every time.
-keyTakeaways: >-
-  Give each device a short, distinct name of two to four words that says what
-  and where it is, such as "Lounge Lamp" or "Study Fan", then group devices by
-  room in your assistant's app. Avoid numbers, symbols, brand names and near-
-  duplicates like "Bedroom Light" and "Bedroom Lamp", which are the usual reason
-  the wrong device responds.
-coverImage:
-  id: 111
-  legacyId: '7414'
-  alt: ''
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T01:47:52.461Z'
-  createdAt: '2026-10-16T16:37:23.164Z'
-  url: >-
-    /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_cover_f376400e30.jpg
-  filename: how_to_name_smart_devices_so_voice_commands_actual_cover_f376400e30.jpg
-  mimeType: image/jpeg
-  filesize: 59357
-  width: 1024
-  height: 576
-gallery:
-  - id: 112
-    legacyId: '7413'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.467Z'
-    createdAt: '2026-10-16T16:37:23.168Z'
-    url: >-
-      /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_gallery_1_1ab72ff230.jpg
-    filename: >-
-      how_to_name_smart_devices_so_voice_commands_actual_gallery_1_1ab72ff230.jpg
-    mimeType: image/jpeg
-    filesize: 51348
-    width: 1024
-    height: 768
-  - id: 113
-    legacyId: '7412'
-    alt: ''
-    caption: AI-generated illustration
-    updatedAt: '2026-10-18T01:47:52.472Z'
-    createdAt: '2026-10-16T16:37:23.173Z'
-    url: >-
-      /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_gallery_2_a9c6cef405.jpg
-    filename: >-
-      how_to_name_smart_devices_so_voice_commands_actual_gallery_2_a9c6cef405.jpg
-    mimeType: image/jpeg
-    filesize: 79816
-    width: 1024
-    height: 768
-postType: how-to-guide
-publishDate: '2026-09-24T03:55:53.036Z'
-publishedAt: '2026-10-06T22:52:20.809Z'
-featured: false
-readingTimeMinutes: 7
-seoTitle: "Naming Smart Home Devices for Better Voice Commands"
-seoDescription: >-
-  Learn how to name smart home devices in Australia so Alexa, Google Assistant
-  and Siri understand you every time, with room and function naming tips.
-seoKeywords: >-
-  smart device naming, voice command setup, smart home naming conventions
-  Australia, Alexa device names, Google Home room setup, voice assistant
-  troubleshooting
-source: ai
 faq:
   - id: 6ad252dba25e2c0240e17a41
+    answer: This is almost always a naming clash rather than a fault. Check for devices with similar-sounding names, especially ones differing only by a number or a single word. Renaming devices to be more distinct, and grouping them clearly by room, typically resolves repeated misfires within the assistant app.
     question: Why does my Google Home or Alexa keep controlling the wrong device?
-    answer: >-
-      This is almost always a naming clash rather than a fault. Check for
-      devices with similar-sounding names, especially ones differing only by a
-      number or a single word. Renaming devices to be more distinct, and
-      grouping them clearly by room, typically resolves repeated misfires within
-      the assistant app.
   - id: 6ad252dba25e2c0240e17a42
+    answer: Room-based names ("Kitchen", "Lounge") tend to work more reliably for voice commands and allow whole-room control. Personal or novelty names can be fun but are more prone to misrecognition, particularly if they're long, unusual, or hard to pronounce clearly and consistently.
     question: Should I use room names or personal names for smart devices?
-    answer: >-
-      Room-based names ("Kitchen", "Lounge") tend to work more reliably for
-      voice commands and allow whole-room control. Personal or novelty names can
-      be fun but are more prone to misrecognition, particularly if they're long,
-      unusual, or hard to pronounce clearly and consistently.
   - id: 6ad252dba25e2c0240e17a43
+    answer: Usually yes, since most automations reference the device's internal ID rather than its display name, but always check the specific automation or routine afterwards. Some third-party integrations and voice routines are triggered by exact name phrases, so a rename can occasionally require you to update those triggers manually.
     question: Can I rename a device without losing its automations or routines?
-    answer: >-
-      Usually yes, since most automations reference the device's internal ID
-      rather than its display name, but always check the specific automation or
-      routine afterwards. Some third-party integrations and voice routines are
-      triggered by exact name phrases, so a rename can occasionally require you
-      to update those triggers manually.
   - id: 6ad252dba25e2c0240e17a44
+    answer: Yes, numbers are one of the most common causes of voice misrecognition. Spoken numbers can sound similar to other words or get lost in background noise, so "Bedroom 1" and "Bedroom 2" are more error-prone than distinct names like "Front Bedroom" and "Back Bedroom".
     question: Do numbers in device names really cause problems?
-    answer: >-
-      Yes, numbers are one of the most common causes of voice misrecognition.
-      Spoken numbers can sound similar to other words or get lost in background
-      noise, so "Bedroom 1" and "Bedroom 2" are more error-prone than distinct
-      names like "Front Bedroom" and "Back Bedroom".
   - id: 6ad252dba25e2c0240e17a45
+    answer: Two to four words is generally the sweet spot. Single-word names can be ambiguous if you own multiple similar devices, while long names are harder to say naturally and more likely to be misheard, especially across different voices and accents in a household.
     question: How many words should a smart device name have?
-    answer: >-
-      Two to four words is generally the sweet spot. Single-word names can be
-      ambiguous if you own multiple similar devices, while long names are harder
-      to say naturally and more likely to be misheard, especially across
-      different voices and accents in a household.
   - id: 6ad252dba25e2c0240e17a46
+    answer: No, naming and network stability are separate issues. Renaming addresses voice recognition accuracy, not connectivity. If devices are disconnecting or lagging regardless of what they're named, the underlying cause is more likely to be network congestion, signal range or mesh coverage.
     question: Will renaming devices fix Wi-Fi dropouts too?
-    answer: >-
-      No, naming and network stability are separate issues. Renaming addresses
-      voice recognition accuracy, not connectivity. If devices are disconnecting
-      or lagging regardless of what they're named, the underlying cause is more
-      likely to be network congestion, signal range or mesh coverage.
+slug: name-smart-devices-voice-commands
+title: How to Name Smart Devices So Voice Commands Actually Work
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
+source: ai
+_status: published
+excerpt: Voice assistants misfire far more often because of clumsy device names than faulty hardware. Here's how to name and organise your Australian smart home so 'turn on the lounge lamp' actually works, every time.
+gallery:
+  - id: 112
+    alt: ''
+    url: /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_gallery_1_1ab72ff230.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_name_smart_devices_so_voice_commands_actual_gallery_1_1ab72ff230.jpg
+    filesize: 51348
+    legacyId: '7413'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.168Z'
+    updatedAt: '2026-10-18T01:47:52.467Z'
+  - id: 113
+    alt: ''
+    url: /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_gallery_2_a9c6cef405.jpg
+    width: 1024
+    height: 768
+    caption: AI-generated illustration
+    filename: how_to_name_smart_devices_so_voice_commands_actual_gallery_2_a9c6cef405.jpg
+    filesize: 79816
+    legacyId: '7412'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.173Z'
+    updatedAt: '2026-10-18T01:47:52.472Z'
+featured: false
+legacyId: lw9zlqrj81fexl5tl28choj0
+postType: how-to-guide
+seoTitle: Naming Smart Home Devices for Better Voice Commands
+createdAt: '2026-09-24T03:55:52.992Z'
+updatedAt: '2026-10-18T00:54:58.851Z'
 categories:
   - id: 9
-    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
     name: Setup Guides
     slug: setup-guides
     order: 0
-    updatedAt: '2026-10-16T16:37:46.263Z'
-    createdAt: '2026-08-13T00:43:42.102Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T00:54:58.851Z'
-createdAt: '2026-09-24T03:55:52.992Z'
-_status: published
+    legacyId: k7tw9kzpxlnx8qy1mi6fz8fk
+    createdAt: '2026-08-13T00:43:42.102Z'
+    updatedAt: '2026-10-16T16:37:46.263Z'
+coverImage:
+  id: 111
+  alt: ''
+  url: /media/uploads/how_to_name_smart_devices_so_voice_commands_actual_cover_f376400e30.jpg
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: how_to_name_smart_devices_so_voice_commands_actual_cover_f376400e30.jpg
+  filesize: 59357
+  legacyId: '7414'
+  mimeType: image/jpeg
+  createdAt: '2026-10-16T16:37:23.164Z'
+  updatedAt: '2026-10-18T01:47:52.461Z'
+publishDate: '2026-09-24T03:55:53.036Z'
+publishedAt: '2026-10-06T22:52:20.809Z'
+seoKeywords: smart device naming, voice command setup, smart home naming conventions Australia, Alexa device names, Google Home room setup, voice assistant troubleshooting
+keyTakeaways: Give each device a short, distinct name of two to four words that says what and where it is, such as "Lounge Lamp" or "Study Fan", then group devices by room in your assistant's app. Avoid numbers, symbols, brand names and near- duplicates like "Bedroom Light" and "Bedroom Lamp", which are the usual reason the wrong device responds.
+seoDescription: Learn how to name smart home devices in Australia so Alexa, Google Assistant and Siri understand you every time, with room and function naming tips.
+readingTimeMinutes: 7
 ---
 Name smart devices with short, distinct, spoken-language labels (2-4 words, no numbers or symbols), group them by room in your assistant's app, and avoid near-duplicate names like 'Lamp' and 'Lamp 2'. Clear, consistent naming is the single biggest factor in whether Alexa, Google Assistant or Siri understand you correctly the first time.
 

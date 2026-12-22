@@ -1,127 +1,91 @@
 ---
 id: 22
-legacyId: dmwl7orlw2p317gfese5ze5r
-title: What Is Matter? The Smart Home Standard Explained for Australians
+faq:
+  - id: 6ad252daa25e2c0240e17985
+    answer: For Wi-Fi Matter devices, no hub is strictly required to control them from a phone on the same network. But to use them in a smart home platform, to control them remotely, or to include them in automations, you need a controller — an Apple TV or HomePod, a Google Nest speaker or display, an Echo device, or a SmartThings hub. Matter devices that use Thread additionally need a Thread border router.
+    question: Do I need a hub to use Matter?
+  - id: 6ad252daa25e2c0240e17986
+    answer: Not directly, because Matter does not run on Zigbee or Z-Wave radios. However, many hubs bridge those devices into Matter. A SmartThings hub or Home Assistant, for example, can expose your existing Zigbee devices to Apple Home or Google Home as if they were Matter devices.
+    question: Will Matter work with my existing Zigbee and Z-Wave devices?
+  - id: 6ad252daa25e2c0240e17987
+    answer: It is more portable, not more capable. Matter standardises the common functions — on/off, brightness, colour, temperature, lock state. Manufacturer-specific features such as advanced camera analytics, firmware updates or unusual sensor modes usually still require the vendor's own app.
+    question: Is Matter better than the manufacturer's own app?
+  - id: 6ad252daa25e2c0240e17988
+    answer: Yes. Matter runs over Wi-Fi, Ethernet and Thread, all of which are identical here. This is a genuine advantage over Z-Wave, which uses a different radio frequency in Australia and New Zealand than in the US, making imported Z-Wave devices incompatible.
+    question: Does Matter work the same in Australia as overseas?
 slug: what-is-matter-smart-home-australia
-excerpt: >-
-  Matter promised to make every smart home device work together. Here is what it
-  actually delivers in 2026, what it still does not fix, and whether it should
-  change what you buy in Australia.
-keyTakeaways: >-
-  Matter is a common language that lets devices from different brands work in
-  Apple Home, Google Home, Alexa and SmartThings without a bridge. It is worth
-  buying into, but it standardises basic control only — advanced features still
-  live in the manufacturer's own app.
-coverImage:
-  id: 968
-  alt: What Is Matter? The Smart Home Standard Explained for Australians
-  caption: AI-generated illustration
-  updatedAt: '2026-10-18T02:08:23.788Z'
-  createdAt: '2026-10-18T02:08:23.787Z'
-  url: /media/uploads/what-is-matter-smart-home-australia-cover-2026-10-18.webp
-  filename: what-is-matter-smart-home-australia-cover-2026-10-18.webp
-  mimeType: image/webp
-  filesize: 11366
-  width: 1024
-  height: 576
-coverImageUrl: 'https://nxtsmarthome.com.au/covers/what-is-matter-smart-home-australia.webp'
-coverImageAlt: What Is Matter? The Smart Home Standard Explained for Australians
-gallery: []
-postType: informative
-publishDate: '2026-01-14T00:00:00.000Z'
-dateModified: '2026-08-01T00:00:00.000Z'
-publishedAt: '2026-10-06T18:42:59.502Z'
-featured: true
 tags:
   - Matter
   - Thread
   - Interoperability
   - Buying advice
-readingTimeMinutes: 6
-seoTitle: What Is Matter? The Smart Home Standard in Australia
-seoDescription: >-
-  Matter promised to make every smart home device work together. Here is what it
-  actually delivers in 2026, what it still does not fix, and whether it should
-sourceUrl: >-
-  https://nxtsmarthome.com.au/hubs-and-platforms/what-is-matter-smart-home-australia/
+title: What Is Matter? The Smart Home Standard Explained for Australians
+author:
+  id: 1
+  bio: Kritin Curtis writes practical smart home guides for NXT Smart Home, with a focus on Australian homes, rental-friendly installs, home networking, security cameras, video doorbells, and everyday automation. Kritin has an extensive background in IT and has worked remotely as a freelancer for the past five years. His work explains what smart devices actually do in real homes, where they fail, and what Australian buyers should check before choosing hubs, sensors, cameras, locks, plugs or connected appliances.
+  name: K Curtis
+  role: Editor
+  slug: k-curtis
+  avatar:
+    id: 192
+    alt: ''
+    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
+    width: 741
+    height: 834
+    caption: ''
+    filename: my_Photo_Copy_d906a8ec01.jpg
+    filesize: 95777
+    legacyId: '7598'
+    mimeType: image/jpeg
+    createdAt: '2026-10-16T16:37:23.627Z'
+    updatedAt: '2026-10-16T16:37:46.186Z'
+  sameAs:
+    - href: https://www.linkedin.com/in/kritincurtis/
+      label: LinkedIn
+  _status: published
+  legacyId: ud61ood1bcell6r9unpjogs1
+  createdAt: '2026-08-22T21:05:59.312Z'
+  updatedAt: '2026-10-18T01:59:10.245Z'
 source: manual
-faq:
-  - id: 6ad252daa25e2c0240e17985
-    question: Do I need a hub to use Matter?
-    answer: >-
-      For Wi-Fi Matter devices, no hub is strictly required to control them from
-      a phone on the same network. But to use them in a smart home platform, to
-      control them remotely, or to include them in automations, you need a
-      controller — an Apple TV or HomePod, a Google Nest speaker or display, an
-      Echo device, or a SmartThings hub. Matter devices that use Thread
-      additionally need a Thread border router.
-  - id: 6ad252daa25e2c0240e17986
-    question: Will Matter work with my existing Zigbee and Z-Wave devices?
-    answer: >-
-      Not directly, because Matter does not run on Zigbee or Z-Wave radios.
-      However, many hubs bridge those devices into Matter. A SmartThings hub or
-      Home Assistant, for example, can expose your existing Zigbee devices to
-      Apple Home or Google Home as if they were Matter devices.
-  - id: 6ad252daa25e2c0240e17987
-    question: Is Matter better than the manufacturer's own app?
-    answer: >-
-      It is more portable, not more capable. Matter standardises the common
-      functions — on/off, brightness, colour, temperature, lock state.
-      Manufacturer-specific features such as advanced camera analytics, firmware
-      updates or unusual sensor modes usually still require the vendor's own
-      app.
-  - id: 6ad252daa25e2c0240e17988
-    question: Does Matter work the same in Australia as overseas?
-    answer: >-
-      Yes. Matter runs over Wi-Fi, Ethernet and Thread, all of which are
-      identical here. This is a genuine advantage over Z-Wave, which uses a
-      different radio frequency in Australia and New Zealand than in the US,
-      making imported Z-Wave devices incompatible.
+_status: published
+excerpt: Matter promised to make every smart home device work together. Here is what it actually delivers in 2026, what it still does not fix, and whether it should change what you buy in Australia.
+gallery: []
+featured: true
+legacyId: dmwl7orlw2p317gfese5ze5r
+postType: informative
+seoTitle: What Is Matter? The Smart Home Standard in Australia
+createdAt: '2026-08-13T00:43:46.679Z'
+sourceUrl: https://nxtsmarthome.com.au/hubs-and-platforms/what-is-matter-smart-home-australia/
+updatedAt: '2026-10-18T02:08:23.801Z'
 categories:
   - id: 5
-    legacyId: rdw596573jt32mz2tvel8fjw
     name: Hubs & Platforms
     slug: hubs-and-platforms
     order: 0
-    updatedAt: '2026-10-16T16:37:46.228Z'
-    createdAt: '2026-08-13T00:43:41.866Z'
     _status: published
-author:
-  id: 1
-  legacyId: ud61ood1bcell6r9unpjogs1
-  name: K Curtis
-  slug: k-curtis
-  role: Editor
-  bio: >-
-    Kritin Curtis writes practical smart home guides for NXT Smart Home, with a
-    focus on Australian homes, rental-friendly installs, home networking,
-    security cameras, video doorbells, and everyday automation. Kritin has an
-    extensive background in IT and has worked remotely as a freelancer for the
-    past five years. His work explains what smart devices actually do in real
-    homes, where they fail, and what Australian buyers should check before
-    choosing hubs, sensors, cameras, locks, plugs or connected appliances.
-  sameAs:
-    - href: 'https://www.linkedin.com/in/kritincurtis/'
-      label: LinkedIn
-  avatar:
-    id: 192
-    legacyId: '7598'
-    alt: ''
-    caption: ''
-    updatedAt: '2026-10-16T16:37:46.186Z'
-    createdAt: '2026-10-16T16:37:23.627Z'
-    url: /media/uploads/my_Photo_Copy_d906a8ec01.jpg
-    filename: my_Photo_Copy_d906a8ec01.jpg
-    mimeType: image/jpeg
-    filesize: 95777
-    width: 741
-    height: 834
-  updatedAt: '2026-10-18T01:59:10.245Z'
-  createdAt: '2026-08-22T21:05:59.312Z'
-  _status: published
-updatedAt: '2026-10-18T02:08:23.801Z'
-createdAt: '2026-08-13T00:43:46.679Z'
-_status: published
+    legacyId: rdw596573jt32mz2tvel8fjw
+    createdAt: '2026-08-13T00:43:41.866Z'
+    updatedAt: '2026-10-16T16:37:46.228Z'
+coverImage:
+  id: 968
+  alt: What Is Matter? The Smart Home Standard Explained for Australians
+  url: /media/uploads/what-is-matter-smart-home-australia-cover-2026-10-18.webp
+  width: 1024
+  height: 576
+  caption: AI-generated illustration
+  filename: what-is-matter-smart-home-australia-cover-2026-10-18.webp
+  filesize: 11366
+  mimeType: image/webp
+  createdAt: '2026-10-18T02:08:23.787Z'
+  updatedAt: '2026-10-18T02:08:23.788Z'
+publishDate: '2026-01-14T00:00:00.000Z'
+publishedAt: '2026-10-06T18:42:59.502Z'
+dateModified: '2026-08-01T00:00:00.000Z'
+keyTakeaways: Matter is a common language that lets devices from different brands work in Apple Home, Google Home, Alexa and SmartThings without a bridge. It is worth buying into, but it standardises basic control only — advanced features still live in the manufacturer's own app.
+coverImageAlt: What Is Matter? The Smart Home Standard Explained for Australians
+coverImageUrl: https://nxtsmarthome.com.au/covers/what-is-matter-smart-home-australia.webp
+seoDescription: Matter promised to make every smart home device work together. Here is what it actually delivers in 2026, what it still does not fix, and whether it should
+readingTimeMinutes: 6
 ---
 If you have shopped for smart home gear in the last couple of years, you have seen the Matter logo on boxes. The marketing promise is simple and appealing: buy anything with this logo and it will work with whatever you already own.
 
