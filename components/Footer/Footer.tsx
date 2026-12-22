@@ -220,10 +220,22 @@ const Footer = async () => {
       </div>
 
       {/* Bottom bar */}
-      <div className="container flex flex-col gap-3 py-8 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between dark:text-neutral-500">
-        <p className="text-[14px]">
-          © {year} {site.name}. Operated by {site.organisation.operator}, ABN {site.organisation.abn}.
-        </p>
+      <div className="container flex flex-col gap-3 py-8 text-xs text-neutral-500 sm:flex-row sm:items-end sm:justify-between dark:text-neutral-500">
+        <div className="text-[14px] leading-relaxed">
+          <address className="not-italic" data-testid="business-details">
+            <strong className="font-semibold text-neutral-800 dark:text-neutral-200">{site.organisation.operator}</strong>
+            <span className="block">ABN {site.organisation.abn}</span>
+            <span className="mt-3 block">Mailing Address:</span>
+            <span className="block">{site.organisation.mailingAddress.poBox}</span>
+            <span className="block">
+              {site.organisation.mailingAddress.locality.toUpperCase()} {site.organisation.mailingAddress.region}{' '}
+              {site.organisation.mailingAddress.postcode}
+            </span>
+          </address>
+          <p className="mt-3">
+            © {year} {site.name}. Operated by {site.organisation.operator}, a business registered in Australia.
+          </p>
+        </div>
         <a href="#top" className="hover:text-primary-600 dark:hover:text-white">
           Back to top ↑
         </a>
