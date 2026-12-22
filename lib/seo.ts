@@ -298,6 +298,22 @@ export function metaDescription(text: string | undefined, max = 155): string | u
   return `${cut.slice(0, space > 0 ? space : max - 1).replace(/[\s,;:–—-]+$/, '')}…`;
 }
 
+/** The products actually listed on a catalogue page. */
+export function productListJsonLd(products: ReadonlyArray<{ name: string; slug: string }>) {
+  if (!products.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    numberOfItems: products.length,
+    itemListElement: products.map((product, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: product.name,
+      url: `${site.url}/products/${product.slug}/`,
+    })),
+  };
+}
+
 /**
  * Product structured data.
  *

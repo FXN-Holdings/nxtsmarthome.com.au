@@ -10,7 +10,7 @@ import { FOCUS } from '@/components/category/shared';
 import { getAllArticles } from '@/lib/content';
 import { guideMentions } from '@/lib/product-mentions';
 import { getIndexableTopProducts, getShoppableTopProducts } from '@/lib/products';
-import { faqJsonLd, pageAlternates, pageTitle } from '@/lib/seo';
+import { faqJsonLd, pageAlternates, pageTitle, productListJsonLd } from '@/lib/seo';
 import { categories, site } from '@/lib/site';
 import { formatDate } from '@/lib/content';
 
@@ -179,6 +179,7 @@ export default async function ProductsPage() {
 
   return (
     <>
+      <JsonLd data={productListJsonLd(rows)} />
       <JsonLd
         data={{
           '@context': 'https://schema.org',

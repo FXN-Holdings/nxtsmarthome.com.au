@@ -10,7 +10,7 @@ import { articleHref, getAllArticles } from '@/lib/content';
 import { guideMentions } from '@/lib/product-mentions';
 import { getShoppableTopProducts, isIndexableProduct } from '@/lib/products';
 import { categories, getCategory, site } from '@/lib/site';
-import { metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
+import { metaDescription, pageAlternates, pageOpenGraph, pageTitle, productListJsonLd } from '@/lib/seo';
 import { responsiveImg } from '@/lib/image'
 
 // The picks and guides come from the articles (content/articles/), read at build time.
@@ -91,6 +91,7 @@ export default async function CategoryProductsPage({
 
   return (
     <>
+      <JsonLd data={productListJsonLd(items)} />
       <JsonLd
         data={{
           '@context': 'https://schema.org',
