@@ -1,17 +1,28 @@
 #!/usr/bin/env bash
-# Publish data/snapshot to data/live, the copy the running site reads (lib/live-data.ts): products, offers, merchants, price
-# history and coupons. Each file is replaced atomically (temp file + rename), stores first so an offer never points at a missing one.
-# Run only after the price guard passed: by the weekly job (Crontab UI) after it commits the
-# snapshot, and by deploy.sh before each build.
-#   --keep-prev    keep the replaced copies in data/live-prev (deploy.sh puts them back on a rollback)
-#   --revalidate   then ask the running site to re-render its pages (POST /api/revalidate/ with REVALIDATE_SECRET from .env.local)
+# Caller holds /run/nxt-publish.lock. Deployments seed prices on first install only.
 set -Eeuo pipefail
 cd "$(dirname "$0")/.."
-FILES=(merchants.json products.json offers.json price-history.json coupons.json)
-KEEP=0; REVALIDATE=0
-for a in "$@"; do case "$a" in --keep-prev) KEEP=1 ;; --revalidate) REVALIDATE=1 ;; *) echo "unknown flag: $a" >&2; exit 2 ;; esac; done
+SOURCE=data/snapshot
+FILES=(merchants.json products.json coupons.json)
+KEEP=0; REVALIDATE=0; PRICES=0
+for a in "$@"; do
+  case "$a" in
+    --keep-prev) KEEP=1 ;;
+    --revalidate) REVALIDATE=1 ;;
+    --prices-from=/*) SOURCE=${a#*=}; PRICES=1; REVALIDATE=1 ;;
+    *) echo "unknown flag: $a" >&2; exit 2 ;;
+  esac
+done
+if (( PRICES )); then
+  FILES=(offers.json price-history.json)
+elif [[ ! -e data/live/offers.json && ! -e data/live/price-history.json ]]; then
+  FILES+=(offers.json price-history.json)
+elif [[ ! -s data/live/offers.json || ! -s data/live/price-history.json ]]; then
+  echo 'Incomplete live prices. Restore the missing file before deploying.' >&2
+  exit 1
+fi
 for f in "${FILES[@]}"; do
-  node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "data/snapshot/$f" || { echo "data/snapshot/$f does not parse: nothing published" >&2; exit 1; }
+  node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$SOURCE/$f" || { echo "$SOURCE/$f does not parse: nothing published" >&2; exit 1; }
 done
 mkdir -p data/live
 if [ "$REVALIDATE" = 1 ]; then
@@ -22,8 +33,7 @@ if [ "$REVALIDATE" = 1 ]; then
       curl -fsS --max-time 30 -X POST -H @- http://127.0.0.1:3014/api/revalidate/ |
       node -e 'if (JSON.parse(require("fs").readFileSync(0)).revalidated !== true) process.exit(1)'
   }
-  # The weekly publisher bypasses deploy.sh. Sync before touching live prices.
-  npm run media:sync
+  if (( ! PRICES )); then npm run media:sync; fi
   backup=$(mktemp -d data/price-rollback.XXXXXXXX)
   cp -a data/live "$backup/live"
   rollback() {
@@ -41,9 +51,9 @@ if [ "$REVALIDATE" = 1 ]; then
 fi
 if [ "$KEEP" = 1 ]; then rm -rf data/live-prev; cp -a data/live data/live-prev; fi
 for f in "${FILES[@]}"; do
-  cp "data/snapshot/$f" "data/live/$f.tmp"
+  install -m 644 "$SOURCE/$f" "data/live/$f.tmp"
   mv -f "data/live/$f.tmp" "data/live/$f"
-  cmp "data/snapshot/$f" "data/live/$f"
+  cmp "$SOURCE/$f" "data/live/$f"
 done
 if [ "$REVALIDATE" = 1 ]; then
   revalidate
@@ -52,4 +62,4 @@ if [ "$REVALIDATE" = 1 ]; then
   rm -rf "$backup"
   echo "Local pages marked for regeneration"
 fi
-echo "Published data/live ($(git log -1 --format=%h -- data/snapshot 2>/dev/null || echo uncommitted))"
+echo "Published data/live: ${FILES[*]}"

@@ -4,9 +4,7 @@ import path from 'node:path';
 /*
  * The published data files (11 Dec 2026): prices, offers, products, price history and coupons go live without a deploy.
  *
- * data/snapshot/ is what the daily export writes (from Directus) and git tracks; data/live/ is the copy the running site reads,
- * written by scripts/publish-live-data.sh only after the price guard passed and the snapshot is committed (and by deploy.sh before
- * each build). So a snapshot the guard is holding for review never reaches a page. After publishing, the job calls
+ * Strapi publishes approved offers and price history directly to data/live. The publisher calls
  * /api/revalidate/, which empties the in-process caches and re-renders the pages on their next visit.
  *
  * Files without a data/live copy (navigation, pages, site settings, ...) are read from data/snapshot as before.

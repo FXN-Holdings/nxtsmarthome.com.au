@@ -42,7 +42,7 @@ fi
 # Verify images before publishing live data or building cover URLs.
 npm run media:sync
 
-# The build and the running site read data/live (lib/live-data.ts): publish the snapshot this build is made from.
+# Refresh site content while retaining live Strapi prices.
 scripts/publish-live-data.sh --keep-prev
 restore_live() { [ -d data/live-prev ] && rm -rf data/live && mv data/live-prev data/live && echo "data/live restored" >&2 || true; }
 

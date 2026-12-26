@@ -29,16 +29,23 @@ printf '{"revalidated":%s}' "$RESULT"
   })
   assert.notEqual(failedSync.status, 0)
   assert.equal(readFileSync(root + '/data/live/products.json', 'utf8'), '[1]')
+  const deploy = spawnSync('bash', ['scripts/publish-live-data.sh', '--keep-prev'], { cwd: root })
+  assert.equal(deploy.status, 0)
+  for (const name of ['offers', 'price-history'])
+    assert.equal(readFileSync(root + '/data/live/' + name + '.json', 'utf8'), '[1]')
+  mkdirSync(root + '/approved')
+  for (const name of ['offers', 'price-history'])
+    writeFileSync(root + '/approved/' + name + '.json', '[3]')
   for (const success of [false, true]) {
-    const run = spawnSync('bash', ['scripts/publish-live-data.sh', '--revalidate'], {
+    const run = spawnSync('bash', ['scripts/publish-live-data.sh', '--prices-from=' + root + '/approved'], {
       cwd: root, encoding: 'utf8',
-      env: { ...process.env, PATH: root + '/bin:' + process.env.PATH, RESULT: String(success) },
+      env: { ...process.env, PATH: root + '/bin:' + process.env.PATH, FAIL_SYNC: '1', RESULT: String(success) },
     })
     assert.equal(run.status, success ? 0 : 1, run.stderr)
     if (!success) assert.match(run.stderr, /Restoring previous live data/)
     for (const name of files)
-      assert.equal(readFileSync(root + '/data/live/' + name + '.json', 'utf8'), success ? '[2]' : '[1]')
+      assert.equal(readFileSync(root + '/data/live/' + name + '.json', 'utf8'), ['offers', 'price-history'].includes(name) ? (success ? '[3]' : '[1]') : '[2]')
     const version = readFileSync(root + '/public/price-version.txt', 'utf8').trim()
-    assert.equal(version, success ? createHash('sha256').update('[2][2]').digest('hex') : 'previous')
+    assert.equal(version, success ? createHash('sha256').update('[3][3]').digest('hex') : 'previous')
   }
 })

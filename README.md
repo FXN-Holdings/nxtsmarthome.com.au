@@ -13,7 +13,7 @@ audience and voice in [PRODUCT.md](PRODUCT.md); visual design in [DESIGN.md](DES
 | Content | Markdown with front matter (`gray-matter`), rendered by unified / remark-gfm / rehype |
 | Images | Cloudflare R2 at `media.nxtsmarthome.com.au`. Branding and small interface icons live in Git. |
 | Runtime | Node 24 (`.nvmrc`), `next start` as `nxtsmarthome-com-au.service` on 127.0.0.1:3014 behind nginx, on `devserver` (94.23.205.188) |
-| Product data | AtroPIM (`pim.fxnstudio.com`), exported into `data/snapshot/*.json` (see below) |
+| Product data | Strapi publishes approved offer updates to `data/live/`. See the pricing jobs below. |
 | CMS | None. Git is the editorial source; Strapi and Payload are retired (`scripts/retired-strapi/`) |
 
 The site needs no CMS credentials (verified 31 Oct 2026 with Strapi unreachable).
@@ -42,7 +42,7 @@ The public bucket `nxtsmarthome-com-au-media` serves images at `https://media.nx
 Keep site-relative paths in Markdown and the catalogue. The app maps them to the media domain.
 The site logo, favicon, interface icons and default social card stay with the site.
 
-Both `./deploy.sh` and the weekly `scripts/publish-live-data.sh --revalidate` run `npm run media:sync` before publishing. Failed uploads stop publication. The command installs the uploader if needed and requires an authenticated Wrangler session with R2 access.
+`./deploy.sh` runs `npm run media:sync` before publishing. Failed uploads stop publication. The command installs the uploader if needed and requires an authenticated Wrangler session with R2 access.
 
 Save public images under `public/media/uploads`, `public/covers`, `public/heroes` or `public/images`. Keep private files out of those folders. Sync verifies checksums, retains originals and writes `data/r2-media.live.json` for the build and search index. Use a new filename to avoid stale caches.
 
@@ -51,7 +51,7 @@ For a portable snapshot, run `npm run media:upload` and commit `data/r2-media.js
 ## Production hosting
 
 The local nginx and Next.js service serves both domain names. Netlify is disabled.
-Run `./deploy.sh` for code changes. Price updates use the separate weekly job below.
+Run `./deploy.sh` for code changes. Price updates use the daily and weekly jobs below.
 
 ## Layout
 
@@ -62,7 +62,7 @@ Run `./deploy.sh` for code changes. Price updates use the separate weekly job be
 | `lib/` | `content.ts` (articles), `products.ts` (catalogue), `editorial-guard.mjs`, `retailer-logos.ts`, `seo.ts`, `affiliate.ts` |
 | `content/articles/*.md` | 111 published articles, one file each |
 | `content/products/*.md` | 224 curated product files (verdict, pros, cons) layered over the catalogue |
-| `data/snapshot/*.json` | Catalogue (397 products), offers, merchants, price history, retailer marks: generated from Directus (git) |
+| `data/snapshot/*.json` | Site content and seed data for a new installation |
 | `data/live/` | The copy of the published files the running site reads (git-ignored; `scripts/publish-live-data.sh`, `lib/live-data.ts`) |
 | `public/` | Local media originals, branding and interface assets |
 | `scripts/` | Build helpers (`gen-redirects`, `image-sizes`, `link-products`, `new-article`), audits, cover generation |
@@ -113,28 +113,16 @@ Product availability and prices go stale fast, so the 29 articles that recommend
 - Old `dateModified` values came from CMS edits, not reviews, so the schedule ignores them and only trusts `lastReviewed`.
 - Progress is tracked as a task on the Notion project page (Projects, nxtsmarthome.com.au).
 
-## Offers, prices and history: Directus is the source (since 11 Dec 2026)
+## Offers, prices and history
 
-Directus (`directus.fxnstudio.com`, channel `nxtsmarthome.com.au`) is the source of this site's offers, prices and price history
-since 11 Dec 2026. AtroPIM held them from 3 Dec 2026; its copy is frozen, and every AtroPIM script for this site refuses to run
-(`ALLOW_ATROPIM_NXTSMARTHOME=1` overrides that for an emergency). **Since 11 Dec 2026 (stage 2) products are edited in Directus
-too:** `products.json`, `offers.json` and `merchants.json` are written from Directus by every daily run, so a hand edit to any of
-them here is overwritten. Edit the product (name, description, best for, pros, cons, editorial, specs, ...) in Directus
-(`products`, channel nxtsmarthome.com.au; fields in `directus.fxnstudio.com/README.md`). The site no
-longer has a price script or a price file of its own: `public/data/products.json`, `scripts/weekly-prices.sh` and
-`scripts/refresh-prices-dataforseo.mjs` were deleted. Do not recreate them, and do not edit prices by hand.
-
-- **`data/snapshot/*.json` is generated.** `products.json`, `offers.json` and `merchants.json` are written from Directus by
-  `sync/bin/export-nxtsmarthome.mjs` in the PIM repo (product reviews too: rows of Directus `reviews`). Hand edits to them are
-  overwritten by the next run. Change a product, review, price, offer or retailer in Directus instead.
-- **Weekly refresh** runs Monday at 05:00 UTC through Crontab UI. The runner is
-  `/opt/projects/crontab.fxnstudio.com/scripts/prices-nxtsmarthome.sh`. Use `--plan` for an offline estimate.
-  The publisher requires a clean main matching GitHub. It commits and pushes approved offer, merchant and history changes,
-  then runs `scripts/publish-live-data.sh --revalidate` to update the local site and invalidate cached pages.
-  Set REVALIDATE_SECRET in .env.local and restart the service after changing it. The job verifies the live files
-  and public price-version.txt. See the runner directory's README for recovery without repeating paid requests.
+- **Live offers** come from Strapi. Crontab UI runs `prices-nxtsmarthome-daily.sh` at 03:00 UTC for eBay and Walmart
+  and `prices-nxtsmarthome-weekly.sh` Monday at 05:00 UTC for other supported retailers.
+  The jobs stage verified offers and history, call `scripts/publish-live-data.sh --prices-from=/absolute/stage`
+  under the deployment lock and check the public price version. Keep REVALIDATE_SECRET in .env.local.
+  Back up data/live regularly. Deploys preserve existing prices and seed missing installations from data/snapshot.
+  See /opt/projects/crontab.fxnstudio.com/scripts/README.md for recovery.
 - **Price history** stays in private source data. The retired public endpoint returns HTTP 410.
-- **Known, intended differences from the Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
+- **Known, intended differences from the historical Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
   - The channel holds 394 products against the site's 397. `apple-homepod`, `aqara-hub-m3` and `philips-hue-bridge` were
     deliberately not imported because none has a `googleProductId`, so none can be priced. The export leaves a product AtroPIM
     does not know unchanged. This is permanent; it is not a bug to fix.
@@ -192,7 +180,7 @@ certificate issued 8 Dec 2026, renews there).
   across with the tree; `node_modules` and the build directories were not (they are rebuilt).
 - Monthly SEO checks: `nxtsmarthome-seo-monitor.timer` (tenth of the month, 05:30 UTC) runs `/usr/local/libexec/nxtsmarthome-seo-monitor`
   and writes to `/var/lib/nxtsmarthome-seo-monitor/<date>`. It moved with the site on 17 Dec 2026 and is enabled on the new server only.
-- Deploy: `./deploy.sh` from branch `main`. A `git push` alone does not deploy to the Node server (prices and product data publish daily without one).
+- Deploy: `./deploy.sh` from branch `main`. A `git push` alone does not deploy to the Node server (prices publish daily without one).
 - Images are served directly by Cloudflare R2. The old paths redirect to the matching bucket keys.
 - Redirects/headers: `public/_redirects` / `public/_headers` (written in `prebuild`) applied by `scripts/lib/pages-compat.mjs`.
 - Gone pages (10 Dec 2026): `middleware.ts` returns **410** for old-site URL patterns with no page (`/prices-drop…`, numbered PrestaShop category paths, `*.html`, `/home/`, `/registration/`), so Search Console drops them. Redirects still run first. Keep the patterns narrow and check them against the sitemap before adding one.
