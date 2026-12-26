@@ -32,9 +32,11 @@ export PATH=/usr/local/lib/nodejs/current/bin:$PATH
 export NODE_OPTIONS=--max-old-space-size=2048
 
 [ "$PULL" = 1 ] && git pull --ff-only
-if [ -n "$(git status --porcelain)" ] && [ "$ALLOW_DIRTY" = 0 ]; then
+# The Strapi sync in every build refreshes this tracked price seed, so a change there never blocks a deploy.
+CHANGES=$(git status --porcelain -- . ':(exclude)data/snapshot/offers.json')
+if [ -n "$CHANGES" ] && [ "$ALLOW_DIRTY" = 0 ]; then
   echo "working tree is dirty -- commit, stash, or pass --allow-dirty" >&2
-  git status --short >&2
+  echo "$CHANGES" >&2
   exit 1
 fi
 [ "$INSTALL" = 1 ] && npm ci --no-audit --no-fund

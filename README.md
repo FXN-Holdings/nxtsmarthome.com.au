@@ -120,6 +120,8 @@ Product availability and prices go stale fast, so the 29 articles that recommend
   The jobs stage verified offers and history, call `scripts/publish-live-data.sh --prices-from=/absolute/stage`
   under the deployment lock and check the public price version. Keep REVALIDATE_SECRET in .env.local.
   Back up data/live regularly. Deploys preserve existing prices and seed missing installations from data/snapshot.
+  The Strapi content sync never writes `data/live/offers.json`: only the price jobs do. It does refresh the seed
+  `data/snapshot/offers.json`, which `deploy.sh` ignores in its uncommitted-changes check. Commit it whenever convenient.
   See /opt/projects/crontab.fxnstudio.com/scripts/README.md for recovery.
 - **Price history** stays in private source data. The retired public endpoint returns HTTP 410.
 - **Known, intended differences from the historical Directus channel** (copied from AtroPIM on 11 Dec 2026, so the same as before):
