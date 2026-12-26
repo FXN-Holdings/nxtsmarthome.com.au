@@ -143,9 +143,20 @@ export async function generateMetadata({
     .match(/^.*?[.!?](\s|$)/)?.[0]
     ?.trim();
   const bestFor = (await getCuratedProduct(product.slug))?.bestFor || product.bestFor;
-  const description = (indexable
+  const snippet = (indexable
     ? metaDescription([bestFor ? `${fullName}: ${bestFor.replace(/\.$/, '')}.` : fullName, verdict].filter(Boolean).join(' '))
     : listingDescription(fullName, product.retailers ?? [], product.categoryName)) ?? fullName;
+
+  const description = indexable && snippet.endsWith('…')
+    ? [
+        verdict && `${fullName}: ${verdict}`,
+        `Considering ${fullName}? Check the key features, who it suits and what to consider before buying for an Australian home.`,
+        `Explore ${fullName}, including its key features, intended users and practical considerations for Australian homes.`,
+        `Check ${fullName} features and suitability for your Australian smart home before choosing a model.`,
+        `See how ${fullName} fits into a smart home in Australia.`,
+        `Check the features of ${fullName} and see how this model fits into a smart home in Australia.`,
+      ].find(line => line && line.length >= 120 && line.length <= 155) ?? snippet
+    : snippet;
 
   const socialTitle = `${fullName}${TITLE_SUFFIX}`;
   const title = pageTitle(priceTitles[slug] ?? productTitle(fullName));

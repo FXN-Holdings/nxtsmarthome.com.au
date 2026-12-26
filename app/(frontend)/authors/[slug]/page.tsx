@@ -6,7 +6,7 @@ import { toTPost } from '@/data/posts';
 import JsonLd from '@/components/JsonLd';
 import { getAllArticles } from '@/lib/content';
 import { AUTHOR_ALIASES, getAllAuthors, getAuthorBySlug, resolveAuthor } from '@/lib/authors';
-import { authorEntityId, breadcrumbJsonLd, metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
+import { authorEntityId, breadcrumbJsonLd, pageSummary, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 // Listings are built from content/articles/ at build time, like the article pages.
@@ -31,7 +31,7 @@ export async function generateMetadata({
   // the index (and the sitemap) until there is something to list.
   const count = (await getAllArticles()).filter((a) => resolveAuthor(a.author).slug === author.slug).length;
   const title = pageTitle(`${author.name} — Articles`);
-  const description = metaDescription(author.bio);
+  const description = pageSummary(author.slug, author.bio);
   return {
     title,
     description,

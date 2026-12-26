@@ -36,7 +36,7 @@ import {
 } from '@/lib/content';
 import { getProductsBySlugs } from '@/lib/products';
 import { site } from '@/lib/site';
-import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, itemListJsonLd, metaDescription, pageAlternates, pageTitle, titleText } from '@/lib/seo';
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, itemListJsonLd, pageSummary, pageAlternates, pageTitle, titleText } from '@/lib/seo';
 import { responsiveImg } from '@/lib/image'
 import { withGallery } from '@/lib/article-gallery'
 
@@ -72,7 +72,7 @@ export async function generateMetadata({
   // suffix twice, and one too long for it goes out without it.
   const pageTitleValue = pageTitle(article.seoTitle || article.title);
   const title = titleText(pageTitleValue);
-  const description = metaDescription(article.seoDescription || article.description) ?? '';
+  const description = pageSummary(article.slug, article.seoDescription || article.description) ?? '';
   return {
     title: pageTitleValue,
     description,

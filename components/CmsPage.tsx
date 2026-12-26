@@ -7,14 +7,14 @@ import ContactForm from './ContactForm'
 import ContactPage from './ContactPage'
 import JsonLd from './JsonLd'
 import LegalSidebarTOC from './LegalSidebarTOC'
-import { infoPageJsonLd, metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo'
+import { infoPageJsonLd, pageSummary, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo'
 // Contact body classes are dropped: ContactPage styles the lifted header/aside itself.
 const TAGS=[...sanitizeHtml.defaults.allowedTags,'img','section','main','nav','header','aside','figure','figcaption','div','span']
 const unstyled=(h:string)=>sanitizeHtml(h,{allowedTags:TAGS,allowedAttributes:{'*':['id','aria-*'],a:['href','target','rel','title']}})
 const LEGAL_PAGE_SLUGS=new Set(['terms','privacy','cookies','affiliate-disclosure','how-we-test'])
 const LEGAL_PAGE_WRAPPER=/^<div class="container py-14 lg:py-20"><div class="lg:grid lg:grid-cols-1 lg:gap-12 items-start"><main class="min-w-0 max-w-3xl">([\s\S]*)<\/main><\/div><\/div>$/
 // Title: brand once (pageTitle strips a stored " | NXT Smart Home"); description capped at ~155 chars.
-export async function pageMetadata(slug:string){const p=await getPage(slug);if(!p)return{};const title=pageTitle(p.seoTitle||p.title),description=metaDescription(p.seoDescription||undefined);return{title,description,alternates:pageAlternates(`/${slug}/`),openGraph:pageOpenGraph(`/${slug}/`,title,description)}}
+export async function pageMetadata(slug:string){const p=await getPage(slug);if(!p)return{};const title=pageTitle(p.seoTitle||p.title),description=pageSummary(slug,p.seoDescription||undefined);return{title,description,alternates:pageAlternates(`/${slug}/`),openGraph:pageOpenGraph(`/${slug}/`,title,description)}}
 export default async function CmsPage({slug}:{slug:string}){
  const page=await getPage(slug);if(!page)notFound()
  let html=sanitizeHtml(page.bodyHtml,{
@@ -24,7 +24,7 @@ export default async function CmsPage({slug}:{slug:string}){
  const title=sanitizeHtml(page.title,{allowedTags:[],allowedAttributes:{}})
  html=/<h1\b/i.test(html)?html.replace(/(<h1\b[^>]*>)[\s\S]*?<\/h1>/i,(_,start)=>`${start}${title}</h1>`):`<h1>${title}</h1>${html}`
  // AboutPage / ContactPage / WebPage + BreadcrumbList for the information pages (schema audit #5).
- const schema=<JsonLd data={infoPageJsonLd({slug,name:page.title,description:metaDescription(page.seoDescription||undefined)})}/>
+ const schema=<JsonLd data={infoPageJsonLd({slug,name:page.title,description:pageSummary(slug,page.seoDescription||undefined)})}/>
  if(slug==='contact'){const hero=html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/i)?.[1];const notes=html.match(/<aside\b[^>]*>([\s\S]*?)<\/aside>/i)?.[1];if(hero&&notes)return <>{schema}<ContactPage hero={unstyled(hero.replace(/<nav\b[\s\S]*?<\/nav>/i,''))} notes={unstyled(notes)}/></>}
  if(LEGAL_PAGE_SLUGS.has(slug)){
   const content=html.match(LEGAL_PAGE_WRAPPER)?.[1]

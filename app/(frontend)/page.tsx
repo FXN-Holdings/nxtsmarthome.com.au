@@ -10,7 +10,7 @@ import { reviewSummary } from '@/lib/review-sources'
 import { resolveAuthor } from '@/lib/authors'
 import { AFFILIATE_ENABLED } from '@/lib/affiliate'
 import { ADS_ENABLED } from '@/lib/ads'
-import { metaDescription, pageAlternates, pageTitle, titleText, WEBSITE_ID } from '@/lib/seo'
+import { pageSummary, pageAlternates, pageTitle, titleText, WEBSITE_ID } from '@/lib/seo'
 
 export const revalidate = false;
 
@@ -24,7 +24,7 @@ export async function generateMetadata(): Promise<Metadata> {
  // description capped at ~155 chars on a word boundary.
  const title=titleText(pageTitle(settings.homeTitle||HOME_TITLE))
  const full=title.toLowerCase().includes(settings.name.toLowerCase())?title:`${title} | ${settings.name}`
- const description=metaDescription(settings.homeDescription||HOME_DESCRIPTION)
+ const description=pageSummary('home', settings.homeDescription||HOME_DESCRIPTION)
  return {title:{absolute:full},description,alternates:pageAlternates('/'),openGraph:{type:'website',url:'/',title:full,description,images:[settings.ogImage]}}
 }
 

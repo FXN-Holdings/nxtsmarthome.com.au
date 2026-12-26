@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   ...listingMetadata(
     '/search/',
     'Search Smart Home Guides and Reviews',
-    'Search every smart home guide, review and comparison on NXT Smart Home.',
+    'Search NXT Smart Home for Australian smart home guides, product reviews and comparisons by device name, brand, platform or topic.',
   ),
   robots: { index: false, follow: true },
 };

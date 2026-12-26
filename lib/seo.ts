@@ -413,3 +413,27 @@ function sellerJsonLd(retailer: TopProduct['retailers'][number]) {
     ...(logo ? { logo: abs(logo) } : {}),
   };
 }
+
+// Keep complete CMS descriptions. Use a short editorial version when the snippet would cut a sentence.
+const summaries: Record<string,string> = {
+  'entertainment-and-audio': 'Explore smart speakers, multi-room audio and streaming devices for Australian homes. Check which services and voice assistants work together.',
+  'smart-door-locks': 'Compare smart locks for Australian doors, from retrofit deadbolts and keypads to guest PIN codes, remote access and Apple Home Key.',
+  'lighting': 'Compare smart bulbs and switches for Australian homes. Check B22 and E27 fittings, dimmer compatibility and when to consult an electrician.',
+  "home": "Find buying guides and setup help for Australian smart homes, covering lighting, security cameras, energy, climate control, robot vacuums and hubs.",
+  "about": "Meet the people behind NXT Smart Home and find out how we research our guides, cover Australian retailers and fund our independent work.",
+  "how-we-test": "See how NXT Smart Home researches products, which sources inform our guides and how we distinguish hands-on testing from buying advice.",
+  "kritin-curtis": "Explore smart home guides by Kritin Curtis on Australian home networks, security cameras and practical installations that suit renters.",
+  "future-proof-smart-home-devices-australia": "Compare support dates, Matter compatibility, subscription costs and local installation requirements before buying a smart device in Australia.",
+  "ndis-smart-home-technology-funding": "Explore how NDIS funding rules relate to smart home devices, including accessibility features, support categories and plan management.",
+  "buying-guides": "Compare smart home hardware for Australian homes. Learn to read spec sheets, check compatibility and weigh up ongoing subscription costs.",
+  "robot-vacuums": "Compare robot vacuums and mops by navigation, mapping and pet hair pickup. See when a self-emptying dock is worth the extra cost.",
+  "security-and-cameras": "Explore security options for Australian homes, from video doorbells and outdoor cameras to motion sensors and connected door alarms.",
+  "setup-guides": "Follow step-by-step guides to connect smart devices to Wi-Fi, build your first automations and troubleshoot recurring connection problems.",
+  "how-to-install-battery-ring-doorbell": "Plan a battery Ring doorbell installation, from charging and app setup to checking Wi-Fi, choosing a height and mounting on brick or timber.",
+  "wiring-video-doorbell-australian-chime-transformer": "Learn what Australian households should ask an electrician about chimes, transformer ratings and compatibility with wired Ring or Nest doorbells.",
+  "how-to-connect-soundbar-to-tv": "Find the right TV port for your soundbar, check HDMI-CEC settings for Samsung, LG, Sony and Google TV, and troubleshoot missing audio."
+};
+export function pageSummary(slug: string, text?: string) {
+  const snippet = metaDescription(text);
+  return snippet?.endsWith('…') ? summaries[slug] ?? snippet : snippet;
+}

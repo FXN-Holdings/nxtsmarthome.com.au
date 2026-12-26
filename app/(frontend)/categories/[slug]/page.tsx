@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { metaDescription, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
+import { pageSummary, pageAlternates, pageOpenGraph, pageTitle } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import CategoryView from '@/components/CategoryView';
 import { getAllArticles, getArticlesByCategory } from '@/lib/content';
@@ -33,7 +33,7 @@ export async function generateMetadata({
       ? `Smart Home ${category.name} for Australia`
       : `${category.name} Guides for Australia`,
   );
-  const description = category.metaDescription ?? metaDescription(category.intro);
+  const description = pageSummary(category.slug, category.metaDescription ?? category.intro);
   return {
     title,
     description,
