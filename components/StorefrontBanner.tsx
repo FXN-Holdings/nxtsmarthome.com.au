@@ -10,6 +10,7 @@ export const AMAZON_STOREFRONT_URL = 'https://www.amazon.com.au/shop/nxtsmart'
  * Storefront banner for the product catalogue (/products/), placed between the page
  * header and the product browser. One standalone object: a tinted panel with a
  * hairline border, the 8px radius, and a single indigo call to action.
+ * Single posts use the animated StorefrontHouse instead.
  *
  * Sizes it ships at (Tailwind breakpoints, container width 1600px at lg):
  *   mobile (<640px)  full width, stacked: about 343 x 232 px at a 375px viewport
