@@ -119,9 +119,7 @@ const linkClass =
  *
  * Brand block (logo, what the site is, how to reach us) beside four link
  * columns; then a disclosure strip, because an affiliate-and-advertising site
- * should say so where every page ends; then the bottom bar naming the business
- * that operates the site (site.organisation.operator, the same name /about/,
- * /contact/ and /privacy/ use).
+ * should say so where every page ends.
  */
 const Footer = async () => {
   const site = await getSettings()
@@ -221,21 +219,9 @@ const Footer = async () => {
 
       {/* Bottom bar */}
       <div className="container flex flex-col gap-3 py-8 text-xs text-neutral-500 sm:flex-row sm:items-end sm:justify-between dark:text-neutral-500">
-        <div className="text-[14px] leading-relaxed">
-          <address className="not-italic" data-testid="business-details">
-            <strong className="font-semibold text-neutral-800 dark:text-neutral-200">{site.organisation.operator}</strong>
-            <span className="block">ABN {site.organisation.abn}</span>
-            <span className="mt-3 block">Mailing Address:</span>
-            <span className="block">{site.organisation.mailingAddress.poBox}</span>
-            <span className="block">
-              {site.organisation.mailingAddress.locality.toUpperCase()} {site.organisation.mailingAddress.region}{' '}
-              {site.organisation.mailingAddress.postcode}
-            </span>
-          </address>
-          <p className="mt-3">
-            © {year} {site.name}. Operated by {site.organisation.operator}, a business registered in Australia.
-          </p>
-        </div>
+        <p className="text-[14px] leading-relaxed">
+          © {year} {site.name}.
+        </p>
         <a href="#top" className="hover:text-primary-600 dark:hover:text-white">
           Back to top ↑
         </a>
