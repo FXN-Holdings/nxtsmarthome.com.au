@@ -115,7 +115,7 @@ Product availability and prices go stale fast, so the 29 articles that recommend
 
 ## Offers, prices and history
 
-- **Live offers** come from Strapi. Crontab UI runs `prices-nxtsmarthome-daily.sh` at 03:00 UTC for eBay and Walmart
+- **Live offers** come from Strapi. Crontab UI runs `prices-nxtsmarthome-daily.sh` at 08:15 UTC for eBay and Walmart
   and `prices-nxtsmarthome-weekly.sh` Monday at 05:00 UTC for other supported retailers.
   The jobs stage verified offers and history, call `scripts/publish-live-data.sh --prices-from=/absolute/stage`
   under the deployment lock and check the public price version. Keep REVALIDATE_SECRET in .env.local.
