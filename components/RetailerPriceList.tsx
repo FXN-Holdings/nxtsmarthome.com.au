@@ -1,6 +1,6 @@
 import AffiliateLink from './AffiliateLink';
 import type { TopProductRetailer } from '@/lib/products';
-import { retailerIconSrc, retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
+import RetailerFavicon from './RetailerFavicon';
 
 /**
  * Compact retailer price list for the product page's right column.
@@ -10,72 +10,6 @@ import { retailerIconSrc, retailerLogoIsDark, retailerLogoSrc } from '@/lib/reta
  * left to the full "Where to Buy" table further down the page, which still
  * lists every retailer.
  */
-
-/** Brand colours for the fallback initial tile, so rows stay distinguishable. */
-const TILE_COLOURS: Array<{ match: string; bg: string; fg: string }> = [
-  { match: 'jb hi-fi', bg: '#ffe500', fg: '#111827' },
-  { match: 'good guys', bg: '#002d62', fg: '#ffffff' },
-  { match: 'harvey norman', bg: '#0a2540', fg: '#ffffff' },
-  { match: 'officeworks', bg: '#0f766e', fg: '#ffffff' },
-  { match: 'bunnings', bg: '#0d5257', fg: '#ffffff' },
-  { match: 'bing lee', bg: '#be123c', fg: '#ffffff' },
-  { match: 'kogan', bg: '#111827', fg: '#34d399' },
-  { match: 'scorptec', bg: '#1f2937', fg: '#f59e0b' },
-  { match: 'mwave', bg: '#0f172a', fg: '#38bdf8' },
-];
-
-/**
- * The mark is the only thing identifying the retailer now that the name column
- * is gone, so it carries the accessible name — and retailers without a logo
- * file fall back to their name set small rather than a bare initial, which
- * would leave "The Good Guys" and "Harvey Norman" indistinguishable.
- */
-function RetailerMark({ name }: { name: string }) {
-  const lower = name.toLowerCase();
-  const src = retailerLogoSrc(name);
-
-  // White backing in both themes: the marks are drawn for a light background,
-  // and several (Amazon, Kogan, The Good Guys) vanish on the dark row.
-  if (src) {
-    return (
-      <span
-        className={`flex h-9 w-20 shrink-0 items-center justify-center rounded-md p-1 ring-1 ring-black/5 ${
-          retailerLogoIsDark(name) ? 'bg-[#111]' : 'bg-white'
-        }`}
-      >
-        <img
-          src={src}
-          alt={name}
-          width={72}
-          height={28}
-          loading="lazy"
-          className="h-full w-full object-contain"
-        />
-      </span>
-    );
-  }
-
-  // A site icon from AtroPIM, with the name under it, on the usual white backing.
-  const icon = retailerIconSrc(name);
-  if (icon) {
-    return (
-      <span className="flex h-9 w-20 shrink-0 flex-col items-center justify-center gap-0.5 rounded-md bg-white px-1 text-center text-[0.5625rem] font-bold leading-none text-slate-700 ring-1 ring-black/5">
-        <img src={icon} alt="" width={16} height={16} loading="lazy" className="h-4 w-4 object-contain" />
-        <span className="line-clamp-1">{name}</span>
-      </span>
-    );
-  }
-
-  const tile = TILE_COLOURS.find((t) => lower.includes(t.match));
-  return (
-    <span
-      className="flex h-9 w-20 shrink-0 items-center justify-center rounded-md px-1.5 text-center text-[0.625rem] font-bold leading-tight"
-      style={{ background: tile?.bg || '#e2e8f0', color: tile?.fg || '#334155' }}
-    >
-      {name}
-    </span>
-  );
-}
 
 export default function RetailerPriceList({
   retailers,
@@ -112,13 +46,17 @@ export default function RetailerPriceList({
             key={`${retailer.name}-${idx}`}
             className="flex items-center gap-2.5 rounded-lg bg-[#f5f6f8] px-2.5 py-2 dark:bg-slate-900/60"
           >
-            <RetailerMark name={retailer.name} />
+            <RetailerFavicon name={retailer.name} size={28} />
 
-            <span className="flex-1 text-right text-sm font-bold text-[#1d252c] dark:text-white">
-              ${retailer.priceAud!.toLocaleString('en-AU', {
-                minimumFractionDigits: 2,
-                maximumFractionDigits: 2,
-              })}
+            {/* Name over price: the column is too narrow for both on one line. */}
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-xs text-[#55555a] dark:text-slate-300">{retailer.name}</span>
+              <span className="block text-sm font-bold tabular-nums text-[#1d252c] dark:text-white">
+                ${retailer.priceAud!.toLocaleString('en-AU', {
+                  minimumFractionDigits: 2,
+                  maximumFractionDigits: 2,
+                })}
+              </span>
             </span>
 
             <AffiliateLink

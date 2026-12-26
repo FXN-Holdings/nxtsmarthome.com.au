@@ -156,6 +156,9 @@ retailer's square site icon, shown beside its name (`retailerIconSrc`) in the pr
 Refresh: in the PIM repo, `node sync/bin/export-nxtsmarthome-logos.mjs` (dry run) then `--write`,
 then `./deploy.sh`. Retailers with nothing in AtroPIM keep the name tile.
 
+Product pages show retailer favicons instead (27 Dec 2026): 64px PNGs in `public/images/icons/retailers/` (in Git), mapped in
+`RETAILER_FAVICONS` in `lib/retailer-logos.ts`. A retailer with no icon gets a letter tile; so do Amazon, eBay and Walmart, on purpose.
+
 ## Comparison tables (`::compare::`, 10 Dec 2026)
 
 An article can carry a side-by-side table: a `compare:` block in its front matter (`title`, `products` as catalogue

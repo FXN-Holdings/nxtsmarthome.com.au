@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from 'react';
 import AffiliateLink from './AffiliateLink';
+import RetailerFavicon from './RetailerFavicon';
+import { retailerFaviconSrc } from '@/lib/retailer-logos';
 import type { ProductReview, TopProduct } from '@/lib/products';
 import { joinNames, MIN_AGGREGATE_REVIEWS, retailerReviews } from '@/lib/review-sources';
 
@@ -225,9 +227,13 @@ export default function ProductReviews({ product }: { product: TopProduct }) {
                 key={name}
                 className="inline-flex items-center gap-1.5 rounded-md bg-[#e8f6ec] px-3 py-1.5 text-sm text-[#1d252c] dark:bg-emerald-500/15 dark:text-emerald-100"
               >
-                <span className="flex size-4 items-center justify-center rounded-full bg-[#318000] text-[10px] text-white" aria-hidden="true">
-                  ✓
-                </span>
+                {retailerFaviconSrc(name) ? (
+                  <RetailerFavicon name={name} size={18} />
+                ) : (
+                  <span className="flex size-4 items-center justify-center rounded-full bg-[#318000] text-[10px] text-white" aria-hidden="true">
+                    ✓
+                  </span>
+                )}
                 {name} ({count})
               </li>
             ))}

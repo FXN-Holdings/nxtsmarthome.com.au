@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import BreadcrumbBar from '@/components/BreadcrumbBar';
 import StorefrontBanner, { AMAZON_STOREFRONT_URL } from '@/components/StorefrontBanner';
 import { notFound } from 'next/navigation';
 import AffiliateLink from '@/components/AffiliateLink';
@@ -7,6 +8,7 @@ import ProductAccordion from '@/components/ProductAccordion';
 import ProductHighlights from '@/components/ProductHighlights';
 import ProductReviews from '@/components/ProductReviews';
 import RelatedProducts from '@/components/RelatedProducts';
+import RetailerFavicon from '@/components/RetailerFavicon';
 import RetailerPriceList from '@/components/RetailerPriceList';
 import RetailerPriceTable from '@/components/RetailerPriceTable';
 import CouponCodes from '@/components/CouponCodes';
@@ -263,21 +265,14 @@ export default async function ProductDetailPage({
           { name: brandedName(product), path: `/products/${product.slug}/` },
         ])}
       />
+      <BreadcrumbBar
+        items={[
+          { name: 'Home', href: '/' },
+          { name: 'Products', href: '/products/' },
+          { name: product.categoryName, href: `/products/category/${product.categorySlug}/` },
+        ]}
+      />
       <div className="container py-8 lg:py-12">
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-2 flex flex-wrap items-center gap-x-2 text-xs font-semibold text-[#55555a] dark:text-slate-400">
-          <Link href="/" className="inline-flex min-h-11 items-center hover:text-[#0046be] dark:hover:text-blue-400">Home</Link>
-          <span aria-hidden="true">/</span>
-          <Link href="/products/" className="inline-flex min-h-11 items-center hover:text-[#0046be] dark:hover:text-blue-400">Products</Link>
-          <span aria-hidden="true">/</span>
-          <Link
-            href={`/products/category/${product.categorySlug}/`}
-            className="inline-flex min-h-11 items-center hover:text-[#0046be] dark:hover:text-blue-400"
-          >
-            {product.categoryName}
-          </Link>
-        </nav>
-
         {/* Two-column shell: content left, purchase panel right */}
         <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(300px,26%)]">
           {/* ---------- Left column ---------- */}
@@ -466,11 +461,14 @@ export default async function ProductDetailPage({
                       maximumFractionDigits: 2,
                     })}
                   </div>
-                  <p className="mt-1.5 text-[0.8125rem] text-[#55555a] dark:text-slate-400">
-                    at {cheapest.name}
-                    {pricedRetailers.length > 1
-                      ? ` · ${pricedRetailers.length} retailers compared`
-                      : ''}
+                  <p className="mt-2 flex items-center gap-1.5 text-[0.8125rem] text-[#55555a] dark:text-slate-400">
+                    <RetailerFavicon name={cheapest.name} size={20} />
+                    <span>
+                      at {cheapest.name}
+                      {pricedRetailers.length > 1
+                        ? ` · ${pricedRetailers.length} retailers compared`
+                        : ''}
+                    </span>
                   </p>
                 </>
               ) : (

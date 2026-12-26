@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { AMAZON_STOREFRONT_URL } from '@/components/StorefrontBanner';
 import StorefrontHouse from '@/components/StorefrontHouse';
 import { notFound, permanentRedirect } from 'next/navigation';
+import BreadcrumbBar from '@/components/BreadcrumbBar';
 import ArticleBody from '@/components/ArticleBody';
 import CompareTable from '@/components/CompareTable';
 import CategoryBadgeList from '@/components/CategoryBadgeList';
@@ -183,32 +184,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
       {article.faq?.length ? <JsonLd data={faqJsonLd(article.faq)} /> : null}
       {itemList ? <JsonLd data={itemList} /> : null}
 
+      <BreadcrumbBar
+        items={[
+          { name: 'Home', href: '/' },
+          ...(article.categoryMeta
+            ? [{ name: article.categoryMeta.name, href: `/categories/${article.categoryMeta.slug}/` }]
+            : []),
+        ]}
+      />
+
       <div className="single-post-page">
         {/* Header: Ncmaz single post style 1 */}
         <header className="single-header-style-1 container mt-8 lg:mt-14">
           <div className="mx-auto max-w-4xl space-y-5">
-            <nav aria-label="Breadcrumb" className="text-sm text-neutral-500 dark:text-neutral-400">
-              <ol className="flex flex-wrap items-center gap-2">
-                <li>
-                  <Link href="/" className="inline-flex min-h-11 items-center hover:text-neutral-900 dark:hover:text-white">
-                    Home
-                  </Link>
-                </li>
-                {article.categoryMeta && (
-                  <>
-                    <li aria-hidden="true">/</li>
-                    <li>
-                      <Link
-                        href={`/categories/${article.categoryMeta.slug}/`}
-                        className="inline-flex min-h-11 items-center hover:text-neutral-900 dark:hover:text-white"
-                      >
-                        {article.categoryMeta.name}
-                      </Link>
-                    </li>
-                  </>
-                )}
-              </ol>
-            </nav>
             <div className="flex flex-wrap items-center gap-2">
               <CategoryBadgeList categories={post.categories} />
               <Badge color="zinc">{typeLabels[article.type] ?? article.type}</Badge>

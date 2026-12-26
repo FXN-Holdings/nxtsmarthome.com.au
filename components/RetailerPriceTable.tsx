@@ -1,54 +1,12 @@
 import AffiliateLink from './AffiliateLink';
 import type { TopProductRetailer } from '@/lib/products';
-import { retailerIconSrc, retailerLogoIsDark, retailerLogoSrc } from '@/lib/retailer-logos';
+import RetailerFavicon from './RetailerFavicon';
 
 interface Props {
   productName: string;
   retailers: TopProductRetailer[];
   subId: string;
   pricesCheckedAt?: string;
-}
-
-const retailerLogoPresets: Array<{
-  match: string;
-  label: string;
-  subLabel: string;
-  background: string;
-  accent: string;
-  initial: string;
-}> = [
-  { match: 'amazon', label: 'Amazon', subLabel: 'AU', background: '#232f3e', accent: '#ff9900', initial: 'A' },
-  { match: 'jb hi-fi', label: 'JB Hi-Fi', subLabel: 'Australia', background: '#0f172a', accent: '#f59e0b', initial: 'J' },
-  { match: 'officeworks', label: 'Officeworks', subLabel: 'Retail', background: '#0f766e', accent: '#fef3c7', initial: 'O' },
-  { match: 'harvey norman', label: 'Harvey Norman', subLabel: 'Home', background: '#1d4ed8', accent: '#bfdbfe', initial: 'H' },
-  { match: 'the good guys', label: 'The Good Guys', subLabel: 'Home', background: '#7c3aed', accent: '#ede9fe', initial: 'G' },
-  { match: 'bunnings', label: 'Bunnings', subLabel: 'Hardware', background: '#166534', accent: '#dcfce7', initial: 'B' },
-  { match: 'binglee', label: 'Bing Lee', subLabel: 'Electronics', background: '#be123c', accent: '#ffe4e6', initial: 'L' },
-  { match: 'kogan', label: 'Kogan', subLabel: 'Online', background: '#111827', accent: '#34d399', initial: 'K' },
-];
-
-function getRetailerLogo(retailer: TopProductRetailer): string | null {
-  if (/amazon|ebay|walmart/i.test(retailer.name)) return null;
-  if (retailer.logo) return retailer.logo;
-
-  const normalized = retailer.name.toLowerCase();
-
-  const realLogo = retailerLogoSrc(retailer.name);
-  if (realLogo) return realLogo;
-
-  const preset = retailerLogoPresets.find((item) => normalized.includes(item.match));
-  if (!preset) return null;
-
-  const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" width="240" height="96" viewBox="0 0 240 96">
-      <rect width="240" height="96" rx="16" fill="${preset.background}" />
-      <rect x="16" y="16" width="64" height="64" rx="14" fill="${preset.accent}" />
-      <text x="48" y="58" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="${preset.background}">${preset.initial}</text>
-      <text x="96" y="40" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="white">${preset.label}</text>
-      <text x="96" y="66" font-family="Arial, sans-serif" font-size="13" fill="#dbeafe">${preset.subLabel}</text>
-    </svg>`;
-
-  return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
 export default function RetailerPriceTable({
@@ -88,40 +46,8 @@ export default function RetailerPriceTable({
             className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 transition hover:bg-slate-50/80 dark:hover:bg-slate-700/40"
           >
             <div className="flex items-center gap-3">
-              {(() => {
-                const logoUrl = getRetailerLogo(retailer);
-                return logoUrl ? (
-                  <img
-                    src={logoUrl}
-                    alt={`${retailer.name} logo`}
-                    width={96}
-                    height={40}
-                    className={`h-10 w-24 rounded-lg border border-slate-200 object-contain p-2 shadow-xs ${
-                      retailerLogoIsDark(retailer.name) ? 'bg-[#111]' : 'bg-white'
-                    }`}
-                    loading="lazy"
-                  />
-                ) : retailerIconSrc(retailer.name) ? (
-                  <img
-                    src={retailerIconSrc(retailer.name) as string}
-                    alt=""
-                    width={28}
-                    height={28}
-                    className="h-7 w-7 rounded-md border border-slate-200 bg-white object-contain p-0.5"
-                    loading="lazy"
-                  />
-                ) : (
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-slate-100 text-xs font-bold text-slate-700 dark:bg-slate-700 dark:text-slate-300">
-                    {idx + 1}
-                  </span>
-                );
-              })()}
-              <div>
-                <span className="font-semibold text-slate-900 dark:text-white">
-                  {retailer.name}
-                </span>
-
-              </div>
+              <RetailerFavicon name={retailer.name} size={36} />
+              <span className="font-semibold text-slate-900 dark:text-white">{retailer.name}</span>
             </div>
 
             <div className="flex items-center gap-4">

@@ -1,8 +1,8 @@
 /**
  * Retailer brand marks in public/images/retailers, matched on the retailer
- * name. The single list behind the price box (RetailerPriceList), the "Where to
- * Buy" table (RetailerPriceTable) and the product cards (RetailerLogo); keeping
- * one copy is what stops a new logo showing in one place and not the others.
+ * name. Wordmarks for the product cards (RetailerLogo), and square favicons
+ * (RETAILER_FAVICONS, below) for the product page's price box, "Where to Buy"
+ * table and review sources (RetailerFavicon).
  *
  * Amazon, eBay, BIG W, Dick Smith, Telstra and Bing Lee are public-domain marks from Wikimedia
  * Commons (Dick Smith cropped to the wordmark, without the old tagline); the
@@ -92,4 +92,56 @@ export function retailerLogoIsDark(name: string): boolean {
 /** The retailer's square site icon, for a retailer with no wordmark (shown beside its name), or null. */
 export function retailerIconSrc(name: string): string | null {
   return /amazon|ebay|walmart/i.test(name) || findLogo(name) ? null : mediaUrl(pimMark(name)?.icon?.src) || null;
+}
+
+/*
+ * Square site icons (favicons), 64px, in public/images/icons/retailers: in Git, served by the site itself.
+ * Each is the retailer's own favicon (from its site, AtroPIM or Google's favicon service, 27 Dec 2026).
+ * Amazon, eBay and Walmart marks stay off the site (17 Dec 2026), so they are absent here too.
+ */
+const RETAILER_FAVICONS: Array<[match: string, file: string]> = [
+  ['jb hi-fi', 'jbhifi'],
+  ['jbhifi', 'jbhifi'],
+  ['good guys', 'thegoodguys'],
+  ['harvey norman', 'harveynorman'],
+  ['officeworks', 'officeworks'],
+  ['bunnings', 'bunnings'],
+  ['kogan', 'kogan'],
+  ['scorptec', 'scorptec'],
+  ['mwave', 'mwave'],
+  ['big w', 'bigw'],
+  ['dick smith', 'dicksmith'],
+  ['telstra', 'telstra'],
+  ['woolworths', 'woolworths'],
+  ['kmart', 'kmart'],
+  ['appliances online', 'appliancesonline'],
+  ['anker', 'anker'],
+  ['bing lee', 'binglee'],
+  ['apple au', 'apple'],
+  ['beacon lighting', 'beaconlighting'],
+  ['eufy', 'eufy'],
+  ['lifx', 'lifx'],
+  ['reolink', 'reolink'],
+  ['domayne', 'domayne'],
+  ['joyce mayne', 'joycemayne'],
+  ['jaycar', 'jaycar'],
+  ['mobileciti', 'mobileciti'],
+  ['videopro', 'videopro'],
+  ['sonos', 'sonos'],
+  ['oz smart things', 'ozsmartthings'],
+  ['centre com', 'centrecom'],
+  ['umart', 'umart'],
+  ['reebelo', 'reebelo'],
+  ['eb games', 'ebgames'],
+  ['nanoleaf', 'nanoleaf'],
+  ['target au', 'target'],
+  ['ple computers', 'ple'],
+];
+
+/** The retailer's favicon, or null when there is none on file. */
+export function retailerFaviconSrc(name: string): string | null {
+  if (/amazon|ebay|walmart/i.test(name)) return null;
+  const lower = name.toLowerCase();
+  const file = RETAILER_FAVICONS.find(([match]) => lower.startsWith(match) || lower.startsWith(`the ${match}`))?.[1];
+  return file ? `/images/icons/retailers/${file}.png` : null;
 }
